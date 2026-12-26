@@ -11,13 +11,13 @@
 
 Cost, measured 26 December: one reader takes two files and about 200,000 tokens, in 6 to 9 minutes.
 
-# One map for all scholars (decided 26 December)
+# One map for all scholars (decided 26 December, built the same day)
 
-He does not want the Shafi'i map at its own address. One page at the live address: all scholars by default, a filter for the kind (Hadith, Shafi'i, later Hanafi, Sufis, Quran), and tags on a scholar who is on more than one list. Pull request 3 (the Shafi'i page alone at /shafii/) must not be merged; close it when the joint page has its own.
+One page at the live address: all scholars by default, a filter at the top left for the kind (Hadith, Shafi'i, later Hanafi, Sufis, Quran), and tags on the card of each scholar.
 
-- `overlap.json`: scholars on both lists. Numbers are those of `scholars.json` / `five.json` and of `people2.json`.
-- Builder: treat Tadhkirat al-Huffaz as one more book (`dhahabi`, al-Dhahabi, 748) in `make.py`. Each person of `scholars.json` becomes claims with quotes (years.json for years from his other books), so a scholar on both lists gets one record settled by the same rules, and hadith rows get their book and page as well. Keep from `merge.py`: the Companions (`co`), start at 11 AH, `FOUNDED`, `INSIDE`, the five Imams read by hand. Test: for scholars only on the hadith list the stops must equal those of the live page.
-- `p.t`: list of tags, "h" and "s". Filter: one small button by the title, "All scholars", opens a short list with one choice; the card shows the tags in small grey. Counts, circles, search, play and city history follow the filter. Opening someone outside the filter from a link goes back to all.
-- A tag means "is in these books", so Imam Ahmad and others are in the Shafi'i books as students of Imam al-Shafi'i. The page says so in About.
-- The paths of tasawwuf stay out until he decides on pull request 2.
-- He sees it (private artifact c684b5b5-1804-40df-ba78-b96fdb836644, republish) before it goes live.
+- Order: `merge.py` (hadith, to `source/`), `shafii/compare.py`, `shafii/make.py`, `together.py` (writes `index.html` and `detail.json`). `page.py` is no longer used.
+- `overlap.json`: the 136 scholars on both lists, read by eye. Their record is settled with the Shafi'i books, with Tadhkirat al-Huffaz as one more book. The five Imams keep the journeys read by hand. Scholars only on the hadith list have the same cities and years as on the live page (checked).
+- `together.py` gives a Shafi'i scholar the number 10000 + his own; one on both lists keeps his hadith number.
+- The paths of tasawwuf stay out until he decides on pull request 2. The green land from that pull request is on this page.
+- Pull request 3 holds only the two page files, made from `main`. The scripts come with the finished version.
+- To raise with him: rule 4 (earliest named source) gives al-Za'farani 249, on al-Sam'ani's word, against 260 in five books and in al-Dhahabi. The live page has 260.

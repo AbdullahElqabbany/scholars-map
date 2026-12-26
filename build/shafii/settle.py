@@ -1,11 +1,11 @@
 # chooses between the books by fixed rules, in order; every choice carries the rule that made it
 import collections
-NAMES=dict(shirazi='al-Shirazi',salah='Ibn al-Salah',subki='al-Subki',isnawi='al-Isnawi',kathir='Ibn Kathir',mulaqqin='Ibn al-Mulaqqin',shuhba='Ibn Qadi Shuhbah')
-AGE=['shirazi','salah','subki','isnawi','kathir','mulaqqin','shuhba']   # by when the author lived
+NAMES=dict(shirazi='al-Shirazi',salah='Ibn al-Salah',dhahabi='al-Dhahabi',subki='al-Subki',isnawi='al-Isnawi',kathir='Ibn Kathir',mulaqqin='Ibn al-Mulaqqin',shuhba='Ibn Qadi Shuhbah')
+AGE=['shirazi','salah','dhahabi','subki','isnawi','kathir','mulaqqin','shuhba']   # by when the author lived
 # earlier writers the seven quote, with the year each passed away: a report from someone nearer the scholar's own time counts for more
 SOURCE={'al-Hakim':405,'al-Khatib':463,"Ibn al-Sam'ani":562,"al-Sam'ani":562,"'Abd al-Ghafir":529,'Ibn Yunus':347,'al-Daraqutni':385,'Shiruyah':509,"Ibn 'Asakir":571,'Ibn al-Najjar':643,'al-Mundhiri':656,'Abu Shamah':665,'Ibn Khallikan':681,'al-Birzali':739,'al-Dhahabi':748,'Ibn al-Dubaythi':637,'Ibn Batish':655,"al-Rafi'i":623,'al-Nawawi':676,'Ibn al-Jawzi':597,'al-Silafi':576}
 # how rarely a book stands alone against two or more that agree with each other, best first (measured by rely.py)
-RANK=['salah','isnawi','subki','kathir','shuhba','mulaqqin','shirazi']
+RANK=['salah','dhahabi','isnawi','subki','kathir','shuhba','mulaqqin','shirazi']
 def and_(L): L=list(dict.fromkeys(L)); return L[0] if len(L)==1 else ', '.join(L[:-1])+' and '+L[-1]
 DAYS=['Sat','Sun','Mon','Tue','Wed','Thu','Fri']
 def fits(y,c):
@@ -13,6 +13,13 @@ def fits(y,c):
     n=(y-1)*354+(11*y+3)//30+sum(30 if m%2 else 29 for m in range(1,c['month']))+c['day']
     w=(n+5)%7   # 1 Muharram 1 AH was a Friday (16 July 622)
     return min((w-DAYS.index(c['week']))%7,(DAYS.index(c['week'])-w)%7)<=1
+def weave(a,b):
+    """the cities of two readings in one order: a keeps its own, and a city that only b has goes in front of the next one both have"""
+    r=list(dict.fromkeys(a)); at=len(r)
+    for c in reversed(list(dict.fromkeys(b))):
+        if c in r: at=r.index(c)
+        else: r.insert(at,c)
+    return r
 def year(claims,book,knew=(),cls={}):
     """claims: [{y,e,q,about,how,by,slip,month}]; book: entry -> book; knew: entries whose author met him; cls: entry -> span of years of the book's own class.
     -> dict(y, use=claim, rule, why, others=[claims])"""
@@ -65,7 +72,7 @@ def year(claims,book,knew=(),cls={}):
         if len(ok)==1 and len(ys)>1: y=ok.pop(); c=next(c for c in ds if fits(y,c)); return out(y,6,f"{who([c])} names the day of the week, and it falls on that date in {y} only.")
     # 7. more books; books that quote the same earlier source count once
     n=collections.defaultdict(set)
-    for c in own: n[c['y']].add(c.get('by') or c['b'])
+    for c in own: n[c['y']].add('dhahabi' if c.get('by')=='al-Dhahabi' else c.get('by') or c['b'])
     o=sorted(n.items(),key=lambda x:-len(x[1]))
     if len(o)==1: return out(o[0][0],7,'The other year is only passed on beside it.')
     if len(o[0][1])>len(o[1][1]): return out(o[0][0],7,f"{who([c for c in own if c['y']==o[0][0]])} agree on it.")

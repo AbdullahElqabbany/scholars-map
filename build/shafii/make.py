@@ -1,18 +1,18 @@
-# the settled reading -> shafii/index.html and shafii/detail.json, the same map as the first one with a citation beside every fact.
+# the settled reading of the seven Shafi'i books -> source/shafii/index.json and detail.json, with a citation beside every fact; together.py puts it on the map.
 #   make.py        from source/shafii/read/final.json      make.py sofar   from compare.py sofar, to look at the page before the reading is finished
 import json,re,sys,os,glob,collections
 os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path[:0]=['shafii','.']; sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8')
 from cities import CITY
 from extra import EXTRA,ALIAS as A0
 from towns import TOWNS,UNKNOWN,ALIAS
-from settle import year,place,NAMES,AGE,and_
+from settle import year,place,weave,NAMES,AGE,and_
 O='source/shafii/out/'; R='source/shafii/read/'
 XY=json.load(open('coords.json',encoding='utf8')); E=json.load(open(O+'entries3.json',encoding='utf8')); GROUP=json.load(open(O+'people2.json'))['people']; SPAN={int(k):v for k,v in json.load(open(O+'classes.json')).items()}
 WHERE={**{k:(v[0],v[1],XY[k]) for k,v in CITY.items() if k in XY},**{k:v[:3] for k,v in TOWNS.items()},**{k:v[:3] for k,v in EXTRA.items()}}
 key=lambda k:A0.get(ALIAS.get(k,k),ALIAS.get(k,k)); en=lambda k:WHERE[k][1]
 
 # ---------- citations ----------
-MK=re.compile(r'PageV(\d+)P(\d+)'); JUNK=re.compile(r'PageV\d+P\d+|DIC_NIS\$|---|\s+'); MANY={'subki','isnawi','shuhba'}   # books of several volumes, each paged on its own
+MK=re.compile(r'PageV(\d+)P(\d+)'); JUNK=re.compile(r'PageV\d+P\d+|DIC_NIS\$|---|\s+'); MANY={'subki','isnawi','shuhba','dhahabi'}   # books of several volumes, each paged on its own
 FLAT={}
 def flat(e):
     """the entry without page markers and with single spaces, and where each of its letters stands in the original"""
@@ -66,6 +66,21 @@ if J:   # one man the program had split in two
             for k in LISTS: x[k]+=y[k]
             for k in('about','full','woman'):
                 if y.get(k) and not x.get(k): x[k]=y[k]
+SETTLED=re.compile('نزيل|نزل|سكن|استوطن|قطن|أقام')
+# scholars who are also on the hadith list: Tadhkirat al-Huffaz joins the seven books as one more
+BOTH={}; HL={x['i']:x for x in json.load(open('scholars.json',encoding='utf8'))}; HE=json.load(open('source/entries.json',encoding='utf8')); HX={x['i']:k for k,x in enumerate(HE)}; OTHER={x['i'] for x in json.load(open('years.json',encoding='utf8'))}
+for h,(p,_,_) in json.load(open('overlap.json',encoding='utf8')).items():
+    h=int(h); p=next((q for q in [p,globals().get('up',{}).get(p)] if q in L),None); y=HL.get(h)
+    if p is None or not y: continue
+    BOTH[p]=h; e=len(E); k=HX[h]; m=[(int(a),int(b)) for x in HE[k:k+12] for a,b in MK.findall(x['text'])]; own=[(int(a),int(b)) for a,b in MK.findall(HE[k]['text'])]
+    after=m[len(own)] if len(m)>len(own) else m[-1]; E.append(dict(b='dhahabi',raw=re.sub(r'~:\w+:|[\[\]]',' ',HE[k]['text']),p=m[0],pl=after,sec='',sub='')); x=L[p]; x['es'].append(e)
+    if y.get('died') and y.get('diedQ') and h not in OTHER: x['died'].append(dict(y=y['died'],e=e,q=y['diedQ'],**({'about':True} if y.get('diedAbout') else {})))
+    if y.get('born') and y.get('bornQ'): x['born'].append(dict(y=y['born'],e=e,q=y['bornQ'],**({'worked':True} if y.get('bornNote') else {})))
+    if y.get('diedCity') and y.get('diedQ'): x['diedCity'].append(dict(city=key(y['diedCity']),e=e,q=y['diedQ']))
+    # his cities in one order. Where the two share none, al-Dhahabi's come first, since he opens with where a man is from, unless they are where he settled
+    mine=[dict(c,city=key(c['city']),e=e) for c in y.get('homes',[]) if c.get('q')]; a,b=([h['city'] for h in l] for l in(x['homes'],mine)); x['homes']+=mine
+    way=weave(a,b) if set(a)&set(b) or any(SETTLED.search(h['q']) for h in mine) and not any(SETTLED.search(h['q']) for h in x['homes'][:len(a)]) else b+a; x['homes'].sort(key=lambda h:way.index(h['city']))
+    had={(s['city'],s['from']) for s in x['stays']}; x['stays']+=[dict(s,city=key(s['city']),e=e) for s in y.get('stays',[]) if s.get('q') and (key(s['city']),s['from']) not in had]
 DROP=set(json.load(open(R+'drop.json'))) if os.path.exists(R+'drop.json') else {988,1571,2034,2057,2108,2120,2255,2261,2411}   # headings and passing mentions, not entries on a person
 
 # cities founded after the map begins; an estimate never puts anyone there before that year
@@ -75,7 +90,7 @@ box=lambda k:WHERE[k][2]
 INSIDE={'region:sham':lambda x,y:34<x<39 and 30<y<37.3,'region:yemen':lambda x,y:42.3<x<49.5 and 12.5<y<17.6,'region:iraq':lambda x,y:42.5<x<48.3 and 30<y<35.3,'region:hijaz':lambda x,y:35<x<41 and 20<y<29,'region:khurasan':lambda x,y:56<x<69 and 33<y<39,'region:andalus':lambda x,y:x<4 and y>35.95,
  'region:maghrib':lambda x,y:x<11.5 and 29<y<37.3,'region:jazirah':lambda x,y:37.5<x<43.6 and 35.5<y<38.5,'region:egypt':lambda x,y:29<x<34 and 24<y<31.7,'region:faris':lambda x,y:50<x<55 and 27.5<y<31,'region:tabaristan':lambda x,y:50.5<x<54.5 and 35.8<y<37.2,'region:azerbaijan':lambda x,y:44<x<49 and 36.5<y<40,
  'region:india':lambda x,y:x>68 and y<33,'region:sind':lambda x,y:65<x<71 and 23<y<29,'region:rum':lambda x,y:27<x<41 and 36.5<y<41.5,'region:khuzistan':lambda x,y:47.5<x<50.5 and 30<y<32.8,'region:sughd':lambda x,y:64<x<69 and 38.5<y<40.6}
-T0=150; PEOPLE=[];DET={};EV=[]; left=collections.Counter(); miss=collections.Counter(); RULE=collections.Counter(); odd=[]
+T0=11; PEOPLE=[];DET={};EV=[]; left=collections.Counter(); miss=collections.Counter(); RULE=collections.Counter(); odd=[]
 def ok(k):
     if k in WHERE: return True
     if k not in UNKNOWN: miss[k]+=1
@@ -130,6 +145,8 @@ for p,x in sorted(L.items()):
         if dc: homes=[dict(city=dc,c=x['diedCity'] and [c for c in x['diedCity'] if c['city']==dc],q='',**{'from':None})]; only_end=True
         else: left['no place']+=1; continue
     first=min([s['from'] for s in stays]+[d]); on=b+20 if b is not None else d-40; on=max(T0,min(on,max(first,low),d-1)); start=on if b is None or b<T0 else b; yr={}
+    came=homes[0]['from'] if homes else None
+    if came and first>=came and on<came<d: on=start=came   # the first thing known of him is the year he came, so the map does not show him before it
     if homes:
         N=len(homes); bd=[None]*(N+1); bd[0]=on; bd[N]=d+1; J=0
         while J<N-1 and YOUNG.search(homes[J]['q']) and not homes[J+1]['from']: J+=1
@@ -226,17 +243,6 @@ EV.sort(key=lambda e:(e['t'],-e['w'])); used={s[0] for p in PEOPLE for s in p['s
 C={k:dict(lon=round(box(k)[0],3),lat=round(box(k)[1],3),en=en(k),ar=WHERE[k][0]) for k in sorted(used)}
 end=max(p['d'] for p in PEOPLE); star=sorted(W.values())[-len(W)//8]
 idx={'p':PEOPLE,'w':[],'c':C,'ev':EV,'open':450,'star':star,'to':end,'left':left['no year']+left['no place'],'from':T0}
-json.dump(idx,open('source/shafii/index.json','w',encoding='utf8'),ensure_ascii=False); json.dump(DET,open('source/shafii/detail.json','w',encoding='utf8'),ensure_ascii=False)   # for together.py
-os.makedirs('../shafii',exist_ok=True); dump=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
-json.dump(DET,open('../shafii/detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':')); esc=lambda s:s.replace('</','<\\/'); read=lambda f:open(f,encoding='utf8').read()
-t=read('template.html').replace('/*DATA*/',esc(dump(idx))).replace('/*GEO*/',esc(read('geo.json'))).replace('/*RULE*/',esc(read('shafii/rulers.json'))).replace('/*EXT*/',esc(read('rulers/extent.json')))
-def swap(a,b,n=1):
-    global t
-    assert t.count(a)>=1,a; t=t.replace(a,b)
-swap('<title>Scholars map</title>',"<title>Shafi'i scholars map</title>"); swap('content="Scholars map"',"content=\"Shafi'i scholars map\""); swap('<h1>Scholars map</h1>',"<h1>Shafi'i scholars map</h1>")
-swap('the scholars of hadith lived in, year by year, from 11 to END AH',f"the Shafi'i scholars lived in, year by year, from {T0} to {end} AH"); swap('scholars-map/">\n<meta property="og:image"','scholars-map/shafii/">\n<meta property="og:image"')
-swap('placeholder="Scholar, city or path"','placeholder="Scholar or city"'); swap('Search for a scholar, a city or a path','Search for a scholar or a city'); swap('min="11" max="748"',f'min="{T0}" max="{end}"')
-a,z=t.index('<dialog id="about">'),t.index('</dialog>'); t=t[:a]+read('shafii/about.html').replace('PEOPLE',f'{len(PEOPLE):,}').replace('LEFT',str(idx['left'])).rstrip()+t[z:]
-open('../shafii/index.html','w',encoding='utf8',newline='\n').write(t)
-print(len(PEOPLE),'people',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in PEOPLE for s in p['s']),'moves',sum(len(p['s'])>1 for p in PEOPLE),'| left out',dict(left),'| to',end,'|',len(t)//1024,'KB, detail',os.path.getsize('../shafii/detail.json')//1024,'KB')
+idx['both']=BOTH; json.dump(idx,open('source/shafii/index.json','w',encoding='utf8'),ensure_ascii=False); json.dump(DET,open('source/shafii/detail.json','w',encoding='utf8'),ensure_ascii=False)   # for together.py
+print(len(PEOPLE),'people',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in PEOPLE for s in p['s']),'moves',sum(len(p['s'])>1 for p in PEOPLE),'| left out',dict(left),'| to',end)
 print('rules',dict(sorted(RULE.items()))); print('towns without a place',dict(miss)); print('odd ages',odd)

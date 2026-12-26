@@ -1,0 +1,46 @@
+# the hadith scholars (merge.py) and the Shafi'i scholars (shafii/make.py) on one map -> ../index.html and ../detail.json
+# Every scholar carries a tag for each list he is on: h hadith, s Shafi'i. A new list needs a letter in KINDS and its own part below.
+import json,os,re,sys
+os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.stdout.reconfigure(encoding='utf8')
+load=lambda f:json.load(open(f,encoding='utf8')); read=lambda f:open(f,encoding='utf8').read()
+KINDS=[dict(i='h',n='Hadith',s='hadith'),dict(i='s',n="Shafi'i",s="Shafi'i")]   # s: inside a sentence
+H=load('source/index.json'); HD=load('source/detail.json'); S=load('source/shafii/index.json'); SD=load('source/shafii/detail.json'); both={int(k):v for k,v in S['both'].items()}   # Shafi'i number -> hadith number
+FIVE={int(p['i']) for p in H['p'] if p['w']==99999}   # Malik, al-Shafi'i, Ahmad, al-Bukhari and Muslim, read by hand from five books
+SHORT={"Tadhkirat al-Huffaz":'al-Dhahabi',"Siyar A'lam al-Nubala'":'Siyar'}
+def short(at):
+    m=re.fullmatch(r'(.+), vol\. (\d+), p\. (\d+)',at); return f"{SHORT.get(m[1],m[1])} {m[2]}:{m[3]}" if m else at.split(',')[0]
+first=lambda items:next((short(q['at']) for x in items for q in x.get('q',[])),'')
+P=[];DET={};EV=[]; new=lambda i:both.get(i,10000+i); kept={p['i'] for p in S['p']}; ours={h for s,h in both.items() if s in kept and h not in FIVE}   # on both lists, and settled with the Shafi'i books
+tag={h:'hs' for h in both.values()}
+for p in H['p']:
+    i=p['i']
+    if i in ours: continue
+    d=HD[str(i)]; q=dict(p,t=tag.get(i,'h'))
+    if d['0'][0].get('say','').startswith('Birth:'):   # the birth gets its own row, as on the Shafi'i side
+        b=d['0'].pop(0); q['bq']=first([b]); d={'born':[{k:v for k,v in b.items() if k!='say'}],**d}
+        if not d['0']: d['0']=[dict(note='The book gives no years here, so the map estimates them.')]
+    q['s']=[[*s[:5],first(d[str(k)])] for k,s in enumerate(p['s'])]; q['dq']=first(d['end']); P.append(q); DET[i]=d
+size=H['star']/S['star']; hw={p['i']:p['w'] for p in H['p']}   # the two lists measure a scholar's weight differently
+W={}
+for p in S['p']:
+    i=new(p['i'])
+    if i in FIVE: continue
+    W[i]=max(round(p['w']*size),hw.get(i,0)); P.append(dict(p,i=i,t='hs' if p['i'] in both else 's',w=W[i])); DET[i]=SD[str(p['i'])]
+EV=[e for e in H['ev'] if e['i'] not in ours]+[dict(e,i=new(e['i']),w=round(W[new(e['i'])]*(1 if 'passes away' in e['say'] else 1.15))) for e in S['ev'] if new(e['i']) not in FIVE]
+EV.sort(key=lambda e:(e['t'],-e['w'])); P.sort(key=lambda p:p['i'])
+used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}; C={k:H['c'].get(k) or S['c'][k] for k in sorted(used)}
+end=max(p['d'] for p in P); left=H['left']+S['left']
+idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from']}
+if __name__=='__main__':
+    ids=[p['i'] for p in P]; assert len(set(ids))==len(ids); assert all(str(e['i']).isdigit() and e['i'] in set(ids) for e in EV[:50])
+    dump=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')); esc=lambda s:s.replace('</','<\\/')
+    t=read('template.html').replace('/*DATA*/',esc(dump(idx))).replace('/*GEO*/',esc(read('geo.json'))).replace('/*RULE*/',esc(read('shafii/rulers.json'))).replace('/*EXT*/',esc(read('rulers/extent.json')))
+    def swap(a,b):
+        global t
+        assert a in t,a; t=t.replace(a,b)
+    swap('the scholars of hadith lived in, year by year, from 11 to END AH',f'the scholars of hadith and the Shafi\'i scholars lived in, year by year, from 11 to {end} AH'); swap('max="748"',f'max="{end}"')
+    swap('placeholder="Scholar, city or path"','placeholder="Scholar or city"'); swap('Search for a scholar, a city or a path','Search for a scholar or a city')
+    a,z=t.index('<dialog id="about">'),t.index('</dialog>'); n=lambda k:f"{sum(k in p['t'] for p in P):,}"
+    t=t[:a]+read('about.html').replace('ALL',f'{len(P):,}').replace('HADITH',n('h')).replace('SHAFII',n('s')).replace('BOTH',f"{sum(p['t']=='hs' for p in P)}").replace('LEFT',str(left)).rstrip()+t[z:]
+    open('../index.html','w',encoding='utf8',newline='\n').write(t); open('../detail.json','w',encoding='utf8',newline='\n').write(dump(DET))
+    print(len(P),'people: hadith',n('h'),"Shafi'i",n('s'),'both',sum(p['t']=='hs' for p in P),'|',len(C),'places',len(EV),'events | to',end,'|',len(t.encode())//1024,'KB, detail',os.path.getsize('../detail.json')//1024,'KB | no citation',sum(not s[5] for p in P for s in p['s']),sum(not p.get('dq') for p in P))

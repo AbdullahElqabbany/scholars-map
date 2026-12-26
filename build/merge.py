@@ -190,5 +190,5 @@ for k in sorted(used):
     C[k]=dict(lon=round(x[0],3),lat=round(x[1],3),en=en,ar=ar)
 idx=dict(p=P,w=PATHS['w'],c=C,ev=EV,open=240,star=6000,to=max(p['d'] for p in P),left=len(left)); idx['from']=T0
 json.dump(idx,open('source/index.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-json.dump(DET,open('../detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+json.dump(DET,open('source/detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print(len(P),'people',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in P for s in p['s']),'moves',sum(len(p['s'])>1 for p in P))

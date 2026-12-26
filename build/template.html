@@ -65,6 +65,9 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 #top{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;pointer-events:none;z-index:5}
 #top h1{font-size:16px;font-weight:600;margin:0;letter-spacing:-.01em}
 #top div{display:flex;gap:8px}
+#kind{pointer-events:auto;display:flex;align-items:center;gap:6px;padding:8px 10px 8px 0;margin:-8px 0;font-weight:600} #kind svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kinds{position:absolute;left:12px;top:52px;min-width:210px;background:var(--paper);border-radius:14px;box-shadow:0 2px 16px #12303f2e;z-index:8;padding:6px} #kinds small{margin-left:auto;width:auto}
+.tags{display:flex;gap:6px;margin:7px 0 0} .tags button{font-size:12px;line-height:18px;color:var(--soft);border:1px solid var(--line);border-radius:10px;padding:1px 9px}
 .ic{pointer-events:auto;width:38px;height:38px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 1px 5px #12303f22}
 .ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 #card.left{right:auto;left:16px}
@@ -149,6 +152,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
  <div id="tag" hidden></div>
  <div id="top"><h1>Scholars map</h1><div><button class="ic" id="rule" aria-pressed="true" aria-label="Hide who ruled" title="Who ruled" hidden><svg viewBox="0 0 18 18"><path d="M3.700 12.200 2.300 5.300 6 7.900 9 3.200l3 4.700 3.700-2.600-1.400 6.900zM3.900 15.100h10.200" stroke-linejoin="round"/></svg></button><button class="ic" id="find" aria-label="Search"><svg viewBox="0 0 18 18"><circle cx="7.6" cy="7.6" r="5.2"/><path d="M11.6 11.6 16 16"/></svg></button><button class="ic" id="ask" aria-label="About this map"><svg viewBox="0 0 18 18"><path d="M9 8.2v5M9 4.7v.1"/></svg></button></div></div>
  <div id="seek" hidden><input id="q" type="search" placeholder="Scholar, city or path" autocomplete="off" aria-label="Search for a scholar, a city or a path"><div id="hits"></div></div>
+ <div id="kinds" hidden></div>
  <button id="whole" hidden>Whole map</button>
 </main>
 <aside id="card" hidden aria-label="Details"><button id="grab" aria-label="Show less" aria-expanded="true"></button><div id="chead"></div><div id="cbody"></div></aside>
@@ -190,9 +194,11 @@ $('#slide').min=T0;$('#slide').max=T1;
 /* ---------- who is where ---------- */
 // p.s = [city, from, to, dated?], in order; a stop covers [from,to)
 const at=(p,y)=>{if(y<p.s[0][1]||y>=p.s[p.s.length-1][2])return null;let r=null;for(const s of p.s)if(s[1]<=y&&y<s[2])r=s;return r};
+// one kind of scholar, or all of them; a scholar on two lists carries both tags
+const K=D.k||[];let kind='';const is=p=>!kind||p.t.includes(kind);
 const cache=new Map();
 // a home the book gives only as a region ("Yemen") shows on that person's own route, never as a city
-function here(y){let m=cache.get(y);if(!m){m={};for(const p of P){if(y<p.on)continue;const s=at(p,y);if(s&&!s[0].startsWith('region:'))(m[s[0]]??=[]).push(p)}for(const k in m)m[k].sort((a,b)=>b.w-a.w);cache.set(y,m)}return m}
+function here(y){let m=cache.get(y);if(!m){m={};for(const p of P){if(y<p.on||!is(p))continue;const s=at(p,y);if(s&&!s[0].startsWith('region:'))(m[s[0]]??=[]).push(p)}for(const k in m)m[k].sort((a,b)=>b.w-a.w);cache.set(y,m)}return m}
 
 // first and last year with someone in a city; null for a town nobody is counted in
 let reach_=null;const reach=c=>{if(!reach_){reach_={};for(let y=T0;y<=T1;y++)for(const k in here(y)){const q=reach_[k]??=[y,y];q[1]=y}}return reach_[c]||null};
@@ -336,7 +342,7 @@ function run(now,X,Yy){const g=$('#traces');for(let i=traces.length-1;i>=0;i--)i
 
 /* ---------- a city's history: who came from elsewhere and who left ---------- */
 const flows=new Map();
-function flow(c){let F=flows.get(c);if(F)return F;F=[];for(const p of P)p.s.forEach((s,i)=>{if(s[0]!==c||s[2]<=p.on)return;const a=p.s[i-1],z=p.s[i+1];
+function flow(c){let F=flows.get(c);if(F)return F;F=[];for(const p of P)if(is(p))p.s.forEach((s,i)=>{if(s[0]!==c||s[2]<=p.on)return;const a=p.s[i-1],z=p.s[i+1];
   if(a&&a[0]!==c&&s[1]>p.on)F.push({t:s[1],p,in:1,a:a[0],b:c,sure:s[3],k:'Arrives',to:' from '+C[a[0]].en+(s[3]?'':', undated')});
   if(z&&z[0]!==c)F.push({t:z[1],p,a:c,b:z[0],sure:z[3],k:'Leaves',to:' for '+C[z[0]].en+(z[3]?'':', undated')});
   if(!z)F.push({t:p.d,p,k:'Passes away',to:', '+(p.da?'about ':'')+p.d})});
@@ -365,7 +371,7 @@ function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!s
  if(sel.k==='city'){const c=C[sel.id],h2=el('h2','',c.en);h2.append(el('span','ar',c.ar));h.append(h2,el('p','',''),x)}
  else if(sel.k==='path'){const p=trip();h.append(el('h2','',p.n),el('p','ar full',p.a),el('p','',p.o+'.'),x);p.s.forEach((s,i)=>{const r=el('button','row'),n=el('b','',s[6]||C[s[0]].en);r.dataset.i=i;if(s[6])n.append(el('span','in',C[s[0]].en));r.append(el('small','',s[4]),n);r.onclick=()=>{stop();t=s[1];open=open===i?null:i;if(open===i)travel(p,i);show(p,b);draw()};b.append(r)});b.append(el('p','more','A dotted line passes over shaykhs who are not shown.'))}
  else{const p=byId.get(sel.id);if(sel.back){const k=el('button','back');k.innerHTML='<svg viewBox="0 0 12 12"><path d="M8 1.5 3.5 6 8 10.5"/></svg>';k.append(C[sel.back].en);k.onclick=()=>choose({k:'city',id:sel.back});h.append(k)}
-  h.append(el('h2','',p.n),el('p','ar full',p.a+(p.co?p.f?' رضي الله عنها':' رضي الله عنه':'')),el('p','',yrs(p)));if(p.o)h.append(el('p','',p.o));h.append(x);stops(p,b)}
+  h.append(el('h2','',p.n),el('p','ar full',p.a+(p.co?p.f?' رضي الله عنها':' رضي الله عنه':'')),el('p','',yrs(p)));if(p.o)h.append(el('p','',p.o));if(K.length){const g=el('div','tags');for(const o of K)if(p.t.includes(o.i)){const r=el('button','',o.n);r.onclick=()=>pickKind(o.i);g.append(r)}h.append(g)}h.append(x);stops(p,b)}
  fill()}
 function fill(){if(sel?.k==='city'){const L=here(Y())[sel.id]||[],b=$('#cbody'),FL=flowRows(),key=sel.id+L.map(p=>p.i)+all+FL.map(e=>e.p.i+e.k);$('#chead p').textContent=L.length?`About ${L.length} ${L.length===1?'scholar':'scholars'} in ${Y()} AH`:`No one placed here in ${Y()} AH`;if(key===last)return;last=key;
   const few=small.matches?3:6,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
@@ -387,7 +393,7 @@ const EV=D.ev; // {t, c, i, w, say}
 function draw(){const y=Y();$('#year b').textContent=y+' AH';$('#year small').textContent=Math.floor(y*.970229+621.57)+' CE';const T=sel?.k==='path'?limits()[1]-1:T1;if(+$('#slide').max!==T)$('#slide').max=T;$('#slide').value=t;
  const L=$('#life'),f=v=>(Math.min(T,v)-T0)/(T-T0)*100;L.hidden=!sel;if(sel){const[a,z]=limits();L.style.left=f(a)+'%';L.style.width=Math.max(.6,f(z)-f(a))+'%'}
  if(!playing)say();fill();kick()}
-function say(s){const m=here(Y()),n=Object.values(m).reduce((a,v)=>a+v.length,0),k=Object.keys(m).length;$('#line').textContent=s??(sel?'':n?`About ${n} ${n===1?'scholar':'scholars'} in ${k} ${k===1?'city':'cities'}`:'')}
+function say(s){const m=here(Y()),n=Object.values(m).reduce((a,v)=>a+v.length,0),k=Object.keys(m).length;const w=kind?K.find(o=>o.i===kind).s+' ':'';$('#line').textContent=s??(sel?'':n?`About ${n} ${w}${n===1?'scholar':'scholars'} in ${k} ${k===1?'city':'cities'}`:w?`No ${w}scholars on this map in ${Y()} AH`:'')}
 function setT(v){stop();const p=trip(),a=p&&idx(p,t);t=within(v);if(p){const b=idx(p,t);if(a>=0&&b===a+1)travel(p,b,{quick:1});else if(b>=0&&b===a-1&&!p.path)travel(p,a,{quick:1,back:1});else if(b!==a)hop=null}open=null;document.querySelectorAll('.src').forEach(e=>e.remove());draw()}
 
 /* ---------- play ---------- */
@@ -402,10 +408,10 @@ async function play(){const k=++tok;playing=1;open=null;document.querySelectorAl
   if(k===tok){say(rest(p));playing=0;tok++;icon()}return}
  const city=sel?.k==='city'?sel.id:null,[lo,hi]=limits(),end=hi-1;if(t>=end-(city?.5:1))t=lo;
  // the line tells one thing at a time: an event waits its turn, and gives way to a bigger one that comes within the same few seconds
- const rate=city?4:5,E=EV.filter(e=>city?e.c===city:!e.c.startsWith('region:'));let was=t-1,t0=performance.now(),from=t,told=-9;say('');
+ const rate=city?4:5,E=EV.filter(e=>is(byId.get(e.i))&&(city?e.c===city:!e.c.startsWith('region:')));let was=t-1,t0=performance.now(),from=t,told=-9;say('');
  while(k===tok){t=Math.min(end,from+(performance.now()-t0)/1000*rate);
   const sec=(performance.now()-t0)/1000;if(sec-told>2.6){const e=E.filter(e=>e.t>was&&e.t<=t).sort((a,b)=>b.w-a.w)[0];if(e&&!E.some(x=>x.w>e.w&&x.t>t&&x.t<=t+2.4*rate)){say(e.say);told=sec}else if(sec-told>3.6)say('')}
-  if(!city)for(const m of MOVES)if(m.t>was&&m.t<=t&&traces.length<6)traces.push({...m,sure:1,t0:performance.now(),star:!traces.some(x=>x.star)&&m.p.w>=D.star});
+  if(!city)for(const m of MOVES)if(is(m.p)&&m.t>was&&m.t<=t&&traces.length<6)traces.push({...m,sure:1,t0:performance.now(),star:!traces.some(x=>x.star)&&m.p.w>=D.star});
   if(city)for(const m of flow(city))if(m.b&&m.t>was&&m.t<=t&&traces.length<3)traces.push({...m,t0:performance.now(),star:!traces.some(x=>x.star)});
   was=t;draw();if(t>=end)break;await new Promise(r=>requestAnimationFrame(r))}
  if(k===tok)stop()}
@@ -417,16 +423,25 @@ $('#slide').oninput=e=>setT(+e.target.value);
 // spelling is loose on both sides: Dawood = Dawud, Tirmizi = al-Tirmidhi, Omar = 'Umar
 const flat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655\u0640'’`ʿʾ]/g,'').replace(/\b(abd|ubayd|ubaid) ?[au]llah\b/g,'$1god').replace(/\babd ?u[rlsnzdt][ -]?(?=\w{3})/g,'abd ').replace(/ai/g,'ay').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/(^|\s)ال(?=\S{2})/g,'$1').replace(/\b(al|el|as|ash|an|at|ad|ar|az)[- ](?=\w)/g,'').replace(/-/g,' ').replace(/oo|ou|o/g,'u').replace(/ee|e/g,'i').replace(/dh|z/g,'d').replace(/th/g,'t').replace(/q/g,'k').replace(/([a-z])\1/g,'$1').replace(/ah\b/g,'a').replace(/\bbin\b/g,'ibn');
 const ALSO={makkah:'mecca',madinah:'medina',fustat:'egypt misr',cairo:'egypt misr',nishapur:'neyshabur naysabur',jerusalem:'quds bayt al-maqdis',damascus:'dimashq syria sham',cordoba:'qurtubah',seville:'ishbiliyah',granada:'gharnatah',valencia:'balansiyah',murcia:'mursiyah',zaragoza:'saraqustah',shatibah:'xativa',sabtah:'ceuta',tyre:'sur',tripoli:'tarabulus',aleppo:'halab',hims:'homs',caesarea:'caesarea',antioch:'antakiyah',tilimsan:'tlemcen',basrah:'basra',kufah:'kufa',marw:'merv'};
-const rank=(o,q)=>o.e?.includes(q)?2:o.x.startsWith(q)||o.x.includes(' '+q)?1:0;
+const rank=(o,q)=>o.e?.includes(q)?3:[0,1].some(k=>o.e?.[k]&&(' '+o.e[k]).includes(' '+q))?2:o.x.startsWith(q)||o.x.includes(' '+q)?1:0;
 let IX=null;function hits(){IX=IX||[...D.w.map(w=>({k:'path',id:w.i,n:w.n,x:flat(w.n+' '+w.a+' '+w.u),e:[flat(w.n),flat(w.a),...flat(w.u).split(' ')],w:3e4,s:'Path'})),...D.w.flatMap(w=>w.s.filter((s,i)=>s[6]&&w.s.findIndex(o=>o[6].startsWith(s[6]))===i).map(s=>({k:'path',id:w.i,y:s[1],n:s[6],x:flat(s[6]),e:[flat(s[6])],w:1,s:w.n}))),...Object.keys(C).filter(k=>!k.startsWith('region:')&&reach(k)).map(k=>({k:'city',id:k,n:C[k].en,x:flat(C[k].en+' '+C[k].ar+' '+k+' '+(ALSO[k]||'')),e:[flat(C[k].en),flat(C[k].ar),...flat(ALSO[k]||'').split(' ')],w:2e4,s:'City'})),...P.map(p=>({k:'person',id:p.i,n:p.n,x:flat(p.n+' '+p.a+' '+(p.u||'')),e:[flat(p.n).replace(/^imam /,''),flat(p.a).replace(/^امام /,'')],w:p.w,s:'d. '+p.d}))];
  const q=flat($('#q').value).trim(),W=q.split(/\s+/),L=q?IX.filter(o=>W.every(w=>o.x.includes(w))).sort((a,b)=>rank(b,q)-rank(a,q)||b.w-a.w).slice(0,6):IX.filter(o=>o.s==='Path');
- $('#hits').replaceChildren(...L.map(o=>{const r=el('button','row');r.append(el('b','',o.n));const s=el('small','',o.s);s.style.marginLeft='auto';s.style.width='auto';r.append(s);r.onclick=()=>{shutSeek();const p=o.k==='person'&&byId.get(o.id);choose({k:o.k,id:o.id},p?Math.max(p.s[0][1],p.on):o.y)};return r}));if(q&&!L.length)$('#hits').append(el('p','more','No one by that name on this map'))}
+ $('#hits').replaceChildren(...L.map(o=>{const r=el('button','row');r.append(el('b','',o.n));const s=el('small','',o.s);s.style.marginLeft='auto';s.style.width='auto';r.append(s);r.onclick=()=>{shutSeek();const p=o.k==='person'&&byId.get(o.id);if(p&&!is(p))setKind('');choose({k:o.k,id:o.id},p?Math.max(p.s[0][1],p.on):o.y)};return r}));if(q&&!L.length)$('#hits').append(el('p','more','No one by that name on this map'))}
 const shutSeek=()=>{$('#seek').hidden=true;$('#q').value='';$('#hits').replaceChildren()};
 $('#find').onclick=()=>{$('#seek').hidden=false;hits();$('#q').focus()};$('#q').oninput=hits;
 $('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#find').focus()}if(e.key==='Enter')$('#hits button')?.click()};
 
+/* ---------- which scholars: all, or one kind ---------- */
+function setKind(k){kind=k;cache.clear();flows.clear();reach_=null;IX=null;label();draw()}
+// the tag on a card shows that kind on the whole map
+function pickKind(k){$('#kinds').hidden=true;$('#kind')?.setAttribute('aria-expanded',false);if(trip()||k&&sel?.k==='city'&&(kind=k,cache.clear(),reach_=null,!reach(sel.id)))choose(null);setKind(k);if(sel?.k==='city')t=within(t);else if(k&&!Object.keys(here(Y())).length){const q=P.filter(is),a=Math.min(...q.map(p=>p.on)),z=Math.max(...q.map(p=>p.d));t=Math.max(a+60,Math.min(z-60,t))}last='';draw()}
+const label=()=>{if(K.length)$('#kind').firstChild.textContent=kind?K.find(o=>o.i===kind).n+' scholars':'All scholars'};
+if(K.length){const b=el('button');b.id='kind';b.setAttribute('aria-expanded',false);b.setAttribute('aria-label','Which scholars');b.append(el('span',''));b.insertAdjacentHTML('beforeend','<svg viewBox="0 0 12 12"><path d="M2.500 4.500 6 8l3.500-3.500"/></svg>');$('#top h1').replaceChildren(b);label();
+ b.onclick=()=>{const m=$('#kinds'),show=m.hidden;m.hidden=!show;b.setAttribute('aria-expanded',show);if(!show)return;if(!$('#seek').hidden)shutSeek();m.replaceChildren(...[{i:'',n:'All'},...K].map(o=>{const r=el('button','row');r.classList.toggle('now',o.i===kind);r.append(el('b','',o.n),el('small','',P.filter(p=>!o.i||p.t.includes(o.i)).length.toLocaleString('en')));r.onclick=()=>pickKind(o.i);return r}))};
+ addEventListener('pointerdown',e=>{if(!e.target.closest('#kinds,#kind')){$('#kinds').hidden=true;b.setAttribute('aria-expanded',false)}});addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#kinds').hidden){$('#kinds').hidden=true;b.setAttribute('aria-expanded',false);b.focus();e.stopImmediatePropagation()}},true)}
+
 /* ---------- drag and zoom ---------- */
-{const M=$('#map'),pt=new Map();let start=null,far=0,slack=6;const skip='#seek,#top button,#whole';
+{const M=$('#map'),pt=new Map();let start=null,far=0,slack=6;const skip='#seek,#kinds,#top button,#whole';
  // zoomed all the way out the view goes home, unless there is more of the south to see and the reader is dragging towards it
  const user=zoom=>{moved=true;glide=null;
   // on a phone the card hides part of the map, so it moves freely even at the widest view

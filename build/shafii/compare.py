@@ -4,6 +4,7 @@
 import json,re,sys,os,glob,collections
 os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path.insert(0,'shafii'); sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8')
 from names import fold
+from settle import weave
 R='source/shafii/read/'; WORDS=9000
 E=json.load(open('source/shafii/out/entries3.json',encoding='utf8')); P=json.load(open('source/shafii/out/people2.json'))['people']
 ALIAS=json.load(open('shafii/alias.json',encoding='utf8')) if os.path.exists('shafii/alias.json') else {}   # two spellings of one town
@@ -70,13 +71,13 @@ def settle(A,B,AG,NO,V):
     F=[];miss=[]
     for p in sorted(A):
         if p not in AG: miss.append((p,'read once')); continue
-        x=AG[p]
+        x=AG[p]; pl=lambda r:list(dict.fromkeys(h['city'] for h in r.get('homes',[]))); way=pl(A[p])
         for j,(w,k,c) in enumerate(NO.get(p,[]),1):
             v=V.get(f'{p}.{j}')
             if v is None: miss.append(f'{p}.{j}'); continue
             if isinstance(v,dict): c={**c,**v}; c={a:b for a,b in c.items() if b is not None}; v='yes'
             if k=='order':
-                if v=='yes': o=c['city'].split(' > '); x['homes'].sort(key=lambda h:o.index(h['city']) if h['city'] in o else 99)
+                if v=='yes': way=weave(c['city'].split(' > '),way)
             elif k=='name':
                 if v=='yes': y=(A if w=='A' else B)[p]; x['name'],x['ar']=y['name'],y['ar']
             elif k=='not':
@@ -87,6 +88,7 @@ def settle(A,B,AG,NO,V):
             elif v=='yes':
                 key=lambda c:(c['e'],c.get('y'),c.get('city'),c.get('from'))
                 if key(c) not in [key(o) for o in x.setdefault(k,[])]: x[k].append(c)
+        way=weave(way,pl(B[p])); x['homes'].sort(key=lambda h:way.index(h['city']) if h['city'] in way else 99)
         no=set(x.get('not',[]))
         for k in('born','died','diedCity','homes','stays','seen','fiqh','knew'): x[k]=[c for c in x.get(k,[]) if c['e'] not in no]
         F.append(x)
