@@ -85,6 +85,7 @@ DROP=set(json.load(open(R+'drop.json'))) if os.path.exists(R+'drop.json') else {
 
 # cities founded after the map begins; an estimate never puts anyone there before that year
 FOUNDED=dict(samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495,sijilmasa=140,fez=172,murcia=210)|{'dhu-jiblah':458,'mansurah':616,'sultaniyyah':704,'siryaqus':725,'taizz':550,'hisn-kayfa':17,'karak':536,'salihiyyah-damascus':555,'qalat-bani-hammad':398}
+CAME={710,788,1128,1145,1358,1540,1566,1584,1793,1875,1917,2032}   # read by eye: the first dated line in his undated home says he came to it that year. For others it only finds him there
 YOUNG=re.compile('ولد|مولد|نشأ|منشأ|منشؤه|ولادت'); LATE=re.compile('[آا]خر عمره|أواخر عمره|بأخرة|بآخرة')
 box=lambda k:WHERE[k][2]
 INSIDE={'region:sham':lambda x,y:34<x<39 and 30<y<37.3,'region:yemen':lambda x,y:42.3<x<49.5 and 12.5<y<17.6,'region:iraq':lambda x,y:42.5<x<48.3 and 30<y<35.3,'region:hijaz':lambda x,y:35<x<41 and 20<y<29,'region:khurasan':lambda x,y:56<x<69 and 33<y<39,'region:andalus':lambda x,y:x<4 and y>35.95,
@@ -164,6 +165,9 @@ for p,x in sorted(L.items()):
             while bd[j] is None: j+=1
             for m in range(k+1,j): bd[m]=round(bd[k]+(bd[j]-bd[k])*(m-k)/(j-k))
             k=j
+        for k in range(1,N) if p in CAME else ():   # his own books date his coming, so an estimate does not put him there before it
+            f=min((s['from'] for s in onmap if s['city']==homes[k]['city']),default=0)
+            if not homes[k]['from'] and bd[k]<f<bd[k+1]: bd[k]=f
         for k in range(N):
             for y in range(start if k==0 else bd[k],bd[k+1]): yr[y]=('h',k)
     for k,s in enumerate(onmap):

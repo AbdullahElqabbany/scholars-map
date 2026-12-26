@@ -122,7 +122,7 @@ dict(id='ahmad',name='Imam Ahmad',full='Ahmad ibn Hanbal',ar='أحمد بن حن
     'The fourth was in the year 200, and we heard from \'Abd al-Samad and Abu Dawud al-Bursani.',
     [('td','والرابعة سنة مائتين','البرساني')],'The printed text has probably lost an "and": Abu Dawud and al-Bursani are two men.'),
   home(201,218.45),
-  S('adhanah',218.55,218.6,False,'Imam Ahmad is taken in chains towards Tarsus. At Adhanah he learns that al-Ma\'mun has died.',
+  S('adhanah',218.55,218.6,False,'Imam Ahmad is taken in chains towards Tarsus. At Adhanah he learns that al-Ma\'mun has passed away.',
     'When we came to Adhanah and set out from it in the depth of the night, and its gate was opened for us, a man came in and said: "Good news! The man has died", meaning al-Ma\'mun.',
     [('siyar','فلما صرنا الى اذنة','يعني: المامون')],'He was first questioned in Jumada al-Akhirah 218, so this is later in the same year.'),
   S('raqqah',218.68,218.76,False,'Imam Ahmad is held at al-Raqqah until the new caliph is recognised.',

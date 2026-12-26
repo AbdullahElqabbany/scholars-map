@@ -1,7 +1,7 @@
 # the hadith scholars (merge.py) and the Shafi'i scholars (shafii/make.py) on one map -> ../index.html and ../detail.json
 # Every scholar carries a tag for each list he is on: h hadith, s Shafi'i. A new list needs a letter in KINDS and its own part below.
 import json,os,re,sys
-os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.stdout.reconfigure(encoding='utf8')
+os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path[:0]=['.']; sys.dont_write_bytecode=True; from story import tell; sys.stdout.reconfigure(encoding='utf8')
 load=lambda f:json.load(open(f,encoding='utf8')); read=lambda f:open(f,encoding='utf8').read()
 KINDS=[dict(i='h',n='Hadith',s='hadith'),dict(i='s',n="Shafi'i",s="Shafi'i")]   # s: inside a sentence
 H=load('source/index.json'); HD=load('source/detail.json'); S=load('source/shafii/index.json'); SD=load('source/shafii/detail.json'); both={int(k):v for k,v in S['both'].items()}   # Shafi'i number -> hadith number
@@ -31,6 +31,12 @@ EV.sort(key=lambda e:(e['t'],-e['w'])); P.sort(key=lambda p:p['i'])
 used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}; C={k:H['c'].get(k) or S['c'][k] for k in sorted(used)}
 end=max(p['d'] for p in P); left=H['left']+S['left']
 idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from']}
+# the captions; every Arabic line behind them is looked up in the books again
+HE={x['i']:x['text'] for x in load('source/entries.json')}; SE=load('source/shafii/out/entries3.json'); GR=load('source/shafii/out/people2.json')['people']; back={h:s for s,h in both.items()}; clean=lambda t:re.sub(r'PageV\d+P\d+|DIC_NIS\$|---|~:\w+:|[\[\]]|\s+',' ',t)
+def arabic(i):
+    s=i-10000 if i>=10000 else back.get(i); return clean(HE.get(i,''))+' | '+' | '.join(clean(SE[e]['raw']) for e in (GR[s] if s is not None else []))
+idx['tale'],bad=tell(idx,KINDS,arabic)
+if bad: print('CAPTIONS TO FIX',*bad,sep='\n  ')
 if __name__=='__main__':
     ids=[p['i'] for p in P]; assert len(set(ids))==len(ids); assert all(str(e['i']).isdigit() and e['i'] in set(ids) for e in EV[:50])
     dump=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')); esc=lambda s:s.replace('</','<\\/')
