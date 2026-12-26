@@ -1,0 +1,23 @@
+New city keys: none (safad, ikhmim, isna, barin, bulqinah, hebron, busra are all in the rules).
+
+Same man: none
+
+Entries that hold two men: 5695 mulaqqin (p 1911): after al-Yafi'i come the closing words of the book, with Ibn al-Mulaqqin's own birth (Cairo, 24 Rabi' al-Awwal 723) and the passing of a teacher from the Maghrib in Rabi' al-Akhir 724, which looks like his father. Only the first lines are about al-Yafi'i. Nothing was recorded from the rest.
+
+Doubtful points:
+- 1901: subki has 'Abd al-Wahhab ibn 'Abd al-Rahman, shuhba 'Abd al-Wahhab ibn 'Abd al-Wali. Same man, same facts.
+- 1902: buried in the Sufiyyah cemetery beside his brother. The entry does not name the city; recorded as cairo.
+- 1903: the entry does not use the name Ibn Jumlah. It is taken from what is known of the preacher of Damascus who passed away in 764.
+- 1904: shuhba prints two birth years in one sentence, 700 and 701, with a word (perhaps وقيل) missing between them. Both written with "about".
+- 1905: "الشام" is taken as Damascus. The place where he passed away is not named, so it is left out. The nisbah is printed الأنجي, which may be a misprint of الإيجي.
+- 1907: subki says after 720, "I think 721". Only 721 is written.
+- 1910: shuhba gives his judgeship of al-Sham as 767, but in 6796 (p 1916) the same book has him taking it when Taj al-Din was removed in 769. Written as printed. The place of burial is cut off in the text, so there is no diedCity.
+- 1911: Mina is recorded under makkah. Egypt in 734 is recorded as cairo. 767 in subki against 768 in the other three.
+- 1912: shuhba prints 767 with the letters spelled out, but says he taught after Taj al-Din al-Subki passed away (771). Marked "slip"; 777 is likely. The birth was not worked out from "some sixty years" for that reason.
+- 1914: isnawi has the night of Wednesday 23, mulaqqin the night of Wednesday 13.
+- 1915: the mulaqqin entry gives no year of passing.
+- 1918: buried beside his father (at Qasiyun by p 1916), but his own entry names no place, so there is no diedCity.
+- 1919: three birth years, each only "قيل". All written with "about".
+- 1921: the teaching at the age of twenty (739) and the return to Egypt (764) are worked out.
+- 1922: busra rests only on the nisbah البصروي.
+- 1925: printed العتابي here and in 6808; other books may have العنابي. Written as printed. Buried in the Sufiyyah cemetery, recorded as damascus. Birth about 716 comes from "past sixty".

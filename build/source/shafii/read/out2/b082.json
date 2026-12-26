@@ -1,0 +1,177 @@
+[
+{"p":2048,"name":"Abu al-Fayyad al-Basri","ar":"أبو الفياض البصري","full":"Muhammad ibn al-Hasan ibn al-Muntasir al-Basri","about":"Teacher of the jurists of Basrah; author of al-Lahiq bi-al-Jami'",
+"homes":[{"city":"basrah","e":60,"q":"صاحب أبي حامد المروروذي درس بالبصرة وعنه أخذ فقهاؤها"}],
+"fiqh":[{"name":"Abu Hamid al-Marwarrudhi","ar":"أبو حامد المروروذي","e":1972,"q":"تفقه على القاضي أبي حامد المروروذي"}]},
+
+{"p":2049,"name":"Abu Muhammad al-Haddad","ar":"أبو محمد الحداد","full":"al-Hasan ibn Ahmad al-Haddad al-Basri","about":"Judge of Basrah origin, author of a book on Adab al-Qada'",
+"homes":[{"city":"basrah","e":6274,"q":"الحسن بن أحمد أبو محمد الحداد من أهل البصرة"}]},
+
+{"p":2050,"name":"Abu al-Hasan al-Shiraji","ar":"أبو الحسن الشيرجي","about":"Scholar of inheritance law and arithmetic; teacher of Abu Ishaq al-Shirazi",
+"knew":[{"e":66,"q":"وممن أخذ عنه شيخنا أبو الحسن الشيرجي"}]},
+
+{"p":2051,"name":"Abu 'Abd Allah al-Khatan","ar":"أبو عبد الله الختن","about":"Son-in-law of Abu Bakr al-Isma'ili; wrote a commentary on al-Talkhis"},
+
+{"p":2052,"name":"Abu Nasr Ibn al-Hannat","ar":"أبو نصر ابن الحناط","full":"Abu Nasr Ibn al-Hannat al-Shirazi","about":"Jurist, usul scholar and poet; teacher of the jurists of Shiraz",
+"diedCity":[{"city":"fayd","e":71,"q":"مات بفيد في طريق مكة"}],
+"homes":[{"city":"shiraz","e":71,"q":"وعنه أخذ فقهاء شيراز الفقه"}],
+"fiqh":[{"name":"Abu 'Abd Allah al-Hannat, his father","ar":"أبو عبد الله الحناط","e":71,"q":"أخذ الفقه عن أبيه أبي عبد الله الحناط"}]},
+
+{"p":2053,"name":"Abu 'Abd Allah al-Dhuhli","ar":"أبو عبد الله الذهلي","about":"Devout jurist who ate only from his own earnings",
+"fiqh":[{"name":"Abu al-Qasim al-Daraki","ar":"أبو القاسم الداركي","e":78,"q":"صاحب الداركي، وكان فقيها دينا صالحا"}]},
+
+{"p":2054,"name":"Abu 'Abd Allah al-Tabari","ar":"أبو عبد الله الطبري","full":"al-Husayn ibn 'Abd Allah al-Tabari","about":"Author of al-Kifayah fi al-Furuq wa al-Lata'if, a short book on fiqh"},
+
+{"p":2055,"name":"Abu Muhammad ibn Abi Hamid al-Marwarrudhi","ar":"أبو محمد ابن أبي حامد المروروذي","about":"Scholar of fiqh and literature, author of Kitab al-Hadanah",
+"fiqh":[{"name":"Abu Hamid al-Marwarrudhi, his father","ar":"أبو حامد المروروذي","e":84,"q":"وأظنه أخذ الفقه عن أبيه"}]},
+
+{"p":2056,"name":"Abu 'Ali al-Kuwari","ar":"أبو علي الكواري","full":"al-Hasan ibn Muhammad ibn Ibrahim al-Kuwari","about":"Judge and teacher in al-Ahwaz",
+"homes":[{"city":"ahwaz","e":97,"q":"وولي القضاء بالأهواز ودرس بها سنين"}],
+"fiqh":[{"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":97,"q":"صاحب الشيخ أبي حامد الإسفرايني"}]},
+
+{"p":2057,"name":"Scholars of Khurasan","ar":"أصحابنا بخراسان وما وراء النهر","about":"Not one person: a list of scholars of Khurasan and Transoxiana","not":[103]},
+
+{"p":2058,"name":"Abu al-Fath Ibn Faris","ar":"أبو الفتح ابن فارس",
+"fiqh":[{"name":"Abu Nasr Ibn al-Hannat","ar":"أبو نصر ابن الحناط","e":104,"q":"من أصحاب أبي نصر ابن الحناط"}]},
+
+{"p":2059,"name":"Abu 'Abd Allah al-Jallab","ar":"أبو عبد الله الجلاب","about":"Khatib and jurist of Shiraz; teacher of Abu Ishaq al-Shirazi",
+"homes":[{"city":"shiraz","e":105,"q":"خطيب شيراز وفقيهها من أصحاب أبي نصر ابن الحناط"}],
+"fiqh":[{"name":"Abu Nasr Ibn al-Hannat","ar":"أبو نصر ابن الحناط","e":105,"q":"من أصحاب أبي نصر ابن الحناط"}],
+"knew":[{"e":105,"q":"درست عليه بشيراز"}]},
+
+{"p":2060,"name":"Abu al-Qasim al-Tabaqi","ar":"أبو القاسم الطبقي",
+"fiqh":[{"name":"Abu Nasr Ibn al-Hannat","ar":"أبو نصر ابن الحناط","e":106,"q":"صاحب أبي نصر ابن الحناط"}]},
+
+{"p":2061,"name":"Abu 'Abd Allah al-Buwayti al-Shirazi","ar":"أبو عبد الله البويطي الشيرازي","full":"Muhammad ibn 'Umar ibn 'Abd Allah al-Shirazi",
+"homes":[{"city":"shiraz","byName":true,"e":107,"q":"ومنهم أبو عبد الله البويطي الشيرازي"}]},
+
+{"p":2062,"name":"Abu 'Abd Allah al-Ghada'iri","ar":"أبو عبد الله الغضائري","full":"Abu 'Abd Allah al-Ghada'iri al-Fasawi",
+"homes":[{"city":"fasa","byName":true,"e":108,"q":"وأبو عبد الله الغضائري الفسوي"}],
+"fiqh":[{"name":"Abu Muhammad al-Istakhri","ar":"أبو محمد الإصطخري","e":108,"q":"صاحب أبي محمد الأصطخري"}]},
+
+{"p":2063,"name":"Muhammad ibn 'Umar al-Shirazi","ar":"محمد بن عمر الشيرازي","full":"Abu 'Abd Allah Muhammad ibn 'Umar al-Shirazi","about":"The first teacher of Abu Ishaq al-Shirazi, at Firuzabad",
+"homes":[{"city":"shiraz","byName":true,"e":109,"q":"ومنهم شيخي أبو عبد الله محمد بن عمر الشيرازي"}],
+"seen":[{"city":"firuzabad","e":109,"q":"وهو أول من علقت عنه بفيروزاباد"}],
+"fiqh":[{"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":109,"q":"من أصحاب أبي حامد، وهو أول من علقت عنه"}],
+"knew":[{"e":109,"q":"ومنهم شيخي أبو عبد الله محمد بن عمر الشيرازي"}]},
+
+{"p":2064,"name":"Abu Ahmad al-Ghundajani","ar":"أبو أحمد الغندجاني","full":"'Abd al-Rahman ibn al-Husayn al-Ghundajani","about":"Teacher of Abu Ishaq al-Shirazi in Shiraz and al-Ghundajan",
+"homes":[{"city":"ghundajan","e":110,"q":"علقت عنه بشيراز والغندجان، وكان من أصحاب أبي حامد الإسفرايني"}],
+"seen":[{"city":"shiraz","e":110,"q":"علقت عنه بشيراز والغندجان"}],
+"fiqh":[{"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":110,"q":"وكان من أصحاب أبي حامد الإسفرايني"}],
+"knew":[{"e":110,"q":"ومنهم شيخي أبو أحمد عبد الرحمن بن الحسين الغندجائي"}]},
+
+{"p":2065,"name":"al-Sayyid Abu al-Hasan al-'Alawi","ar":"السيد أبو الحسن العلوي","full":"Muhammad ibn al-Husayn ibn Dawud al-Hasani al-Naqib","about":"Naqib of the noble descendants in Nishapur, known for his devotion",
+"homes":[{"city":"nishapur","e":1873,"q":"أبو الحسن محمد بن الحسين بن داود العلوي الحسني، النقيب أحد النقباء بنيسابور"}]},
+
+{"p":2066,"name":"Abu Mansur al-Tusi","ar":"أبو منصور الطوسي","full":"Muhammad ibn Shadhan al-Tusi","about":"Judge who taught usul and fiqh; teacher of Abu Bakr al-Shashi",
+"homes":[{"city":"tus","byName":true,"e":136,"q":"محمد بن شاذان القاضي أبو منصور الطوسي"}],
+"fiqh":[{"name":"Abu Muhammad al-Juwayni","ar":"أبو محمد الجويني","e":136,"q":"وهو من تلامذة الشيخ أبي محمد الجويني"}]},
+
+{"p":2067,"name":"Abu 'Abd Allah al-Mas'udi","ar":"أبو عبد الله المسعودي","full":"Abu 'Abd Allah Muhammad al-Mas'udi al-Marwazi","about":"Leading student of al-Qaffal; wrote a commentary on Mukhtasar al-Muzani",
+"died":[
+{"y":420,"about":true,"by":"Ibn al-Sam'ani","e":153,"q":"وتوفي سنة نيف وعشرين وأربع مئة بمرو"},
+{"y":420,"about":true,"e":712,"q":"وتوفي سنة نيف وعشرين وأربعمائة بمرو"},
+{"y":420,"about":true,"by":"Ibn al-Sam'ani","e":2834,"q":"توفي سنة نيف وعشرين وأربعمائة بمرو"},
+{"y":420,"about":true,"e":3405,"q":"توفي سنة نيف وعشرين وأربع مائة"},
+{"y":420,"about":true,"e":4227,"q":"مات سنة نيف وعشرين وأربع مائة"},
+{"y":420,"about":true,"e":6314,"q":"توفي سنة نيف وعشرين وأربعمائة بمرو"}],
+"diedCity":[{"city":"marw","e":153,"q":"وتوفي سنة نيف وعشرين وأربع مئة بمرو"}],
+"homes":[{"city":"marw","e":153,"q":"الإمام أبو عبد الله المروزي ، من أهلها"}],
+"fiqh":[{"name":"al-Qaffal al-Marwazi","ar":"القفال المروزي","e":2834,"q":"تفقه على القفال وشرح"}]},
+
+{"p":2068,"name":"Abu al-Nasr al-'Utbi","ar":"أبو النصر العتبي","full":"Muhammad ibn 'Abd al-Jabbar al-'Utbi","about":"Eloquent poet and secretary, companion of Abu al-Fath al-Busti"},
+
+{"p":2069,"name":"Abu Hamid al-Jawsaqani","ar":"أبو حامد الجوسقاني","full":"Muhammad ibn 'Abd al-Malik al-Jawsaqani al-Isfarayini","about":"Devout scholar of Isfarayin, student of al-Ghazali",
+"homes":[{"city":"isfarayin","e":5178,"q":"من أهل إسفرائين وجوسقان محلة بها"}],
+"seen":[{"city":"baghdad","e":156,"q":"ورد بغداد ، وسمع بها من أبي عبد الله الحميدي الحافظ"}],
+"fiqh":[{"name":"Abu Hamid al-Ghazali","ar":"أبو حامد الغزالي","e":156,"q":"وتفقه على أبي حامد الغزالي بها"}]},
+
+{"p":2070,"name":"Muhammad ibn 'Abdawayh al-'Adani","ar":"محمد بن عبدويه العدني","full":"Abu 'Abd Allah Muhammad ibn 'Abdawayh al-'Adani","about":"Jurist of Aden known for his devotion; student of Abu Ishaq al-Shirazi",
+"homes":[{"city":"aden","e":160,"q":"من فقهاء اليمن ، من أهل عدن"}],
+"seen":[{"city":"baghdad","e":160,"q":"ورد بغداد ، وتفقه على أبي إسحاق الشيرازي"},{"city":"kish-island","e":160,"q":"وسمع منه : أبو القاسم هبة الله بن عبد الوارث بجزيرة قيس"}],
+"fiqh":[{"name":"Abu Ishaq al-Shirazi","ar":"أبو إسحاق الشيرازي","e":160,"q":"ورد بغداد ، وتفقه على أبي إسحاق الشيرازي"}]},
+
+{"p":2071,"name":"Abu Bakr al-Mayanaji","ar":"أبو بكر الميانجي","full":"Muhammad ibn 'Ali ibn al-Hasan al-Mayanaji al-Hamadhani","about":"Judge of Hamadhan; father of 'Ayn al-Qudah",
+"homes":[{"city":"hamadhan","e":1050,"q":"وقال ابن السمعاني في الأنساب إنه ولي القضاء بهمذان"}],
+"seen":[{"city":"nishapur","e":165,"q":"كنت مع أبي إسحاق إبراهيم بن علي الفيروزاباذي بنيسابور"}],
+"fiqh":[{"name":"Abu Ishaq al-Shirazi","ar":"أبو إسحاق الشيرازي","e":165,"q":"صحب الشيخ أبا إسحاق الشيرازي"}]},
+
+{"p":2072,"name":"Ibrahim ibn Muhammad al-Janzi","ar":"إبراهيم بن محمد الجنزي","about":"Hadith scholar and jurist who wrote hadith alongside al-Daraqutni",
+"homes":[{"city":"janzah","e":197,"q":"وكان سديدا ، وخرج إلى بلده منذ سنين"}]},
+
+{"p":2073,"name":"Ibrahim al-Marwarrudhi","ar":"إبراهيم المروروذي","about":"Cited by al-Rafi'i in many places",
+"homes":[{"city":"marw-rudh","byName":true,"e":199,"q":"الشيخ إبراهيم المروروذي"}]},
+
+{"p":2074,"name":"Abu Talib Ibn 'Awanah","ar":"أبو طالب ابن عوانة","full":"Ahmad ibn Muhammad ibn Ibrahim ibn 'Awanah","about":"Judge and jurist who transmitted poetry in praise of the hadith scholars",
+"homes":[{"city":"qayin","e":220,"q":"ابن إبراهيم بن عوانة القاضي ، أبو طالب ، أحسبه من : قاين"}]},
+
+{"p":2075,"name":"Abu Tahir al-Silafi","ar":"أبو طاهر السلفي","full":"Ahmad ibn Muhammad ibn Ahmad al-Silafi al-Isbahani","about":"Hadith master who settled in Alexandria; compiled three works on his teachers",
+"homes":[{"city":"isfahan","e":221,"q":"هذا التصنيف يختص ب : ' شيوخ بغداد ' على الانفراد ، ولأصبهان : معجم ' ثان"},{"city":"alexandria","e":221,"q":"نزيل الإسكندرية"}],
+"seen":[{"city":"baghdad","e":221,"q":"هذا التصنيف يختص ب : ' شيوخ بغداد ' على الانفراد"}],
+"fiqh":[{"name":"Ilkiya al-Harrasi","ar":"إلكيا الهراسي","e":221,"q":"وأخذ الفقه عن : الإمام إلكيا"}]},
+
+{"p":2076,"name":"Abu Ja'far al-Harawi","ar":"أبو جعفر الهروي","full":"Ahmad ibn Muhammad ibn Ahmad al-Qurashi al-Harawi","about":"Mufti of Herat, known as al-Imam",
+"homes":[{"city":"herat","e":225,"q":"والد أبي بكر ، ومفتي هراة"}],
+"fiqh":[{"name":"Abu 'Ali Ibn Abi Hurayrah","ar":"أبو علي ابن أبي هريرة","e":225,"q":"أخذ عن أبي الوليد النيسابوري ، وأبي علي ابن أبي هريرة البغدادي"},{"name":"Abu al-Walid al-Naysaburi","ar":"أبو الوليد النيسابوري","e":225,"q":"أخذ عن أبي الوليد النيسابوري ، وأبي علي ابن أبي هريرة البغدادي"}]},
+
+{"p":2077,"name":"Abu al-Fadl al-Sarakhsi","ar":"أبو الفضل السرخسي","full":"Ahmad ibn Mansur al-Duba'i al-Sarakhsi","about":"Jurist, debater and preacher of Sarakhs, known as al-Hawdhi",
+"born":[
+{"y":370,"about":true,"by":"Ibn al-Sam'ani","e":243,"q":"كانت ولادته - تقديرا - في حدود سنة سبعين وثلاث مئة"},
+{"y":370,"about":true,"by":"Ibn al-Sam'ani","e":669,"q":"وكانت ولادته تقريبا في سنة سبعين وثلاثمائة"},
+{"y":370,"about":true,"e":2418,"q":"وكان مولده تقديرا في حدود سنة سبعين وثلثمائة"},
+{"y":370,"about":true,"by":"Ibn al-Sam'ani","e":3411,"q":"كان مولده في حدود سنة سبعين وثلاث مائة"},
+{"y":370,"about":true,"e":4926,"q":"ولد تقديرا سنة سبعين وثلثمائة"}],
+"died":[{"y":450,"about":true,"by":"al-Dhahabi","e":669,"q":"قال شيخنا الذهبي أتوهمه بقي إلى حدود الخمسين وأربعمائة"}],
+"homes":[{"city":"sarakhs","e":669,"q":"الفقيه أبو الفضل الضبعي السرخسي من أهلها"}],
+"seen":[{"city":"baghdad","e":243,"q":"ورد بغداد وأقام بها ، وتفقه على الإمام أبي حامد الإسفراييني"}],
+"fiqh":[{"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":243,"q":"وتفقه على الإمام أبي حامد الإسفراييني ، وتخرج عليه"}]},
+
+{"p":2078,"name":"Abu Muhammad al-Isma'ili al-Tusi","ar":"أبو محمد الإسماعيلي الطوسي","full":"Isma'il ibn Ahmad ibn Muhammad al-Isma'ili al-Tusi","about":"Judge in Khurasan more than once; al-Hakim narrated from him",
+"homes":[{"city":"tus","byName":true,"e":253,"q":"أبو محمد بن أبي حامد الإسماعيلي الطوسي"}],
+"seen":[{"city":"region:khurasan","e":253,"q":"وتقلد القضاء بخراسان غير مرة"}]},
+
+{"p":2079,"name":"Isma'il al-Ruyani","ar":"إسماعيل الروياني","full":"Isma'il ibn Ahmad ibn Muhammad al-Ruyani","about":"Father of the author of Bahr al-Madhhab, who cites him often",
+"homes":[{"city":"ruyan","byName":true,"e":254,"q":"إسماعيل بن أحمد ابن محمد الروياني"}]},
+
+{"p":2080,"name":"al-Hasan ibn Ash'ath al-Harawi","ar":"الحسن بن أشعث الهروي","full":"Abu 'Ali al-Hasan ibn Ash'ath al-Qurashi al-Shuruti","about":"Jurist of Herat who drew up legal documents",
+"homes":[{"city":"herat","e":261,"q":"أبو علي القرشي الفقيه الشروطي . من أهل هراة"}]},
+
+{"p":2081,"name":"Abu al-Qasim al-Hamadhani","ar":"أبو القاسم الهمذاني","full":"al-Hasan ibn al-Fath ibn Hamzah al-Hamadhani al-Baghdadi","about":"Scholar of tafsir, inheritance law and literature; author of al-Badi'",
+"homes":[{"city":"hamadhan","e":3037,"q":"الحسن بن الفتح بن حمزة الهمذاني، ثم البغدادي"},{"city":"baghdad","e":264,"q":"استوطن بغداد في آخر عمره"}],
+"fiqh":[{"name":"Abu Ishaq al-Shirazi","ar":"أبو إسحاق الشيرازي","e":264,"q":"وقد صحب أبا إسحاق الشيرازي ، وتفقه عليه ، وعلق عنه"}]},
+
+{"p":2082,"name":"Abu Sa'id al-Isbahani","ar":"أبو سعيد الأصبهاني","full":"Abu Sa'id al-Hasan ibn Muhammad al-Isbahani","about":"The first to carry the knowledge of al-Shafi'i to Isfahan",
+"homes":[{"city":"isfahan","e":265,"q":"وهو أول من حمل علم الشافعي إلى أصبهان"}]},
+
+{"p":2083,"name":"Abu al-Qasim al-Barda'i","ar":"أبو القاسم البردعي","full":"'Abd Allah ibn Ahmad ibn Yusuf al-Barda'i","about":"Composed a poem in praise of al-Shafi'i and his companions",
+"homes":[{"city":"bardhaah","byName":true,"e":287,"q":"ابن يوسف ، المعروف بأبي القاسم البردعي"}]},
+
+{"p":2084,"name":"Abu al-Qasim al-Razi","ar":"أبو القاسم الرازي","full":"'Abd Allah ibn Muhammad ibn Ibrahim al-Razi","about":"Lived in Egypt and transmitted from Ibn Abi Hatim al-Razi",
+"homes":[{"city":"fustat","e":3301,"q":"أبو القاسم الرازي الشافعي نزيل مصر"}]},
+
+{"p":2085,"name":"Abu al-Qasim al-Munayyiri","ar":"أبو القاسم المنيري","full":"'Abd Allah ibn Muhammad ibn Ibrahim al-Bazzaz","about":"Trustworthy jurist from whom al-Khatib wrote hadith"},
+
+{"p":2086,"name":"Abu al-Fadl al-Ushnuhi","ar":"أبو الفضل الأشنهي","full":"'Abd al-'Aziz ibn 'Ali al-Ushnuhi","about":"Ascetic scholar, author of a well-known book on inheritance law",
+"diedCity":[{"city":"ushnuh","e":1891,"q":"وعاد إلى بلده فمات بها"}],
+"homes":[{"city":"ushnuh","e":309,"q":"من أهل أشنه : بلدة في حد أذربيجان"}],
+"seen":[{"city":"baghdad","e":309,"q":"ورد بغداد ، وتفقه على أبي إسحاق الشيرازي"}],
+"fiqh":[{"name":"Abu Ishaq al-Shirazi","ar":"أبو إسحاق الشيرازي","e":309,"q":"ورد بغداد ، وتفقه على أبي إسحاق الشيرازي"}]},
+
+{"p":2087,"name":"Abu al-Ma'ali al-Balkhi","ar":"أبو المعالي البلخي","full":"'Abd al-Qahir ibn Tahir ibn Shahfur al-Balkhi","about":"Imam of Balkh, versed in many sciences, with a collection of poetry",
+"homes":[{"city":"isfarayin","e":312,"q":"كان مولده بنواحي إسفرايين"},{"city":"balkh","e":312,"q":"الإمام أبو المعالي ابن شاهفور ، إمام بلخ"}]},
+
+{"p":2088,"name":"'Abd al-Malik al-Tabari","ar":"عبد الملك الطبري","about":"Shaykh of the Sanctuary in Makkah, famed for his worship and scrupulousness",
+"diedCity":[{"city":"makkah","e":317,"q":"فخرج على التجريد إلى مكة ، ولم يزل بها إلى أن توفي رحمه الله"}],
+"homes":[{"city":"makkah","e":317,"q":"أقام بمكة أربعين سنة على الجد والاجتهاد في العبادة"}]},
+
+{"p":2089,"name":"'Uthman ibn al-Musaddad al-Darbandi","ar":"عثمان بن المسدد الدربندي","full":"Abu 'Amr 'Uthman ibn al-Musaddad al-Darbandi","about":"Known as Faqih Baghdad, the jurist of Baghdad",
+"died":[
+{"y":500,"about":true,"by":"Ibn al-Sam'ani","e":331,"q":"وكانت وفاته بعد الخمس مئة"},
+{"y":500,"about":true,"by":"Ibn al-Sam'ani","e":1293,"q":"كانت وفاته بعد الخمسمائة"},
+{"y":500,"about":true,"by":"Ibn al-Salah","e":2025,"q":"وتوفي بعد الخمسمائة، قاله ابن الصلاح"},
+{"y":500,"about":true,"by":"Ibn al-Sam'ani","e":3548,"q":"قال أبو سعد السمعاني: كانت وفاته بعد الخمس مائة"},
+{"y":500,"about":true,"e":5034,"q":"مات بعد الخمسمائة فقيها"}],
+"homes":[{"city":"baghdad","e":331,"q":"أقام ببغداد مدة يتفقه على الشيخ أبي إسحاق الشيرازي"}],
+"seen":[{"city":"nishapur","e":331,"q":"دخل نيسابور ، وسمع المشايخ المتأخرين"}],
+"fiqh":[{"name":"Abu Ishaq al-Shirazi","ar":"أبو إسحاق الشيرازي","e":331,"q":"أقام ببغداد مدة يتفقه على الشيخ أبي إسحاق الشيرازي"}]}
+]

@@ -2,8 +2,8 @@ New city keys
 sardaf, الصردف, village near al-Janad, Yemen (2335, from his nisbah only)
 tartus, طرطوس, coast of Syria (2337, from the spelling الطرطوسي in shuhba 6249; mulaqqin 4475 has الطرطوسى too, isnawi 2561 has Tarsus)
 
-Same man: 2334 = 726; 2335 = 2684 = 2771
-(726 is in b036, 2684 in b090, 2771 in b092; none of the men inside b087 is doubled)
+Same man: 2304 = 1375; 2305 = 1631; 2307 = 1086; 2308 = 419; 2312 = 1724; 2315 = 1648; 2326 = 83; 2333 = 1126; 2334 = 726; 2335 = 2684 = 2771; 2336 = 1841
+(the other numbers are in other in/ files, matched on name and dates; none of the men inside b087 is doubled)
 
 Entries that hold two men
 None.
@@ -14,7 +14,7 @@ Doubtful points
 2292: "نيف وثلاثين وسبعمائة" is written as 730 about.
 2298: isnawi ties the nisbah al-Hamawi to Hamah through his grandfather. Hamah is not recorded as a home. The village near Nishapur has no name in the text, so nishapur is used.
 2301: he took usul al-fiqh and usul al-din from Imam al-Haramayn. Fiqh is not named, though the entry says he was busy with tafaqquh then. Both he and Abu al-Muzaffar al-Sam'ani are under fiqh.
-2305: isnawi 2258 calls Ibn Khallikan the father of Shihab al-Din Muhammad (2304). The dates and names show he is that man's nephew. The entry gives no year for his passing, only Saturday. The return as qadi in 676 is worked out (669 and seven years).
+2304, 2305: isnawi 2258 calls the historian Ibn Khallikan the father of Shihab al-Din Muhammad. By the names and dates it is the other way round: Shihab al-Din (d. 610, Irbil) is the father, called Baha' al-Din in b058. The entry gives no year for the passing of the historian, only Saturday. His return as qadi in 676 is worked out (669 and seven years).
 2307: "الأرشوني" is probably a misprint for الأرسوفي; not recorded as a place. Seen aydhab rests on a book he wrote on his way to the Hijaz through it.
 2315: Damascus is where he was qadi until he passed away, but the text does not say he passed away in it, so no diedCity.
 2317, 2318: the nisbah السنجاني may be to the village Sinjan by Marw or to an ancestor (as with 'Ali ibn al-Hasan ibn Sinjan in b010), so no home is recorded.

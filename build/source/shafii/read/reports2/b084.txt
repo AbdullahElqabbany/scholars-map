@@ -1,0 +1,25 @@
+New city keys
+ardastan, أردستان, a town 18 farsakhs from Isfahan, central Iran (2146)
+
+Same man: none in this file.
+
+Entries that hold two men
+[946] subki, under 2169 Abu Ya'qub al-Abiwardi: from the line "أبو بكر الصيدلاني" on, it is about Abu Bakr al-Saydalani, who is 2145.
+Not a person: 2179 [988], a section heading. Left empty with "not".
+
+Doubtful points
+2131 [6198]: "al-'Abbadi mentions him under al-Babshami, he wrote a short work, Tadhkirat al-'Alim". I read the author as Ibn Surayj's son; it could be read as al-Babshami (2132).
+2132: al-Mutawwi'i only passes on that he was judge in part of Sham, so it stands under "seen". He calls him a peer of Ibn Surayj; al-'Abbadi [6180] counts him among Ibn Surayj's companions, and I recorded that.
+2134: the nisbah al-Jurjani may belong to his father.
+2137 [666]: his teacher is named in a part that was cut out. By [946] it is probably Abu Tahir al-Ziyadi. Not recorded.
+2145 [2530]: a copy of 471 is said to be "a little after the author passed away", yet the same entry says no date was found. No year recorded.
+2146: finished his book in 411 by [717], in 421 by [6315]. [717] says he passed away "after that". No year recorded.
+2149: 'Abd al-Ghafir's "last known of him in 481" is not a passing. No year recorded.
+2150: [746] has النوكاني, [6341] has النوقاني. If the second is right, he may be from Nawqan of Tus.
+2152: amul as home rests on "the jurists of Amul took from him". [6233] says there is no proof for al-Subki's "about 400".
+2160: the books argue over al-Dabili or al-Zabili. The home dabil rests on the nisbah alone.
+2161 and 2171: al-Subki says "he is around 400" and "around 500, just before or just after" without the word for passing away. I read both as the passing.
+2167: al-Juwayni follows his grandfather's name, so no home is recorded.
+2172: his passing is not dated; al-Silafi says he lived on after 500. The stay 460 to 500 in Basra is worked out from "more than forty years" and the year 500. Yaqut also ties him to 'Abbadan; not recorded as a home.
+2173: he passed away in Alexandria and was carried to Misr. His father was judge there, so he may have lived there; not recorded.
+2177: [977] says eastern al-Andalus, the others say his own town. [977] calls him Abu al-'Abbas, [2503] Abu al-Qasim.

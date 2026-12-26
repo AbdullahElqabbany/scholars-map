@@ -1,0 +1,24 @@
+New city keys: none.
+
+Same man: 1737 = 1741; 1738 = 1740
+
+Entries that hold two men:
+2956 (person 1746): Taj al-Din al-Munawi (d. 765), then his father Baha' al-Din (d. 718).
+5619 (person 1748): Ibrahim ibn Ishaq al-Munawi (d. 757), then "وولده", d. 718. By al-Isnawi's entry 2956 this is his father, so read "ووالده".
+5514 (person 1750): Fakhr al-Din ibn Bint Abi Sa'd, then his grandson Sharaf al-Din Muhammad ibn 'Uthman, qadi of al-Bahnasa (d. about 740), then notes on Ibn al-Tilimsani.
+6790 (person 1759): Sadr al-Din ibn al-Khaburi (d. 769), then his father Jamal al-Din, qadi of Baalbek (d. Damascus, Jumada I 723, aged seventy).
+
+Doubtful points:
+1729: Ibn Qadi Shuhbah gives birth in 636 and says himself that "past eighty" does not fit it. Both are recorded.
+1730: the entry gives only "عز الدين محمد"; his family name must come from an entry before it, which is not in this file.
+1733: al-Isnawi's birth year 664 is marked as a slip, since he has him leave Delhi in 667. The year he left is 667 in three books and 669 in Ibn Qadi Shuhbah.
+1735: "في عشر ربيع الآخر" (Ibn al-Mulaqqin) is recorded without a day; al-Isnawi has the first of the month. The town is printed سجينه in al-Isnawi and شجينة in Ibn al-Mulaqqin.
+1739: al-Isnawi prints "الشهر الأخير من ذي القعدة", probably العشر الأخير. Ibn Qadi Shuhbah also passes on Dhu al-Hijjah of the same year.
+1742: Cairo as home rests on "المصري" only.
+1744: the entry does not name al-Isnawi's father. His age is given only as between sixty and seventy, so no birth year is recorded.
+1746: the family name al-Munawi and the father's name Ishaq come from entry 5619, not from his own entry.
+1749: "سلخ شوال" is recorded without a day. al-Hasa is the stop on the Hajj road.
+1751: Isna as home rests on his nisbah and "أخذ في بلده".
+1754: the birth year is printed "ثلاث وخمس"; read as 653, and the book itself calls it a guess.
+1757: the entry says only "محمد بن جلال المذكور"; read as the son of Jalal al-Din al-Dishnawi.
+1758: his burial "عند الركنية" is not recorded as a city, because the text does not name one.

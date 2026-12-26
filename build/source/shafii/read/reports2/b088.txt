@@ -1,0 +1,28 @@
+New city keys
+kashful, كشفل, village of Tabaristan, Iran, near Amul (2364)
+mayurqah, ميورقة, Majorca, Spain (2380, from his nisbah)
+mahjam, المهجم, in the Tihamah of Yemen, north of Zabid (2394)
+
+Same man: 2344 = 740 = 2170; 2345 = 728; 2357 = 657; 2363 = 2112 = 2586 = 2767; 2364 = 432; 2368 = 893; 2375 = 2071; 2376 = 2207; 2379 = 2753; 2383 = 1513; 2384 = 1597; 2387 = 498; 2388 = 2228; 2392 = 2413
+(the other numbers are in other in/ files, matched on name and dates; none of the men inside b088 is doubled)
+
+Entries that hold two men
+2612 (isnawi, under 2344): the second half is al-Husayn ibn 'Ali al-Tabari, author of al-'Uddah. Only al-'Abbadi is recorded.
+
+Doubtful points
+2344: "كبار الخراسانيين" is read as the Khurasani way of the madhhab, so no home is recorded. The month is only "Jumada". Birth 415 is worked out from his 80 years.
+2345: isnawi 2638 prints "سنة وتسعين" with the unit missing. Written as 490 with a slip note. He calls him al-Astarabadhi; 728 has الأسداباذي.
+2348: isnawi says he passed away before al-Ghazali, with no year. Nothing recorded.
+2353: "كبار العراقيين" is read as the Iraqi way of the madhhab, so no home.
+2355: he met the shaykhs of Baghdad late in life (kathir 3307), but the text does not say he travelled there. Not recorded.
+2357: "سنة اثنتين" follows "سنة ثمانين", so 482.
+2363: "بعد الأربعين ومائتين" is written as 240 about.
+2364: "بضع عشر وأربعمائة" is written as 410 about, and al-Taflisi's 414 beside it.
+2373: isnawi 2855 says only "ten years after his father". The father's year in isnawi 2854 is 389, so 399, marked worked. Home fustat rests on "شيخ الديار المصرية".
+2376: the entry names Hamadhan only for his passing, so no home is recorded. The quote for diedCity has a hard word (صلب); better not shown to readers.
+2383: taken as cairo by the rule for Misr after 570. The old mosque itself is in Fustat.
+2388: "ناحية الموصل" is written as mosul for diedCity. He drowned in a river in that district.
+2391: the Ibrahim ibn Yusuf of the divorce question may be another man than Ibn Luqman al-Bukhari of Nishapur. The books join the two without being sure.
+2392: Misr is written as fustat, since his years there are before 570. The second journey to Egypt is after the Hajj of 551, so 552 about, worked out. The place of his passing is not named, so no diedCity.
+2394: he passed away in the year of Ibn Jibril, which isnawi 3087 gives as 741, so 741, marked worked.
+2395: kathir gives 213 first, then 215, 216 and 217 with "وقيل". The 88 years are not turned into a birth year, because it is not said which year they go with.

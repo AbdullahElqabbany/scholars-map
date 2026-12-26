@@ -1,0 +1,27 @@
+New city keys not in the rules:
+kish-island, جزيرة قيس (كيش), Kish Island, Iran, in the Gulf (nearest big city Shiraz); the key is already in extra.py - 2070
+
+Same man: none certain. 2061 and 2063 may be one man: Ibn al-Mulaqqin (4514) names al-Buwayti Muhammad ibn 'Umar ibn 'Abd Allah al-Shirazi, but al-Shirazi lists the two apart (107 and 109).
+
+Entries that hold two men:
+103 (shirazi), 2057: not a person but a list of scholars of Khurasan and Transoxiana (al-Awdani, al-Halimi, al-Qaffal and others). Put under "not"; nothing recorded.
+110 (shirazi), 2064: after al-Ghundajani also Abu al-Hasan Ahmad ibn al-Fath, known as Ibn al-Farghan al-Mawsili, in Mosul, companion of Abu Hamid al-Isfarayini. Nothing recorded from that part.
+1873 (isnawi), 2065: headed "the two noble brothers"; the text on the brother is cut off.
+
+Doubtful points:
+2048: his father is al-Husayn in shirazi and isnawi, al-Hasan in mulaqqin and shuhba.
+2050: "وممن أخذ عنه" points back to the entry before, probably Ibn al-Labban; not recorded as fiqh.
+2052: mulaqqin prints "بعيد طريق مكة", a slip for Fayd.
+2055: "وأظنه أخذ الفقه عن أبيه" is the author's supposition.
+2063: "أبي حامد" without a nisbah is taken as al-Isfarayini.
+2067: "نيف وعشرين وأربعمائة" is recorded as 420, approximate. His father is 'Abd Allah in salah and subki, 'Abd al-Malik in isnawi, kathir, mulaqqin and shuhba.
+2069: kathir prints that he took fiqh from Abu Hamid al-Isfarayini; the other four say al-Ghazali. Only al-Ghazali is recorded.
+2070: isnawi and kathir print "عبد ربه" for 'Abdawayh.
+2071: the year 471 in the text is his father's.
+2074: Qayin is Ibn al-Salah's supposition (أحسبه). kathir names him Ahmad ibn 'Ali ibn Muhammad.
+2075: only Ibn al-Salah's entry stands here and it gives no years. Isfahan and Baghdad rest on the titles of his books on his teachers.
+2077: 450 is al-Dhahabi's guess of how long he lived (أتوهمه بقي إلى حدود).
+2082: his grandfather is printed Marthad, Yazid and Mazyad.
+2085: heard by al-Khatib in 415, but no city is named, so no stay.
+2088: "المدرسة أحسبها النظامية" is a supposition; Baghdad is not recorded.
+2089: 500 stands for "بعد الخمسمائة".

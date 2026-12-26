@@ -1,0 +1,32 @@
+New city keys not in the rules:
+anbabah, أنبابة, Imbaba, Giza, Egypt (beside Cairo) - 2015
+qiman, قمن, Qiman al-'Arus, near Beni Suef, Egypt - 2027
+bayt-ruha, بيت روحا, a village in the countryside of al-Sham, perhaps Khirbat Ruha by Rashayya, Lebanon (nearest big city Damascus); place not certain - 2033
+
+Same man: none in this file.
+
+Entries that hold two men:
+3355 (kathir), under 2046 Ibn Kajj: after him the text goes on to the judge Abu Muhammad al-Istakhri, qadi of Nasa. Nothing recorded from that part.
+2167 (isnawi), under 2045 al-Hannati: also his father Abu Ja'far al-Hannati and Abu Nasr Ibn al-Hannat al-Shirazi, who passed away at Fayd.
+4136 (mulaqqin), under 2045: also his father Muhammad and Abu Nasr al-Hannat al-Shirazi (Fayd). The passing at Fayd is Abu Nasr's, not recorded for al-Hannati.
+
+Doubtful points:
+2013: the text does not say which al-Ghazzi he read with in Damascus; read as Sharaf al-Din. 'Ala' al-Din ibn Khalaf is the only one with whom the text says "tafaqqaha".
+2015: birth 760 is Ibn Hajar's guess (فيما أظن). The dates at the end of the entry are the copyists' and the author's colophons.
+2017: he studied in Damascus before Aleppo; the home Damascus carries the year of his return, 806.
+2018 and 2027: birth years 787 and 753 are worked out from "قارب الأربعين" and "قارب الثمانين أو جاوزها", so only approximate. 2029: 774 from "نحو ستين سنة ظنا".
+2018: the text does not name Makkah in the sentence on 809 (لما جاور); taken as Makkah.
+2021 and 2022: the posts are in "الديار المصرية", so region:egypt.
+2022: "إفتاء دار العدل" in 792 is not recorded as a stay, since no city is named.
+2023: the text prints "الكفري"; the known form is al-Kufayri, used in the name. The Sufi cemetery is taken as the one in Damascus.
+2025: the text prints "ابن حجي" as the source for his life and passing in 832; probably Ibn Hajar is meant, so no "by" is given.
+2026: the text prints "الأمدي"; read as al-Amidi, of Amid.
+2028: "قبل الخمسين بسنة أو بسنتين" is recorded as 749 and 748, both approximate.
+2030: Rajab is the author's guess (ظنا). The text calls his teacher Kamal al-Din al-Raymi.
+2032: the year 838 for Jerusalem stands two sentences before the quote ("وفي أوائل ثمان وثلاثين ... ثم في آخر السنة").
+2033: the village Qibab by Ashmum al-Rumman was his father's post; not recorded as his home.
+2034: the entry is one line on Imam al-Shafi'i himself, a chapter opening.
+2038: al-Dhahabi and Ibn Kathir say only that he was alive about 240; not recorded as a year of passing.
+2042: Amul rests on "وعنه أخذ فقهاء آمل".
+2045: the passing shortly after 400 is al-Subki's estimate, quoted in 6278.
+2039 to 2044 and 2047 have only al-Shirazi's few words here; they may belong with fuller entries elsewhere.

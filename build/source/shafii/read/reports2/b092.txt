@@ -1,0 +1,36 @@
+New city keys
+sardaf (الصردف): village in Yemen near al-Janad, by Taizz, from the nisbah الصردفي only, [6363].
+husban (حسبان): Jordan, south-west of Amman, [6714].
+manfalut (منفلوط): Upper Egypt, near Asyut, from the nisbah only, [6757].
+abnas (أبناس): small village in Lower Egypt (الوجه البحري), nearest big city Cairo, [6848].
+uyun-al-qasab (عيون القصب): Hajj road stop on the Red Sea coast south of Aqabah, north-west Saudi Arabia, [6848].
+ghabaghib (غباغب): Hawran, Syria, south of Damascus, [6870].
+ariha (أريحا): the one by Aleppo (Idlib, Syria), not Jericho. He was carried from there to Aleppo for burial, [6890].
+wadi-bani-salim (وادي بني سالم): Saudi Arabia, between Makkah and Madinah, near Madinah, [6908].
+
+Same man: none
+
+Entries that hold two men
+[6106] (2760): Nasr ibn Muhammad al-Nasa'i, qadi of Nasa, then from "بن رستم الواعظ المراغى، قدم بغداد" another man whose first name has dropped out. Only the first is recorded.
+[6381] (2772): Abu Muhammad ibn al-Husayn al-Marwazi, then al-Qadi Husayn's son Abu Bakr Muhammad, born 426. The 426 is his, so it is not recorded.
+[6137] (2766): Zulaykha, and in the same entry her father Isma'il ibn Yusuf (fiqh from al-Ruyani) and al-Rafi'i's mother Safiyyah. Only Zulaykha is recorded.
+
+Doubtful points
+2743 [6006]: الهمدانى may be the town or the tribe, so no home. The same for the second nisbah of 2751 [6039].
+2746 [6016]: "نيف وستين" given as 460 about. الجوينى is his father's nisbah, so no home.
+2750 [6037]: "أنهرزنجان" read as أبهر زنجان (key abhar). The name is printed broken, فسرا مرز, read as Faramarz.
+2752 [6055]: البادرانى, place not sure. No home recorded.
+2758 [6097]: "بحترة" read as بجنزة (key janzah). The 534 is his passing, not a birth.
+2764 [6127]: "الجزيرة" read as Jazirat ibn 'Umar.
+2766 [6137]: her town is not stated, only her husband's nisbah al-Qazwini. No home recorded.
+2769 [6298]: "وأظنه أخذ الفقه عن أبيه" is only a guess in the book, so fiqh from his father is not recorded.
+2772 [6381]: المروزي may be a slip for المروذي, if he is the son of al-Qadi Husayn.
+2774 [6471]: "ولعله كان في حدود الستمائة" is about when he lived, so no year of passing is recorded.
+2776 [6603]: Egypt only as a region. "عدم في وقعة قازان" taken as passing in 699, no city.
+2777 [6634]: "بمصر" in the 600s given as cairo by the rule, though the school stood by the old mosque in Fustat.
+2783 [6813]: living in 775 and past seventy, so born about 705 (worked out). The stay in Ardabil joins two sentences (q and q2).
+2784 [6848]: Hajj of 801, passed away on the way back in Muharram, so 802 (worked out).
+2785 [6870]: 801 is the year he reached Damascus. He lost his life on the road after that.
+2786 [6877]: drowned in the river Zab, no city recorded.
+2788 [6908]: Hajj of 829, passed away on the way back, so the last days of 829 or early 830. 829 recorded.
+2789 [6914]: 836 comes from the sentence before (worked out). He passed away at the stoning days and is buried in Makkah.

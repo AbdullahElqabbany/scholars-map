@@ -1,0 +1,24 @@
+New city keys not in the rules: none.
+
+Same man: 1802 = 1804; 1787 (in b073) = 1816
+
+Entries that hold two men:
+5643 (person 1804, Ibn al-Mulaqqin on 'Abd al-Kafi al-Subki): goes on to Taj al-Din al-Subki (born 728, passed away 7 Dhu al-Hijjah 771) and his brother Baha' al-Din (born 719, news from Makkah in Rajab 773). Nothing of theirs recorded.
+5678 (person 1812, Ibn al-Mulaqqin on Ibn Jumlah): ends with his nephew Jamal al-Din Mahmud ibn Muhammad ibn Ibrahim, khatib of Damascus, passed away 764. Not recorded.
+6918 (person 1801, Ibn Khatib al-Dahshah): ends with his father, the author of al-Misbah al-Munir, no year given.
+1956 (person 1816, al-Uswani): ends with his brothers al-Zubayr (settled in Madinah) and Hasan (passed away in Madinah about fifteen years earlier).
+
+Doubtful points:
+1797: the isnawi entry gives only "his grandson, son of Badr al-Din", so the family name is missing.
+1798: the subki entry closes with "passed away 16 Dhu al-Qa'dah 766 outside Damascus, aged about 74". That is somebody else from the shortened part. Birth month: Dhu al-Qa'dah in isnawi and shuhba, Dhu al-Hijjah in subki.
+1801: shuhba prints 34 without the hundred. He was born 760 and the chapter is 821 to 840, so 834. He does not belong among the men of 734.
+1802: subki 9 Sha'ban 735 (printed شبعان), shuhba Rajab 735. His home is given as region:egypt because he judged in al-Sharqiyyah and al-Gharbiyyah.
+1803: mulaqqin Jumada al-Ula 772, shuhba Jumada al-Akhirah. The city he passed away in is not named, cairo is taken from his grave near the Sufi cemetery.
+1806: 734 as the start of the stay is worked out from "two years until he passed away".
+1808: shujaynah is by the nisbah only, the entry does not call it a town.
+1809: diedCity damascus is taken from the grave by Masjid al-Dhibban, the entry does not name the city.
+1812: three birth years: 686 subki, 682 shuhba, and 681 worked out from age 57 in isnawi and mulaqqin. mahajjah is from "من محجة", he may only descend from there.
+1815: isnawi 15 Jumada al-Akhirah 739, shuhba Jumada al-Ula 739.
+1816: isnawi says he was close to a hundred, no birth year recorded from that.
+1817: subki 739, mulaqqin (who attended his class) 22 Rabi' al-Akhir 740. mulaqqin says he was past sixty, subki's 672 would make him 67.
+1818: isnawi writes جبرين as the village near Aleppo. He was born in Cairo (shuhba) but lived in Aleppo, so only aleppo is a home.

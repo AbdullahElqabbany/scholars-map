@@ -1,0 +1,36 @@
+New city keys: none. (lahore, لاهور, printed لهاور, is not in the lists in the rules, but the program already knows it.)
+
+Same man: 2259 = 2286
+
+Entries that hold two men:
+[1723] subki under 2256: after two lines on Qutb al-Din, the rest is letters between al-Subki and Burhan al-Din Ibn al-Qirati. The stays in Makkah in 764 and 765 are Ibn al-Qirati's and were not recorded.
+[2017] isnawi under 2283: Abu al-Fadl Mas'ud and his son Abu al-Fath Nasr. The study with al-Qadi Husayn is the son's, not recorded.
+[2074] isnawi under 2287: also mentions his father, Rafi' al-Din Muhammad, without dates.
+[1851] isnawi under 2266: the heading names his father as well, but the text of the father is not there.
+
+Not a person:
+2255 [1719]: only the heading "the letter alif".
+2261 [1804]: a chapter of al-Isnawi's introduction.
+
+Entries without a full name:
+2278 [1965]: "his father", the father of the man in the entry before it in al-Isnawi. Named "A shaykh of Isna" for now.
+2275 [1938], 2276 [1952], 2277 [1953]: members of families whose head entry is elsewhere in al-Isnawi. 2276 and 2277 are two brothers of the same man.
+
+Doubtful points:
+2234: he lost his life after his return from Lahore; the place is not said.
+2239: he passed away in Egypt by the Nile; the town is not named. Recorded as region:egypt.
+2241: "the grandfather on the mother's side" does not say whose. Not recorded under knew.
+2243: al-Jili may be Jilan or Jil near Baghdad, and al-Humami may be al-Humamiyyah. No home recorded.
+2247: subki says he grew up in Misr. Ibn Kathir says both "born in Damascus" and "born in Misr"; mulaqqin says born in Damascus. Both cities recorded as homes.
+2253: "of the jurists of the Misris" recorded as cairo; mulaqqin ties his name to Bilifya, a village of Misr.
+2260: the words "I met him" are Yaqut's, not al-Subki's, so he belongs to an earlier time than the book's class (701 to 771).
+2262: the last day of Rajab recorded as day 30. Gaza is al-Isnawi's own statement for his birth; Mina, Asqalan and Yemen are only passed on. His move to Egypt has no year in the text; 198 is worked out from the month in Baghdad.
+2264: he asked al-Shafi'i about scrupulousness; not recorded as fiqh.
+2269: Nishapur is where the question came up, recorded under seen.
+2270: Abhar rests only on the nisbah.
+2271: Ibn Kathir's text has "al-'Arnawi" and "'Arnah", read as al-Ghaznawi and Ghazna.
+2274: al-Isnawi himself does not know whether it is al-Ayli (Aylah) or al-Ubulli (al-Ubullah). No home recorded.
+2276: "returned to the lands" is missing the word Egyptian; recorded as region:egypt. He was deputy to Ibn Bint al-A'azz and Ibn Daqiq al-'Id, no city named.
+2284: his village Bundukan is one of the villages of Marw; recorded as marw by name.
+2286: "a mountain of Shiraz" in isnawi, "Jil in the districts of Shiraz" in shuhba. Recorded as shiraz. "Nayyif and thirty" recorded as 730, about.
+2288: the nisbah al-Shashi may be his father's.

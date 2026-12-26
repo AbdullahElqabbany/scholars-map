@@ -59,7 +59,7 @@
  "homes":[{"city":"zanjan","byName":true,"e":2248,"q":"عمر بن أبي العباس أحمد بن عمر الزنجاني الخطيبي"}],
  "seen":[{"city":"baghdad","e":2248,"q":"وعظ بالنظامية مرارا"}],
  "fiqh":[{"name":"al-Zawzani","ar":"الزوزني","e":2248,"q":"تفقه على الزوزني تلميذ أبي إسحاق الشيرازي"}]},
-{"p":2304,"name":"Shihab al-Din Ibn Khallikan","ar":"شهاب الدين ابن خلكان","full":"Muhammad ibn Ibrahim ibn Khallikan","about":"Mufti and teacher at the Muzaffariyyah school of Irbil",
+{"p":2304,"name":"Shihab al-Din Ibn Khallikan","ar":"شهاب الدين ابن خلكان","full":"Muhammad ibn Ibrahim ibn Khallikan","about":"Teacher in Irbil, father of the historian Ibn Khallikan",
  "born":[{"y":557,"about":true,"e":2257,"q":"ولد في حدود سنة سبع وخمسين وخمسمائة"}],
  "died":[{"y":610,"by":"al-Taflisi","e":2257,"q":"إلى أن توفي بإربل في السنة العاشرة بعد الستمائة قاله التفليسي"}],
  "diedCity":[{"city":"irbil","e":2257,"q":"إلى أن توفي بإربل"}],

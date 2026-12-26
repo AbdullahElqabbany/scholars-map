@@ -267,6 +267,18 @@ shirz|شيرز|Shirz|61.10,36.50 ~sarakhs
 bayin|الباين|al-Bayin|51.75,32.60 ~isfahan
 hadithat-al-furat|حديثة الفرات|Hadithat al-Furat|42.38,34.14
 dawalib|الدواليب|al-Dawalib|61.80,37.45 ~marw
+dizmar|دزمار|Dizmar|46.25,38.75 ~tabriz
+dirin|ديرين|Dirin|31.30,31.12 ~mahallah
+faruth-shiraz|فاروث|Faruth of Shiraz|52.60,29.70 ~shiraz
+azadhwar|آزاذوار|Azadhwar|57.05,36.70 ~juwayn
+butan|بتان|Butan|58.46,35.18 ~turaythith
+sardaf|الصردف|al-Sardaf|44.12,13.74 ~janad
+tartus|طرطوس|Tartus|35.887,34.889
+tabor|الطور|Mount Tabor|35.390,32.687
+qashan|قاشان|Qashan|51.440,33.985
+bajah|باجة|Beja|-7.863,38.015
+kashful|كشفل|Kashful|52.38,36.40 ~amul
+ardistan|أردستان|Ardistan|52.369,33.376
 region:transoxiana|ما وراء النهر|Transoxiana|66.5,40.0
 region:faris|فارس|Faris|52.8,29.4
 region:azerbaijan|أذربيجان|Adharbayjan|47.0,38.0
@@ -275,5 +287,5 @@ region:india|الهند|al-Hind|76.0,24.0
 region:egypt|مصر|Misr|31.0,30.0'''
 TOWNS={k:(a,e,tuple(map(float,xy.split()[0].split(','))),'~' in xy) for k,a,e,xy in (l.split('|') for l in TOWNS.split('\n'))}
 # places the books name that nobody can point to on a map
-UNKNOWN={'khuj','ash','qaws-karbaghan','bashq','hushrakhwan','dabil','zafar','martan','jubb','alwah','tarum','zaghul'}
-ALIAS={'mayhanah':'mihana','takrit':'tikrit','jur':'firuzabad','shahrastan':'shahristan','ghandajan':'ghundajan','saragossa':'zaragoza'}
+UNKNOWN={'khuj','ash','qaws-karbaghan','bashq','hushrakhwan','dabil','zafar','martan','jubb','alwah','tarum','zaghul','razan'}
+ALIAS={'ariha':'ariha-aleppo','mayurqah':'majorca','ardastan':'ardistan','mayhanah':'mihana','takrit':'tikrit','jur':'firuzabad','shahrastan':'shahristan','ghandajan':'ghundajan','saragossa':'zaragoza'}

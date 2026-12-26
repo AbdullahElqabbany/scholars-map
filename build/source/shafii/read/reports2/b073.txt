@@ -2,7 +2,7 @@ New city keys not in the rules:
 darayya, داريا, Syria, by Damascus (in cities.py)
 mahjam, المهجم, Yemen, by Wadi Surdud, north of Zabid (in cities.py)
 
-Same man: none found.
+Same man: 1787 = 1816 (in b074)
 
 Entries that hold two men:
 5673 (person 1765, Ibn al-Mulaqqin on Yahya al-Subki): after his passing it goes on to his grandson Abu al-Fath Muhammad ibn 'Abd al-Latif (passed away 744 in Damascus, aged forty), the grandson's son Badr al-Din (born 736, passed away 9 Shawwal 771 in Jerusalem), and Abu al-Baqa' al-Subki, whom Ibn al-Mulaqqin calls his shaykh. Nothing of theirs recorded.
