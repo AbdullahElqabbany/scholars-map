@@ -44,7 +44,7 @@ def year(claims,book,knew=(),cls={}):
     # 4. the more exact date: letters spelled out, then one with its day, then a plain year, then a rough one
     sp=[c for c in own if c.get('spelled')]
     if sp and len({c['y'] for c in sp})==1: return out(sp[0]['y'],4,f"{who(sp)} {'spells' if len(sp)==1 else 'spell'} out the letters of the number, so it cannot be misread.")
-    dy=[c for c in own if c.get('day') and c.get('month') and not c.get('about')]
+    dy=[c for c in own if c.get('day') and c.get('month') and not c.get('about') and (not c.get('week') or fits(c['y'],c))]
     if dy and len({c['y'] for c in dy})==1: return out(dy[0]['y'],4,f"{who(dy)} {'gives' if len({c['b'] for c in dy})==1 else 'give'} it with its day and month, the other year stands alone.")
     ex=[c for c in own if not c.get('about')]
     if ex and len(ex)<len(own):

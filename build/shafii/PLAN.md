@@ -4,7 +4,7 @@ Draft of 26 December 2026. No scholar has checked it yet.
 
 ## Scope
 
-Everyone with his own entry in at least one of the seven books, from the companions of Imam al-Shafi'i to the last class of Ibn Qadi Shuhbah (840 AH). That is about 2,600 people. About 1,100 of them are in one book only, and 24 are in all seven.
+Everyone with his own entry in at least one of the seven books, from the companions of Imam al-Shafi'i to the last class of Ibn Qadi Shuhbah (840 AH). That is about 2,600 people. About 1,100 of them are in one book only, and 24 are in all seven. The map opens with Imam al-Shafi'i himself, from al-Shirazi and from Ibn Kathir's long account of him.
 
 | Book | Author passed away | Entries | Printed copy cited |
 |---|---|---|---|
