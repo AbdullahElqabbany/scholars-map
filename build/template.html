@@ -4,361 +4,321 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Scholars map</title>
-<meta name="description" content="Where five Imams were, year by year, from 93 to 261 AH. A rough version.">
+<meta name="description" content="See which cities the scholars of hadith lived in, year by year, from 11 to END AH.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#cfe0e4">
 <meta property="og:title" content="Scholars map">
-<meta property="og:description" content="Where five Imams were, year by year, from 93 to 261 AH. A rough version, not yet checked by a scholar.">
+<meta property="og:description" content="See which cities the scholars of hadith lived in, year by year, from 11 to END AH. Not yet checked by a scholar.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abdullahelqabbany.github.io/scholars-map/">
 <meta property="og:image" content="https://abdullahelqabbany.github.io/scholars-map/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f7391'/%3E%3Cpath d='M7 23Q12 8 25 10' fill='none' stroke='%23f0f1e6' stroke-width='2.5'/%3E%3Ccircle cx='7' cy='23' r='4' fill='%23f0f1e6'/%3E%3Ccircle cx='25' cy='10' r='4' fill='%23e0ac35'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23cfe0e4'/%3E%3Ccircle cx='13' cy='18' r='8' fill='%231b5a77'/%3E%3Ccircle cx='25' cy='9' r='3.5' fill='%231b5a77'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Readex+Pro:wght@300..600&display=swap" rel="stylesheet">
 <style>
-:root{--sea:#2f7391;--sea2:#286782;--land:#f0f1e6;--coast:#1f5871;--river:#8fbccb;--ink:#12303f;--soft:#4c6470;--paper:#fff;--line:#d9e0e0;
---dot:#134b66;--pick:#b8265f;--pickbg:#fbeaf0;--gold:#c4921a;--goldink:#6d4e05;--ui:"Readex Pro",system-ui,"Segoe UI",sans-serif;--ar:Amiri,"Traditional Arabic","Times New Roman",serif}
+:root{--sea:#cfe0e4;--land:#f8f7f0;--coast:#b3cbd1;--river:#dbe7e8;--ink:#12303f;--soft:#566d78;--paper:#fff;--line:#e3e9e9;--dot:#1b5a77;--pick:#b8265f;--pickbg:#fbeff3;
+--ui:"Readex Pro",system-ui,"Segoe UI",sans-serif;--ar:Amiri,"Traditional Arabic","Times New Roman",serif}
 *{box-sizing:border-box}
-html,body{height:100%;margin:0}
-body{font:400 15px/1.5 var(--ui);color:var(--ink);background:var(--sea);display:flex;flex-direction:column;overflow:hidden;height:100dvh}
-button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
-#map{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
-#map.drag{cursor:grabbing}
-#base{position:absolute;inset:0;width:100%;height:100%;display:block}
-.region{position:absolute;transform:translate(-50%,-50%);font-weight:300;font-size:15px;color:#6b7768;white-space:nowrap;pointer-events:none}
-.region.sea{color:#c5dfe8}
-.city{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;display:grid;place-items:center;border-radius:50%}
-.city i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 1.5px var(--land),0 0 0 2.5px var(--goldink)}
-.city:hover i,.city.on i{width:13px;height:13px}
-.city span{position:absolute;white-space:nowrap;font-size:13px;line-height:18px;color:var(--ink);text-shadow:0 0 3px var(--land),0 0 3px var(--land),0 0 3px var(--land),0 0 3px var(--land);pointer-events:none}
-.city.on span{font-weight:600}
-.city.hush span{visibility:hidden}
-.who{position:absolute;left:0;top:0;height:28px;display:flex;align-items:center;gap:7px;padding:0 11px 0 8px;border-radius:14px;background:var(--paper);font-weight:500;font-size:13.5px;white-space:nowrap;box-shadow:0 1px 4px rgba(10,40,55,.35);will-change:transform;transition:opacity .35s}
-.who i,.key i{flex:none;width:11px;height:11px;border-radius:50%;background:var(--dot);border:2.5px solid var(--dot)}
-.who.est i,.key i.est{background:var(--paper)}
-.who.pick{color:#8d1746;background:var(--paper)}
-.who.pick i{background:var(--pick);border-color:var(--pick)}
-.who.pick.est i{background:var(--paper)}
-.who.met{box-shadow:0 0 0 2.5px var(--gold),0 1px 4px rgba(10,40,55,.35)}
-.who.off{opacity:0;pointer-events:none}
-#head{position:absolute;left:16px;top:14px;max-width:270px;background:var(--paper);border-radius:12px;padding:12px 16px 11px;box-shadow:0 2px 10px rgba(10,40,55,.22)}
-h1{font-size:18px;line-height:1.25;font-weight:600;margin:0}
-#head p{margin:3px 0 7px;color:var(--soft);font-size:13px;line-height:1.45}
-.key{display:flex;align-items:center;gap:8px;font-size:12.5px;line-height:20px;color:var(--ink)}
-.key b{width:11px;height:11px;border-radius:6px;box-shadow:0 0 0 2px var(--gold)}
-.link{color:#0f5575;text-decoration:underline;text-underline-offset:3px;font-size:13px;padding:5px 0}
-.link:hover{color:var(--pick)}
-#whole{position:absolute;right:16px;top:14px;background:var(--paper);border-radius:20px;height:40px;padding:0 16px;font-size:13.5px;font-weight:500;box-shadow:0 2px 10px rgba(10,40,55,.22)}
-#panel{position:absolute;right:16px;top:14px;bottom:14px;width:352px;background:var(--paper);border-radius:12px;box-shadow:0 2px 14px rgba(10,40,55,.28);display:flex;flex-direction:column;overflow:hidden;cursor:auto;user-select:text;-webkit-user-select:text;touch-action:pan-y}
+html,body{height:100%;margin:0;overscroll-behavior:none}
+@supports(height:100dvh){body{height:100dvh}}
+body{font:400 14px/1.5 var(--ui);color:var(--ink);background:var(--sea);overflow:hidden;display:flex;flex-direction:column;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-offset:2px;border-radius:6px}
 [hidden]{display:none!important}
-#ptop{padding:14px 18px 12px;border-bottom:1px solid var(--line);position:relative}
-#ptop .ar{font:700 25px/1.35 var(--ar);display:block;padding-right:44px;text-align:left}
-#ptop h2{font-size:16px;line-height:1.35;font-weight:600;margin:1px 0 0;padding-right:40px}
-#ptop p{margin:2px 0 0;font-size:13px;color:var(--soft);line-height:1.5}
-#ptop .link{padding:3px 0;margin-right:12px}
-#shut{position:absolute;right:8px;top:8px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
-#shut:hover{background:#eef3f3}
-#list{overflow:auto;margin:0;padding:6px 10px 18px;list-style:none;flex:1;overscroll-behavior:contain}
-.row{display:grid;grid-template-columns:20px 1fr;gap:0 8px;width:100%;padding:7px 8px;border-radius:8px}
-.row:hover{background:#f2f6f6}
-.row i{width:11px;height:11px;margin:6px 0 0 3px;border-radius:50%;background:var(--dot);border:2.5px solid var(--dot)}
-.row.est i{background:var(--paper)}
-.row.lost i{border:0;background:none;width:11px;border-top:3px dotted var(--soft);border-radius:0;margin-top:11px;height:0}
-.row.mom i{width:7px;height:7px;border:0;margin:8px 0 0 5px;border-radius:2px;transform:rotate(45deg);background:var(--gold)}
-.row .yr{font-size:12.5px;color:var(--soft);display:block;line-height:1.45}
-.row .tx{display:block;font-weight:500;font-size:14px;line-height:1.45}
-.row.mom .tx,.row.lost .tx{font-weight:400}
-li.cur{background:var(--pickbg);border-radius:10px;margin:2px 0}
-li.cur .row:hover{background:none}
-li.cur .row i{border-color:var(--pick)} li.cur .row:not(.est):not(.mom):not(.lost) i{background:var(--pick)}
-.src{padding:0 14px 13px 36px;font-size:13.5px;line-height:1.55}
-.src .ar{font:400 20px/1.85 var(--ar);direction:rtl;text-align:right;margin:2px 0 4px}
-.src .en{margin:6px 0 0}
-.src .bk{margin:0 0 6px;color:var(--soft);font-size:12.5px}
-.src .nt{margin:8px 0 0;color:var(--soft);font-size:13px}
-#time{background:var(--paper);padding:10px 20px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -2px 10px rgba(10,40,55,.2);position:relative;z-index:2}
-#say{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:0 16px;min-height:50px}
-#play{width:46px;height:46px;border-radius:50%;background:var(--dot);color:#fff;display:grid;place-items:center}
-#play:hover{background:#0d3a50}
-#year{line-height:1.05;min-width:104px}
-#year b{font-weight:600;font-size:27px;font-variant-numeric:tabular-nums;white-space:nowrap}
-#year small{display:block;font-size:12.5px;color:var(--soft);font-variant-numeric:tabular-nums;margin-top:4px}
-#cap{margin:0;font-size:15.5px;line-height:1.4;max-width:112ch;text-wrap:pretty}
-#cap .y{color:var(--soft);font-variant-numeric:tabular-nums}
-#cap .link{white-space:nowrap;margin-left:4px;padding:4px 0}
-#lost{margin:1px 0 0;font-size:13px;color:var(--soft)}
-#lanes{position:relative;margin:8px 0 0 118px;touch-action:none;cursor:pointer}
-.lane{position:relative;height:17px}
-.lane button{position:absolute;right:calc(100% + 12px);top:-3px;height:23px;font-size:12.5px;line-height:23px;white-space:nowrap;text-align:end;width:106px;color:var(--ink)}
-.lane button:hover{text-decoration:underline;text-underline-offset:3px}
-.lane.pick button{color:#8d1746;font-weight:600}
-.lane s{position:absolute;top:4.5px;height:8px;background:var(--dot);min-width:2px}
-.lane s.est{background:var(--paper);box-shadow:inset 0 0 0 1.75px var(--dot)}
-.lane s.lost{background:none;height:0;top:7.5px;border-top:2.5px dotted #7d929c}
-.lane.pick s{background:var(--pick)} .lane.pick s.est{background:var(--paper);box-shadow:inset 0 0 0 1.75px var(--pick)} .lane.pick s.lost{background:none}
-#lanes.one .lane:not(.pick){--dot:#a9bbc3} #lanes.one .lane:not(.pick) s.lost{border-color:#bccad0}
-#now{position:absolute;top:0;bottom:30px;width:2px;margin-left:-1px;background:var(--ink);pointer-events:none}
-#slide{-webkit-appearance:none;appearance:none;display:block;position:relative;width:calc(100% + 26px);margin:3px -13px 0;height:26px;background:linear-gradient(#cfd9da,#cfd9da) center/calc(100% - 26px) 4px no-repeat;cursor:pointer}
+#map{position:relative;isolation:isolate;flex:1;min-height:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#map.drag{cursor:grabbing}
+#cities{isolation:isolate}
+#base,#over{position:absolute;inset:0;width:100%;height:100%;display:block}
+#over{pointer-events:none}
+#land{fill:var(--land);stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke}
+#lakes{fill:var(--sea);stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke}
+#rivers{fill:none;stroke:var(--river);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.city{position:absolute;left:0;top:0;display:block;width:0;height:0}
+.city i{position:absolute;border-radius:50%;background:var(--dot);box-shadow:0 0 0 1.5px var(--land);transform:translate(-50%,-50%);transition:background .25s,opacity .25s}
+.city::before{content:"";position:absolute;left:-15px;top:-15px;width:30px;height:30px;border-radius:50%}
+.city span{position:absolute;white-space:nowrap;font-size:13px;line-height:18px;font-weight:450;text-shadow:0 0 3px var(--land),0 0 3px var(--land),0 0 5px var(--land),0 0 7px var(--land);opacity:0;transition:opacity .25s;pointer-events:none}
+.city.named span,.city:focus-visible span{opacity:1}
+@media(hover:hover){.city:hover span{opacity:1}.city:hover{z-index:900!important}}
+.city.one i{background:#6d95a6}
+.city.under{visibility:hidden}
+.city.on i{background:var(--pick)}
+.dim .city:not(.on) i{opacity:.28}
+.dim .city:not(.on) span{opacity:0}
+@media(hover:hover){.dim .city:not(.on):hover span{opacity:1}}
+.solo .city i{background:#fff;box-shadow:0 0 0 2px var(--pick)}
+#way path{fill:none;stroke:var(--pick);stroke-width:1.8;stroke-linecap:round;opacity:.55}
+#way path.guess{stroke-dasharray:1 6}
+#me{fill:var(--pick);stroke:#fff;stroke-width:2.5}
+.trace{fill:var(--dot);stroke:var(--land);stroke-width:1.5}
+#top{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;pointer-events:none;z-index:5}
+#top h1{font-size:16px;font-weight:600;margin:0;letter-spacing:-.01em}
+#top div{display:flex;gap:8px}
+.ic{pointer-events:auto;width:38px;height:38px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 1px 5px #12303f22}
+.ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#card{position:absolute;right:16px;top:64px;width:300px;max-height:calc(100% - 64px - 116px);display:flex;flex-direction:column;background:var(--paper);border-radius:14px;box-shadow:0 2px 16px #12303f26;z-index:6;overflow:hidden}
+#chead{padding:14px 16px 10px;position:relative}
+#chead h2{font-size:17px;line-height:1.3;font-weight:600;margin:0;padding-right:34px}
+#chead h2 .ar{font-weight:400;color:var(--soft);margin-inline-start:8px;font-size:19px;line-height:1}
+#chead .full{font-size:19px;line-height:1.5;margin:0}
+#way .seen{fill:var(--land);stroke:#8fa7b0;stroke-width:1.6}
+#chead p{margin:3px 0 0;color:var(--soft);font-size:13px;line-height:1.45}
+.back{font-size:12.5px;color:var(--soft);margin:-4px 0 4px;padding:4px 0;display:flex;align-items:center;gap:5px}
+.back svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#shut{position:absolute;right:8px;top:9px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%}
+#shut svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#cbody{scrollbar-width:thin;scrollbar-color:#cbd7da transparent;overflow:auto;padding:0 8px 10px;overscroll-behavior:contain}
+.row{display:flex;width:100%;gap:10px;align-items:baseline;padding:7px 8px;border-radius:8px;font-size:14px;line-height:1.35}
+@media(hover:hover){.row:not(.now):hover{background:#f2f6f6}}
+.row small{color:var(--soft);font-size:12.5px;flex:none;width:84px;font-variant-numeric:tabular-nums}
+.row.now{background:var(--pickbg)} .row.now b{color:var(--pick)}
+.row b{font-weight:450}
+.more{color:var(--soft);font-size:13px;padding:7px 8px}
+.src{padding:2px 8px 12px;font-size:13.5px;line-height:1.5}
+.src .ar{font:400 19px/1.85 var(--ar);direction:rtl;text-align:right;margin:4px 0 2px}
+.src p{margin:4px 0} .src .bk,.src .nt{color:var(--soft);font-size:12.5px}
+.ar{font-family:var(--ar)}
+#bar{position:relative;z-index:7;background:var(--paper);display:grid;grid-template-columns:auto auto 1fr;gap:0 16px;align-items:center;padding:12px 22px calc(12px + env(safe-area-inset-bottom)) 16px;box-shadow:0 -1px 10px #12303f14}
+#play{width:46px;height:46px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+#play svg{width:18px;height:18px;fill:#fff}
+#year{min-width:104px;font-variant-numeric:tabular-nums}
+#year b{display:block;font-size:25px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
+#year small{color:var(--soft);font-size:12px;line-height:1.2}
+#line{margin:0 0 1px;font-size:13.5px;line-height:20px;height:20px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rail{position:relative;height:26px}
+#rail::before{content:"";position:absolute;left:0;right:0;top:11px;height:4px;border-radius:2px;background:#dfe7e8}
+#life{position:absolute;top:11px;height:4px;border-radius:2px;background:var(--pick);opacity:.55}
+#slide{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:26px;margin:0;background:none;cursor:pointer}
 #slide::-webkit-slider-runnable-track{height:26px;background:none}
-#slide::-moz-range-track{height:26px;background:none}
-#slide::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--paper);border:7px solid var(--dot)}
-#slide::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--paper);border:7px solid var(--dot)}
-#axis{position:relative;height:15px;font-size:11.5px;line-height:15px;color:var(--soft);font-variant-numeric:tabular-nums}
-#axis span{position:absolute;transform:translateX(-50%)}
-dialog{border:0;border-radius:14px;padding:24px 26px;max-width:560px;width:calc(100% - 32px);max-height:82dvh;color:var(--ink);box-shadow:0 10px 50px rgba(5,30,45,.45)}
-dialog::backdrop{background:rgba(10,40,55,.5)}
-dialog h2{font-size:18px;margin:0 0 8px;font-weight:600} dialog h3{font-size:14.5px;margin:18px 0 4px;font-weight:600}
-dialog h2:focus{outline:0} dialog p{margin:0 0 9px;font-size:14.5px;line-height:1.6} dialog ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.7}
-.done{background:var(--dot);color:#fff;border-radius:20px;height:42px;padding:0 20px;margin-top:16px;font-weight:500}
-@media (max-width:760px){
- #head{left:10px;top:10px;max-width:calc(100% - 20px);padding:9px 13px 8px} .key{display:inline-flex;margin-right:12px} #head .link{display:block} #ptop p.lk{display:inline-block;margin-right:10px} h1{font-size:16px} #head p{font-size:12px;margin:1px 0 3px} .key{font-size:12px;line-height:18px}
- #head .link{padding:4px 0 2px}
- #panel{left:0;right:0;top:auto;bottom:0;width:auto;height:52%;border-radius:14px 14px 0 0}
- #ptop{padding:9px 16px 8px} #ptop .ar{font-size:21px} #ptop .abt{display:none}
- .picked #head{display:none}
- #time{padding:8px 14px calc(8px + env(safe-area-inset-bottom))}
- #say{gap:6px 11px;grid-template-columns:auto 1fr} #say>div:last-child{grid-column:1/-1;min-height:63px;line-height:0} #lost{display:none} #play{width:44px;height:44px} #year{padding-top:2px} #year b{font-size:21px} #year small{font-size:11.5px;margin-top:3px} #cap{font-size:13.5px;line-height:1.38} #lost{font-size:12px}
- #lanes{margin-left:92px;margin-top:5px} .lane{height:20px} .lane s{top:6px} .lane s.lost{top:9px} .lane button{width:88px;font-size:12px;top:-2px;height:24px;line-height:24px;right:calc(100% + 9px)}
- .city span{font-size:12px;line-height:16px} .who{font-size:12.5px;height:26px;padding:0 9px 0 7px;gap:6px} .region{font-size:13px}
- #whole{right:10px;top:10px}
+#slide::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:7px solid var(--ink);margin-top:1px}
+#slide::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:#fff;border:7px solid var(--ink)}
+#tag{position:absolute;left:0;top:0;background:var(--paper);border-radius:12px;padding:2px 10px;font-size:12.5px;line-height:20px;white-space:nowrap;box-shadow:0 1px 6px #12303f2b;pointer-events:none;z-index:3}
+#seek{position:absolute;right:16px;top:14px;width:min(300px,calc(100% - 32px));background:var(--paper);border-radius:14px;box-shadow:0 2px 16px #12303f2e;z-index:8;padding:4px 8px 6px}
+#seek input{width:100%;border:0;outline:0;font:inherit;font-size:16px;padding:9px 8px;background:none;color:inherit}
+#whole{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:var(--paper);border-radius:18px;padding:6px 14px;font-size:13px;box-shadow:0 1px 6px #12303f2b;z-index:4}
+dialog{border:0;border-radius:16px;padding:22px 24px;max-width:520px;width:calc(100% - 32px);color:var(--ink);max-height:84vh;overflow:auto}
+dialog::backdrop{background:#12303f66}
+dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;margin:16px 0 4px} dialog p{margin:0 0 9px}
+.done{background:var(--ink);color:#fff;border-radius:20px;padding:8px 18px;margin-top:8px}
+@media (max-width:760px) and (min-height:481px){
+ #top{padding:10px 12px}
+ #card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;position:relative;flex:none}
+ #bar{grid-template-columns:auto 1fr;gap:4px 12px;padding:9px 16px calc(9px + env(safe-area-inset-bottom)) 14px}
+ #track{grid-column:1/-1} #play{width:42px;height:42px} #year b{font-size:22px} #year{display:flex;align-items:baseline;gap:8px}
+ .city span{font-size:12px;line-height:16px}
+ #line{white-space:normal;height:auto;min-height:20px}
 }
-@media (max-height:620px) and (min-width:761px){.lane{height:14px}.lane s{top:3px}.lane s.lost{top:6px}#time{padding-top:6px}}
-@media (max-width:760px) and (max-height:720px){.key{display:none} #head{padding:7px 12px 5px} #head h1{font-size:17px} .lane{height:17px} #panel{height:60%} #ptop p{display:none} #ptop .ar{float:right;margin:0 40px 0 0;font-size:18px} #ptop{padding:7px 14px 5px} #cap{font-size:13px;line-height:1.3}}
-@media (prefers-reduced-motion:reduce){.who{transition:none}}
+/* fingers need more room than a mouse */
+@media (pointer:coarse){
+ .ic{width:42px;height:42px} #shut{width:42px;height:42px;right:4px;top:5px} .row,.more{padding-top:10px;padding-bottom:10px} .back{padding:8px 12px 8px 0;margin:-8px 0 0}
+ .city::before{left:-18px;top:-18px;width:36px;height:36px} #rail,#slide{height:34px} #rail::before,#life{top:15px}
+ #slide::-webkit-slider-runnable-track{height:34px} #slide::-webkit-slider-thumb{width:28px;height:28px;border-width:8px;margin-top:3px} #whole{padding:10px 18px;border-radius:22px}
+}
+/* a phone held sideways */
+@media (max-height:480px){
+ #top{padding:8px max(12px,env(safe-area-inset-right)) 8px max(14px,env(safe-area-inset-left))}
+ #card{top:8px;right:max(8px,env(safe-area-inset-right));max-height:calc(100% - 78px);width:290px;z-index:9}
+ #bar{padding:5px max(18px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))} #play{width:40px;height:40px} #year b{font-size:21px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main id="map" aria-label="Map of the Muslim world">
- <svg id="base" aria-hidden="true"><rect width="100%" height="100%" fill="var(--sea)"/><g id="geo"><path id="pl" fill="var(--land)" fill-rule="evenodd" stroke="var(--coast)" stroke-width="1" vector-effect="non-scaling-stroke"/><path id="pk" fill="var(--sea)" stroke="var(--coast)" stroke-width="1" vector-effect="non-scaling-stroke"/><path id="pr" fill="none" stroke="var(--river)" stroke-width="1.4" vector-effect="non-scaling-stroke"/></g><g id="way" fill="none" stroke="var(--pick)" stroke-width="2.25" stroke-linecap="round"></g></svg>
- <div id="regions" aria-hidden="true"></div><div id="cities"></div><div id="whos"></div>
- <section id="head"><h1>Scholars map</h1><p>Five Imams, year by year. A rough version, not yet checked by a scholar.</p>
-  <div class="key"><i></i>Year stated in the books</div><div class="key"><i class="est"></i>Estimate</div><div class="key"><b></b>Teacher and student together</div>
-  <button class="link" id="ask">How this was made</button></section>
- <button id="whole" hidden>Whole map</button>
- <section id="panel" hidden aria-label="Details"><div id="ptop"></div><ol id="list"></ol></section>
+<main id="map">
+ <svg id="base" aria-hidden="true"><g id="geo"><path id="land"/><path id="lakes"/><path id="rivers"/></g></svg>
+ <div id="cities"></div>
+ <svg id="over" aria-hidden="true"><g id="way"></g><g id="traces"></g><circle id="me" r="8" cx="-50"/></svg>
+ <div id="tag" hidden></div>
+ <div id="top"><h1>Scholars map</h1><div><button class="ic" id="find" aria-label="Search"><svg viewBox="0 0 18 18"><circle cx="7.6" cy="7.6" r="5.2"/><path d="M11.6 11.6 16 16"/></svg></button><button class="ic" id="ask" aria-label="About this map"><svg viewBox="0 0 18 18"><path d="M9 8.2v5M9 4.7v.1"/></svg></button></div></div>
+ <div id="seek" hidden><input id="q" type="search" placeholder="Scholar or city" autocomplete="off" aria-label="Search for a scholar or a city"><div id="hits"></div></div>
+ <button id="whole" hidden>Back to the whole map</button>
 </main>
-<section id="time" aria-label="Time">
- <div id="say"><button id="play" aria-label="Play"></button><div id="year"><b></b><small></small></div><div><p id="cap"></p><p id="lost"></p></div></div>
- <div id="lanes"><div id="rows"></div><div id="now"></div><input id="slide" type="range" min="93" max="262" step="0.05" aria-label="Year"><div id="axis"></div></div>
-</section>
-<dialog id="about"><h2 tabindex="-1" autofocus>How this was made</h2>
- <p>This is a rough version with five scholars, to see whether the idea is worth building properly. Tap a name to follow one Imam, or tap a city to see who came through it.</p>
- <p>Claude, an AI, read the biographies, chose the stops and translated the sentences. No scholar has checked any of it yet, so please do not rely on it.</p>
- <h3>What counts as a stated year</h3>
- <p>A solid dot means that the books give the year, or one that follows directly from it. A hollow dot is an estimate, and the note beside it gives the reason. When the books name the cities but no years, the scholar is left off the map and his bar on the timeline is dotted. A gold outline marks a teacher and his student in the same city.</p>
- <h3>Sources</h3>
- <p>Each stop opens the Arabic sentence it rests on. The Arabic is copied as it stands in the digital text, including any typing slips.</p>
- <ul><li>Siyar A'lam al-Nubala', al-Dhahabi (al-Risalah, 3rd ed., 1985)</li><li>Tarikh al-Islam, al-Dhahabi (Dar al-Gharb al-Islami, 2003). This digital copy has few page numbers.</li><li>Tadhkirat al-Huffaz, al-Dhahabi (Dar al-Kutub al-'Ilmiyyah)</li><li>Tarikh Baghdad, al-Khatib al-Baghdadi (Dar al-Kutub al-'Ilmiyyah, 1417 AH)</li><li>Tarikh Dimashq, Ibn 'Asakir (Dar al-Fikr, 1995)</li></ul>
- <p style="margin-top:9px">Digital texts: OpenITI. City positions: al-Thurayya. Coastlines are modern, from Natural Earth. The CE years are calculated and can be off by one.</p>
- <form method="dialog"><button class="done">Close</button></form></dialog>
+<aside id="card" hidden aria-label="Details"><div id="chead"></div><div id="cbody"></div></aside>
+<footer id="bar"><button id="play" aria-label="Play"></button><div id="year"><b></b><small></small></div><div id="track"><p id="line"></p><div id="rail"><i id="life" hidden></i><input id="slide" type="range" min="11" max="748" step="1" aria-label="Year"></div></div></footer>
+<dialog id="about"><h2 tabindex="-1">About this map</h2>
+<p>Each circle is a city with hadith scholars living in that year. A bigger circle means more of them. Move the year, press play, or tap a city, then a name.</p>
+<p>The people come from Tadhkirat al-Huffaz, the book in which Imam al-Dhahabi (d. 748) gathered the great memorisers of hadith. Where it gives no year for someone, the year is from his larger books, Siyar A'lam al-Nubala' and Tarikh al-Islam. LEFT people without a known year or home are not shown. The journeys of five Imams were read from five books: Malik, al-Shafi'i, Ahmad, al-Bukhari and Muslim.</p>
+<h3>What is stated and what is estimated</h3>
+<p>The book usually gives a home city and a year of passing away, and seldom the years of a journey. A row with a year is stated in the source. A row marked undated is placed by estimate: a scholar counts from the age of about 20, or for 40 years before passing away when no birth year is given, and two homes share that time equally. Solid lines lead to dated stops, dotted lines to estimated ones.</p>
+<h3>Please check before relying on it</h3>
+<p>The Arabic was read and translated with AI, and no scholar has reviewed it yet. Tap any row to see the Arabic sentence with its volume and page.</p>
+<p>Most city positions are from <a href="https://althurayya.github.io/">al-Thurayya</a>, book texts from <a href="https://openiti.org/">OpenITI</a>, coastlines from Natural Earth.</p>
+<form method="dialog"><button class="done">Back to the map</button></form></dialog>
 <script id="data" type="application/json">/*DATA*/</script>
 <script id="geodata" type="application/json">/*GEO*/</script>
 <script>
 "use strict";
-const $=s=>document.querySelector(s),D=JSON.parse($('#data').textContent),G=JSON.parse($('#geodata').textContent),C=D.cities,PP=D.people,P=Object.fromEntries(PP.map(p=>[p.id,p]));
-const T0=93,T1=262,still=matchMedia('(prefers-reduced-motion:reduce)'),small=matchMedia('(max-width:760px)');
-const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-for(const k in C){C[k].mx=C[k].x*G.kx;C[k].my=-C[k].y}
-$('#pl').setAttribute('d',G.land);$('#pk').setAttribute('d',G.lakes);$('#pr').setAttribute('d',G.rivers);
-const REG=[['al-Hijaz',41.6,23.1],['Yemen',46.6,16.4],['Misr',29.2,27.2],['al-Sham',37.7,33.3],['Khurasan',58.2,33.6],['Ma wara\' al-nahr',62.6,42.2],['al-Maghrib',14,30],['Fars',53,29.4],['Mediterranean Sea',27.5,34.1,1],['Caspian Sea',50.6,41.2,1],['Indian Ocean',61,17,1]]
- .map(([n,x,y,s])=>{const e=el('div','region'+(s?' sea':''),n);$('#regions').append(e);return{e,x:x*G.kx,y:-y}});
+/*
+ One rule for the whole screen: each tap shows one more thing and hides the rest.
+ whole map = cities of this year / a city = its names / a name = his route / a stop = its source
+*/
+const $=s=>document.querySelector(s),D=JSON.parse($('#data').textContent),G=JSON.parse($('#geodata').textContent);
+const C=D.c,P=D.p,byId=new Map(P.map(p=>[p.i,p])),T0=D.from,T1=D.to,small=matchMedia('(max-width:760px) and (min-height:481px)'),still=matchMedia('(prefers-reduced-motion:reduce)');
+for(const k in C){const c=C[k];c.x=c.lon*G.kx;c.y=-c.lat}
+const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
+const ease=x=>x<.5?2*x*x:1-(-2*x+2)**2/2;
+$('#land').setAttribute('d',G.land);$('#lakes').setAttribute('d',G.lakes);$('#rivers').setAttribute('d',G.rivers);
+$('#slide').min=T0;$('#slide').max=T1;
 
-/* ---------- time ---------- */
-const ceN=t=>621.5774+.970224*t;
-const ce=t=>{const y=Math.floor(t+1e-6),a=Math.floor(ceN(y)),b=Math.floor(ceN(y+.999));return a===b?a+' CE':a+'/'+String(b).slice(-2)+' CE'};
-const span=(a,b,sure)=>{const x=Math.floor(a+1e-6),y=b-a<1?x:Math.floor(b+1e-6);return(sure?'':'about ')+(x===y?x:x+' to '+y)};
-const until=(p,s)=>{const n=p.stays[p.stays.indexOf(s)+1];return n&&n.a-s.b<=near&&s.b-s.a>=1?n.a:s.b};
-const near=.8;                      // a silent stretch shorter than this is the road between two stops
-function at(p,t){
- if(t<p.stays[0].a-1e-6)return{s:'before'}; if(t>p.died+.35)return{s:'gone'};
- const S=p.stays;for(let i=0;i<S.length;i++){if(t<=S[i].b+1e-6){if(t>=S[i].a-1e-6)return{s:'in',i,stay:S[i]};if(S[i].a-(i?S[i-1].b:p.born)<=near)return{s:'in',i,stay:S[i]};return{s:'lost',gap:p.gaps.find(g=>t>=g.a-.01&&t<=g.b+.01)}}}
- return{s:'in',i:S.length-1,stay:S[S.length-1]};
-}
-const isHome=s=>/is home in Baghdad/.test(s.say);
-const KEY=new Set(['shafii173.1','shafii179.4','shafii184.5','shafii195.1','shafii199.1','ahmad183.85','ahmad199.2','ahmad218.55','ahmad237.1','bukhari209.1','bukhari210.95','bukhari211.85','bukhari250.55','bukhari255.2','bukhari256.45','muslim220.9','muslim229.2','muslim259.1']);
-const BEATS=[];
-for(const p of PP){
- p.stays.forEach((s,i)=>BEATS.push({t:s.a,p,c:s.c,say:s.say,sure:s.sure,home:isHome(s),key:i===0||KEY.has(p.id+s.a),ref:s}));
- p.moments.forEach(m=>BEATS.push({t:m.t,p,c:m.c,say:m.say,sure:m.sure,key:true,ref:m,w:m.w}));
- p.gaps.forEach(g=>BEATS.push({t:g.a+.05,p,c:null,say:p.name+' is travelling. The books name his cities in these years but not the dates.',sure:true,ref:g,gap:true}));
- BEATS.push({t:p.death.t,p,c:p.death.c,say:p.death.say,sure:p.death.sure,key:true,ref:p.death,end:true});
-}
-BEATS.sort((a,b)=>a.t-b.t);
-function cityBeats(c){const o=[];for(const p of PP){p.stays.forEach((s,i)=>{if(s.c!==c)return;o.push(BEATS.find(b=>b.ref===s));const n=p.stays[i+1];
-  if(n&&n.c!==c){const g=n.a-s.b>near;o.push({t:g?s.b+.1:n.a,p,c,say:g?p.name+' leaves. The books do not date where he goes next.':p.name+' leaves for '+C[n.c].en+'.',sure:s.sure&&n.sure,ref:g?p.gaps[0]:n,go:true})}});
-  for(const m of p.moments.concat(p.death))if(m.c===c)o.push(BEATS.find(b=>b.ref===m))}
- return o.sort((a,b)=>a.t-b.t)}
+/* ---------- who is where ---------- */
+// p.s = [city, from, to, dated?], in order; a stop covers [from,to)
+const at=(p,y)=>{if(y<p.s[0][1]||y>=p.s[p.s.length-1][2])return null;let r=null;for(const s of p.s)if(s[1]<=y&&y<s[2])r=s;return r};
+const cache=new Map();
+// a home the book gives only as a region ("Yemen") shows on that person's own route, never as a city
+function here(y){let m=cache.get(y);if(!m){m={};for(const p of P){if(y<p.on)continue;const s=at(p,y);if(s&&!s[0].startsWith('region:'))(m[s[0]]??=[]).push(p)}for(const k in m)m[k].sort((a,b)=>b.w-a.w);cache.set(y,m)}return m}
 
 /* ---------- state ---------- */
-let t=197.4,mode={k:'all'},playing=0,cam=null,camTo=null,raf=0;
-const seq=()=>mode.k==='all'?BEATS.filter(b=>b.key):mode.k==='person'?BEATS.filter(b=>b.p.id===mode.id):cityBeats(mode.id);
-const lastBeat=()=>{const S=mode.k==='all'?BEATS.filter(b=>!b.home&&!b.gap):seq();let r=null;for(const b of S)if(b.t<=t+1e-6)r=b;return r};
+let t=D.open,sel=null,open=null,playing=0,cam=null,moved=false,raf=0,glide=null;
+const Y=()=>Math.floor(t+1e-6);
 
-/* ---------- camera ---------- */
+/* ---------- camera: the view follows the cities of the time, so it is close in the first century and wide later ---------- */
 const box=()=>{const r=$('#map').getBoundingClientRect();return{w:r.width,h:r.height}};
-function pad(){const s=small.matches,open=mode.k!=='all',b=box();return s?{l:26,r:26,t:open?34:Math.min(b.h*.42,$('#head').offsetHeight+26),b:open?$('#panel').offsetHeight+20:26}:{l:open?84:40,r:open?352+84:40,t:46,b:40}}
-function fit(pts,maxK){const p=pad(),b=box();let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const[x,y]of pts){x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
- const w=Math.max(60,b.w-p.l-p.r),h=Math.max(60,b.h-p.t-p.b),k=Math.max(least(),Math.min(maxK,w/Math.max(.01,x1-x0),h/Math.max(.01,y1-y0)));
- return hold({k,x:p.l+w/2-(x0+x1)/2*k,y:p.t+h/2-(y0+y1)/2*k})}
-const mk=k=>small.matches?k*.62:k;
-// the drawn map runs from x -10.5 to 91.8 and y -62 to 8: never show past its edge
-const seen=()=>{const b=box();return{w:b.w,h:b.h-(small.matches&&mode.k!=='all'?$('#panel').offsetHeight-14:0)}},least=()=>{const b=seen();return Math.max(b.w/102.2,b.h/69.9)};
-const hold=c=>{const b=seen();return{k:c.k,x:Math.min(10.4*c.k,Math.max(b.w-91.7*c.k,c.x)),y:Math.min(61.9*c.k,Math.max(b.h-7.9*c.k,c.y))}};
-function goal(){
- if(mode.k==='person'){const s=P[mode.id].stays.map(s=>[C[s.c].mx,C[s.c].my]);return fit(s,mk(70))}
- if(mode.k==='city'){const c=C[mode.id];return fit([[c.mx-5,c.my-4],[c.mx+5,c.my+4]],mk(60))}
- return fit([[30.4*G.kx,-39.9],[67.6*G.kx,-15.2]],80)}
-function aim(jump){const g=goal();if(jump||still.matches||!cam){cam=g;camTo=null}else camTo={from:{...cam},to:g,t0:performance.now()};moved=false;$('#whole').hidden=mode.k!=='all'||!moved;kick()}
-let moved=false;
-
-/* ---------- marks ---------- */
-const cityEl={},whoEl={};
-for(const k in C){const e=el('button','city');e.setAttribute('aria-label',C[k].en);e.append(el('i'),el('span','',C[k].en));e.onclick=()=>pick('city',k);$('#cities').append(e);cityEl[k]=e}
-for(const p of PP){const e=el('button','who off');e.append(el('i'),el('span','',p.name));e.onclick=()=>pick('person',p.id);$('#whos').append(e);whoEl[p.id]={e,x:null,y:null,ox:0,oy:0,w:0}}
-const arc=(a,b)=>{const dx=b.mx-a.mx,dy=b.my-a.my;return[(a.mx+b.mx)/2-dy*.13,(a.my+b.my)/2+dx*.13]};
-let pos={};
-function place(){                    // who is in which city right now
- pos={};const by={};for(const p of PP){const a=at(p,t);pos[p.id]=a;if(a.s==='in')(by[a.stay.c]??=[]).push(p)}
- for(const p of PP){const W=whoEl[p.id],a=pos[p.id],e=W.e;
-  e.classList.toggle('pick',mode.k==='person'&&mode.id===p.id);
-  if(a.s!=='in'){e.classList.add('off');e.tabIndex=-1;W.c=null;continue}
-  const c=a.stay.c,g=by[c];e.tabIndex=0;e.classList.toggle('est',!a.stay.sure);
-  e.setAttribute('aria-label',p.name+', '+C[c].en+(a.stay.sure?'':' (estimate)'));
-  e.classList.toggle('met',g.some(q=>D.links.some(l=>l.where?.includes(c)&&(l.teacher===p.id&&l.student===q.id||l.teacher===q.id&&l.student===p.id))));
-  W.slot=g.indexOf(p);W.n=g.length;
-  if(W.c!==c){const to=C[c];if(W.c==null||W.x==null||still.matches){W.x=to.mx;W.y=to.my;W.tw=null;W.fresh=true}
-   else{const f={mx:W.x,my:W.y};W.tw={f,q:arc(f,to),to,t0:performance.now()}}W.c=c}
-  e.classList.remove('off')}
- return by}
-let by={};
-function kick(){if(!raf)raf=requestAnimationFrame(frame)}
-const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
-function frame(now){raf=0;let more=false;
- if(camTo){const f=Math.min(1,(now-camTo.t0)/750),e=ease(Math.max(0,f)),A=camTo.from,B=camTo.to;cam={k:A.k*Math.pow(B.k/A.k,e),x:0,y:0};
-  // keep the straight-line move steady while the scale changes
-  const b=box(),cx=b.w/2,cy=b.h/2,ax=(cx-A.x)/A.k,ay=(cy-A.y)/A.k,bx=(cx-B.x)/B.k,by2=(cy-B.y)/B.k;cam.x=cx-(ax+(bx-ax)*e)*cam.k;cam.y=cy-(ay+(by2-ay)*e)*cam.k;if(f<1)more=true;else{cam=B;camTo=null}}
- $('#geo').setAttribute('transform',`translate(${cam.x} ${cam.y}) scale(${cam.k})`);
- const X=m=>cam.x+m*cam.k,Y=m=>cam.y+m*cam.k,B=box();
- const boxes=[],hs=small.matches?26:28;
- const cover=[$('#head'),$('#panel')].filter(e=>e.offsetWidth).map(e=>[e.offsetLeft,e.offsetTop,e.offsetLeft+e.offsetWidth,e.offsetTop+e.offsetHeight]),lay={};
- const over=(p,q)=>p[0]<q[2]&&p[2]>q[0]&&p[1]<q[3]&&p[3]>q[1];
- // the tags of one city sit together: right, left, above or below it. All cities choose at once, so no two sets overlap when there is room
- const edge=B.w-(mode.k!=='all'&&!small.matches?372:6),sets=[...new Set(PP.map(p=>whoEl[p.id].c).filter(c=>c!=null))].map(c=>{let w=0,n=0;const hx=X(C[c].mx),hy=Y(C[c].my);
-  for(const p of PP){const W=whoEl[p.id];if(W.c===c){n++;w=Math.max(w,W.w=W.w||W.e.offsetWidth)}}
-  const h=n*(hs+5)-5,mid=Math.max(6,Math.min(edge-w,hx-w/2)),up=hy-hs/2-(n-1)*(hs+5);
-  return[[hx+12,up],[hx-12-w,up],[mid,hy-13-h],[mid,hy+13]].map(([x,y],k)=>{const q=[x-3,y-3,x+w+3,y+h+3];let v=k*.1+(x<4||x+w>edge+1||y<4||y+h>B.h-4?9:0);
-   for(const b of cover)if(over(q,b))v+=4;for(const m in C)if(m!==c&&over(q,[X(C[m].mx)-5,Y(C[m].my)-5,X(C[m].mx)+5,Y(C[m].my)+5]))v+=1;return{c,v,k,x,y,w,q}})});
- let best=1e9,pickd=[];(function go(i,v,got){if(v>=best)return;if(i===sets.length){best=v;pickd=got;return}
-  for(const s of sets[i])go(i+1,v+s.v+got.reduce((a,g)=>a+(over(s.q,g.q)?6:0),0),[...got,s])})(0,0,[]);
- for(const g of pickd)lay[g.c]=g;
- for(const p of PP){const W=whoEl[p.id];if(W.c==null)continue;
-  if(W.tw){const f=Math.min(1,Math.max(0,(now-W.tw.t0)/900)),e=ease(f),u=1-e,{f:a,q,to}=W.tw;W.x=u*u*a.mx+2*u*e*q[0]+e*e*to.mx;W.y=u*u*a.my+2*u*e*q[1]+e*e*to.my;if(f<1)more=true;else W.tw=null}
-  W.w=W.w||W.e.offsetWidth;const px=X(W.x),hx=X(C[W.c].mx),hy=Y(C[W.c].my);
-  const L=lay[W.c],ox=L.x-hx+(L.k===0?0:L.k===1?L.w-W.w:(L.w-W.w)/2),oy=L.y-hy+(W.n-1-W.slot)*(hs+5);
-  if(W.fresh||still.matches){W.ox=ox;W.oy=oy;W.fresh=false}else{W.ox+=(ox-W.ox)*.2;W.oy+=(oy-W.oy)*.2;if(Math.abs(ox-W.ox)+Math.abs(oy-W.oy)>.5)more=true;else{W.ox=ox;W.oy=oy}}
-  const x=px+W.ox,y=Y(W.y)+W.oy;W.e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;boxes.push([x-2,y-2,x+W.w+2,y+hs+2])}
- // city names: people first, then the big cities; a name that would collide is left out
- const route=mode.k==='person'?new Set(P[mode.id].stays.map(s=>s.c)):null;
- const order=Object.keys(C).sort((a,b)=>rank(a,route)-rank(b,route));
- for(const k of order){const c=C[k],e=cityEl[k],x=X(c.mx),y=Y(c.my),s=e.lastChild;e.style.left=x+'px';e.style.top=y+'px';boxes.push([x-7,y-7,x+7,y+7]);c.sx=x;c.sy=y}
- for(const k of order){const c=C[k],e=cityEl[k],x=c.sx,y=c.sy,s=e.lastChild,r=rank(k,route);e.classList.toggle('on',mode.k==='city'&&mode.id===k||!!by[k]);
-  c.lw=c.lw||s.offsetWidth;const w=c.lw,h=small.matches?16:18;let ok=null;
-  const zoom=cam.k>(small.matches?19:33);
-  if(r<2||c.rank===1||c.rank===2&&(!small.matches||zoom)||zoom)for(const[dx,dy]of[[-w/2,9],[-w-11,-h/2],[11,-h/2],[-w/2,-h-9],[-w+4,8],[-4,8],[-w+4,-h-8],[-4,-h-8]]){const q=[x+dx,y+dy,x+dx+w,y+dy+h];if(q[0]>2&&q[2]<B.w-2&&!cover.some(b=>q[0]<b[2]&&q[2]>b[0]&&q[1]<b[3]&&q[3]>b[1])&&!boxes.some(b=>q[0]<b[2]&&q[2]>b[0]&&q[1]<b[3]&&q[3]>b[1]&&!(b[0]===x-7&&b[1]===y-7))){ok=[dx,dy,q];break}}
-  if(!ok&&r===0)ok=[-w/2,9,[x-w/2,y+9,x+w/2,y+9+h]];
-  e.classList.toggle('hush',!ok);if(ok){s.style.left=15+ok[0]+'px';s.style.top=15+ok[1]+'px';boxes.push(ok[2])}}
- for(const r of REG){const x=X(r.x),y=Y(r.y);r.w=r.w||r.e.offsetWidth;r.e.style.left=x+'px';r.e.style.top=y+'px';const q=[x-r.w/2-4,y-12,x+r.w/2+4,y+12];r.e.style.visibility=y<14||y>B.h-12||q[0]<2||q[2]>B.w-2||boxes.concat(cover).some(b=>q[0]<b[2]&&q[2]>b[0]&&q[1]<b[3]&&q[3]>b[1])?'hidden':''}
- way(X,Y);
- if(more)kick()}
-const rank=(k,route)=>by[k]?0:mode.k==='city'&&mode.id===k?0:route&&route.has(k)?1:C[k].rank+1;
-function way(X,Y){const g=$('#way');if(mode.k!=='person'){if(g.firstChild)g.replaceChildren();return}
- const S=P[mode.id].stays,n=[];for(let i=1;i<S.length;i++){const a=C[S[i-1].c],b=C[S[i].c];if(a===b||S[i].a>t+1e-6)continue;const q=arc(a,b),lost=S[i].a-S[i-1].b>near;n.push([`M${X(a.mx)} ${Y(a.my)}Q${X(q[0])} ${Y(q[1])} ${X(b.mx)} ${Y(b.my)}`,lost])}
- while(g.children.length>n.length)g.lastChild.remove();while(g.children.length<n.length)g.append(document.createElementNS('http://www.w3.org/2000/svg','path'));
- n.forEach(([d,l],i)=>{const e=g.children[i];e.setAttribute('d',d);e.setAttribute('stroke-dasharray',l?'1 7':'none');e.setAttribute('opacity',i===n.length-1?1:.42)})}
-
-/* ---------- timeline ---------- */
-const pc=v=>(v-T0)/(T1-T0)*100,rows={};
-for(const p of PP){const r=el('div','lane'),b=el('button','',p.name);b.onclick=()=>pick('person',p.id);r.append(b);
- const seg=(a,z,c)=>{const s=el('s',c);s.style.left=pc(a)+'%';s.style.width=pc(z)-pc(a)+'%';r.append(s)};
- p.stays.forEach((s,i)=>{const n=p.stays[i+1];seg(s.a,n&&n.a-s.b<=near?n.a:s.b,s.sure?'':'est')});p.gaps.forEach(g=>seg(g.a,g.b,'lost'));$('#rows').append(r);rows[p.id]=r}
-for(let y=100;y<=250;y+=25){const s=el('span','',y+(y===100?' AH':''));s.style.left=pc(y)+'%';$('#axis').append(s)}
-const PLAY='<svg width="18" height="20" viewBox="0 0 18 20" fill="currentColor" aria-hidden="true"><path d="M3 1.6v16.8a1 1 0 0 0 1.5.9l12.6-8.4a1 1 0 0 0 0-1.7L4.5.8A1 1 0 0 0 3 1.6z"/></svg>',
- STOP='<svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="5" height="16" rx="1.2"/><rect x="10" y="1" width="5" height="16" rx="1.2"/></svg>';
-function button(){$('#play').innerHTML=playing?STOP:PLAY;$('#play').setAttribute('aria-label',playing?'Pause':mode.k==='person'?'Play the life of '+P[mode.id].name:mode.k==='city'?'Play the years in '+C[mode.id].en:'Play')}
+const least=()=>{const b=box();return Math.max(b.w/102.2,b.h/69.9)};
+const span=[];function spans(){span.length=0;const raw=[],wide=(box().w-(small.matches?70:130))/least();for(let y=T0;y<=T1+9;y+=10){const m=here(Math.min(y,T1)),L=Object.entries(m).map(([k,v])=>[C[k].x,C[k].y,v.length]);
+  const trim=(i,lo)=>{const s=[...L].sort((a,b)=>lo?a[i]-b[i]:b[i]-a[i]),n=s.reduce((a,x)=>a+x[2],0);let c=0;for(const x of s){c+=x[2];if(c>n*(small.matches?.07:.02))return x[i]}return s.length?s[0][i]:0};
+  const q=L.length?[trim(0,1),trim(1,1),trim(0,0),trim(1,0)]:raw[raw.length-1]||[32,-37,42,-21];
+  if(L.length&&q[2]-q[0]>wide){ // a phone can not show al-Andalus to Khurasan at once, so it looks at the stretch with the most scholars
+   let best=null;for(const a of L){const I=L.filter(b=>b[0]>=a[0]&&b[0]<=a[0]+wide),n=I.reduce((u,b)=>u+b[2],0);if(!best||n>best.n)best={n,x0:a[0],x1:Math.max(...I.map(b=>b[0]))}}q[0]=best.x0;q[2]=best.x1}
+  raw.push(q)}
+ for(let i=0;i<raw.length;i++){const o=[0,0,0,0];let n=0;for(let j=-4;j<=4;j++){const r=raw[Math.min(raw.length-1,Math.max(0,i+j))],g=Math.exp(-j*j/6);n+=g;for(let q=0;q<4;q++)o[q]+=r[q]*g}span.push(o.map(v=>v/n))}}
+spans();
+function era(y){const f=(y-T0)/10,i=Math.min(span.length-1,Math.floor(f)),j=Math.min(span.length-1,i+1),u=f-i;return span[i].map((v,q)=>v+(span[j][q]-v)*u)}
+const hold=c=>{const b=box();return{k:c.k,x:Math.min(10.4*c.k,Math.max(b.w-91.7*c.k,c.x)),y:Math.min(61.9*c.k,Math.max(b.h-7.9*c.k,c.y))}};
+function fit([x0,y0,x1,y1],maxK){const b=box(),s=small.matches,side=sel&&!s?336:0,l=s?30:60,r=(s?44:70)+side,tp=s?64:72,bt=s?34:54,w=Math.max(60,b.w-l-r),h=Math.max(60,b.h-tp-bt);
+ const k=Math.max(least(),Math.min(maxK,w/Math.max(1,x1-x0),h/Math.max(1,y1-y0)));return hold({k,x:l+w/2-(x0+x1)/2*k,y:tp+h/2-(y0+y1)/2*k})}
+function goal(){const m=small.matches;
+ if(sel?.k==='person'){const L=[...new Set(byId.get(sel.id).s.map(s=>s[0]))].map(k=>C[k]);return fit([Math.min(...L.map(c=>c.x)),Math.min(...L.map(c=>c.y)),Math.max(...L.map(c=>c.x)),Math.max(...L.map(c=>c.y))],m?26:38)}
+ if(sel?.k==='city'){const c=C[sel.id],w=m?8:15;return fit([c.x-w,c.y-6,c.x+w,c.y+6],m?20:32)}
+ return fit(era(t),m?26:40)}
+function aim(){moved=false;$('#whole').hidden=true;glide={from:cam||goal(),t0:performance.now()};kick()}
 
 /* ---------- drawing ---------- */
-let shown=null;
-function draw(){by=place();
- $('#slide').value=t;$('#now').style.left=pc(t)+'%';$('#year b').textContent=Math.floor(t+1e-6)+' AH';$('#year small').textContent=ce(t);$('#slide').setAttribute('aria-valuetext',Math.floor(t+1e-6)+' AH, '+ce(t));
- const b=lastBeat();if(b!==shown){shown=b;const c=$('#cap');c.replaceChildren();if(b){c.append(el('span','y',(b.sure?'':'About ')+Math.floor(b.t+1e-6)+'. '),b.say+' ');if(mode.k==='all'){const l=el('button','link','See the source');l.onclick=()=>{const T=b.t;pick('person',b.p.id,T)};c.append(l)}}}
- const L=PP.filter(p=>pos[p.id].s==='lost').map(p=>p.name);$('#lost').textContent=mode.k==='all'&&L.length?'City not dated this year: '+L.join(', ')+'.':'';
- mark();kick()}
-function setT(v,keep){t=Math.min(T1,Math.max(T0,v));if(!keep)stop();draw()}
+const ce={};for(const k in C){const e=el('button','city');e.append(el('i'),el('span','',C[k].en));e.setAttribute('aria-label',C[k].en);e.onclick=()=>choose(sel?.k==='city'&&sel.id===k?null:{k:'city',id:k});e.hidden=true;$('#cities').append(e);ce[k]={e,i:e.firstChild,s:e.lastChild,r:0,w:0}}
+// a town with one scholar is a speck; from two up the area follows the number
+const size=n=>n?(small.matches?(n<2?1.9:1.9+2.1*Math.sqrt(n)):(n<2?2.4:2.4+2.8*Math.sqrt(n))):0;
+const kick=()=>{raf=raf||requestAnimationFrame(frame)};
+const traces=[];
+function frame(now){raf=0;let more=false;const g=goal();
+ if(glide){const f=still.matches?1:Math.min(1,(now-glide.t0)/700),e=ease(f),A=glide.from,k=A.k*(g.k/A.k)**e,b=box(),cx=b.w/2,cy=b.h/2,ax=(cx-A.x)/A.k,ay=(cy-A.y)/A.k,bx=(cx-g.x)/g.k,by=(cy-g.y)/g.k;cam={k,x:cx-(ax+(bx-ax)*e)*k,y:cy-(ay+(by-ay)*e)*k};if(f<1)more=true;else glide=null}
+ else if(!moved)cam=g;
+ $('#geo').setAttribute('transform',`translate(${cam.x} ${cam.y}) scale(${cam.k})`);
+ const X=v=>cam.x+v*cam.k,Yy=v=>cam.y+v*cam.k,b=box(),man=sel?.k==='person'?byId.get(sel.id):null,m=here(Y()),route=man&&new Set(man.s.map(s=>s[0]));
+ const list=[],want_={};
+ if(man)for(const k of route)want_[k]=small.matches?4:5;
+ else{ // a small town that would sit on a bigger city's circle waits until the map is zoomed in
+  const kept=[];for(const[k,v]of Object.entries(m).sort((a,b)=>(b[0]===sel?.id)-(a[0]===sel?.id)||b[1].length-a[1].length||(a[0]<b[0]?-1:1))){const c=C[k],q=size(v.length),x=c.x*cam.k,y=c.y*cam.k;if(k!==sel?.id&&kept.some(u=>Math.hypot(u[0]-x,u[1]-y)<u[2]+q+(small.matches?3:4)))continue;kept.push([x,y,q]);want_[k]=q}
+  if(sel?.k==='city')want_[sel.id]=want_[sel.id]||4}
+ for(const k in C){const o=ce[k],c=C[k],want=want_[k]||0;
+  if(Math.abs(o.r-want)>.15){o.r+=(want-o.r)*(still.matches||glide===null&&!playing&&o.r===0?1:.2);more=true}else o.r=want;
+  if(o.r<.4){if(!o.e.hidden)o.e.hidden=true;continue}
+  o.e.hidden=false;const x=X(c.x),y=Yy(c.y);o.e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;o.i.style.width=o.i.style.height=2*o.r+'px';o.e.style.zIndex=Math.round(400-o.r*8);list.push([k,o,x,y,man?0:m[k]?.length||0])}
+ // names: only the biggest few, and never one on top of another
+ list.sort((a,b)=>(b[0]===sel?.id)-(a[0]===sel?.id)||b[4]-a[4]);
+ const zoom=cam.k/goalK(),most=man?99:Math.round((small.matches?4:7)*Math.max(1,zoom)**1.6),hit=(q,u)=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1],used=list.map(([k,o,x,y,c])=>[x-o.r-1,y-o.r-1,x+o.r+1,y+o.r+1,o,!man&&c<2&&k!==sel?.id]),cover=[$('#top h1'),$('#top div')].map(e=>{const r=e.getBoundingClientRect(),q=$('#map').getBoundingClientRect();return[r.left-q.left-4,r.top-q.top-4,r.right-q.left+4,r.bottom-q.top+4]});let n=0;
+ for(const[k,o,x,y]of list){o.w=o.w||o.s.offsetWidth;const h=small.matches?16:18,on=x>4&&x<b.w-4&&y>4&&y<b.h-4;let ok=null;
+  if(on&&n<most)for(const over of[false,true]){for(const[dx,dy]of[[-o.w/2,o.r+2],[o.r+5,-h/2],[-o.r-5-o.w,-h/2],[-o.w/2,-o.r-2-h],[-o.w*.85,o.r+1],[-o.w*.15,o.r+1],[-o.w*.85,-o.r-1-h],[-o.w*.15,-o.r-1-h]]){const q=[x+dx,y+dy,x+dx+o.w,y+dy+h];if(q[0]>2&&q[2]<b.w-2&&q[1]>2&&q[3]<b.h-2&&![...used,...cover].some(u=>u[4]!==o&&!(over&&u[5])&&hit(q,u))){ok=[dx,dy,q];break}}if(ok)break}
+  if(ok){n++;used.push(ok[2])}o.e.classList.toggle('named',!!ok);const d=ok||[-o.w/2,o.r+2];o.s.style.left=d[0].toFixed(1)+'px';o.s.style.top=d[1].toFixed(1)+'px';o.e.classList.toggle('on',sel?.k==='city'&&sel.id===k);o.e.classList.toggle('one',!man&&(m[k]?.length||0)<2)}
+ // the name of a big city may lie over a one-scholar town; that town steps back until there is room
+ const words=used.slice(list.length);list.forEach(([,o],i)=>o.e.classList.toggle('under',!!used[i][5]&&words.some(q=>q!==used[i]&&hit(q,used[i]))));
+ $('#map').classList.toggle('dim',sel?.k==='city');$('#map').classList.toggle('solo',!!man);
+ way(man,X,Yy);if(run(now,X,Yy))more=true;
+ if(more)kick()}
+const goalK=()=>{const s=sel;if(!s)return fit(era(t),small.matches?26:40).k;return goal().k};
+const bend=(a,b)=>{const dx=b.x-a.x,dy=b.y-a.y;return[(a.x+b.x)/2-dy*.16,(a.y+b.y)/2+dx*.16]};
+function way(p,X,Yy){const g=$('#way'),me=$('#me');if(!p){if(g.firstChild)g.replaceChildren();me.setAttribute('cx',-50);return}
+ const seen=new Set(),out=[];for(let i=1;i<p.s.length;i++){const a=C[p.s[i-1][0]],b=C[p.s[i][0]],id=p.s[i-1][0]+p.s[i][0];if(a===b||seen.has(id))continue;seen.add(id);const q=bend(a,b);out.push(`<path class="${p.s[i][3]?'':'guess'}" d="M${X(a.x).toFixed(1)} ${Yy(a.y).toFixed(1)}Q${X(q[0]).toFixed(1)} ${Yy(q[1]).toFixed(1)} ${X(b.x).toFixed(1)} ${Yy(b.y).toFixed(1)}"/>`)}
+ g.innerHTML=(p.v||[]).map(k=>`<circle class="seen" r="3.4" cx="${X(C[k].x).toFixed(1)}" cy="${Yy(C[k].y).toFixed(1)}"/>`).join('')+out.join('');const w=spot(p,t);me.setAttribute('cx',w?X(w[0]):-50);me.setAttribute('cy',w?Yy(w[1]):0)}
+// where the followed person is, moving along the curve during the last part of a stop
+function spot(p,y){const i=p.s.findIndex(s=>s[1]<=y&&y<s[2]);if(i<0){const z=p.s[p.s.length-1];return y>=z[2]?null:null}const s=p.s[i],n=p.s[i+1],a=C[s[0]];if(!n||n[0]===s[0])return[a.x,a.y];const len=Math.min(.45,(s[2]-s[1])/2),u=Math.max(0,(y-(n[1]-len))/len);if(!u)return[a.x,a.y];const e=ease(Math.min(1,u)),q=bend(a,C[n[0]]),b=C[n[0]],v=1-e;return[v*v*a.x+2*v*e*q[0]+e*e*b.x,v*v*a.y+2*v*e*q[1]+e*e*b.y]}
 
-/* ---------- panel ---------- */
-let items=[];
-function pick(k,id,T){stop();mode={k,id};
- if(k==='person'){const p=P[id];if(T!=null)t=T;else if(at(p,t).s==='before'||at(p,t).s==='gone')t=p.stays[0].a}
- document.body.classList.toggle('picked',k!=='all');$('#panel').hidden=k==='all';shown=null;
- $('#lanes').classList.toggle('one',k==='person');for(const q in rows)rows[q].classList.toggle('pick',k==='person'&&q===id);
- if(k!=='all')panel();else if($('#panel').contains(document.activeElement)||document.activeElement===document.body)$('#play').focus({preventScroll:true,focusVisible:false});button();aim();draw()}
-function src(it){const d=el('div','src');for(const q of it.q||[]){const a=el('p','ar',q.ar);a.lang='ar';d.append(a,el('p','bk',q.book+', '+q.by+', '+q.at))}
- if(it.en)it.en.split(' / ').forEach(x=>d.append(el('p','en',x)));if(it.note)d.append(el('p','nt',it.note));return d}
-function panel(){const top=$('#ptop'),list=$('#list');top.replaceChildren();list.replaceChildren();items=[];const shut=el('button');shut.id='shut';shut.setAttribute('aria-label','Close and show the whole map');shut.innerHTML='<svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l12 12M14 2L2 14"/></svg>';shut.onclick=()=>pick('all');
- const add=(cls,yr,tx,at0,it,sub)=>{const li=el('li'),b=el('button','row '+cls),w=el('span');w.append(el('span','yr',yr),el('span','tx',tx));b.append(el('i'),w);b.onclick=()=>{stop();t=at0;draw()};li.append(b);list.append(li);items.push({li,t:at0,it,sub})};
- if(mode.k==='person'){const p=P[mode.id];const ar=el('span','ar',p.ar);ar.lang='ar';
-  top.append(ar,el('h2','',p.name));top.append(el('p','',p.full+', '+(p.stays[0].sure?'':'about ')+p.born+' to '+Math.floor(p.died)+' AH'),el('p','abt',p.about));
-  const row=(lab,ids)=>{if(!ids.length)return;const q=el('p','lk',lab+' ');ids.forEach(i=>{const b=el('button','link',P[i].name);b.onclick=()=>pick('person',i);q.append(b)});top.append(q)};
-  row('Learned from',D.links.filter(l=>l.student===p.id).map(l=>l.teacher));row('Taught',D.links.filter(l=>l.teacher===p.id).map(l=>l.student));
-  const R=p.stays.map(s=>['stay',s.a,s]).concat(p.gaps.map(g=>['lost',g.a+.05,g]),p.moments.map(m=>['mom',m.t,m]),[['mom',p.death.t,p.death]]).sort((a,b)=>a[1]-b[1]);
-  for(const[k,a,s]of R)k==='stay'?add(s.sure?'':'est',span(s.a,until(p,s),s.sure),C[s.c].en,a,s,s.say):k==='lost'?add('lost',span(s.a,s.b,true),'City not dated',a,s,s.say):add('mom'+(s.sure?'':' est'),span(a,a,s.sure),s.say,a,s);
- }else{const c=C[mode.id],ar=el('span','ar',c.ar);ar.lang='ar';const S=[];for(const p of PP)for(const s of p.stays)if(s.c===mode.id)S.push(p.id);
-  top.append(ar,el('h2','',c.en),el('p','',['','One','Two','Three','Four','All'][new Set(S).size]+' of the five Imams on this map '+(new Set(S).size>1?'were':'was')+' here. The city had many more scholars.'));
-  const R=[];for(const p of PP){for(const s of p.stays)if(s.c===mode.id)R.push([s.a,s,p,0]);for(const m of p.moments.concat(p.death))if(m.c===mode.id)R.push([m.t,m,p,1])}
-  R.sort((a,b)=>a[0]-b[0]);for(const[a,s,p,m]of R)m?add('mom'+(s.sure?'':' est'),span(a,a,s.sure),s.say,a,s):add(s.sure?'':'est',span(s.a,until(p,s),s.sure),p.name,a,s,s.say)}
- top.append(shut);curItem=null}
-let curItem=null;
-function mark(){if(mode.k==='all')return;let c=null;for(const i of items)if(i.t<=t+1e-6)c=i;if(c===curItem)return;
- if(curItem){curItem.li.classList.remove('cur');curItem.li.querySelector('.src')?.remove();curItem.li.firstChild.removeAttribute('aria-current')}curItem=c;if(!c)return;
- c.li.classList.add('cur');c.li.firstChild.setAttribute('aria-current','true');const d=src(c.it);if(c.sub&&mode.k==='person')d.prepend(el('p','en',c.sub));if(c.sub&&mode.k==='city')d.prepend(el('p','en',c.sub));c.li.append(d);
- const L=$('#list');L.scrollTo({top:c.li.offsetTop-L.offsetTop-6,behavior:still.matches?'auto':'smooth'})}
+/* ---------- small dots that glide between cities while the whole map plays ---------- */
+const MOVES=[];for(const p of P)for(let i=1;i<p.s.length;i++)if(p.s[i][0]!==p.s[i-1][0]&&p.s[i][3]&&p.s[i][1]>=p.on&&!(p.s[i][0]+p.s[i-1][0]).includes('region:'))MOVES.push({t:p.s[i][1],p,a:p.s[i-1][0],b:p.s[i][0]});MOVES.sort((a,b)=>a.t-b.t);
+function run(now,X,Yy){const g=$('#traces');for(let i=traces.length-1;i>=0;i--)if(now-traces[i].t0>1500)traces.splice(i,1);
+ g.innerHTML=traces.map(m=>{const e=ease(Math.min(1,(now-m.t0)/1100)),a=C[m.a],b=C[m.b],q=bend(a,b),v=1-e;m.x=X(v*v*a.x+2*v*e*q[0]+e*e*b.x);m.y=Yy(v*v*a.y+2*v*e*q[1]+e*e*b.y);return`<circle class="trace" r="4" cx="${m.x.toFixed(1)}" cy="${m.y.toFixed(1)}"/>`}).join('');
+ const tg=traces.find(m=>m.star),e=$('#tag');if(tg){e.hidden=false;e.textContent=tg.p.n;e.style.transform=`translate(${tg.x+9}px,${tg.y-12}px)`}else if(!e.hidden)e.hidden=true;return traces.length>0}
+
+/* ---------- the card ---------- */
+const X_='<svg viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12"/></svg>';
+function choose(s,y){stop();sel=s;open=null;all=false;if(y!=null)t=y;else if(s?.k==='person'){const p=byId.get(s.id);if(t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}card();draw();aim()}
+let all=false,last='';
+const yrs=p=>(p.b>0?`${p.ba?'about ':''}${p.b} to `:'Passed away ')+(p.da?'about ':'')+p.d+' AH';
+function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!sel;last='';if(!sel)return;h.replaceChildren();b.replaceChildren();b.scrollTop=0;
+ const x=el('button');x.id='shut';x.setAttribute('aria-label','Close');x.innerHTML=X_;x.onclick=()=>choose(null);
+ if(sel.k==='city'){const c=C[sel.id],h2=el('h2','',c.en);h2.append(el('span','ar',c.ar));h.append(h2,el('p','',''),x)}
+ else{const p=byId.get(sel.id);if(sel.back){const k=el('button','back');k.innerHTML='<svg viewBox="0 0 12 12"><path d="M8 1.5 3.5 6 8 10.5"/></svg>';k.append(C[sel.back].en);k.onclick=()=>choose({k:'city',id:sel.back});h.append(k)}
+  h.append(el('h2','',p.n),el('p','ar full',p.a+(p.co?p.f?' رضي الله عنها':' رضي الله عنه':'')),el('p','',yrs(p)));if(p.o)h.append(el('p','',p.o));h.append(x);stops(p,b)}
+ fill()}
+function fill(){if(sel?.k==='city'){const L=here(Y())[sel.id]||[],b=$('#cbody'),key=sel.id+L.map(p=>p.i)+all;$('#chead p').textContent=L.length?`About ${L.length} ${L.length===1?'scholar':'scholars'} in ${Y()} AH`:`No one placed here in ${Y()} AH`;if(key===last)return;last=key;
+  const few=small.matches?4:7,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
+  if(show.length<L.length){const m=el('button','more',`${L.length-show.length} more`);m.onclick=()=>{all=true;last='';fill()};b.append(m)}}
+ if(sel?.k==='person'){const p=byId.get(sel.id),i=p.s.findIndex(s=>s[1]<=t&&t<s[2]);document.querySelectorAll('#cbody .row').forEach(r=>{const on=+r.dataset.i===i||r.dataset.i==='end'&&(t>=p.s[p.s.length-1][2]||i>0&&only(p,i));if(on&&!r.classList.contains('now')&&playing)r.scrollIntoView({block:'nearest'});r.classList.toggle('now',on)})}}
+// a last stop that is only the year and place of passing away is told by the last row alone
+const only=(p,i)=>i>0&&i===p.s.length-1&&p.s[i][0]===p.dc&&Math.floor(p.s[i][1])===p.d;
+function stops(p,b){p.s.forEach((s,i)=>{if(only(p,i))return;const r=el('button','row');r.dataset.i=i;r.append(el('small','',s[4]||'undated'),el('b','',C[s[0]].en));r.onclick=()=>{stop();t=s[1];open=open===i?null:i;show(p,b);draw()};b.append(r)});
+ const e=el('button','row');e.dataset.i='end';e.append(el('small','',(p.da?'about ':'')+p.d),el('b','','Passes away'+(p.dc?' in '+C[p.dc].en:'')));e.onclick=()=>{stop();const z=p.s[p.s.length-1];if(z[1]<=p.d&&p.d<z[2])t=p.d;open=open==='end'?null:'end';show(p,b);draw()};b.append(e);
+ if(p.v?.length)b.append(el('p','more','Also travelled to '+p.v.map(k=>C[k].en).join(', ')))}
+function show(p,b){b.querySelectorAll('.src').forEach(e=>e.remove());if(open==null)return;const r=b.querySelector(`[data-i="${open}"]`),d=el('div','src');details().then(all=>{for(const x of all[p.i]?.[open]||[]){if(x.say)d.append(el('p','',x.say));for(const q of x.q||[])d.append(el('p','ar',q.ar));if(x.en)d.append(el('p','','"'+x.en+'"'));for(const q of x.q||[])d.append(el('p','bk',q.at));if(x.note)d.append(el('p','nt',x.note))}if(!d.firstChild)d.append(el('p','nt','The source text could not be loaded.'));const R=r.getBoundingClientRect(),B=b.getBoundingClientRect(),E=d.getBoundingClientRect();if(E.bottom>B.bottom)b.scrollTop+=Math.min(E.bottom-B.bottom+6,R.top-B.top-2)});r.after(d)}
+let det=null;const details=()=>det=det||(D.detail?Promise.resolve(D.detail):fetch('detail.json').then(r=>r.json()).catch(()=>({})));
+
+/* ---------- year, line, slider ---------- */
+const EV=D.ev; // {t, c, i, w, say}
+function draw(){const y=Y();$('#year b').textContent=y+' AH';$('#year small').textContent=Math.floor(y*.970229+621.57)+' CE';$('#slide').value=t;
+ const L=$('#life');if(sel?.k==='person'){const p=byId.get(sel.id),f=v=>(v-T0)/(T1-T0)*100;L.hidden=false;L.style.left=f(p.s[0][1])+'%';L.style.width=Math.max(.6,f(p.s[p.s.length-1][2])-f(p.s[0][1]))+'%'}else L.hidden=true;
+ if(!playing)say();fill();kick()}
+function say(s){const m=here(Y()),n=Object.values(m).reduce((a,v)=>a+v.length,0),k=Object.keys(m).length;$('#line').textContent=s??(sel?.k==='person'?'':n?`About ${n} ${n===1?'scholar':'scholars'} in ${k} ${k===1?'city':'cities'}`:'')}
+function setT(v){stop();t=Math.max(T0,Math.min(T1,v));open=null;document.querySelectorAll('.src').forEach(e=>e.remove());draw()}
 
 /* ---------- play ---------- */
-let token=0;const wait=(ms,k)=>new Promise(r=>setTimeout(()=>r(k===token),ms));
-function stop(){if(!playing)return;playing=0;token++;button()}
-async function play(){const k=++token;playing=1;button();const S=seq();
- if(!S.some(b=>b.t>t+1e-3)){t=S[0].t;draw();if(!await wait(2600,k))return}
- for(;;){const b=S.find(b=>b.t>t+1e-3);if(!b)break;const a=t,ms=still.matches?0:Math.min(1300,280+(b.t-a)*70),t0=performance.now();
-  if(ms)while(performance.now()-t0<ms){await new Promise(r=>requestAnimationFrame(r));if(k!==token)return;t=a+(b.t-a)*Math.min(1,(performance.now()-t0)/ms);draw()}
-  t=b.t;draw();if(!await wait((mode.k==='all'?1250:1700)+b.say.length*(mode.k==='all'?16:24),k))return}
- playing=0;button()}
+const icon=()=>{$('#play').innerHTML=playing?'<svg viewBox="0 0 18 18"><rect x="3.5" y="2.5" width="4" height="13" rx="1"/><rect x="10.5" y="2.5" width="4" height="13" rx="1"/></svg>':'<svg viewBox="0 0 18 18"><path d="M5 2.6v12.8a.6.6 0 0 0 .9.5l10.2-6.4a.6.6 0 0 0 0-1L5.900 2.100a.6.6 0 0 0-.9.5z"/></svg>';$('#play').setAttribute('aria-label',playing?'Pause':'Play')};
+let tok=0;function stop(){if(!playing)return;playing=0;tok++;icon();say()}
+async function play(){const k=++tok;playing=1;open=null;document.querySelectorAll('.src').forEach(e=>e.remove());icon();const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ if(sel?.k==='person'){const p=byId.get(sel.id),Z=p.s[p.s.length-1][2];if(t>=Z-1.01)t=p.s[0][1];
+  while(k===tok){let i=p.s.findIndex(s=>s[1]<=t+1e-6&&t<s[2]-1e-6);if(i<0){i=p.s.findIndex(s=>s[1]>t);if(i<0)break;t=p.s[i][1]}const s=p.s[i];say(line(p,i));draw();await sleep(1500);if(k!==tok)return;const a=t,z=s[2],ms=Math.min(1500,350+(z-a)*70),t0=performance.now();while(k===tok){const f=Math.min(1,(performance.now()-t0)/ms);t=a+(z-a)*f-(f===1&&z===Z?.02:0);draw();if(f===1)break;await new Promise(r=>requestAnimationFrame(r))}if(t>=Z-.05)break}
+  if(k===tok){say(`${p.n} passes away${C[p.dc]?' in '+C[p.dc].en:''}. ${p.co?'May Allah be pleased with '+(p.f?'her':'him'):'May Allah have mercy on '+(p.f?'her':'him')}.`);playing=0;tok++;icon()}return}
+ if(t>=T1-1)t=T0;const city=sel?.k==='city'?sel.id:null;if(city){const A=P.filter(p=>p.s.some(s=>s[0]===city)),lo=Math.min(...A.map(p=>Math.max(p.on,Math.min(...p.s.filter(s=>s[0]===city).map(s=>s[1])))));if(t<lo-3)t=lo-3}
+ // the line tells one thing at a time: an event waits its turn, and gives way to a bigger one that comes within the same few seconds
+ const rate=city?4:5,E=EV.filter(e=>city?e.c===city:!e.c.startsWith('region:'));let was=t-1,t0=performance.now(),from=t,told=-9;say('');
+ while(k===tok){t=Math.min(T1,from+(performance.now()-t0)/1000*rate);
+  const sec=(performance.now()-t0)/1000;if(sec-told>2.6){const e=E.filter(e=>e.t>was&&e.t<=t).sort((a,b)=>b.w-a.w)[0];if(e&&!E.some(x=>x.w>e.w&&x.t>t&&x.t<=t+2.4*rate)){say(e.say);told=sec}else if(sec-told>3.6)say('')}
+  if(!city)for(const m of MOVES)if(m.t>was&&m.t<=t&&traces.length<6)traces.push({...m,t0:performance.now(),star:!traces.some(x=>x.star)&&m.p.w>=D.star});
+  was=t;draw();if(t>=T1)break;await new Promise(r=>requestAnimationFrame(r))}
+ if(k===tok)stop()}
+const line=(p,i)=>p.l?.[i]||'';
 $('#play').onclick=()=>playing?stop():play();
 $('#slide').oninput=e=>setT(+e.target.value);
-$('#slide').onkeydown=e=>{const d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1,PageUp:10,PageDown:-10}[e.key];if(d){e.preventDefault();setT(Math.floor(t+1e-6)+d)}};
-{const L=$('#lanes');let on=false;const go=e=>{const r=L.getBoundingClientRect();setT(T0+(e.clientX-r.left)/r.width*(T1-T0))};
- L.addEventListener('pointerdown',e=>{if(e.target.closest('button,input'))return;on=true;L.setPointerCapture(e.pointerId);go(e)});L.addEventListener('pointermove',e=>on&&go(e));L.addEventListener('pointerup',()=>on=false);L.addEventListener('pointercancel',()=>on=false)}
+
+/* ---------- search ---------- */
+// spelling is loose on both sides: Dawood = Dawud, Tirmizi = al-Tirmidhi, Omar = 'Umar
+const flat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655\u0640'’`ʿʾ]/g,'').replace(/\b(abd|ubayd|ubaid) ?[au]llah\b/g,'$1god').replace(/\babd ?u[rlsnzdt][ -]?(?=\w{3})/g,'abd ').replace(/ai/g,'ay').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/(^|\s)ال(?=\S{2})/g,'$1').replace(/\b(al|el|as|ash|an|at|ad|ar|az)[- ](?=\w)/g,'').replace(/-/g,' ').replace(/oo|ou|o/g,'u').replace(/ee|e/g,'i').replace(/dh|z/g,'d').replace(/th/g,'t').replace(/q/g,'k').replace(/([a-z])\1/g,'$1').replace(/ah\b/g,'a').replace(/\bbin\b/g,'ibn');
+const ALSO={makkah:'mecca',madinah:'medina',fustat:'egypt misr',cairo:'egypt misr',nishapur:'neyshabur naysabur',jerusalem:'quds bayt al-maqdis',damascus:'dimashq syria sham',cordoba:'qurtubah',seville:'ishbiliyah',granada:'gharnatah',valencia:'balansiyah',murcia:'mursiyah',zaragoza:'saraqustah',shatibah:'xativa',sabtah:'ceuta',tyre:'sur',tripoli:'tarabulus',aleppo:'halab',hims:'homs',caesarea:'caesarea',antioch:'antakiyah',tilimsan:'tlemcen',basrah:'basra',kufah:'kufa',marw:'merv'};
+const rank=(o,q)=>o.e?.includes(q)?2:o.x.startsWith(q)||o.x.includes(' '+q)?1:0;
+let IX=null;function hits(){IX=IX||[...Object.keys(C).filter(k=>!k.startsWith('region:')&&P.some(p=>p.s.some(s=>s[0]===k))).map(k=>({k:'city',id:k,n:C[k].en,x:flat(C[k].en+' '+C[k].ar+' '+k+' '+(ALSO[k]||'')),e:[flat(C[k].en),flat(C[k].ar),...flat(ALSO[k]||'').split(' ')],w:2e4,s:'City'})),...P.map(p=>({k:'person',id:p.i,n:p.n,x:flat(p.n+' '+p.a+' '+(p.u||'')),e:[flat(p.n).replace(/^imam /,''),flat(p.a).replace(/^امام /,'')],w:p.w,s:'d. '+p.d}))];
+ const q=flat($('#q').value).trim(),W=q.split(/\s+/),L=q?IX.filter(o=>W.every(w=>o.x.includes(w))).sort((a,b)=>rank(b,q)-rank(a,q)||b.w-a.w).slice(0,6):[];
+ $('#hits').replaceChildren(...L.map(o=>{const r=el('button','row');r.append(el('b','',o.n));const s=el('small','',o.s);s.style.marginLeft='auto';s.style.width='auto';r.append(s);r.onclick=()=>{shutSeek();const p=o.k==='person'&&byId.get(o.id);choose({k:o.k,id:o.id},p?Math.max(p.s[0][1],p.on):undefined)};return r}));if(q&&!L.length)$('#hits').append(el('p','more','No one by that name on this map'))}
+const shutSeek=()=>{$('#seek').hidden=true;$('#q').value='';$('#hits').replaceChildren()};
+$('#find').onclick=()=>{$('#seek').hidden=false;$('#q').focus()};$('#q').oninput=hits;
+$('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#find').focus()}if(e.key==='Enter')$('#hits button')?.click()};
 
 /* ---------- drag and zoom ---------- */
-{const M=$('#map'),pt=new Map();let start=null,far=0;
- const zoomAt=(x,y,f)=>{const k=Math.min(220,Math.max(least(),goalK()*.8,cam.k*f)),r=k/cam.k;cam=hold({k,x:x-(x-cam.x)*r,y:y-(y-cam.y)*r});camTo=null;user()};
- const goalK=()=>fit([[30.4*G.kx,-39.9],[67.6*G.kx,-15.2]],80).k,user=()=>{moved=true;$('#whole').hidden=mode.k!=='all';kick()};
- M.addEventListener('wheel',e=>{if(e.target.closest('#panel,#head'))return;e.preventDefault();const r=M.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.deltaMode?.05:.0016)))},{passive:false});
- M.addEventListener('pointerdown',e=>{if(e.target.closest('#panel,#head,#whole'))return;pt.set(e.pointerId,[e.clientX,e.clientY]);far=pt.size>1?99:0;start=e.target});
+{const M=$('#map'),pt=new Map();let start=null,far=0,slack=6;const skip='#seek,#top button,#whole';
+ const user=()=>{moved=true;glide=null;$('#whole').hidden=false;kick()};
+ const zoomAt=(x,y,f)=>{const k=Math.min(220,Math.max(least(),cam.k*f)),r=k/cam.k;cam=hold({k,x:x-(x-cam.x)*r,y:y-(y-cam.y)*r});user()};
+ M.addEventListener('wheel',e=>{if(e.target.closest(skip))return;e.preventDefault();const r=M.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.deltaMode?.05:.0016)))},{passive:false});
+ M.addEventListener('pointerdown',e=>{if(e.target.closest(skip))return;if(!$('#seek').hidden)shutSeek();pt.set(e.pointerId,[e.clientX,e.clientY]);far=pt.size>1?99:0;slack=e.pointerType==='touch'?11:6;start=e.target});
  addEventListener('pointermove',e=>{const a=pt.get(e.pointerId);if(!a)return;const b=[e.clientX,e.clientY];
   if(pt.size===2){const o=[...pt].find(([i])=>i!==e.pointerId)[1],d0=Math.hypot(a[0]-o[0],a[1]-o[1]),d1=Math.hypot(b[0]-o[0],b[1]-o[1]),r=M.getBoundingClientRect();if(d0>5)zoomAt((b[0]+o[0])/2-r.left,(b[1]+o[1])/2-r.top,d1/d0)}
-  else{far+=Math.hypot(b[0]-a[0],b[1]-a[1]);if(far>6){M.classList.add('drag');cam=hold({k:cam.k,x:cam.x+b[0]-a[0],y:cam.y+b[1]-a[1]});camTo=null;user()}}
+  else{far+=Math.hypot(b[0]-a[0],b[1]-a[1]);if(far>slack){M.classList.add('drag');cam=hold({k:cam.k,x:cam.x+b[0]-a[0],y:cam.y+b[1]-a[1]});user()}}
   pt.set(e.pointerId,b)});
- const up=e=>{if(!pt.delete(e.pointerId))return;M.classList.remove('drag');if(!pt.size&&far<=6&&e.type==='pointerup'&&!start.closest('button')&&mode.k!=='all')pick('all')};
+ const up=e=>{if(!pt.delete(e.pointerId))return;M.classList.remove('drag');if(!pt.size&&far<=slack&&e.type==='pointerup'&&!start.closest('button')&&sel)choose(null)};
  addEventListener('pointerup',up);addEventListener('pointercancel',up);
- M.addEventListener('click',e=>{if(far>6&&!e.target.closest('#panel,#head,#whole')){e.stopPropagation();e.preventDefault()}},true)}
-$('#whole').onclick=()=>aim();
+ M.addEventListener('click',e=>{if(far>slack&&!e.target.closest(skip)){e.stopPropagation();e.preventDefault()}},true)}
+$('#whole').onclick=aim;
 $('#ask').onclick=()=>{stop();$('#about').showModal();$('#about').scrollTop=0};
-addEventListener('keydown',e=>{if($('#about').open)return;if(e.key==='Escape'&&mode.k!=='all')pick('all');if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();playing?stop():play()}});
-new ResizeObserver(()=>{for(const k in whoEl)whoEl[k].w=0;for(const k in C)C[k].lw=0;if(cam&&!moved)aim(true);else kick()}).observe($('#map'));
-document.fonts?.ready.then(()=>{for(const k in whoEl)whoEl[k].w=0;for(const k in C)C[k].lw=0;kick()});
-button();aim(true);draw();
+addEventListener('keydown',e=>{if($('#about').open||e.target.id==='q')return;if(e.key==='Escape'&&sel)choose(sel.back?{k:'city',id:sel.back}:null);if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();playing?stop():play()}});
+new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;spans();kick()}).observe($('#map'));
+document.fonts?.ready.then(()=>{for(const k in ce)ce[k].w=0;kick()});
+icon();draw();
 </script>
 </body>
 </html>

@@ -1,23 +1,29 @@
 # Scholars map
 
-A map of where five Imams were, year by year, from 93 to 261 AH. Rough version: the stops were read, chosen and translated by Claude and have not been checked by a scholar.
+Which cities the scholars of hadith lived in, year by year, from 11 to 742 AH: https://abdullahelqabbany.github.io/scholars-map/
 
-`index.html` is the whole page and needs no server. The rest is how it is made.
+The people are the memorisers of hadith in Tadhkirat al-Huffaz by Imam al-Dhahabi. The entries were read and translated by Claude and have not been checked by a scholar.
 
-## Changing a stop
+## What is stated and what is estimated
 
-1. Edit `build/stays.py`. Each stop has a city, from and to years, whether the books state the year, the caption, the English, and the first and last words of the Arabic sentence.
-2. Rebuild from this folder:
+A dated stop has its year in the source. A home without years is placed by estimate: a scholar counts from the age of about 20, or for 40 years before passing away when no birth year is known, and two homes share that time equally. The page marks these as undated.
 
-   ```
-   python -I build/build_data.py build/source data.json build/stays.py
-   python -I build/build_page.py .
-   ```
+## Changing something
 
-`build_data.py` copies the Arabic, volume and page out of the books. It reports a quote it cannot find, a scholar in two places at once, a stop outside his lifetime, and a solid dot whose year is missing from its own quote. One report is expected: al-Shafi'i in Makkah from 152, which is his birth in 150 plus the two years in the sentence.
+| File | What it holds |
+| --- | --- |
+| `build/scholars.json` | one line per person: names, years, homes, dated stays, each with its Arabic quote |
+| `build/years.json` | years of passing away found in Siyar A'lam al-Nubala' or Tarikh al-Islam, used in place of the first file |
+| `build/stays.py` | the stops of five Imams (Malik, al-Shafi'i, Ahmad, al-Bukhari, Muslim), turned into `five.json` by `five.py` |
+| `build/cities.py`, `build/extra.py` | city names, extra places, spellings to join |
+| `build/template.html` | the page |
+
+Then run `bash build/run.sh`. It writes `index.html` and `detail.json`, and stops on a quote it cannot find in the book.
+
+The run needs the text of the entries in `build/source/entries.json`, which is not in this repository. It is Tadhkirat al-Huffaz from OpenITI, cut into its numbered entries.
 
 ## Sources
 
-- Arabic texts: OpenITI (Siyar A'lam al-Nubala', Tarikh al-Islam, Tadhkirat al-Huffaz, Tarikh Baghdad, Tarikh Dimashq). The build reads the entries of these five Imams from `build/source/`, which is not in this repository.
-- City positions: al-Thurayya gazetteer, Apache 2.0
+- Arabic texts: OpenITI (Tadhkirat al-Huffaz, Siyar A'lam al-Nubala', Tarikh al-Islam, Tarikh Baghdad, Tarikh Dimashq)
+- City positions: al-Thurayya gazetteer, Apache 2.0, with some added by hand in `build/extra.py`
 - Coastlines and rivers: Natural Earth, public domain
