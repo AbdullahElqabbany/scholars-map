@@ -226,6 +226,7 @@ EV.sort(key=lambda e:(e['t'],-e['w'])); used={s[0] for p in PEOPLE for s in p['s
 C={k:dict(lon=round(box(k)[0],3),lat=round(box(k)[1],3),en=en(k),ar=WHERE[k][0]) for k in sorted(used)}
 end=max(p['d'] for p in PEOPLE); star=sorted(W.values())[-len(W)//8]
 idx={'p':PEOPLE,'w':[],'c':C,'ev':EV,'open':450,'star':star,'to':end,'left':left['no year']+left['no place'],'from':T0}
+json.dump(idx,open('source/shafii/index.json','w',encoding='utf8'),ensure_ascii=False); json.dump(DET,open('source/shafii/detail.json','w',encoding='utf8'),ensure_ascii=False)   # for together.py
 os.makedirs('../shafii',exist_ok=True); dump=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 json.dump(DET,open('../shafii/detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':')); esc=lambda s:s.replace('</','<\\/'); read=lambda f:open(f,encoding='utf8').read()
 t=read('template.html').replace('/*DATA*/',esc(dump(idx))).replace('/*GEO*/',esc(read('geo.json'))).replace('/*RULE*/',esc(read('shafii/rulers.json'))).replace('/*EXT*/',esc(read('rulers/extent.json')))
