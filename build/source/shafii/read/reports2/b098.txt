@@ -1,0 +1,20 @@
+New city keys: fayd (فيد), Saudi Arabia, on the old Baghdad to Makkah road, nearest big city Ha'il (2052). It is not in the rules list, but the program already knows it.
+
+Same man: none.
+
+Entries that hold two men: none. Entry 6959 (subki, 2791) also speaks of a later al-Wazzan, perhaps his grandson, who wrote on al-Wajiz. Nothing recorded from those lines.
+
+Doubtful points:
+- 1831, born 705 in subki and isnawi, 704 in shuhba and by the age in mulaqqin. Day of passing 12 in subki, 18 in isnawi.
+- 1839, "آخر يوم من شهر رمضان" written as day 30.
+- 1886, the passing "بالشام" is recorded as Damascus. The entry for the post of 756 does not repeat the city.
+- 1919, shuhba gives three birth years, all with قيل and none preferred, so no "how". The decree of 766 does not name Damascus in the sentence.
+- 1921, entry 6977 (mulaqqin) dates the arrival of the news in Rajab 773, so 773 is marked "about" there. "ودرس بالمنصورية خمس وثلاثين" is unclear (year 35 or a length of time) and not recorded. The stay of 739 is worked out from "وله عشرون سنة".
+- 1933, no book says where he passed away. Damascus rests on "ودفن بتربة السبكيين" and on his post at the Umayyad mosque a month before. shuhba prints "الكتناني", written as Ibn al-Kattani.
+- 2052, mulaqqin prints "مات بعيد طريق مكة" where shirazi has "بفيد في طريق مكة".
+- 2145, no year in any book. isnawi and shuhba mention a copy read to him in 436, with no place.
+- 2152, the books spell out الزجاجي with u after the z and a light j, so al-Zujaji.
+- 2171, the year 518 in the mosque of Hamadhan may belong to another man: isnawi and mulaqqin leave it open, shuhba says it is surely someone else. Recorded with "how"; no diedCity.
+- 2186, he passed away in a village without a name between Hamadhan and al-Karaj and was carried to Isfahan, so no diedCity.
+- 2187, the books place the end of his life in Isfahan but not in one plain sentence; the quote is "وأذن له في المقام بأصبهان".
+- 2791, kathir and mulaqqin say he sat with Abu Ishaq al-Shirazi and benefited from him, subki only that he met him. Not listed under fiqh. mulaqqin prints الوراق for الوزان.

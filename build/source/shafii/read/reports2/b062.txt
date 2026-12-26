@@ -1,0 +1,25 @@
+New city keys: none.
+
+Same man: 1516 = 1519; 1518 = 1534; 1520 = 1522
+
+Entries that hold two men:
+4408 mulaqqin (person 1521): Shams al-Din Ibn Sani al-Dawlah (d. 635), then his son Sadr al-Din (590 to 658), then his grandson Najm al-Din Muhammad (d. 680). Only the first is recorded.
+2310 isnawi (person 1521) and 2263 isnawi (person 1527): the headings say "and his son"; the text shown is only about the father.
+2457 isnawi (person 1508): the heading says "and the people of his house"; the text shown is only about him.
+
+Doubtful points:
+1509: his appointment in Aleppo is printed as "ninety-odd"; written as 590, approximate. The visit to Jerusalem follows the Hajj of 583, so it may fall early in 584; marked not sure.
+1511: al-Jili is a region name and nothing else places him, so no city is given. Ibn Qadi Shuhbah takes the death date from Ibn Kathir.
+1513: subki's entry has lost its opening (name and first lines).
+1514: subki gives 634, mulaqqin prints 694 right after citing Ibn al-Najjar; ninety looks like a misprint of thirty.
+1517: al-Kinani in subki and mulaqqin, al-Kattani (seller of linen) in isnawi.
+1518 and 1534: mulaqqin gives 634, subki, isnawi and kathir give 639.
+1521: kathir prints his teacher as Ibn Sa'dan, the others have Ibn Abi 'Asrun. kathir alone adds al-Sharaf ibn al-Shahrazuri.
+1522: the entry has no name, only "his father"; the name is taken from 1520, which has the same dates and the same words.
+1523: kathir says he stayed two years in Damascus after entering it; nothing was worked out from that.
+1525: kathir prints 620 for his taking Damascus. The birthplace "al-Qasr" is not identified, so not recorded. The month of his passing is missing in the text.
+1526: subki has only the heading.
+1527: born in Khuwayy; mulaqqin prints it as Juwayn "in Azerbaijan", a slip for the same town. Al-Barmaki in subki, al-Muhallabi in shuhba.
+1531: isnawi says he passed away in Damascus; kathir says he went back to Baghdad after 621 and became judge of the East side, and names no place of passing.
+1532: the entry says how he lost his life under a ruler; left out of the text fields.
+1533: birth 578 in kathir and shuhba, 598 in isnawi and mulaqqin. He heard Ibn al-Jawzi in Baghdad at seventeen, which fits 578 only. The Baghdad stay (595) is worked out from kathir's birth year. All print that he read al-Muqni' in "the year thirteen"; not recorded.

@@ -1,5 +1,10 @@
 # places the readers added: key -> (Arabic, English, (lon, lat))
 EXTRA={
+# only on the three paths
+'ghumarah':('غمارة','Ghumarah',(-4.95,35.30)),'shadhilah':('شاذلة','Shadhilah',(9.95,36.62)),'aydhab-desert':('صحراء عيذاب',"Desert of 'Aydhab",(34.64,24.20)),'mocha':('المخا','Mocha',(43.25,13.32)),'afughal':('آفغال','Afughal',(-9.30,31.55)),
+'misratah':('مصراتة','Misratah',(15.09,32.377)),'karkar':('جبل كركر','Jabal Karkar',(-3.25,34.95)),'mustaghanim':('مستغانم','Mustaghanim',(0.09,35.93)),'banu-zarwal':('بنو زروال','Banu Zarwal',(-4.85,34.60)),'istanbul':('إستانبول','Istanbul',(28.97,41.01)),'yenice':('يكيجه وارطار','Vardar Yenicesi',(22.41,40.79)),'jilan':('جيلان','Jilan',(49.60,37.20)),
+'shazhab':('شزهب','Shazhab',(43.40,14.75)),'uch':('أج','Uch',(71.06,29.24)),'delhi':('دهلي','Delhi',(77.22,28.65)),'lahore':('لاهور','Lahore',(74.32,31.58)),'kashmir':('كشمير','Kashmir',(74.82,34.09)),'sirhind':('سرهند','Sirhind',(76.38,30.63)),
+'azawad':('أزواد','Azawad',(-2.60,19.30)),'boutilimit':('أبو تلميت','Boutilimit',(-14.69,17.55)),
 'rabadhah':('الربذة','al-Rabadhah',(41.29,24.63)),'hashimiyyah':('الهاشمية','al-Hashimiyyah',(44.40,32.10)),'aylah':('أيلة','Aylah',(34.945,29.572)),
 'rusafah':('الرصافة','Rusafat al-Sham',(38.779,35.602)),'hadath':('الحدث','al-Hadath',(37.525,37.73)),'dhu-al-marwah':('ذو المروة','Dhu al-Marwah',(38.586,25.718)),
 'fayd':('فيد','Fayd',(42.508,27.07)),'fam-al-silh':('فم الصلح','Fam al-Silh',(46.13,32.464)),'saylahin':('السيلحين','al-Saylahin',(44.064,33.414)),

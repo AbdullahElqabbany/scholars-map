@@ -62,6 +62,14 @@ for _ in range(9):   # even out the edges
             c=collections.Counter(g[a][q] for a in range(j-3,j+4) for q in range(i-3,i+4)); m=c.most_common(1)[0]
             if m[1]>=22: h[j][i]=m[0]
     g=h
+# the coast of Mahrah and Zafar has no place in the list, and would be left as a gap between Yemen and Oman.
+# It is filled after the points for the names are fixed, so the names stay where they are
+g0=[r[:] for r in g]
+for j in range(ny):
+    for i in range(nx):
+        if g[j][i] is None:
+            d,u=min((math.hypot(lon*KX-X0-i*S,-lat-Y0-j*S),u) for lon,lat,u in [(51.2,16.4,'yemen'),(52.8,17.2,'yemen'),(54.4,17.8,'oman'),(55.8,18.6,'oman'),(57.2,19.8,'oman')])
+            if d<1.9: g[j][i]=u
 def rings(u):
     nxt=collections.defaultdict(list)
     for j in range(ny):
@@ -105,9 +113,9 @@ for u in sorted({c for r in g for c in r if c}):
     inn=[]
     for j in range(ny):
         for i in range(nx):
-            if g[j][i]!=u: continue
+            if g0[j][i]!=u: continue
             k=1
-            while k<14 and all(0<=j+dj*k<ny and 0<=i+di*k<nx and g[j+dj*k][i+di*k]==u for dj,di in((0,1),(1,0),(0,-1),(-1,0),(1,1),(1,-1),(-1,1),(-1,-1))): k+=1
+            while k<14 and all(0<=j+dj*k<ny and 0<=i+di*k<nx and g0[j+dj*k][i+di*k]==u for dj,di in((0,1),(1,0),(0,-1),(-1,0),(1,1),(1,-1),(-1,1),(-1,-1))): k+=1
             inn.append((k,X0+i*S,Y0+j*S))
     inn.sort(reverse=True); pick=[]
     for k,x,y in inn:

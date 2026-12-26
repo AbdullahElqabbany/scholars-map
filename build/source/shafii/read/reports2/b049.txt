@@ -1,0 +1,41 @@
+Second read, b049 and b050 (55 people). Both files at BAD 0.
+
+NEW CITY KEYS (not in the rules)
+zaghul | زاغول | village of the Panjdih district, by Marw al-Rudh, today northwest Afghanistan / southeast Turkmenistan (1131)
+
+SAME MAN
+1093 and 1095 (Abu al-Bayan ibn al-Hawrani, d. 551)
+1101 and 1103 (Nasir ibn Salman al-Ansari, d. 552)
+
+ENTRIES THAT HOLD TWO MEN
+4355 mulaqqin (1097): last lines are on Ibn al-Khall's brother Ahmad, born 482, passed away the same year or the next. Isnawi 2245 names the brother in its heading only.
+4357 mulaqqin (1128): last lines are on al-'Imrani's son Tahir, born 518, d. 587. Isnawi 1989 also starts on the son.
+2918 isnawi (1142): ends with the grandson Musa ibn Muhammad, name only.
+1051 subki (1135): after Abu Sa'id al-Jawani it adds "Muhammad ibn 'Ali, Abu 'Abd Allah al-'Iraqi al-Baghdadi", alive after 540, and al-Subki says he does not know if he is the same man.
+
+DOUBTFUL POINTS
+1094: isnawi has 551 (from al-'Imad), mulaqqin has 553.
+1099: subki prints "توفي ابن خمسين" where the name "ابن خميس" is meant; quote starts after it. Rahbah put under seen, since he went back to Mosul.
+1101/1103: subki and mulaqqin say he passed away in Marw; isnawi says in the village Andarabah and carried to Marw.
+1110: isnawi implies he passed away in Marw ("returned to Marw and kept to worship until he died"); not recorded as diedCity.
+1111: born 475 in subki, but 85 years at 555 gives 470 (al-Dhahabi, mulaqqin).
+1112: 555 (al-Taflisi) against about 570 (kathir, mulaqqin).
+1114: mulaqqin has 555, the other two 565.
+1115: mulaqqin prints birth 445 (111 years) against 475; both recorded, no slip marked. Its "مات ببغداد فحسنت سيرته" looks like "ناب ببغداد", so no diedCity.
+1109: came to Baghdad "after the year 500"; put under seen, since he was born about 490.
+1117: age "seventy and some"; no birth year worked out.
+1119: subki and mulaqqin say he took fiqh from Imam al-Haramayn, who passed away in 478, before he was born (484). Left out of fiqh. Perhaps his father is meant.
+1120: no place in the text; al-Shahrazuri taken as a family nisbah.
+1122: Wasit rests on his father being a notable there.
+1128: subki says he taught at Dhu Ashraq until 549, then that late in 549 he had to leave "the town he was in, I think its name is سير". The town was not recorded as a home. The second stay in Dhu Ashraq (549 to 556) is worked out. In mulaqqin "تفقه عليه اليفاعى" is the wrong way round; al-Yafa'i was his teacher.
+1129: the Qazvin stay in 623 is from "this year" in the text, so sure is false. Kathir prints "أواخر سنة أربع" where the others have "أوائل".
+1131: subki has him born in Zaghul before 480, the others in Panjdih in 472. Both given.
+1135: Ibn al-Salah's man (Abu 'Abd Allah al-'Iraqi, born about 480) and al-Jawani (born 468) are one man for isnawi and kathir, unsure for subki, and two entries in mulaqqin (4656 and 5195). Kept together, no "not". Kathir's age of 72 looks like 92; the birth year 488 worked from it carries a slip.
+1136: Rabi' I or Rabi' II 560; isnawi prefers the first. The day is 23 in subki, 2 in isnawi.
+1137: 560 or 561; the day is 2 Safar in subki, "عشرة صفر" in isnawi, which may be "غرة".
+1140: "الكفرطابي ثم الشيرازي" may be a misprint for الشيزري (Shayzar is near Kafartab). Recorded shiraz as printed.
+1143: kathir's age of 77 gives 484, the stated birth is Dhu al-Hijjah 485.
+1144: mulaqqin has him twice (5200 and 5426). 5200 gives only "died like the one before him", not recorded.
+1145: mulaqqin has 571, the others 561. Hajj and move to Damascus: 559 in isnawi, 557 in kathir. Both given, sure false.
+1146: fustat is from his room in al-Qarafah.
+1147: isnawi and kathir print birth 408, a slip for 480 (mulaqqin). Marked slip. Balabakk and Makkah rest on his overseeing the building of the mosques there.

@@ -44,10 +44,12 @@ def place(k):
 FOUNDED=dict(basrah=14,kufah=17,fustat=21,qayrawan=50,wasit=83,ramlah=96,hashimiyyah=132,sijilmasa=140,baghdad=145,fez=172,murcia=210,samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495)
 BOOK=dict(siyar="Siyar A'lam al-Nubala'",ti='Tarikh al-Islam',tb='Tarikh Baghdad',tadh='Tadhkirat al-Huffaz')
 YEARS={y['i']:y for y in json.load(open('years.json',encoding='utf8'))}   # the year found in another book
+JOURNEY=json.load(open('journeys.json',encoding='utf8')) if os.path.exists('journeys.json') else {}   # stays the book puts in order without a year
 P=[];DET={};EV=[];left=[]
 for _ in (0,):
     for e in json.load(open('scholars.json',encoding='utf8')):
         i=e['i']; Y=YEARS.get(i)
+        e['stays']=[*e.get('stays',[]),*JOURNEY.get(str(i),[])]
         for x in [*e.get('homes',[]),*e.get('stays',[])]: x['city']=ALIAS.get(x['city'],x['city'])
         e['seen']=[ALIAS.get(k,k) for k in e.get('seen',[])]; e['diedCity']=ALIAS.get(e.get('diedCity'),e.get('diedCity'))
         if Y: e['died']=Y['died']; e['diedQ']=None; e['diedNote']=Y.get('note',''); e['diedAbout']=Y.get('approx',False)
@@ -127,7 +129,7 @@ for _ in (0,):
                 if x[0]=='h':
                     h=homes[x[1]]; items.append(dict(q=Q(i,h.get('q')),**({} if h.get('q') else dict(note='The entry does not name this city. It is general knowledge.'))))
                 elif x[0]=='s':
-                    s=onmap[x[1]]; items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q')),**({} if s.get('sure') else dict(note='The year is worked out, the book does not state it with the place.'))))
+                    s=onmap[x[1]]; items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q')),**({} if s.get('sure') else dict(note=s.get('note') or 'The year is worked out, the book does not state it with the place.'))))
             for s in stays:
                 if s not in onmap and a<=s['from']<=z: items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q'))))
             if any(x[0]=='h' for x in ev) and not sure and (len(runs)>1): items.append(dict(note='The book gives no years here, so the map estimates them.'))
@@ -181,12 +183,14 @@ for d_ in DET.values():
 P.sort(key=lambda p:p['i']); EV.sort(key=lambda e:(e['t'],-e['w']))
 for p in P:
     for s in p['s']: assert s[1]>=FOUNDED.get(s[0],-999),(p['n'],s)
-used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}
+PATHS=json.load(open('paths.json',encoding='utf8')); DET.update(PATHS['det'])   # the three paths, made by paths.py
+used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}|{s[0] for w in PATHS['w'] for s in w['s']}
+assert all(map(place,used))
 C={}
 for k in sorted(used):
     ar,en=(EXTRA.get(k) or CITY.get(k))[:2]; x=EXTRA[k][2] if k in EXTRA else XY[k]
     C[k]=dict(lon=round(x[0],3),lat=round(x[1],3),en=en,ar=ar)
-idx=dict(p=P,c=C,ev=EV,open=240,star=6000,to=max(p['d'] for p in P),left=len(left)); idx['from']=T0
+idx=dict(p=P,w=PATHS['w'],c=C,ev=EV,open=240,star=6000,to=max(p['d'] for p in P),left=len(left)); idx['from']=T0
 json.dump(idx,open('source/index.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-json.dump(DET,open('../detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+json.dump(DET,open('source/detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print(len(P),'people',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in P for s in p['s']),'moves',sum(len(p['s'])>1 for p in P))

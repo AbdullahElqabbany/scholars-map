@@ -1,0 +1,110 @@
+[
+{"p": 1541, "stays": [
+  {"city": "baghdad", "from": 603, "to": 605, "e": 2309,
+   "q": "ورحل إلى بغداد، فتفقه وسمع بها",
+   "q2": "وتولى قضاء بلده، ومات بها",
+   "say": "Ibn Abi al-Dam travels to Baghdad, studies fiqh and hears hadith.",
+   "en": "He travelled to Baghdad, studied fiqh and heard hadith there.",
+   "note": "The books give no year. His teacher in Baghdad, Ibn Sukaynah, passed away in 607, and the map counts from when he was about 20."}],
+ "leave": {"cairo": "narrated there, no time given", "damascus": "narrated there, no time given", "aleppo": "narrated there, no time given"}},
+
+{"p": 1546, "stays": [], "leave": {"cairo": "one city in the list of his 27 year journey, no order or years", "harran": "one city in the list of his 27 year journey, no order or years", "isfahan": "one city in the list of his 27 year journey, no order or years", "marw": "one city in the list of his 27 year journey, no order or years", "herat": "one city in the list of his 27 year journey, no order or years", "nishapur": "one city in the list of his 27 year journey, no order or years"}},
+
+{"p": 1555, "stays": [], "leave": {"hims": "judge there at one time, no order against his posts in Damascus"}},
+
+{"p": 1557, "stays": [
+  {"city": "baghdad", "from": 569, "to": 571, "e": 1587,
+   "q": "ورحل مع أبيه إلى بغداد فقرأ بها القراءات العشر على أبي الحسن علي بن عساكر البطائحي",
+   "say": "Baha' al-Din Ibn al-Jummayzi goes to Baghdad with his father and learns the ten readings.",
+   "en": "He travelled with his father to Baghdad and read there the ten readings with Abu al-Hasan 'Ali ibn 'Asakir al-Bata'ihi.",
+   "note": "Al-Subki puts Baghdad after Damascus, which he dates to 568. Al-Bata'ihi passed away in 572."},
+  {"city": "alexandria", "from": 574, "to": 575, "e": 1587,
+   "q": "وبالإسكندرية من أبي طاهر السلفي وتفرد عنه بأشياء",
+   "say": "Baha' al-Din Ibn al-Jummayzi hears hadith in Alexandria from al-Silafi.",
+   "en": "And in Alexandria from Abu Tahir al-Silafi, and he alone passed on some things from him.",
+   "note": "Al-Subki names Alexandria after Baghdad and gives no year. Al-Silafi passed away in 576."}],
+ "leave": {}},
+
+{"p": 1561, "stays": [
+  {"city": "nishapur", "from": 602, "to": 604, "e": 1458,
+   "q": "وسمع الحديث بنيسابور من المؤيد الطوسي وزينب الشعرية",
+   "say": "Ibn Talhah al-Nasibi hears hadith in Nishapur from al-Mu'ayyad al-Tusi and Zaynab al-Sha'riyyah.",
+   "en": "He heard hadith in Nishapur from al-Mu'ayyad al-Tusi and Zaynab al-Sha'riyyah.",
+   "note": "The books give no year. Zaynab passed away in 615, and the map counts from when he was about 20."}],
+ "leave": {}},
+
+{"p": 1570, "stays": [], "leave": {"damascus": "came as an envoy and built his school there, no year or length given", "aleppo": "narrated there on journeys as an envoy, no time given", "cairo": "narrated there on journeys as an envoy, no time given"}},
+
+{"p": 1574, "stays": [], "leave": {"makkah": "only in a list of places he heard, no order", "damascus": "only in a list of places he heard, no order", "harran": "only in a list of places he heard, no order", "ruha": "only in a list of places he heard, no order", "alexandria": "only in a list of places he heard, no order"}},
+
+{"p": 1584, "stays": [], "leave": {"karak": "only passed through on the way to Cairo about 639, and declined to stay"}},
+
+{"p": 1592, "stays": [
+  {"city": "alexandria", "from": 628, "to": 628, "e": 4422,
+   "q": "وسمع بالإسكندرية من عيسى بن عبده العزيز المقرئ",
+   "say": "Abu Shamah al-Maqdisi hears hadith in Alexandria from 'Isa ibn 'Abd al-'Aziz.",
+   "en": "He heard in Alexandria from 'Isa ibn 'Abd al-'Aziz, the teacher of Quran recitation.",
+   "note": "Al-Isnawi puts his journey to Egypt after his early studies in Damascus. 'Isa ibn 'Abd al-'Aziz passed away in 629, so the map puts it about 628."}],
+ "leave": {}},
+
+{"p": 1620, "stays": [
+  {"city": "damascus", "from": 650, "to": 650, "e": 6591,
+   "q": "قدم بي والدي إلى دمشق سنة تسع وأربعين فسكنت المدرسة الرواحية وبقيت نحو سنتين لم أضع جنبي إلى الأرض",
+   "say": "Al-Nawawi spends his second year of study at the Rawahiyyah school in Damascus.",
+   "en": "My father brought me to Damascus in the year 49 [649]. I lived in the Rawahiyyah school and for about two years I did not lay my side on the ground.",
+   "note": "He came in 649 and speaks of about two years there before his hajj in 651."},
+  {"city": "damascus", "from": 652, "to": 675, "e": 3971,
+   "q": "ثم عاد إلى دمشق، ولازم شيخه الكمال إسحاق بن أحمد",
+   "q2": "وقد ولي الشيخ محيي الدين مشيخة دار الحديث الأشرفية بعد الشيخ شهاب الدين أبي شامة سنة خمس وستين إلى أن توفي",
+   "say": "Al-Nawawi returns to Damascus after hajj, then studies, writes and teaches there.",
+   "en": "Then he returned to Damascus and stayed close to his shaykh, al-Kamal Ishaq ibn Ahmad.",
+   "note": "Ibn Kathir puts this after his hajj, which was in 651. He headed Dar al-Hadith al-Ashrafiyyah from 665, and went home to Nawa in 676."}],
+ "leave": {"jerusalem": "a short visit from Nawa in his last months, the same year as Nawa 676", "hebron": "a short visit from Nawa in his last months, the same year as Nawa 676"}},
+
+{"p": 1631, "stays": [
+  {"city": "mosul", "from": 624, "to": 625, "e": 1439,
+   "q": "ثم انتقل بعد موت أبيه إلى الموصل وحضر دروس الإمام كمال الدين بن يونس",
+   "say": "Ibn Khallikan moves to Mosul and attends the lessons of Kamal al-Din ibn Yunus.",
+   "en": "Then, after his father passed away, he moved to Mosul and attended the lessons of Imam Kamal al-Din ibn Yunus.",
+   "note": "Al-Subki gives the order: Irbil, Mosul, Aleppo, Damascus, Cairo. The map puts Mosul just before he came to Aleppo at the end of 626."},
+  {"city": "aleppo", "from": 626, "to": 632, "e": 1439,
+   "q": "ثم انتقل إلى حلب وأقام عند الشيخ بهاء الدين أبي المحاسن يوسف بن شداد وتفقه عليه",
+   "say": "Ibn Khallikan lives in Aleppo and studies fiqh with Baha' al-Din Ibn Shaddad.",
+   "en": "Then he moved to Aleppo, stayed with Shaykh Baha' al-Din Abu al-Mahasin Yusuf ibn Shaddad and studied fiqh with him.",
+   "note": "He came to Aleppo at the end of 626. Ibn Shaddad passed away in 632, and the map keeps him there until then."},
+  {"city": "damascus", "from": 633, "to": 635, "e": 1439,
+   "q": "ثم قدم دمشق واشتغل على ابن الصلاح ثم انتقل إلى القاهرة",
+   "say": "Ibn Khallikan comes to Damascus and studies with Ibn al-Salah.",
+   "en": "Then he came to Damascus and studied with Ibn al-Salah, then moved to Cairo.",
+   "note": "Al-Subki puts this between Aleppo and Cairo and gives no year. Ibn al-Salah taught in Damascus from 630 until he passed away in 643."},
+  {"city": "cairo", "from": 636, "to": 654, "e": 6600,
+   "q": "ودخل الديار المصرية وسكنها وناب في القضاء عن القاضي بدر الدين السنجاري",
+   "say": "Ibn Khallikan settles in Cairo and serves as deputy to Judge Badr al-Din al-Sinjari.",
+   "en": "He entered the lands of Egypt, lived there and served as deputy judge for Judge Badr al-Din al-Sinjari.",
+   "note": "The books put Cairo after Damascus and before his return to Sham as judge in 659. The year he came is worked out from that order."},
+  {"city": "mahallah", "from": 655, "to": 658, "e": 1439,
+   "q": "ثم ولي قضاء المحلة ثم ولي قضاء القضاة بالشام",
+   "say": "Ibn Khallikan serves as judge of al-Mahallah in Egypt.",
+   "en": "Then he became judge of al-Mahallah, then chief judge of Sham.",
+   "note": "Al-Subki puts this post after Cairo and just before he became chief judge of Sham in 659. Its length is not given."}],
+ "leave": {}},
+
+{"p": 1655, "stays": [
+  {"city": "baghdad", "from": 634, "to": 650, "e": 6628,
+   "q": "ثم لما استولى العدو على أصفهان رحل إلى بغداد فأخذ في الاشتغال في الفقه على الشيخ سراج الدين الهرقلي",
+   "q2": "ثم ذهب إلى الروم إلى الشيخ أثير الدين الأبهري فأخذ عنه الجدل والحكمة",
+   "say": "Shams al-Din al-Isfahani studies fiqh and other sciences in Baghdad.",
+   "en": "Then, when the enemy took Isfahan, he travelled to Baghdad and began to study fiqh with Shaykh Siraj al-Din al-Hirqili.",
+   "note": "Isfahan was taken about 633, and Ibn Kathir says he came to Sham after 650. Part of this time he studied in Rum, and the books do not divide the years."},
+  {"city": "aleppo", "from": 651, "to": 653, "e": 1946,
+   "q": "فاشتغل ببغداد، وأقام بحلب مدة، وتولى القضاء بمنبج ثم القاهرة",
+   "say": "Shams al-Din al-Isfahani lives in Aleppo for a time.",
+   "en": "He studied in Baghdad, stayed in Aleppo for a time and took the judgeship in Manbij, then [came to] Cairo.",
+   "note": "Al-Isnawi gives the order and says he stayed for a time. Ibn Kathir says he came to Sham after 650."},
+  {"city": "manbij", "from": 654, "to": 656, "e": 1477,
+   "q": "ثم قدم حلب وولي القضاء بمنبج ثم قدم القاهرة",
+   "say": "Shams al-Din al-Isfahani serves as judge of Manbij.",
+   "en": "Then he came to Aleppo and took the judgeship in Manbij, then came to Cairo.",
+   "note": "Al-Subki puts this post after Aleppo and before Egypt. Its years are not given, so the map allows three."}],
+ "leave": {}}
+]

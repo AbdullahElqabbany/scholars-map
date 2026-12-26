@@ -1,0 +1,206 @@
+[
+{"p":76,"name":"Abu al-Qasim al-Anmati","ar":"أبو القاسم الأنماطي","full":"'Uthman ibn Sa'id ibn Bashshar al-Baghdadi","about":"Made the books of al-Shafi'i known in Baghdad; teacher of Ibn Surayj",
+"died":[
+{"y":288,"e":19,"q":"ومات ببغداد في سنة ثمان وثمانين ومائتين"},
+{"y":288,"month":10,"by":"Ibn al-Munadi","e":330,"q":"مات في شوال سنة ثمان وثمانين ، أي : ومئتين"},
+{"y":288,"month":10,"e":447,"q":"مات الأنماطى فى شوال سنة ثمان وثمانين ومائتين"},
+{"y":288,"month":10,"by":"al-Shirazi","e":1831,"q":"قال ومات ببغداد، سنة ثمان وثمانين ومائتين. زاد ابن الصلاح في «طبقاته»، وابن خلكان في «تاريخه» أنه في شوال"},
+{"y":288,"month":10,"by":"al-Shirazi","e":3154,"q":"قال: ومات ببغداد سنة ثمان وثمانين ومائتين، زاد غيره: بشوال منها"},
+{"y":288,"e":4043,"q":"مات ببغداد لسنة ثمان وثمانين ومائتين"},
+{"y":288,"month":10,"e":6163,"q":"مات في شوال سنة ثمان وثمانين ومائتين"}],
+"diedCity":[
+{"city":"baghdad","e":19,"q":"ومات ببغداد في سنة ثمان وثمانين ومائتين"},
+{"city":"baghdad","e":4043,"q":"مات ببغداد لسنة ثمان وثمانين ومائتين"}],
+"homes":[
+{"city":"baghdad","e":3154,"q":"عثمان بن سعيد بن بشار أبو القاسم الأنماطي البغدادي الأحول"}],
+"fiqh":[
+{"name":"al-Muzani","ar":"المزني","e":19,"q":"أخذ الفقه عن الربيع والمزني"},
+{"name":"al-Rabi' al-Muradi","ar":"الربيع المرادي","e":19,"q":"أخذ الفقه عن الربيع والمزني"}]},
+{"p":77,"name":"Abu 'Abd Allah al-Bushanji","ar":"أبو عبد الله البوشنجي","full":"Muhammad ibn Ibrahim ibn Sa'id al-'Abdi","about":"Foremost hadith scholar of his time in Nishapur; jurist and literary scholar",
+"born":[
+{"y":204,"e":429,"q":"ومولده سنة أربع ومائتين"},
+{"y":204,"e":6164,"q":"مولده سنة أربع ومائتين"}],
+"died":[
+{"y":290,"month":12,"day":30,"how":"prefers","e":429,"q":"وقيل بل سلخ ذى الحجة سنة تسعين ودفن من الغد وهو الأشبه عندى"},
+{"y":291,"month":1,"day":1,"how":"other","e":429,"q":"قيل مات أبو عبد الله البوشنجى فى غرة المحرم سنة إحدى وتسعين ومائتين"},
+{"y":291,"by":"al-Dhahabi","e":1969,"q":"وتوفي بها، في أول سنة احدى وتسعين ومائتين ذكره الذهبي في «العبر»"},
+{"y":291,"e":4065,"q":"نزل نيسابور ومات بها سنة إحدى وتسعين ومائتين"},
+{"y":290,"e":6164,"q":"توفي سنة تسعين ومائتين"},
+{"y":291,"month":1,"day":1,"how":"other","e":6164,"q":"وقيل في غرة المحرم سنة إحدى وتسعين"}],
+"diedCity":[
+{"city":"nishapur","e":1969,"q":"نزل رحمه الله نيسابور وتوفي بها"},
+{"city":"nishapur","e":4065,"q":"نزل نيسابور ومات بها سنة إحدى وتسعين ومائتين"}],
+"homes":[
+{"city":"nishapur","e":1969,"q":"نزل رحمه الله نيسابور وتوفي بها"}],
+"seen":[
+{"city":"bukhara","e":429,"q":"خرج إلى بخارى إلى حضرة إسماعيل الأمير"},
+{"city":"baghdad","e":4065,"q":"وحضر مجلس داود الظاهرى ببغداد"}]},
+{"p":78,"name":"Muhammad ibn 'Ali al-Jurjani","ar":"محمد بن علي الجرجاني","full":"Muhammad ibn 'Ali ibn 'Alluyah al-Jurjani","about":"One of the Shafi'i imams, student of al-Muzani in fiqh",
+"died":[
+{"y":290,"by":"al-Hakim","e":2331,"q":"وتوفي بجرجان، سنة تسعين ومائتين"},
+{"y":300,"e":3163,"q":"وجماعة توفي سنة ثلاث مائة"},
+{"y":290,"e":4733,"q":"مات سنة تسعين ومائتين أيضا"}],
+"diedCity":[
+{"city":"jurjan","e":2331,"q":"وتوفي بجرجان، سنة تسعين ومائتين"}],
+"homes":[
+{"city":"jurjan","byName":true,"e":3163,"q":"محمد بن علي بن علويه أبو عبد الله الجرجاني"}],
+"fiqh":[
+{"name":"al-Muzani","ar":"المزني","e":2331,"q":"ورحل إلى الأقطار وتفقه على المزني"}]},
+{"p":79,"name":"Ja'far ibn Ahmad al-Samani","ar":"جعفر بن أحمد الساماني","full":"Abu Muhammad Ja'far ibn Ahmad al-Samani","about":"One of the leading jurists of Nishapur, student of al-Muzani",
+"died":[
+{"y":292,"e":4723,"q":"مات سنة اثنين وتسعين ومائتين"}],
+"homes":[
+{"city":"nishapur","e":4723,"q":"ثم عاد إلى نيسابور، وهو من أعيان الفقهاء"}],
+"fiqh":[
+{"name":"al-Muzani","ar":"المزني","e":4723,"q":"قرأ على المزنى وأخذ عنه الفقه"}]},
+{"p":80,"name":"'Abdan al-Marwazi","ar":"عبدان المروزي","full":"'Abd Allah ibn Muhammad ibn 'Isa al-Marwazi","about":"First brought al-Muzani's Mukhtasar to Marw and spread the madhhab there",
+"born":[
+{"y":220,"month":12,"day":9,"night":true,"by":"al-Taflisi","e":2620,"q":"ولد سنة عشرين ومائتين، وتوفي سنة ثلاث وتسعين ومائتين. ذكره التفليسي، وزاد غيره، أنه: ولد ليلة عرفة"},
+{"y":220,"month":12,"day":9,"night":true,"e":6162,"q":"ولد ليلة عرفة سنة عشرين ومائتين"}],
+"died":[
+{"y":293,"month":12,"day":9,"night":true,"by":"al-Taflisi","e":2620,"q":"وتوفي سنة ثلاث وتسعين ومائتين. ذكره التفليسي، وزاد غيره، أنه: ولد ليلة عرفة، وتوفي أيضا بالليلة المذكورة"},
+{"y":293,"month":12,"day":9,"night":true,"e":6162,"q":"وتوفي ليلة عرفة سنة ثلاث وتسعين ومائتين"}],
+"homes":[
+{"city":"fustat","e":2620,"q":"وأقام بمصر سنين، ثم انتقل إلى مرو"},
+{"city":"marw","e":6162,"q":"ثم انتقل إلى مرو وحمل معه مختصر المزني"}],
+"seen":[
+{"city":"nishapur","e":6162,"q":"ولما خرج إلى الحج وبلغ نيسابور"}],
+"fiqh":[
+{"name":"al-Muzani","ar":"المزني","e":2620,"q":"وقرأ على المزني، والربيع، وأقام بمصر سنين"},
+{"name":"al-Rabi' al-Muradi","ar":"الربيع المرادي","e":2620,"q":"وقرأ على المزني، والربيع، وأقام بمصر سنين"}]},
+{"p":81,"name":"Muhammad ibn Nasr al-Marwazi","ar":"محمد بن نصر المروزي","full":"Abu 'Abd Allah Muhammad ibn Nasr al-Marwazi","about":"Hadith master and jurist, author of Ta'zim Qadr al-Salah and Qiyam al-Layl",
+"born":[
+{"y":202,"e":24,"q":"وولد في سنة اثنتين ومائتين"},
+{"y":202,"by":"al-Khatib","e":185,"q":"ولدت سنة اثنتين ومئتين ، وتوفي الشافعي رحمه الله سنة أربع ومئتين ، وأنا ابن سنتين"},
+{"y":202,"e":437,"q":"ولد سنة اثنتين ومائتين ببغداد"},
+{"y":202,"e":2817,"q":"ولد ببغداد سنة ثنتين ومائتين"},
+{"y":202,"e":3164,"q":"وولد في سنة اثنتين ومائتين"},
+{"y":202,"e":4049,"q":"ولد سنة اثنتين ومائتين قبل موت الشافعى بسنتين"},
+{"y":202,"e":6167,"q":"ولد ببغداد سنة اثنتين ومائتين"}],
+"died":[
+{"y":294,"e":24,"q":"ومات سنة أربع وتسعين ومائتين"},
+{"y":294,"e":185,"q":"مات - فيما حكاه غير واحد - سنة أربع وتسعين ومئتين بسمرقند"},
+{"y":294,"month":1,"e":437,"q":"توفى محمد بن نصر بسمرقند فى المحرم سنة أربع وتسعين ومائتين"},
+{"y":294,"e":2817,"q":"وسكن سمرقند إلى أن توفي بها سنة أربع وتسعين ومائتين"},
+{"y":294,"e":3164,"q":"ومات بغير سمرقند سنة أربع وتسعين ومائتين"},
+{"y":294,"e":4049,"q":"ومات سنة أربع وتسعين ومائتين"},
+{"y":294,"month":1,"e":6167,"q":"توفي في المحرم سنة أربع وتسعين ومائتين بسمرقند"}],
+"diedCity":[
+{"city":"samarqand","e":185,"q":"مات - فيما حكاه غير واحد - سنة أربع وتسعين ومئتين بسمرقند"},
+{"city":"samarqand","e":437,"q":"توفى محمد بن نصر بسمرقند فى المحرم سنة أربع وتسعين ومائتين"},
+{"city":"samarqand","e":2817,"q":"وسكن سمرقند إلى أن توفي بها سنة أربع وتسعين ومائتين"},
+{"city":"samarqand","e":6167,"q":"توفي في المحرم سنة أربع وتسعين ومائتين بسمرقند"}],
+"homes":[
+{"city":"baghdad","e":437,"q":"ولد سنة اثنتين ومائتين ببغداد ونشأ بنيسابور"},
+{"city":"nishapur","e":185,"q":"وولدت أنا ببغداد ، ونشأت بنيسابور ، وأنا اليوم بسمرقند"},
+{"city":"samarqand","from":275,"e":437,"q":"ثم خرج سنة خمس وسبعين إلى سمرقند فأقام بها"}],
+"stays":[
+{"city":"nishapur","from":260,"to":275,"sure":true,"say":"Muhammad ibn Nasr returns from his second journey and settles in Nishapur.","en":"Muhammad ibn Nasr returned from the second journey in the year 260 and settled in Nishapur","e":437,"q":"انصرف محمد بن نصر من الرحلة الثانية سنة ستين ومائتين فاستوطن نيسابور","q2":"ثم خرج سنة خمس وسبعين إلى سمرقند فأقام بها"},
+{"city":"samarqand","from":275,"to":294,"sure":true,"say":"Muhammad ibn Nasr leaves for Samarqand and stays there as its mufti.","en":"then he left in the year [2]75 for Samarqand and stayed there","e":437,"q":"ثم خرج سنة خمس وسبعين إلى سمرقند فأقام بها","q2":"توفى محمد بن نصر بسمرقند فى المحرم سنة أربع وتسعين ومائتين"}],
+"seen":[
+{"city":"madinah","e":24,"q":"فبينا أنا قاعد في مسجد رسول الله صلى الله عليه وسلم في المدينة"},
+{"city":"fustat","e":2817,"q":"وتفقه بمصر على أصحاب الشافعي"}],
+"fiqh":[
+{"name":"Ishaq ibn Rahawayh","ar":"إسحاق بن راهويه","e":3164,"q":"تفقه على أصحاب الشافعي بمصر، وعلي إسحاق بن راهويه"}]},
+{"p":82,"name":"Abu Ja'far al-Tirmidhi","ar":"أبو جعفر الترمذي","full":"Muhammad ibn Ahmad ibn Nasr al-Tirmidhi","about":"Leading Shafi'i of Iraq before Ibn Surayj, known for scrupulousness and austerity",
+"born":[
+{"y":200,"month":12,"e":22,"q":"ولد في ذي الحجة من سنة مائتين"},
+{"y":200,"worked":true,"e":427,"q":"توفى أبو جعفر فى المحرم سنة خمس وتسعين ومائتين وقد كمل أربعا وتسعين سنة"},
+{"y":200,"month":12,"by":"al-Shirazi","e":2078,"q":"ولد في ذي الحجة سنة مائتين"},
+{"y":200,"month":12,"by":"al-Shirazi","e":3159,"q":"وذكر أنه ولد في ذي الحجة من سنة مائتين"},
+{"y":280,"slip":"would leave him fifteen years old when he passed away","e":4046,"q":"ولد سنة ثمانين ومات سنة خمس وتسعين"},
+{"y":200,"month":12,"e":6165,"q":"مولده في ذي الحجة سنة مائتين"}],
+"died":[
+{"y":295,"month":1,"e":22,"q":"ومات في المحرم سنة خمس وتسعين ومائتين"},
+{"y":295,"month":1,"e":427,"q":"توفى أبو جعفر فى المحرم سنة خمس وتسعين ومائتين"},
+{"y":295,"month":1,"day":11,"spelled":true,"by":"al-Shirazi","e":2078,"q":"وتوفي لاحدى عشرة ليلة خلت من المحرم سنة خمس وتسعين ومائتين، بتاء ثم سين"},
+{"y":295,"month":1,"by":"al-Shirazi","e":3159,"q":"وتوفي في المحرم سنة خمس وتسعين"},
+{"y":295,"e":4046,"q":"ومات سنة خمس وتسعين"},
+{"y":295,"month":1,"e":6165,"q":"وتوفي في المحرم سنة خمس وتسعين ومائتين"}],
+"homes":[
+{"city":"baghdad","e":3159,"q":"سكن بغداد، فكان شيخ الشافعية بالعراق قبل ابن سريج"}],
+"seen":[
+{"city":"madinah","e":22,"q":"وأنا في مسجد مدينة النبي صلى الله عليه وسلم عام حججت"}],
+"fiqh":[
+{"name":"al-Rabi' al-Muradi","ar":"الربيع المرادي","e":2078,"q":"فتفقه على الربيع وغيره من أصحاب الشافعي، وسكن بغداد"}]},
+{"p":83,"name":"Ibn Bint al-Shafi'i","ar":"ابن بنت الشافعي","full":"Ahmad ibn Muhammad ibn 'Abd Allah al-Shafi'i","about":"Grandson of al-Shafi'i through his daughter Zaynab, and a distinguished imam",
+"died":[
+{"y":295,"e":6158,"q":"مات سنة خمس وتسعين ومائتين"}],
+"fiqh":[
+{"name":"Muhammad ibn 'Abd Allah al-Shafi'i, his father","ar":"والده محمد بن عبد الله الشافعي","e":6158,"q":"وتفقه بأبيه وروى الكثير عنه عن الشافعي"}]},
+{"p":84,"name":"Nuh ibn Mansur al-Sulami","ar":"نوح بن منصور السلمي","full":"Abu Muslim Nuh ibn Mansur ibn Mirdas","about":"Copied the books of al-Shafi'i from Yunus and al-Rabi' in Egypt",
+"died":[
+{"y":295,"e":453,"q":"ومات بشيراز سنة خمس وتسعين ومائتين"},
+{"y":295,"e":4736,"q":"ثم استوطن بالآخرة شيراز إلى أن مات سنة خمس وتسعين ومائتين"}],
+"diedCity":[
+{"city":"shiraz","e":453,"q":"ومات بشيراز سنة خمس وتسعين ومائتين"},
+{"city":"shiraz","e":4736,"q":"ثم استوطن بالآخرة شيراز إلى أن مات سنة خمس وتسعين ومائتين"}],
+"homes":[
+{"city":"shiraz","e":453,"q":"ثم استوطن بالآخرة شيراز إلى حين وفاته"}],
+"seen":[
+{"city":"fustat","e":453,"q":"ورحل إلى مصر وكتب بها عن يونس بن عبد الأعلى والربيع بن سليمان"}]},
+{"p":85,"name":"Abu Bakr al-Isma'ili","ar":"أبو بكر الإسماعيلي","full":"Ahmad ibn Ibrahim ibn Isma'il al-Jurjani","about":"Imam of Jurjan in fiqh and hadith; wrote a Sahih and Musnad",
+"born":[
+{"y":277,"e":455,"q":"ولد سنة سبع وسبعين ومائتين"},
+{"y":297,"worked":true,"e":3282,"q":"رجب سنة إحدى وسبعين وثلاث مائة، وله أربع وسبعون سنة"},
+{"y":277,"worked":true,"e":4130,"q":"مات سنة إحدى وسبعين وثلثمائة عن أربع وتسعين سنة"},
+{"y":297,"worked":true,"e":6230,"q":"توفي في رجب سنة إحدى وسبعين وثلاثمائة وله أربع وسبعون سنة"}],
+"died":[
+{"y":370,"about":true,"e":48,"q":"مات سنة نيف وسبعين وثلاثمائة"},
+{"y":371,"month":2,"day":1,"by":"Hamzah al-Sahmi","e":455,"q":"قال حمزة توفى فى غرة صفر سنة إحدى وسبعين وثلاثمائة"},
+{"y":370,"about":true,"by":"al-Shirazi","e":1835,"q":"توفي سنة نيف وسبعين وثلثمائة، انتهى كلام الشيخ"},
+{"y":371,"month":7,"day":1,"by":"al-Dhahabi","e":1835,"q":"توفي في غرة شهر رجب سنة إحدى وسبعين"},
+{"y":371,"month":7,"by":"Hamzah al-Sahmi","e":3282,"q":"رجب سنة إحدى وسبعين وثلاث مائة"},
+{"y":371,"e":4130,"q":"مات سنة إحدى وسبعين وثلثمائة"},
+{"y":371,"month":7,"e":6230,"q":"توفي في رجب سنة إحدى وسبعين وثلاثمائة"}],
+"diedCity":[
+{"city":"jurjan","e":48,"q":"دخلت جرجان قاصدا إليه وهو حي فمات قبل أن ألقاه"}],
+"homes":[
+{"city":"jurjan","e":455,"q":"إمام أهل جرجان والمرجوع إليه فى الفقه والحديث"}],
+"stays":[
+{"city":"nasa","from":294,"sure":true,"say":"Abu Bakr travels to al-Hasan ibn Sufyan in Nasa, his first journey for hadith.","en":"and they sent my maternal uncle with me to Nasa, to al-Hasan ibn Sufyan, and that was my first journey for hadith, and I returned. Our shaykh al-Dhahabi said: that was in the year [2]94","e":455,"q":"وأصحبونى خالى إلى نسا إلى الحسن بن سفيان فكان ذلك أول رحلتى فى الحديث ورجعت قال شيخنا الذهبى كان ذلك سنة أربع وتسعين"},
+{"city":"baghdad","from":296,"sure":true,"say":"Abu Bakr leaves for Baghdad in the company of a relative.","en":"then I went out to Baghdad in the year [2]96, and one of my relatives accompanied me","e":455,"q":"ثم خرجت إلى بغداد سنة ست وتسعين وصحبنى بعض أقربائى"}],
+"seen":[
+{"city":"kufah","e":455,"q":"وخلقا سواهم ببغداد والكوفة والبصرة والأنبار والأهواز والموصل"},
+{"city":"basrah","e":455,"q":"وخلقا سواهم ببغداد والكوفة والبصرة والأنبار والأهواز والموصل"},
+{"city":"anbar","e":455,"q":"وخلقا سواهم ببغداد والكوفة والبصرة والأنبار والأهواز والموصل"},
+{"city":"ahwaz","e":455,"q":"وخلقا سواهم ببغداد والكوفة والبصرة والأنبار والأهواز والموصل"},
+{"city":"mosul","e":455,"q":"وخلقا سواهم ببغداد والكوفة والبصرة والأنبار والأهواز والموصل"}]},
+{"p":86,"name":"Musa ibn Ishaq al-Khatmi","ar":"موسى بن إسحاق الخطمي","full":"Abu Bakr Musa ibn Ishaq al-Ansari al-Khatmi","about":"Qadi and hadith scholar, proverbial for scrupulousness in his judgements",
+"died":[
+{"y":296,"e":3166,"q":"توفي، رحمه الله، وقد قارب التسعين، سنة ست وتسعين ومائتين بالأهواز"}],
+"diedCity":[
+{"city":"ahwaz","e":3166,"q":"سنة ست وتسعين ومائتين بالأهواز"}],
+"homes":[
+{"city":"nishapur","e":3166,"q":"قاضي نيسابور، ولي قضاء الأهواز"},
+{"city":"ahwaz","e":3166,"q":"قاضي نيسابور، ولي قضاء الأهواز"}],
+"stays":[
+{"city":"rayy","from":286,"sure":true,"say":"Musa ibn Ishaq sits as judge in Rayy.","en":"I attended the session of Musa ibn Ishaq in Rayy in the year 286","e":3166,"q":"حضرت مجلس موسى بن إسحاق بالري، سنة ست وثمانين ومائتين"}],
+"same":88},
+{"p":87,"name":"Muhammad ibn 'Ali al-Bajali","ar":"محمد بن علي البجلي","full":"Abu 'Abd Allah Muhammad ibn 'Ali al-Qayrawani","about":"Among the leading Shafi'is of the Maghrib, student of al-Rabi'",
+"homes":[
+{"city":"qayrawan","byName":true,"e":2736,"q":"أبو عبد الله، محمد بن علي البجلي القيرواني، من أهل المغرب"}],
+"fiqh":[
+{"name":"al-Rabi' al-Muradi","ar":"الربيع المرادي","e":3165,"q":"تفقه على الربيع بن سليمان، وروى عنه"}]},
+{"p":88,"name":"Musa ibn Ishaq al-Khatmi","ar":"موسى بن إسحاق الخطمي","full":"Abu Bakr Musa al-Ansari al-Khatmi","about":"Qadi of al-Ahwaz and hadith scholar, proverbial for scrupulousness",
+"born":[
+{"y":210,"e":2230,"q":"ولد سنة عشر ومائتين"}],
+"died":[
+{"y":297,"month":1,"spelled":true,"by":"al-Dhahabi","e":2230,"q":"وذلك في المحرم سنة سبع وتسعين ومائتين، أي بتأخير السين من الثانية"}],
+"diedCity":[
+{"city":"ahwaz","e":2230,"q":"وتوفي بالأهواز وله سبع وثمانون سنة"}],
+"homes":[
+{"city":"ahwaz","e":2230,"q":"وتولى القضاء بالأهواز"}],
+"same":86},
+{"p":89,"name":"Muhammad ibn 'Asim al-Isbahani","ar":"محمد بن عاصم الأصبهاني","full":"Abu 'Abd Allah Muhammad ibn 'Asim al-Isbahani","about":"Jurist and court scribe who wrote many books",
+"died":[
+{"y":299,"e":432,"q":"توفى سنة تسع وتسعين ومائتين"},
+{"y":299,"e":2175,"q":"وتوفي في سنة تسع وتسعين ومائتين"},
+{"y":299,"by":"Abu al-Shaykh","e":3161,"q":"وتوفي سنة تسع وتسعين ومائتين"},
+{"y":299,"e":4048,"q":"مات سنة تسع وتسعين ومائتين"},
+{"y":299,"e":5600,"q":"مات سنة تسع وتسعين ومائتين"}],
+"homes":[
+{"city":"isfahan","byName":true,"e":432,"q":"محمد بن عاصم بن يحيى أبو عبد الله الأصبهانى كاتب القاضى"}],
+"seen":[
+{"city":"fustat","e":3161,"q":"رحل إلى مصر، وأخذ الفقه عن أصحاب الشافعي"}]}
+]

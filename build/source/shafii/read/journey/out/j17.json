@@ -1,0 +1,417 @@
+[
+ {
+  "p": 1983,
+  "stays": [],
+  "leave": {
+   "alexandria": "heard hadith there, no year or order",
+   "aleppo": "heard hadith there, no year or order",
+   "hamah": "heard hadith there, no year or order",
+   "hims": "heard hadith there, no year or order",
+   "balabakk": "heard hadith there, no year or order",
+   "tripoli-sham": "heard hadith there, no year or order"
+  }
+ },
+ {
+  "p": 1986,
+  "stays": [],
+  "leave": {
+   "makkah": "one year beside the Sanctuary, no order given"
+  }
+ },
+ {
+  "p": 1988,
+  "stays": [],
+  "leave": {
+   "makkah": "lived beside the Sanctuary, no years or order",
+   "madinah": "stayed there, no years or order"
+  }
+ },
+ {
+  "p": 2006,
+  "stays": [],
+  "leave": {
+   "makkah": "lived beside the Sanctuary, no years or order"
+  }
+ },
+ {
+  "p": 2007,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 771,
+    "to": 773,
+    "e": 6883,
+    "q": "وبدمشق والقاهرة على قاضيهما أبي البقاء السبكي",
+    "say": "Jamal al-Din Ibn Zahira studies fiqh in Cairo with Abu al-Baqa' al-Subki.",
+    "en": "And in Damascus and Cairo [he studied fiqh] with their judge, Abu al-Baqa' al-Subki.",
+    "note": "The book gives no years. Abu al-Baqa' was chief judge in Cairo for about seven years and moved to Damascus early in 775."
+   },
+   {
+    "city": "damascus",
+    "from": 775,
+    "to": 776,
+    "e": 6883,
+    "q": "وبدمشق على عماد الدين الحسباني وبحلب على الشيخ شهاب الدين الأذرعي",
+    "say": "Jamal al-Din Ibn Zahira studies fiqh in Damascus with 'Imad al-Din al-Husbani.",
+    "en": "And in Damascus with 'Imad al-Din al-Husbani, and in Aleppo with Shaykh Shihab al-Din al-Adhra'i.",
+    "note": "The book gives no years. He studied in Damascus also with Abu al-Baqa', who came there in 775. Al-Husbani passed away in 778."
+   },
+   {
+    "city": "aleppo",
+    "from": 777,
+    "to": 777,
+    "e": 6883,
+    "q": "وبحلب على الشيخ شهاب الدين الأذرعي",
+    "q2": "وتصدى للتدريس نحو أربعين سنة",
+    "say": "Jamal al-Din Ibn Zahira studies fiqh in Aleppo with Shihab al-Din al-Adhra'i.",
+    "en": "And in Aleppo with Shaykh Shihab al-Din al-Adhra'i.",
+    "note": "The book gives no year. He taught for about forty years and passed away in 817, so his study falls before 777 or close to it."
+   }
+  ],
+  "leave": {
+   "alexandria": "heard hadith there, no order given",
+   "jerusalem": "heard hadith there, no order given"
+  }
+ },
+ {
+  "p": 2008,
+  "stays": [
+   {
+    "city": "karizin",
+    "from": 749,
+    "to": 754,
+    "e": 6889,
+    "q": "ولد في سنة تسع وعشرين بكارزين من أعمال شيراز وتفقه ببلاده",
+    "say": "Majd al-Din al-Firuzabadi studies in his homeland.",
+    "en": "He was born in the year twenty nine [729] in Karizin, in the district of Shiraz, and studied fiqh in his homeland.",
+    "note": "The book says he studied at home and came to al-Sham in 755 or the year after, so the map keeps him there until then."
+   },
+   {
+    "city": "damascus",
+    "from": 755,
+    "to": 756,
+    "e": 6889,
+    "q": "وقدم الشام بعد الخمسين إما سنة خمس أو في السنة التي بعدها وسمع بها الحديث",
+    "say": "Majd al-Din al-Firuzabadi comes to al-Sham and hears hadith.",
+    "en": "He came to al-Sham after the year fifty, either in the year [seven hundred and fifty] five or in the year after it, and heard hadith there.",
+    "note": "The book gives 755 or 756 and names al-Sham. It has him in Damascus in 757."
+   },
+   {
+    "city": "jerusalem",
+    "from": 758,
+    "to": 759,
+    "e": 6889,
+    "q": "ودخل القدس وسمع من الحافظ صلاح الدين العلائي ثم دخل مصر",
+    "say": "Majd al-Din al-Firuzabadi hears hadith in Jerusalem from Salah al-Din al-'Ala'i.",
+    "en": "He entered Jerusalem and heard [hadith] from the hafiz Salah al-Din al-'Ala'i, then he entered Egypt.",
+    "note": "The book gives the order and no year. Al-'Ala'i passed away in Jerusalem in 761."
+   },
+   {
+    "city": "cairo",
+    "from": 760,
+    "to": 762,
+    "e": 6889,
+    "q": "ثم دخل مصر وسمع بها وقدم مكة وسمع بها ولقي جماعة من الفضلاء",
+    "say": "Majd al-Din al-Firuzabadi hears hadith in Egypt.",
+    "en": "Then he entered Egypt and heard [hadith] there, and he came to Makkah, heard there and met a number of learned men.",
+    "note": "The book gives the order and no years. The map counts on from Jerusalem."
+   },
+   {
+    "city": "makkah",
+    "from": 763,
+    "to": 783,
+    "e": 6889,
+    "q": "وقدم مكة وسمع بها ولقي جماعة من الفضلاء وأخذ عنهم وأخذوا عنه",
+    "say": "Majd al-Din al-Firuzabadi comes to Makkah, where he learns and teaches.",
+    "en": "He came to Makkah, heard [hadith] there and met a number of learned men. He learned from them and they learned from him.",
+    "note": "The book places Makkah after Egypt and gives no years. It says he lived beside the two Sanctuaries, so the map keeps him in Makkah until India."
+   },
+   {
+    "city": "region:india",
+    "from": 784,
+    "to": 790,
+    "about": true,
+    "sure": false,
+    "e": 6889,
+    "q": "واتفق أنه قدم اليمن بعد التسعين من الهند",
+    "say": "Majd al-Din al-Firuzabadi is in India.",
+    "en": "It happened that he came to Yemen from India after the year ninety.",
+    "note": "The book says he came to Yemen from India after 790. How long he was in India is an estimate."
+   },
+   {
+    "city": "region:yemen",
+    "from": 791,
+    "to": 816,
+    "about": true,
+    "sure": false,
+    "e": 6889,
+    "q": "قدم اليمن بعد التسعين من الهند عقب وفاة القاضي جمال الدين الريمي",
+    "say": "Majd al-Din al-Firuzabadi comes to Yemen, where al-Ashraf Isma'il appoints him qadi.",
+    "en": "He came to Yemen after the year ninety, from India, following the passing of the qadi Jamal al-Din al-Raymi.",
+    "note": "The book says after 790. He held the post until he passed away, and often stayed in Makkah in those years."
+   }
+  ],
+  "leave": {
+   "madinah": "lived in the two sanctuaries at some time, no order given"
+  }
+ },
+ {
+  "p": 2013,
+  "stays": [
+   {
+    "city": "jerusalem",
+    "from": 777,
+    "to": 778,
+    "e": 6897,
+    "q": "ثم رحل إلى القدس فأخذ عن جماعة من علمائها ورحل إلى دمشق سنة تسع",
+    "say": "Shihab al-Din al-Ghazzi studies in Jerusalem with a number of its scholars.",
+    "en": "Then he travelled to Jerusalem and studied with a number of its scholars, and he travelled to Damascus in the year [seventy] nine.",
+    "note": "The book gives no year for Jerusalem. He went on to Damascus in 779, so the map places it just before."
+   },
+   {
+    "city": "damascus",
+    "from": 780,
+    "to": 800,
+    "e": 6897,
+    "q": "ورحل إلى دمشق سنة تسع بتقديم التاء وسبعين وهو فاضل فقرأ على المشايخ الموجودين",
+    "q2": "وجلس للإشغال بالجامع وأفتى وصنف",
+    "say": "Shihab al-Din al-Ghazzi stays in Damascus, studies, then teaches and gives fatwa.",
+    "en": "He travelled to Damascus in the year seventy nine [779], already learned, and studied with the shaykhs who were there.",
+    "note": "The book dates his studies in Damascus to 779, 783 and 791, then says he taught and gave fatwa there. The map joins these years."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2019,
+  "stays": [],
+  "leave": {
+   "damascus": "heard hadith there, no year or order"
+  }
+ },
+ {
+  "p": 2021,
+  "stays": [
+   {
+    "city": "region:egypt",
+    "from": 822,
+    "to": 822,
+    "e": 6915,
+    "q": "ثم ولي قضاء الديار المصرية من قبل المؤيد",
+    "say": "Shams al-Din al-Harawi is chief judge of Egypt for less than a year.",
+    "en": "Then he was appointed judge of Egypt by al-Mu'ayyad.",
+    "note": "This entry gives no year. Ibn Qadi Shuhba dates it to 822 in his entry on Jalal al-Din al-Bulqini and says it lasted under a year."
+   },
+   {
+    "city": "region:egypt",
+    "from": 827,
+    "to": 828,
+    "e": 6915,
+    "q": "كتابة السر بالديار المصرية مدة يسيرة ثم القضاء عوضا عن العلامة شهاب الدين ابن حجر مدة يسيرة",
+    "q2": "ثم رجع إلى القدس على تدريس الصلاحية وحج في تلك السنة",
+    "say": "Shams al-Din al-Harawi is head of the chancery in Egypt, then chief judge again.",
+    "en": "[He was appointed] head of the chancery in Egypt for a short while, then judge in place of the scholar Shihab al-Din Ibn Hajar for a short while.",
+    "note": "The book gives no year. The Sultan al-Ashraf ruled from 825, and al-Harawi was back in Jerusalem before he passed away in 829."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2022,
+  "stays": [
+   {
+    "city": "hamah",
+    "from": 804,
+    "to": 806,
+    "e": 6909,
+    "q": "وبعد الفتنة ولي القضاء بحماة مرتين",
+    "say": "Najm al-Din Ibn Hajji is judge of Hamah, twice.",
+    "en": "After the Fitna he was appointed judge in Hamah twice.",
+    "note": "The Fitna is the coming of Timur to al-Sham in 803. The book places Hamah after it and before his judgeship in Damascus in 809."
+   },
+   {
+    "city": "tripoli-sham",
+    "from": 807,
+    "to": 808,
+    "e": 6909,
+    "q": "وولي قضاء طرابلس أيضا مرتين ولم يذهب إليها في الثانية وولي القضاء بدمشق في شهر ربيع الآخر سنة تسع وثمانمائة",
+    "say": "Najm al-Din Ibn Hajji is judge of Tripoli.",
+    "en": "He was also appointed judge of Tripoli twice, and he did not go there the second time. He was appointed judge in Damascus in the month of Rabi' al-Akhir 809.",
+    "note": "The book places Tripoli after Hamah and before his judgeship in Damascus in 809. The years are estimates."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2023,
+  "stays": [],
+  "leave": {
+   "makkah": "lived beside the Sanctuary several times, no years given"
+  }
+ },
+ {
+  "p": 2027,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 777,
+    "to": 797,
+    "e": 6895,
+    "q": "وقدم مصر في آخر دولة الأشرف واشتغل على الشيخ سراج الدين البلقيني",
+    "say": "Zayn al-Din al-Qimani comes to Cairo and studies with Siraj al-Din al-Bulqini.",
+    "en": "He came to Misr at the end of the reign of al-Ashraf and studied with Shaykh Siraj al-Din al-Bulqini.",
+    "note": "The book gives the reign and not the year. Al-Ashraf Sha'ban ruled until 778."
+   },
+   {
+    "city": "jerusalem",
+    "from": 798,
+    "to": 805,
+    "e": 6895,
+    "q": "وولي تدريس الصلاحية بالقدس عوضا عن الشيخ شمس الدين الجزري لما سافر إلى بلاد الروم",
+    "q2": "واستمرت بيده بعد الفتنة مدة",
+    "say": "Zayn al-Din al-Qimani teaches at al-Salahiyyah in Jerusalem.",
+    "en": "He was appointed to teach at al-Salahiyyah in Jerusalem in place of Shaykh Shams al-Din al-Jazari, when al-Jazari travelled to the lands of al-Rum.",
+    "note": "Al-Jazari left for al-Rum in 798. The book says he kept the post for a time after the Fitna, which was in 803."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2029,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 790,
+    "to": 792,
+    "e": 6910,
+    "q": "قدم دمشق ونزل بالمدرسة البادرائية وأخذ عن القرشي وابن الشريشي وغيرهما",
+    "say": "Badr al-Din Ibn al-'Asyati studies in Damascus and lives at the Badhara'iyyah school.",
+    "en": "He came to Damascus, stayed at the Badhara'iyyah school and studied with al-Qurashi, Ibn al-Sharishi and others.",
+    "note": "The book gives no year. His teachers there passed away in 792 and 795, and after this he lived in his home town."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2033,
+  "stays": [
+   {
+    "city": "bayt-ruha",
+    "from": 804,
+    "to": 806,
+    "e": 6920,
+    "q": "فذهب إلى بيت روحا فأقام بها مدة ثم سافر إلى مصر",
+    "q2": "فلما وقعت الفتنة افتقر فاحتاج أن يقيم بقرية",
+    "say": "Muhyi al-Din al-Qibabi lives in the village of Bayt Ruha for a time.",
+    "en": "So he went to Bayt Ruha and lived there for a time, then he travelled to Egypt.",
+    "note": "The book places this after the Fitna, which was in 803. He was back in Damascus and deputy judge there in 811.",
+    "over": true
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2045,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 390,
+    "to": 391,
+    "e": 57,
+    "q": "وقدم بغداد في أيام الشيخ أبي حامد الإسفرايني",
+    "say": "Abu 'Abd Allah al-Hannati comes to Baghdad and teaches hadith there.",
+    "en": "And he came to Baghdad in the days of Shaykh Abu Hamid al-Isfarayini.",
+    "note": "The book gives no year. Abu Hamid taught in Baghdad from 370 until he passed away in 406, so the year is an estimate within that time."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2077,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 391,
+    "to": 394,
+    "e": 669,
+    "q": "قدم بغداد شابا فتفقه على الشيخ أبي حامد الإسفرايني",
+    "say": "Abu al-Fadl al-Sarakhsi studies fiqh in Baghdad with Abu Hamid al-Isfarayini.",
+    "en": "He came to Baghdad as a young man and studied fiqh with Shaykh Abu Hamid al-Isfarayini.",
+    "note": "He was born about 370 and came as a young man, so the map works the years out from his age. Abu Hamid passed away in 406."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2078,
+  "stays": [],
+  "leave": {
+   "region:khurasan": "judge there more than once, only a region and his own town is in it"
+  }
+ },
+ {
+  "p": 2186,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 550,
+    "to": 552,
+    "e": 1040,
+    "q": "قدم بغداد وولي تدريس النظامية وكان يعظ بها وبجامع القصر",
+    "q2": "خرج إلى أصبهان من بغداد فنزل قرية بين همذان والكرج",
+    "say": "Sadr al-Din al-Khujandi teaches at al-Nizamiyyah in Baghdad and preaches there.",
+    "en": "He came to Baghdad and was appointed to teach at al-Nizamiyyah, and he used to preach there and in the Palace mosque.",
+    "note": "The book gives no year for his coming. He passed away in Shawwal 552 on the road from Baghdad to Isfahan, so the map counts back."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2239,
+  "stays": [],
+  "leave": {
+   "damascus": "only passed through in 647 on his way to Egypt"
+  }
+ },
+ {
+  "p": 2271,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 447,
+    "to": 448,
+    "e": 3532,
+    "q": "وبمصر أبا الحسن الطفال، وعبد الملك بن مسكين",
+    "say": "Abu Mansur al-Arrajani hears hadith in Misr from Abu al-Hasan al-Taffal.",
+    "en": "And in Misr [he heard] Abu al-Hasan al-Taffal and 'Abd al-Malik ibn Miskin.",
+    "note": "The book gives no year. Al-Taffal passed away in Misr in 448, so the visit falls before that."
+   },
+   {
+    "city": "balkh",
+    "from": 487,
+    "to": 489,
+    "e": 3532,
+    "q": "وقدم بلخ فحدث بها، وروى عنه أبو شجاع عمر البسطامي",
+    "say": "Abu Mansur al-Arrajani comes to Balkh and teaches hadith there.",
+    "en": "And he came to Balkh and taught hadith there, and Abu Shuja' 'Umar al-Bistami transmitted from him.",
+    "note": "The book gives no year. Abu Shuja' was born in Balkh in 475, so the visit falls late in the life of Abu Mansur."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 2782,
+  "stays": [],
+  "leave": {
+   "alexandria": "short journeys for trade, not a stay"
+  }
+ },
+ {
+  "p": 2784,
+  "stays": [],
+  "leave": {
+   "makkah": "lived beside the Sanctuary several times, no years given; the Hajj of 801 was a visit",
+   "damascus": "heard hadith there, no year or order"
+  }
+ }
+]

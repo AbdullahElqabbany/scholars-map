@@ -1,0 +1,657 @@
+[
+ {
+  "p": 960,
+  "stays": [],
+  "leave": {
+   "bukhara": "he went in from his village to narrate and came back, no move"
+  }
+ },
+ {
+  "p": 961,
+  "stays": [],
+  "leave": {
+   "baghdad": "heard there before 339, no order given"
+  }
+ },
+ {
+  "p": 962,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 341,
+    "to": 341,
+    "e": 962,
+    "q": "ورحل إلى العراق وهو بن عشرين وحج ثم جال في خراسان وما وراء النهر",
+    "say": "Al-Hakim makes Hajj on his first journey, at the age of twenty.",
+    "en": "He travelled to Iraq when he was twenty and made Hajj, then he went around Khurasan and the lands beyond the river [Oxus].",
+    "note": "The book gives his age, not the year. He was born in 321, so he was twenty in 341."
+   }
+  ]
+ },
+ {
+  "p": 963,
+  "stays": [],
+  "leave": {
+   "marw": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 967,
+  "stays": [],
+  "leave": {
+   "isfahan": "heard there, only listed, no order given",
+   "basrah": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 968,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 358,
+    "to": 360,
+    "e": 968,
+    "q": "نا عبد الله بن عمر بن محمد القاضي بأصبهان",
+    "q2": "سمعت الجارودي يقول رحلت إلى الطبراني فقربني وادناني",
+    "say": "Al-Jarudi travels to al-Tabarani in Isfahan, who welcomes him and keeps him close.",
+    "en": "'Abdullah ibn 'Umar ibn Muhammad, the judge, narrated to us in Isfahan.",
+    "note": "Al-Jarudi says that he travelled to al-Tabarani, but gives no year. Al-Tabarani lived in Isfahan until he passed away in 360."
+   }
+  ]
+ },
+ {
+  "p": 970,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 383,
+    "to": 384,
+    "e": 970,
+    "q": "وارتحل بولده محمد إلى مصر فلقي أبا بكر المهندس وطبقته",
+    "q2": "ورحل متأخرا فلقي المهندس وأبا العلاء بن ماهان",
+    "say": "Ibn al-Baji travels to Egypt with his son Muhammad and meets its scholars.",
+    "en": "He travelled with his son Muhammad to Egypt, and met Abu Bakr al-Muhandis and those of his generation.",
+    "note": "The book says only that he travelled late in life. Abu Bakr al-Muhandis passed away in 385, so the map puts Egypt just before."
+   }
+  ]
+ },
+ {
+  "p": 971,
+  "stays": [],
+  "leave": {
+   "baghdad": "heard there, only listed, no order given",
+   "basrah": "heard there, only listed, no order given",
+   "kufah": "heard there, only listed, no order given",
+   "marw": "heard there, only listed, no order given",
+   "jurjan": "heard there, only listed, no order given",
+   "herat": "heard there, only listed, no order given",
+   "dinawar": "heard there, only listed, no order given",
+   "makkah": "heard there, only listed, no order given",
+   "madinah": "heard there, only listed, no order given",
+   "nishapur": "heard there, only listed, no order given",
+   "hamadhan": "heard there, only listed, no order given",
+   "nahavand": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 974,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 354,
+    "to": 355,
+    "e": 974,
+    "q": "انا أحمد بن إسحاق بأصبهان",
+    "q2": "وكانت رحلته في سنة أربع وخمسين وثلاث مائة",
+    "say": "Abu Bakr al-Isfarayini is in Isfahan on his journey for hadith.",
+    "en": "Ahmad ibn Ishaq informed us in Isfahan.",
+    "note": "The book dates his journey to 354. It names Isfahan only in a chain of narration, so the map puts it on that journey."
+   }
+  ]
+ },
+ {
+  "p": 975,
+  "stays": [],
+  "leave": {
+   "isfahan": "heard there, only listed, no order given",
+   "baghdad": "heard there, only listed, no order given",
+   "jurjan": "heard there, only listed, no order given",
+   "nishapur": "heard there, only listed, no order given",
+   "marw": "heard there, only listed, no order given",
+   "bukhara": "heard there, only listed, no order given",
+   "basrah": "heard there, only listed, no order given",
+   "wasit": "heard there, only listed, no order given",
+   "nasaf": "al-Mustaghfiri wrote from him there, no year or order"
+  }
+ },
+ {
+  "p": 976,
+  "stays": [],
+  "leave": {
+   "baghdad": "heard there, only listed, no order given",
+   "jurjan": "heard there, only listed, no order given",
+   "herat": "heard there, only listed, no order given",
+   "fustat": "heard there, only listed, no order given",
+   "nishapur": "with Abu Nu'aym there, no year or order",
+   "isfahan": "with Abu Nu'aym there, no year or order",
+   "tustar": "seen only in a chain, no order given"
+  }
+ },
+ {
+  "p": 977,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 398,
+    "to": 400,
+    "e": 977,
+    "q": "سافر الكثير وكتب ببغداد عن أصحاب أبي سعيد الحراني",
+    "q2": "صلى عليه أبو حامد الإسفراييني وكان وصية",
+    "say": "Abu Mas'ud al-Dimashqi spends his last years in Baghdad.",
+    "en": "He travelled much, and wrote in Baghdad from the companions of Abu Sa'id al-Harrani.",
+    "note": "The book does not name the city where he passed away. Abu Hamid al-Isfarayini of Baghdad prayed over him and was his executor, so the map ends his life there."
+   }
+  ],
+  "leave": {
+   "wasit": "heard there, only listed, no order given",
+   "kufah": "heard there, only listed, no order given",
+   "isfahan": "heard there, only listed, no order given",
+   "basrah": "heard there, only listed, no order given",
+   "nishapur": "heard there, only listed, no order given",
+   "ahwaz": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 978,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 411,
+    "to": 412,
+    "e": 978,
+    "q": "ورحل رحلات كثيرة إلى أصبهان وما وراء النهر ومصر والحجاز",
+    "q2": "قال أبو إسحاق الحبال توفي الماليني يوم الثلاثاء السابع عشر من شوال سنة اثنتي عشرة وأربع مائة",
+    "say": "Al-Malini spends the end of his life in Egypt.",
+    "en": "He made many journeys, to Isfahan, the lands beyond the river [Oxus], Egypt and the Hijaz.",
+    "note": "This book does not name the city where he passed away. Its exact date comes from al-Habbal, the hadith master of Egypt, and other books say it was in Egypt."
+   }
+  ],
+  "leave": {
+   "isfahan": "several journeys after 364, no order given"
+  }
+ },
+ {
+  "p": 979,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 389,
+    "to": 390,
+    "e": 979,
+    "q": "ولحق ببغداد عيسى بن الوزير وطبقته",
+    "say": "Abu Hazim al-'Abdawi hears in Baghdad from 'Isa ibn al-Wazir.",
+    "en": "And in Baghdad he reached 'Isa ibn al-Wazir [in his lifetime] and those of his generation.",
+    "note": "The book gives no year here. It dates the passing of 'Isa ibn al-Wazir to 391, so the map puts Baghdad just before."
+   }
+  ],
+  "leave": {
+   "herat": "travelled there, no year or order given",
+   "jurjan": "travelled there, no year or order given"
+  }
+ },
+ {
+  "p": 980,
+  "stays": [
+   {
+    "city": "isfarayin",
+    "from": 369,
+    "to": 369,
+    "e": 980,
+    "q": "دخلت اسفرايين ومعي ثلاثة دنانير ودرهم فضاعت الدنانير وبقي الدرهم",
+    "q2": "وآخذ من بشر بن أحمد جزءا فأكتبه وأفرغه بالعشي فكتبت ثلاثين جزءا",
+    "say": "Al-Barqani writes thirty volumes of hadith in Isfarayin, living on one dirham of bread.",
+    "en": "I entered Isfarayin with three dinars and a dirham. The dinars were lost and the dirham remained.",
+    "note": "The book gives no year. He was writing there from Bishr ibn Ahmad, who passed away in 370."
+   }
+  ],
+  "leave": {
+   "jurjan": "heard there, only listed, no order given",
+   "herat": "heard there, only listed, no order given",
+   "nishapur": "heard there, only listed, no order given",
+   "damascus": "heard there, only listed, no order given",
+   "fustat": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 982,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 353,
+    "to": 354,
+    "e": 982,
+    "q": "والذي ضبطه له الصحيح بمكة على أبي زيد صاحبه أبو محمد الأصيلي",
+    "q2": "ارتحل سنة اثنتين وخمسين فغاب خمسة أعوام",
+    "say": "Al-Qabisi hears Sahih al-Bukhari in Makkah from Abu Zayd al-Marwazi.",
+    "en": "The one who set down the Sahih exactly for him in Makkah, [as read] to Abu Zayd, was his companion Abu Muhammad al-Asili.",
+    "note": "The book dates the whole journey, five years from 352. The years in each city are an estimate."
+   },
+   {
+    "city": "fustat",
+    "from": 355,
+    "to": 356,
+    "e": 982,
+    "q": "وبمصر عن حمزة بن محمد الحافظ وأبي زيد المروزي وهذه الطبقة",
+    "q2": "ارتحل سنة اثنتين وخمسين فغاب خمسة أعوام",
+    "say": "Al-Qabisi studies in Egypt with the hadith master Hamzah ibn Muhammad.",
+    "en": "And in Egypt [he learned] from Hamzah ibn Muhammad, the hadith master, Abu Zayd al-Marwazi and others of that generation.",
+    "note": "The book dates the whole journey, five years from 352. It does not say whether Egypt came before or after Makkah."
+   }
+  ]
+ },
+ {
+  "p": 987,
+  "stays": [],
+  "leave": {
+   "bukhara": "travelled there, only listed, no order given",
+   "samarqand": "travelled there, only listed, no order given",
+   "herat": "travelled there, only listed, no order given",
+   "jurjan": "travelled there, only listed, no order given",
+   "rayy": "travelled there, only listed, no order given"
+  }
+ },
+ {
+  "p": 989,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 385,
+    "to": 387,
+    "e": 989,
+    "q": "وعرض بالأندلس علي أبي الحسن علي بن محمد بن بشر وبمصر علي عبد الله بن الحسين يعني السامري ودخل الشام والعراق وخراسان",
+    "say": "'Atiyyah ibn Sa'id recites the Quran in Egypt to 'Abdullah ibn al-Husayn al-Samarri.",
+    "en": "He recited [the Quran] in Andalus to Abu al-Hasan 'Ali ibn Muhammad ibn Bishr and in Egypt to 'Abdullah ibn al-Husayn, that is al-Samarri, and he entered Sham, Iraq and Khurasan.",
+    "note": "The book gives the order, not the years. Al-Samarri passed away in 386, a date from outside this book."
+   },
+   {
+    "city": "baghdad",
+    "from": 403,
+    "to": 405,
+    "e": 989,
+    "q": "صحبته مدة ببغداد وكان من الإيثار والكرم على أمر عظيم",
+    "q2": "يتفق لنا كل يوم من يطعمنا ويسقينا إلى مكة",
+    "say": "'Atiyyah ibn Sa'id lives for a time in Baghdad, giving away what he has.",
+    "en": "I kept his company for a time in Baghdad, and he was extraordinary in generosity and in putting others before himself.",
+    "note": "The book says only \"for a time\". It puts Baghdad right before his journey to Makkah, where he passed away about 408."
+   },
+   {
+    "city": "makkah",
+    "from": 406,
+    "to": 408,
+    "e": 989,
+    "q": "وحدث بصحيح البخاري بمكة وكان يتكلم على الرجال وأحوالهم فيتعجب من حضر",
+    "q2": "وتوفي بمكة سنة ثمان وأربع مائة أو نحوها",
+    "say": "'Atiyyah ibn Sa'id teaches Sahih al-Bukhari in Makkah.",
+    "en": "He narrated Sahih al-Bukhari in Makkah, and he would speak about the narrators and their lives, and those present would marvel.",
+    "note": "The book gives no year for his arrival. He came from Baghdad and passed away in Makkah about 408."
+   }
+  ],
+  "leave": {
+   "qayrawan": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 990,
+  "stays": [],
+  "leave": {
+   "isfahan": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan",
+   "rayy": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan",
+   "baghdad": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan",
+   "basrah": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan",
+   "kufah": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan",
+   "wasit": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan",
+   "ahwaz": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan",
+   "fustat": "on the journey that began in 368, cities only listed, and inside the dated stay in Jurjan"
+  }
+ },
+ {
+  "p": 991,
+  "stays": [
+   {
+    "city": "cordoba",
+    "from": 375,
+    "to": 377,
+    "e": 991,
+    "q": "وبقرطبة مع صاحبه أبي إسحاق من أبي جعفر بن عون الله وأبي عبد الله بن مفرج",
+    "say": "Ibn Maymun al-Tulaytuli studies in Cordoba with his companion Ibn Shinzir.",
+    "en": "And in Cordoba [he heard], with his companion Abu Ishaq, from Abu Ja'far ibn 'Awn Allah and Abu 'Abdullah ibn Mufarrij.",
+    "note": "The book puts Cordoba before the journey to the East. Ibn 'Awn Allah passed away in 378, a date from outside this book."
+   },
+   {
+    "city": "makkah",
+    "from": 380,
+    "to": 380,
+    "e": 991,
+    "q": "إلى المشرق فحجا وسمعا من أبي بكر المهندس وأبي عدي عبد العزيز بن علي",
+    "q2": "ثم رجع بن ميمون إلى بلده ورحل الناس إليه",
+    "say": "Ibn Maymun al-Tulaytuli makes Hajj with his companion Ibn Shinzir.",
+    "en": "[They travelled] to the East, and the two made Hajj and heard from Abu Bakr al-Muhandis and Abu 'Adi 'Abd al-'Aziz ibn 'Ali.",
+    "note": "The book gives no year for the Hajj. Abu 'Adi of Egypt, whom they heard on that journey, passed away in 381."
+   }
+  ]
+ },
+ {
+  "p": 992,
+  "stays": [
+   {
+    "city": "cordoba",
+    "from": 375,
+    "to": 377,
+    "e": 992,
+    "q": "سمعا بطليطلة من لحقا بها وبقرطبة ومصر والحجاز",
+    "say": "Ibn Shinzir studies in Cordoba with his companion Ibn Maymun.",
+    "en": "The two heard in Toledo from those they reached there, and in Cordoba, Egypt and the Hijaz.",
+    "note": "The entry of his companion Ibn Maymun puts Cordoba before their journey to the East. Their teacher Ibn 'Awn Allah passed away in 378, a date from outside this book."
+   },
+   {
+    "city": "fustat",
+    "from": 379,
+    "to": 379,
+    "e": 992,
+    "q": "سمعا بطليطلة من لحقا بها وبقرطبة ومصر والحجاز",
+    "say": "Ibn Shinzir hears hadith in Egypt with his companion Ibn Maymun.",
+    "en": "The two heard in Toledo from those they reached there, and in Cordoba, Egypt and the Hijaz.",
+    "note": "The book gives no year. With Ibn Maymun he heard from Abu 'Adi of Egypt, who passed away in 381."
+   },
+   {
+    "city": "makkah",
+    "from": 380,
+    "to": 380,
+    "e": 992,
+    "q": "سمعا بطليطلة من لحقا بها وبقرطبة ومصر والحجاز",
+    "say": "Ibn Shinzir makes Hajj with his companion Ibn Maymun.",
+    "en": "The two heard in Toledo from those they reached there, and in Cordoba, Egypt and the Hijaz.",
+    "note": "The entry of his companion Ibn Maymun says the two made Hajj on their journey to the East. The year is worked out from their teachers in Egypt."
+   }
+  ]
+ },
+ {
+  "p": 993,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 357,
+    "to": 358,
+    "e": 993,
+    "q": "أنا محمد بن علي بن حبيش ببغداد",
+    "q2": "ولد سنة ست وثلاثين وثلاث مائة",
+    "say": "Abu Nu'aym al-Asbahani hears hadith in Baghdad.",
+    "en": "Muhammad ibn 'Ali ibn Hubaysh informed us in Baghdad.",
+    "note": "The book gives no year. Abu Nu'aym was born in 336, and Ibn Hubaysh passed away in 359, a date from outside this book."
+   }
+  ]
+ },
+ {
+  "p": 994,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 380,
+    "to": 380,
+    "e": 994,
+    "q": "وحج فأخذ عن أبي طاهر محمد بن محمد العجيفي بمكة",
+    "say": "Al-Talamanki makes Hajj and studies in Makkah.",
+    "en": "He made Hajj, and learned from Abu Tahir Muhammad ibn Muhammad al-'Ujayfi in Makkah.",
+    "note": "The book gives the order, not the years. On this journey he heard in Egypt from al-Jawhari, who passed away in 381, a date from outside this book."
+   },
+   {
+    "city": "madinah",
+    "from": 381,
+    "to": 381,
+    "e": 994,
+    "q": "ويحيى بن الحسين المطلبي بالمدينة",
+    "q2": "وحج فأخذ عن أبي طاهر",
+    "say": "Al-Talamanki studies in Madinah with Yahya ibn al-Husayn al-Muttalibi.",
+    "en": "And [from] Yahya ibn al-Husayn al-Muttalibi in Madinah.",
+    "note": "The book names Madinah right after his Hajj and gives no year."
+   },
+   {
+    "city": "damietta",
+    "from": 382,
+    "to": 382,
+    "e": 994,
+    "q": "وبدمياط عن محمد بن يحيى بن عمار",
+    "say": "Al-Talamanki hears hadith in Damietta on his way home.",
+    "en": "And in Damietta from Muhammad ibn Yahya ibn 'Ammar.",
+    "note": "The book gives no year. It names Damietta after his teachers in Egypt and before Qayrawan."
+   },
+   {
+    "city": "qayrawan",
+    "from": 383,
+    "to": 384,
+    "e": 994,
+    "q": "وبالقيروان عن أبي محمد بن أبي زيد وأحمد بن رحمون ورجع إلى الأندلس بعلم جم",
+    "say": "Al-Talamanki studies in Qayrawan with Ibn Abi Zayd, then returns to Andalus.",
+    "en": "And in Qayrawan from Abu Muhammad ibn Abi Zayd and Ahmad ibn Rahmun, and he returned to Andalus with abundant knowledge.",
+    "note": "The book gives no year. It puts Qayrawan last, before his return to Andalus."
+   }
+  ]
+ },
+ {
+  "p": 997,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 379,
+    "to": 381,
+    "e": 997,
+    "q": "وأبا الفضل الزهري وأبا الحسن الدارقطني وأبا عمر بن حيويه ببغداد",
+    "q2": "قال كنت ماشيا مع الدارقطني",
+    "say": "Abu Dharr al-Harawi studies in Baghdad with al-Daraqutni.",
+    "en": "And [he heard from] Abu al-Fadl al-Zuhri, Abu al-Hasan al-Daraqutni and Abu 'Umar ibn Hayyuwayh in Baghdad.",
+    "note": "The book gives no year. It dates the passing of Abu al-Fadl al-Zuhri to 381, so the map puts the stay just before."
+   }
+  ],
+  "leave": {
+   "sarakhs": "heard there, only listed, no order given",
+   "balkh": "heard there, only listed, no order given",
+   "marw": "heard there, only listed, no order given",
+   "basrah": "heard there, only listed, no order given",
+   "damascus": "heard there, only listed, no order given",
+   "fustat": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 1000,
+  "stays": [
+   {
+    "city": "nishapur",
+    "from": 385,
+    "to": 387,
+    "e": 1000,
+    "q": "وأبي طاهر بن خزيمة وزاهر بن أحمد الفقيه وإبراهيم بن محمد بن موسى السرخسي ونحوهم بنيسابور",
+    "q2": "صحب أبا عبد الله الحاكم وتخرج به",
+    "say": "Ibn Hamdan studies hadith in Nishapur and is trained by al-Hakim.",
+    "en": "And [he heard from] Abu Tahir ibn Khuzaymah, Zahir ibn Ahmad the jurist, Ibrahim ibn Muhammad ibn Musa al-Sarakhsi and their like in Nishapur.",
+    "note": "The book gives no year. He also heard there from al-Jawzaqi, who passed away in 388, so the map puts the study just before."
+   }
+  ],
+  "leave": {
+   "rayy": "heard there, only listed, no order given",
+   "baykand": "heard there, only listed, no order given",
+   "bukhara": "heard there, only listed, no order given",
+   "samarqand": "heard there, only listed, no order given",
+   "marw": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 1002,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 406,
+    "to": 409,
+    "e": 1002,
+    "q": "وخلقا بمصر وصحب عبد الغني وتخرج به ولحق ببغداد أبا الحسن بن مخلد البزاز",
+    "say": "Al-Suri studies in Egypt and is trained by 'Abd al-Ghani ibn Sa'id.",
+    "en": "And [he heard from] many in Egypt. He kept the company of 'Abd al-Ghani and was trained by him, and in Baghdad he reached Abu al-Hasan ibn Makhlad al-Bazzaz.",
+    "note": "The book puts Egypt before Baghdad and gives no year. 'Abd al-Ghani passed away in 409."
+   }
+  ]
+ },
+ {
+  "p": 1007,
+  "stays": [],
+  "leave": {
+   "makkah": "seen only in a chain, no order given"
+  }
+ },
+ {
+  "p": 1011,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 412,
+    "to": 413,
+    "e": 1011,
+    "q": "وبأصبهان من علي بن ميلة الفرضي وأبي سعيد النقاش",
+    "say": "Hibat Allah al-Shirazi hears hadith in Isfahan from Abu Sa'id al-Naqqash.",
+    "en": "And in Isfahan [he heard] from 'Ali ibn Milah al-Faradi and Abu Sa'id al-Naqqash.",
+    "note": "The book names Isfahan after Shiraz and gives no year. Abu Sa'id al-Naqqash passed away in 414."
+   },
+   {
+    "city": "baghdad",
+    "from": 414,
+    "to": 415,
+    "e": 1011,
+    "q": "وببغداد من أبي الحسين بن بشران وابن الفضل القطان وطائفة واستوطن مصر",
+    "say": "Hibat Allah al-Shirazi hears hadith in Baghdad from Abu al-Husayn ibn Bishran.",
+    "en": "And in Baghdad from Abu al-Husayn ibn Bishran, Ibn al-Fadl al-Qattan and a number of others, and he settled in Egypt.",
+    "note": "The book names Baghdad after Isfahan and before Egypt. Ibn Bishran passed away in 415, a date from outside this book."
+   },
+   {
+    "city": "fustat",
+    "from": 416,
+    "to": 425,
+    "e": 1011,
+    "q": "واستوطن مصر قال الخطيب كان ثقة بفهم",
+    "say": "Hibat Allah al-Shirazi settles in Egypt.",
+    "en": "He settled in Egypt. Al-Khatib said: He was reliable, with understanding.",
+    "note": "The book names Egypt after Baghdad as the place where he settled, and gives no year."
+   }
+  ]
+ },
+ {
+  "p": 1012,
+  "stays": [],
+  "leave": {
+   "seville": "heard there, only listed, no order given"
+  }
+ },
+ {
+  "p": 1014,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 411,
+    "to": 412,
+    "e": 1014,
+    "q": "وهلال بن محمد الحفار وأبا الحسين بن بشران وابن يعقوب الإيادي وعدة ببغداد",
+    "q2": "وارتحل إلى العراق والجبال والحجاز ثم صنف",
+    "say": "Al-Bayhaqi hears hadith in Baghdad from Hilal al-Haffar and others.",
+    "en": "And [he heard from] Hilal ibn Muhammad al-Haffar, Abu al-Husayn ibn Bishran, Ibn Ya'qub al-Iyadi and a number of others in Baghdad.",
+    "note": "The book puts the journey after his studies and before his writing. Hilal al-Haffar passed away in 414, a date from outside this book."
+   },
+   {
+    "city": "makkah",
+    "from": 413,
+    "to": 413,
+    "e": 1014,
+    "q": "والحسن بن أحمد بن فراس وطائفة بمكة",
+    "q2": "وارتحل إلى العراق والجبال والحجاز ثم صنف",
+    "say": "Al-Bayhaqi hears hadith in Makkah from al-Hasan ibn Ahmad ibn Firas and others.",
+    "en": "And [from] al-Hasan ibn Ahmad ibn Firas and a number of others in Makkah.",
+    "note": "The book gives no year. It names the Hijaz after Iraq on the same journey."
+   }
+  ],
+  "leave": {
+   "kufah": "heard there on the same journey, no order given"
+  }
+ },
+ {
+  "p": 1015,
+  "stays": [
+   {
+    "city": "nishapur",
+    "from": 415,
+    "to": 415,
+    "e": 1015,
+    "q": "وان خرجت إلى نيسابور ففيها جماعة فخرجت إلى نيسابور",
+    "q2": "واستشرت البرقاني في الرحلة إلى عبد الرحمن بن النحاس بمصر أو اخرج إلى نيسابور",
+    "say": "Al-Khatib al-Baghdadi travels to Nishapur, on the advice of his teacher al-Barqani.",
+    "en": "And if you go out to Nishapur, there is a group [of scholars] in it. So I went out to Nishapur.",
+    "note": "The book gives no year. He was choosing between Nishapur and Ibn al-Nahhas in Egypt, who passed away in 416, a date from outside this book."
+   },
+   {
+    "city": "makkah",
+    "from": 446,
+    "to": 446,
+    "e": 1015,
+    "q": "وقرأ بمكة على كريمة الصحيح في خمسة أيام",
+    "q2": "وكان مجيئه إلى دمشق سنة خمس وأربعين وأربع مائة ثم حج ثم قدم الشام سنة إحدى وخمسين",
+    "say": "Al-Khatib al-Baghdadi reads Sahih al-Bukhari in Makkah with Karimah in five days.",
+    "en": "In Makkah he read the Sahih with Karimah in five days.",
+    "note": "The book puts his Hajj after he came to Damascus in 445 and before he returned to Sham in 451."
+   }
+  ],
+  "leave": {
+   "isfahan": "heard there, only listed, no order given",
+   "dinawar": "heard there, only listed, no order given",
+   "hamadhan": "heard there, only listed, no order given",
+   "kufah": "heard there, only listed, no order given",
+   "rayy": "heard there, only listed, no order given",
+   "madinah": "only \"the two Sanctuaries\" in a list",
+   "jerusalem": "visits from Tyre, inside the dated stay there",
+   "anbar": "one student heard him there, no year or order"
+  }
+ },
+ {
+  "p": 1016,
+  "stays": [],
+  "leave": {
+   "valencia": "one story without a year, and it is not clear which al-Muzaffar is meant"
+  }
+ },
+ {
+  "p": 1017,
+  "stays": [],
+  "leave": {
+   "baghdad": "heard there, only listed, no order given",
+   "damascus": "heard there, only listed, no order given",
+   "nishapur": "heard there, only listed, no order given",
+   "herat": "heard there, only listed, no order given",
+   "astarabad": "heard there, only listed, no order given",
+   "basrah": "heard there, only listed, no order given",
+   "hamadhan": "heard there, only listed, no order given",
+   "fustat": "heard there, only listed, no order given",
+   "alexandria": "only named as the western end of his journeys"
+  }
+ },
+ {
+  "p": 1018,
+  "stays": [],
+  "leave": {
+   "damascus": "heard there, only listed, no order given",
+   "fustat": "gathered hadith in Egypt, no year or order"
+  }
+ },
+ {
+  "p": 1019,
+  "stays": [],
+  "leave": {
+   "rayy": "heard there, no year or order given",
+   "jerusalem": "seen only in a chain, no order given",
+   "fustat": "heard there, only listed, no order given"
+  }
+ }
+]

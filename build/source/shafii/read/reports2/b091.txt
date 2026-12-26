@@ -1,0 +1,25 @@
+New city keys
+razan (رازان): from the nisbah الرازانى only, [5754]. I believe it is a quarter of Barujird, western Iran, but the entry does not say so.
+bajah (باجة): Beja, southern Portugal (al-Andalus), from the nisbah الباجى only, [5834]. There is also a Bajah in Tunisia.
+iskaf (إسكاف بني الجنيد, printed الجنيد): Nahrawan district, Iraq, south-east of Baghdad, [5918].
+
+Same man: 2702 = 2741; 2703 = 2739; 2704 = 2728
+
+Entries that hold two men
+[5770] (2697): Ibn 'Asakir, and in the same line his kinsman "الحسن بن الحافظ" (only "تقدم أيضا"). Nothing recorded for the second.
+
+Doubtful points
+2725 [5862]: the book prints "سنة ست وثمانين" with no hundred and nothing in the entry fixes his lifetime. I wrote 486 from memory of other books, not from this text. Please check.
+2717 [5831]: 380 (about) rests on "قبل الثمانين وثلثمائة" plus "في تلك الأيام".
+2714 [5809]: the passing follows "قال ابن السمعانى" after a full stop, so I gave it by Ibn al-Sam'ani.
+2728 [5870]: "من بيت المقدس" is recorded as printed (home jerusalem), but he is of the Damascus Ibn 'Asakir family, so it may be a slip for a "house of" phrase.
+2731 [5900]: born 369 is worked out, 38 years old in 407.
+2695 [5764]: الصوصرى is probably a misprint for الصرصرى (Sarsar by Baghdad). No home recorded. "الحرم" read as Makkah.
+2735 [5919]: الباتنجى looks like a misprint for البامنجى (Bamanj, key bamain). No home recorded.
+2693 [5755]: المناشلى, place unknown. No home recorded.
+2715 [5813]: الكرخى could be more than one Karkh. No home recorded.
+2719 [5835]: only the nisbah اليمنى, a region, so no home.
+2722 [5845]: الجنزرودى, a village at Nishapur, given as nishapur by name.
+2720 [5836]: printed الشواقى, read as الشوافى (key shawafi).
+2733 [5906]: المصرى given as fustat by name. His century is not stated, so it could be cairo.
+2718 [5834]: a Maliki. The author himself says listing him as a Shafi'i does not hold.

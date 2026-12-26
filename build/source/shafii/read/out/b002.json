@@ -1,0 +1,217 @@
+[
+{"p":8,"name":"'Uthman al-Darimi","ar":"عثمان الدارمي","full":"'Uthman ibn Sa'id ibn Khalid al-Sijistani",
+ "about":"Hadith master of Herat, author of al-Musnad al-Kabir",
+ "died":[
+  {"y":280,"month":12,"e":448,"q":"توفى الدارمى رحمه الله فى ذى الحجة سنة ثمانين ومائتين"},
+  {"y":280,"month":12,"by":"al-Dhahabi","e":2274,"q":"وقال في «العبر»: توفي في ذي الحجة سنة ثمانين ومائتين"},
+  {"y":280,"month":12,"by":"Abu Ya'qub al-Qarrab","e":3155,"q":"وأبو يعقوب القراب: مات في ذي الحجة سنة ثمانين ومائتين"},
+  {"y":202,"how":"rejects","slip":"the word for eighty is missing; he was alive in 280","e":3155,"q":"ووهم من قال: سنة ثنتين ومائتين"},
+  {"y":280,"e":4044,"q":"مات سنة ثمانين ومائتين"},
+  {"y":282,"how":"rejects","e":4044,"q":"ووهم من قال سنة اثنتين وثمانين"}],
+ "homes":[
+  {"city":"sijistan","e":3155,"q":"وأنا لولا العلم لكنت بزازا، من بزازي سجستان"},
+  {"city":"herat","e":448,"q":"محدث هراة وأحد الأعلام الثقات"}],
+ "stays":[
+  {"city":"herat","from":280,"sure":true,"say":"'Uthman al-Darimi welcomes the student Ibn 'Abdus al-Tara'ifi in Herat.","en":"and I [Ibn 'Abdus al-Tara'ifi] entered Herat in Rabi' al-Awwal of the year two hundred and eighty, and he read the letter and welcomed me","e":3155,"q":"ودخلت هراة في ربيع الأول سنة ثمانين ومائتين، فقرأ الكتاب، ورحب بي"}],
+ "seen":[
+  {"city":"hims","e":448,"q":"سمع أبا اليمان الحمصى ويحيى الوحاظى وحيوة بن شريح بحمص"},
+  {"city":"fustat","e":448,"q":"ونعيم بن حماد وطبقتهم بمصر"},
+  {"city":"region:iraq","e":448,"q":"وموسى بن إسماعيل التبوذكى وخلقا بالعراق"},
+  {"city":"damascus","e":448,"q":"وهشام بن عمار وطائفة بدمشق"}],
+ "fiqh":[{"name":"al-Buwayti","ar":"البويطي","e":448,"q":"وشيخه فى الفقه البويطى"}]
+},
+{"p":9,"name":"'Ali ibn al-Madini","ar":"علي بن المديني","full":"'Ali ibn 'Abd Allah ibn Ja'far al-Sa'di",
+ "about":"Imam of hadith who wrote down al-Risalah from al-Shafi'i",
+ "born":[{"y":161,"e":414,"q":"مولده سنة إحدى وستين ومائة"}],
+ "died":[
+  {"y":234,"month":11,"day":28,"by":"al-Bukhari","e":414,"q":"وقال البخارى مات على بن المدينى ليومين بقيا من ذى القعدة سنة أربع وثلاثين ومائتين"},
+  {"y":233,"how":"rejects","e":414,"q":"وغلط من قال سنة ثلاث"}],
+ "diedCity":[{"city":"samarra","e":414,"q":"مات بسر من رأى فى ذى القعدة"}],
+ "homes":[{"city":"region:iraq","e":414,"q":"أن أقدم العراق وعلى بن عبد الله حى فأجالسه"}],
+ "seen":[{"city":"baghdad","e":414,"q":"كان ابن المدينى إذا قدم بغداد تصدر الحلقة"}]
+},
+{"p":10,"name":"Muhammad ibn al-Shafi'i","ar":"محمد بن الشافعي","full":"Muhammad ibn Muhammad ibn Idris al-Shafi'i",
+ "about":"Jurist in Egypt, a son of Imam al-Shafi'i",
+ "not":[394],
+ "died":[
+  {"y":231,"by":"Ibn Yunus","e":1810,"q":"كان فقيها، توفي بمصر سنة إحدى وثلاثين ومائتين"},
+  {"y":231,"by":"Ibn Yunus","e":3140,"q":"توفي بمصر سنة إحدى وثلاثين ومائتين"},
+  {"y":231,"e":4030,"q":"مات سنة إحدى وثلاثين ومائتين"}],
+ "diedCity":[
+  {"city":"fustat","e":1810,"q":"توفي بمصر سنة إحدى وثلاثين ومائتين"},
+  {"city":"fustat","e":3140,"q":"توفي بمصر سنة إحدى وثلاثين ومائتين"}],
+ "homes":[{"city":"fustat","byName":true,"e":3140,"q":"أبو عثمان المصري الفقيه"}]
+},
+{"p":11,"name":"al-Rabi' al-Muradi","ar":"الربيع المرادي","full":"al-Rabi' ibn Sulayman ibn 'Abd al-Jabbar al-Muradi",
+ "about":"Companion of al-Shafi'i and narrator of al-Umm and his other books",
+ "born":[
+  {"y":174,"e":409,"q":"ولد الربيع سنة أربع وسبعين ومائة"},
+  {"y":174,"e":1823,"q":"ولد سنة أربع وسبعين ومائة"},
+  {"y":173,"about":true,"e":4021,"q":"ومولده سنة ثلاث أو أربع وسبعين ومائة"},
+  {"y":174,"about":true,"e":4021,"q":"ومولده سنة ثلاث أو أربع وسبعين ومائة"},
+  {"y":173,"about":true,"e":6148,"q":"ولد سنة ثلاث أو أربع وسبعين ومائة"},
+  {"y":174,"about":true,"e":6148,"q":"ولد سنة ثلاث أو أربع وسبعين ومائة"}],
+ "died":[
+  {"y":270,"e":2,"q":"مات بمصر سنة سبعين ومائتين"},
+  {"y":270,"month":10,"day":20,"week":"Mon","by":"al-Tahawi","e":409,"q":"مات الربيع بن سليمان مؤذن جامع الفسطاط يوم الاثنين ودفن يوم الثلاثاء لإحدى وعشرين ليلة خلت من شوال سنة سبعين ومائتين"},
+  {"y":270,"month":10,"day":20,"week":"Mon","e":1823,"q":"وتوفي بمصر يوم الاثنين لعشر بقين من شوال، سنة سبعين ومائتين"},
+  {"y":270,"e":4021,"q":"مات سنة سبعين ومائتين"},
+  {"y":207,"month":10,"slip":"seven printed for seventy; the entry calls him the last to narrate from al-Shafi'i in Egypt","e":6148,"q":"وتوفي في شوال سنة سبعة ومائتين"}],
+ "diedCity":[
+  {"city":"fustat","e":2,"q":"مات بمصر سنة سبعين ومائتين"},
+  {"city":"fustat","e":1823,"q":"وتوفي بمصر يوم الاثنين"}],
+ "homes":[{"city":"fustat","e":409,"q":"مات الربيع بن سليمان مؤذن جامع الفسطاط"}],
+ "fiqh":[{"name":"al-Shafi'i","ar":"الشافعي","e":409,"q":"صاحب الشافعى وراوية كتبه"}]
+},
+{"p":12,"name":"al-Qasim ibn Muhammad al-Qurtubi","ar":"القاسم بن محمد القرطبي","full":"al-Qasim ibn Muhammad ibn Qasim al-Andalusi al-Qurtubi",
+ "about":"Andalusian jurist who leaned to the school of al-Shafi'i, author of al-Idah",
+ "died":[
+  {"y":276,"e":450,"q":"توفى سنة ست وسبعين ومائتين وقيل سنة سبع وسبعين"},
+  {"y":277,"how":"other","e":450,"q":"توفى سنة ست وسبعين ومائتين وقيل سنة سبع وسبعين"},
+  {"y":276,"by":"Ibn al-Salah","e":2731,"q":"قال ابن الصلاح: توفي في سنة ست وسبعين ومائتين"},
+  {"y":277,"how":"other","by":"Ibn al-Salah","e":2731,"q":"توفي في سنة ست وسبعين ومائتين، وقيل: سنة سبع"},
+  {"y":278,"how":"other","by":"Ibn al-Salah","e":2731,"q":"توفي في سنة ست وسبعين ومائتين، وقيل: سنة سبع وقيل ثمان"}],
+ "homes":[{"city":"cordoba","byName":true,"e":450,"q":"أبو محمد الأندلسى القرطبى"}],
+ "fiqh":[
+  {"name":"al-Muzani","ar":"المزني","e":450,"q":"أخذ الفقه عن المزنى"},
+  {"name":"Yunus ibn 'Abd al-A'la","ar":"يونس بن عبد الأعلى","e":450,"q":"أخذ الفقه عن المزنى ويونس بن عبد الأعلى"},
+  {"name":"Muhammad ibn 'Abd al-Hakam","ar":"محمد بن عبد الحكم","e":450,"q":"أخذ الفقه عن المزنى ويونس بن عبد الأعلى ومحمد بن عبد الله بن عبد الحكم"},
+  {"name":"al-Harith ibn Miskin","ar":"الحارث بن مسكين","e":450,"q":"أخذ الفقه عن المزنى ويونس بن عبد الأعلى ومحمد بن عبد الله بن عبد الحكم وإبراهيم بن محمد الشافعى وإبراهيم بن المنذر الحزامى والحارث بن مسكين"}]
+},
+{"p":13,"name":"al-Fadl ibn al-Rabi'","ar":"الفضل بن الربيع","full":"al-Fadl ibn al-Rabi' ibn Yunus ibn Muhammad",
+ "about":"Chamberlain and then vizier of Harun al-Rashid",
+ "died":[{"y":208,"e":415,"q":"مات الفضل سنة ثمان ومائتين وهو فى عشر السبعين"}]
+},
+{"p":14,"name":"'Abd al-Hamid ibn al-Walid","ar":"عبد الحميد بن الوليد","full":"Abu Zayd 'Abd al-Hamid ibn al-Walid al-Misri",
+ "about":"Jurist and grammarian of Egypt, learned in historical reports",
+ "died":[
+  {"y":211,"e":1807,"q":"مات سنة إحدى عشرة ومائتين"},
+  {"y":211,"month":10,"day":24,"week":"Sat","by":"Ibn Yunus","e":3126,"q":"توفي في يوم السبت لست بقين من شوال سنة إحدى عشرة ومائتين"},
+  {"y":211,"by":"Ibn Yunus","e":4707,"q":"قال ابن يونس: مات سنة إحدى عشرة ومائتين"}],
+ "homes":[{"city":"fustat","e":1807,"q":"كان من أصحاب الشافعي بمصر"}],
+ "seen":[{"city":"region:iraq","e":3126,"q":"وقد دخل العراق فلقي بها الهيثم بن عدي"}],
+ "fiqh":[{"name":"al-Shafi'i","ar":"الشافعي","e":1807,"q":"كان من أصحاب الشافعي بمصر"}]
+},
+{"p":15,"name":"Ahmad al-Azraqi","ar":"أحمد الأزرقي","full":"Ahmad ibn Muhammad ibn al-Walid al-Azraqi al-Makki",
+ "about":"Hadith narrator of Makkah, grandfather of the author of Tarikh Makkah",
+ "died":[
+  {"y":222,"how":"prefers","by":"al-Dhahabi","e":389,"q":"توفى سنة اثنتين وعشرين ومائتين على ما حرره شيخنا الذهبى"},
+  {"y":212,"how":"rejects","e":389,"q":"ووهم بعضهم فقال سنة ثنتى عشرة"},
+  {"y":217,"about":true,"how":"other","by":"Ibn 'Asakir","e":389,"q":"قال ابن عساكر مات سنة سبع عشرة أو بعدها"},
+  {"y":222,"e":3106,"q":"توفي سنة اثنتين وعشرين ومائتين"},
+  {"y":222,"e":4693,"q":"ومات سنة اثنتين وعشرين ومائتين"}],
+ "homes":[{"city":"makkah","byName":true,"e":389,"q":"الأزرقى القواس المكى أبو الوليد"}]
+},
+{"p":16,"name":"al-Hasan al-Jarawi","ar":"الحسن الجروي","full":"al-Hasan ibn 'Abd al-'Aziz al-Judhami al-Jarawi",
+ "about":"Narrator from al-Shafi'i, known for his piety and devotion",
+ "died":[
+  {"y":257,"by":"Ibn Yunus","e":3117,"q":"فلم يزل بالعراق إلى أن توفي به سنة سبع وخمسين ومائتين"},
+  {"y":257,"e":4701,"q":"مات سنة سبع وخمسين ومائتين"}],
+ "diedCity":[{"city":"region:iraq","e":3117,"q":"فلم يزل بالعراق إلى أن توفي به"}],
+ "homes":[
+  {"city":"fustat","e":3117,"q":"أبو علي المصري نزيل بغداد"},
+  {"city":"baghdad","e":3117,"q":"نزيل بغداد، روى عن الإمام الشافعي"}],
+ "stays":[
+  {"city":"region:iraq","from":215,"to":257,"sure":false,"about":true,"say":"al-Hasan al-Jarawi comes to Iraq and stays there for the rest of his life.","en":"he was carried to Iraq after his brother 'Ali lost his life, and his brother lost his life in Dhu al-Hijjah of the year two hundred and fifteen, and he remained in Iraq until he passed away there in the year two hundred and fifty-seven","e":3117,"q":"حمل إلى العراق بعد قتل أخيه علي، وكان قتل أخيه في ذي الحجة سنة خمس عشرة ومائتين، فلم يزل بالعراق إلى أن توفي به سنة سبع وخمسين ومائتين"}]
+},
+{"p":17,"name":"Ahmad ibn Hanbal","ar":"أحمد بن حنبل","full":"Ahmad ibn Muhammad ibn Hanbal al-Shaybani",
+ "about":"One of the four Imams, companion of al-Shafi'i, author of al-Musnad",
+ "born":[
+  {"y":164,"e":387,"q":"ولد سنة أربع وستين ومائة ببغداد"},
+  {"y":164,"worked":true,"e":4014,"q":"سنة إحدى وأربعين ومائتين عن سبع وسبعين سنة على المشهور"},
+  {"y":164,"e":6140,"q":"مولده سنة أربع وستين ومائة"}],
+ "died":[
+  {"y":241,"month":3,"day":12,"e":387,"q":"توفى رحمه الله سنة إحدى وأربعين ومائتين لا ثنتى عشرة ليلة خلت من ربيع الأول"},
+  {"y":241,"month":4,"day":12,"week":"Fri","e":3098,"q":"ومات الإمام أحمد بن حنبل يوم الجمعة الثاني عشر من ربيع الآخر سنة إحدى وأربعين ومائتين"},
+  {"y":241,"e":4014,"q":"سنة إحدى وأربعين ومائتين عن سبع وسبعين سنة على المشهور"},
+  {"y":241,"month":4,"e":6140,"q":"ومات ببغداد في ربيع الآخر سنة إحدى وأربعين ومائتين"}],
+ "diedCity":[{"city":"baghdad","e":6140,"q":"ومات ببغداد في ربيع الآخر سنة إحدى وأربعين ومائتين"}],
+ "homes":[{"city":"baghdad","e":3098,"q":"قدم به أبوه وأمه وهو حمل من مرو إلى بغداد، فولد بها، ونشأ"}],
+ "seen":[
+  {"city":"kufah","e":3098,"q":"فدخل الكوفة، والبصرة، ومكة، والمدينة، واليمن، والشام، والجزيرة"},
+  {"city":"basrah","e":3098,"q":"فدخل الكوفة، والبصرة، ومكة، والمدينة، واليمن، والشام، والجزيرة"},
+  {"city":"makkah","e":3098,"q":"فدخل الكوفة، والبصرة، ومكة، والمدينة، واليمن، والشام، والجزيرة"},
+  {"city":"madinah","e":3098,"q":"فدخل الكوفة، والبصرة، ومكة، والمدينة، واليمن، والشام، والجزيرة"},
+  {"city":"region:yemen","e":3098,"q":"فدخل الكوفة، والبصرة، ومكة، والمدينة، واليمن، والشام، والجزيرة"},
+  {"city":"region:sham","e":3098,"q":"فدخل الكوفة، والبصرة، ومكة، والمدينة، واليمن، والشام، والجزيرة"},
+  {"city":"region:jazirah","e":3098,"q":"فدخل الكوفة، والبصرة، ومكة، والمدينة، واليمن، والشام، والجزيرة"}],
+ "fiqh":[{"name":"al-Shafi'i","ar":"الشافعي","e":3098,"q":"وأخذ الفقه عن جماعة من أجلهم: إمامنا أبي عبد الله محمد بن إدريس الشافعي"}]
+},
+{"p":18,"name":"al-Humaydi","ar":"الحميدي","full":"'Abd Allah ibn al-Zubayr ibn 'Isa al-Qurashi",
+ "about":"Mufti and hadith master of Makkah, companion of al-Shafi'i, author of al-Musnad",
+ "died":[
+  {"y":219,"e":8,"q":"مات بمكة سنة تسع عشرة ومائتين"},
+  {"y":219,"month":3,"by":"Ibn Sa'd","e":411,"q":"قال ابن سعد والبخارى توفى بمكة سنة تسع عشرة ومائتين وزاد ابن سعد فى شهر ربيع الأول"},
+  {"y":219,"by":"al-Bukhari","e":1808,"q":"إلى أن توفي بها سنة تسع عشرة ومائتين، كذا ذكره البخاري"},
+  {"y":220,"how":"other","e":1808,"q":"وقال غيرهما: توفي سنة عشرين"},
+  {"y":219,"by":"Ibn Sa'd","e":3125,"q":"وقال محمد بن سعد: هو ثقة كثير الحديث، مات بمكة سنة تسع عشرة ومائتين"},
+  {"y":220,"e":3125,"q":"وقال غيرهما: سنة عشرين"},
+  {"y":219,"e":4022,"q":"مات سنة تسع عشرة ومائتين"},
+  {"y":220,"how":"other","e":4022,"q":"مات سنة تسع عشرة ومائتين، وقيل سنة عشرين"},
+  {"y":219,"e":6149,"q":"مات بمكة سنة تسع عشرة ومائتين"},
+  {"y":220,"how":"other","e":6149,"q":"مات بمكة سنة تسع عشرة ومائتين وقيل سنة عشرين"}],
+ "diedCity":[
+  {"city":"makkah","e":8,"q":"مات بمكة سنة تسع عشرة ومائتين"},
+  {"city":"makkah","e":411,"q":"توفى بمكة سنة تسع عشرة ومائتين"},
+  {"city":"makkah","e":1808,"q":"فرجع إلى مكة يفتي إلى أن توفي بها"},
+  {"city":"makkah","e":6149,"q":"مات بمكة سنة تسع عشرة ومائتين"}],
+ "homes":[
+  {"city":"makkah","e":1808,"q":"فرجع إلى مكة يفتي إلى أن توفي بها"}],
+ "seen":[{"city":"fustat","e":8,"q":"ورحل مع الشافعي إلى مصر ولزمه حتى مات الشافعي"}],
+ "fiqh":[{"name":"al-Shafi'i","ar":"الشافعي","e":411,"q":"روى عن الشافعى وتفقه به وذهب معه إلى مصر"}]
+},
+{"p":19,"name":"Sulayman ibn Dawud al-Hashimi","ar":"سليمان بن داود الهاشمي","full":"Sulayman ibn Dawud ibn 'Ali al-Hashimi al-Baghdadi",
+ "about":"Hadith narrator of Baghdad, praised for his intellect by al-Shafi'i",
+ "died":[
+  {"y":219,"e":410,"q":"توفى سنة تسع عشرة ومائتين وقيل سنة عشرين"},
+  {"y":220,"how":"other","e":410,"q":"توفى سنة تسع عشرة ومائتين وقيل سنة عشرين"},
+  {"y":219,"by":"Ibn Sa'd","e":3124,"q":"وقال محمد بن سعد: توفي سنة تسع عشرة ومائتين"},
+  {"y":220,"e":3124,"q":"وقال غيره: سنة عشرين"},
+  {"y":219,"e":4706,"q":"مات سنة تسع عشرة ومائتين"}],
+ "homes":[{"city":"baghdad","byName":true,"e":410,"q":"القرشى الهاشمى أبو أيوب البغدادى"}]
+},
+{"p":20,"name":"Sa'id ibn 'Isa al-Ru'ayni","ar":"سعيد بن عيسى الرعيني","full":"Sa'id ibn 'Isa ibn Talid al-Ru'ayni al-Qitbani",
+ "about":"Egyptian hadith narrator, teacher of al-Bukhari, who narrated from al-Shafi'i",
+ "died":[
+  {"y":219,"by":"Ibn Yunus","e":3122,"q":"وقال أبو سعيد بن يونس: توفي سنة تسع عشرة ومائتين"},
+  {"y":219,"e":4704,"q":"مات سنة تسع عشرة ومائتين"}],
+ "homes":[{"city":"fustat","byName":true,"e":3122,"q":"مولاهم أبو عثمان المصري"}]
+},
+{"p":21,"name":"Abu al-Hasan al-Ash'ari","ar":"أبو الحسن الأشعري","full":"'Ali ibn Isma'il ibn Abi Bishr al-Ash'ari",
+ "about":"Imam of the theologians and defender of the Sunnah",
+ "born":[
+  {"y":260,"by":"al-Khatib","e":339,"q":"ولد أبو الحسن الأشعري في سنة ستين ومئتين"},
+  {"y":260,"e":605,"q":"ولد الشيخ سنة ستين ومائتين"},
+  {"y":270,"e":1857,"q":"ولد بالبصرة، سنة سبعين وقيل سنة ستين ومائتين"},
+  {"y":260,"how":"other","e":1857,"q":"ولد بالبصرة، سنة سبعين وقيل سنة ستين ومائتين"},
+  {"y":260,"e":3183,"q":"مولد أبي الحسن الأشعري، رحمه الله، سنة ستين ومائتين"},
+  {"y":270,"how":"other","e":3183,"q":"وقيل: سنة سبعين ومائتين، والأول أشهر"},
+  {"y":260,"e":4062,"q":"ولد سنة ستين ومائتين"},
+  {"y":260,"e":6197,"q":"مولده سنة ستين ومائتين"},
+  {"y":270,"how":"other","e":6197,"q":"مولده سنة ستين ومائتين وقيل سنة سبعين"}],
+ "died":[
+  {"y":330,"about":true,"how":"other","by":"al-Khatib","e":339,"q":"ومات سنة نيف وثلاثين وثلاثين وثلاث مئة"},
+  {"y":320,"about":true,"how":"other","by":"Abu al-Qasim al-Asadi","e":339,"q":"مات ببغداد بعد سنة عشرين وقبل سنة ثلاثين وثلاث مئة"},
+  {"y":330,"about":true,"how":"other","by":"Abu al-Qasim al-Asadi","e":339,"q":"مات ببغداد بعد سنة عشرين وقبل سنة ثلاثين وثلاث مئة"},
+  {"y":324,"how":"prefers","by":"Ibn Hazm","e":339,"q":"أن أبا الحسن الأشعري مات سنة أربع وعشرين وثلاث مئة"},
+  {"y":320,"how":"other","e":1857,"q":"وقيل سنة عشرين وثلثمائة"},
+  {"y":324,"how":"prefers","by":"Ibn al-Salah","e":1857,"q":"وقيل سنة أربع وعشرين، وهو الأقرب كما قاله ابن الصلاح"},
+  {"y":330,"how":"other","e":1857,"q":"وقيل سنة ثلاثين"},
+  {"y":330,"about":true,"how":"other","e":1857,"q":"وقيل بعد الثلاثين"},
+  {"y":324,"by":"Ibn Furak","e":3183,"q":"ومات سنة أربع وعشرين وثلاث مائة"},
+  {"y":324,"e":4062,"q":"ومات سنة أربع وعشرين وثلثمائة"},
+  {"y":330,"about":true,"how":"other","e":4062,"q":"وقيل سنة نيف وثلاثين"},
+  {"y":324,"e":6197,"q":"توفي في سنة أربع وعشرين وثلاثمائة"},
+  {"y":320,"how":"other","e":6197,"q":"وقيل سنة عشرين وقيل سنة ثلاثين"},
+  {"y":330,"how":"other","e":6197,"q":"وقيل سنة عشرين وقيل سنة ثلاثين"}],
+ "diedCity":[
+  {"city":"baghdad","e":339,"q":"انتقل إلى بغداد ، وبها توفي"},
+  {"city":"baghdad","e":1857,"q":"وتوفي ببغداد، ودفن فيها"},
+  {"city":"baghdad","e":3183,"q":"سكن بغداد إلى أن توفي بها"},
+  {"city":"baghdad","e":6197,"q":"سكن بغداد إلى أن توفي"}],
+ "homes":[
+  {"city":"basrah","e":339,"q":"وهو بصري ، انتقل إلى بغداد"},
+  {"city":"baghdad","e":3183,"q":"وهو بصري سكن بغداد إلى أن توفي بها"}],
+ "fiqh":[{"name":"Abu Ishaq al-Marwazi","ar":"أبو إسحاق المروزي","e":1857,"q":"كان يقرأ الفقه على أبي إسحاق المروزي"}]
+}
+]

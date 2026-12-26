@@ -1,0 +1,33 @@
+New city keys
+tabor, الطور, Mount Tabor (Jabal al-Tur) in Galilee, near Nazareth, Israel/Palestine (2414). The rules have a key "tur" with no Arabic beside it; use that one if it is the same place.
+qashan, قاسان / قاشان, Kashan, Iran, between Qum and Isfahan (2440, from the nisbah القاسانى only)
+
+Same man: none
+
+Entries that hold two men
+4050 (person 2418): the author adds an Ahmad ibn Yusuf al-Sabuni, born in Nishapur in 303, and only says he may be the same man. Birth year and city not recorded.
+
+Not a person
+3707 (person 2411): a heading ("those Ibn al-Salah mentions without a death year"), put under "not".
+3557 (person 2407): a section of Ibn Kathir's entry on Abu Hamid al-Ghazali, not an entry of its own. Named after him, nothing else recorded.
+
+Doubtful points
+2401: al-Sharmaqani, Sharmaqan is a village by Nasa. Given as nasa, by name only.
+2408: al-Mustarshid. Two worked birth years: 485 (aged 27 in 512) and 484 (aged 45 and some months in 529). Home Baghdad rests on the news and the mourning there; the entry does not say outright that he lived there. "والأهواز يقرأ ماشيا" looks like a slip for "والأهوازي", so Ahwaz is not recorded.
+2409: Akaz. Arrested in 538, "the last that was heard of him". Not recorded as a death year.
+2410: al-Rashid. Buried "بمدينة حي", surely جي (Jayy, Isfahan). Death city given as isfahan. Day is 26, or 27 by another report.
+2413: 'Umarah. The book says Misr; given as cairo because he settled there until 569. The year 550 for his arrival in Egypt is worked out from the Hajj of 549.
+2414: al-Hakkari. Jerusalem is under seen: he built a madrasa and his tomb there, but the entry does not say he lived there.
+2415: al-Amjad. 577 is worked out from fifty years of rule ending in 627.
+2416: 'Isam ibn Yusuf. The author says he is a Hanafi imam and not one of the Shafi'is.
+2427: al-Qasim ibn al-Qaffal. The nisbah al-Shashi stands on his father, so no home.
+2428: الشوبكى. Home left out: he belongs to the time of Abu Hamid al-Isfarayini, about a century before the castle of Shawbak was built, so the nisbah may be misprinted.
+2431: printed العندجانى, read as الغندجانى.
+2434: printed "أبو محمد الراذكالى", then "أبى حامد هذا" in the same entry. Read as Abu Hamid al-Radhkani.
+2435: name completed from "his grandson, the author of al-Bahr" (al-Ruyani). No home in the entry.
+2437: printed الفروى, probably الهروى. No home recorded.
+2441: drowned in "ناحية الموصل", given as mosul.
+2442: lost when the Tatars entered Marw, 616 or the year after. Marw recorded as death city only.
+2575: "his brother 'Abd al-Qahir". The entry does not say whose brother.
+2580: printed الروذبادى, read as al-Rudhbari. No home, since Rudhbar is the name of several places.
+2581: the entry breaks off after "ذكره العبادى في".

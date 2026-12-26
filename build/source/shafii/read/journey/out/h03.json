@@ -1,0 +1,495 @@
+[
+ {
+  "p": 579,
+  "stays": [],
+  "leave": {
+   "makkah": "only listed, no order or year",
+   "madinah": "only listed, no order or year",
+   "baghdad": "he stayed with Imam Ahmad, but no year or order is given",
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 590,
+  "stays": [],
+  "leave": {
+   "kufah": "only listed, no order or year",
+   "basrah": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 592,
+  "stays": [
+   {
+    "city": "bahrayn",
+    "from": 215,
+    "to": 215,
+    "e": 592,
+    "q": "وخرجت من البحرين إلى مصر ماشيا",
+    "q2": "ثم إلى الرملة ماشيا ثم إلى طرسوس ولي عشرون سنة",
+    "say": "Abu Hatim al-Razi sets out from Bahrayn on foot, bound for Egypt.",
+    "en": "I went out from Bahrayn to Egypt on foot.",
+    "note": "He says he was twenty when he reached Tarsus at the end of this walk, and he was born in 195. He was in Basrah in 214, so the map puts the walk after that."
+   },
+   {
+    "city": "fustat",
+    "from": 215,
+    "to": 215,
+    "e": 592,
+    "q": "وخرجت من البحرين إلى مصر ماشيا",
+    "q2": "ثم إلى الرملة ماشيا ثم إلى طرسوس ولي عشرون سنة",
+    "say": "Abu Hatim al-Razi reaches Egypt on foot.",
+    "en": "I went out from Bahrayn to Egypt on foot.",
+    "note": "He gives the order of the cities and his age at the end, twenty. He was born in 195, so the map puts Egypt in 215."
+   },
+   {
+    "city": "ramlah",
+    "from": 215,
+    "to": 215,
+    "e": 592,
+    "q": "ثم إلى الرملة ماشيا ثم إلى طرسوس ولي عشرون سنة",
+    "say": "Abu Hatim al-Razi walks from Egypt to al-Ramlah.",
+    "en": "Then to al-Ramlah on foot, then to Tarsus, and I was twenty years old.",
+    "note": "He gives the order of the cities and his age at the end, twenty. He was born in 195, so the map puts this in 215."
+   },
+   {
+    "city": "tarsus",
+    "from": 216,
+    "to": 216,
+    "e": 592,
+    "q": "ثم إلى الرملة ماشيا ثم إلى طرسوس ولي عشرون سنة",
+    "say": "Abu Hatim al-Razi reaches Tarsus at the age of twenty.",
+    "en": "Then to al-Ramlah on foot, then to Tarsus, and I was twenty years old.",
+    "note": "He was born in 195, so he was twenty in 215 and 216. The map ends the walk from Bahrayn here."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 595,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 219,
+    "to": 221,
+    "e": 595,
+    "q": "لما قدم عاصم بن علي بغداد طلب من يخرج له فوائد فلم يجد مثل أبي بكر",
+    "q2": "لحداثة سنه",
+    "say": "Al-Athram, still young, selects hadith for 'Asim ibn 'Ali in Baghdad.",
+    "en": "When 'Asim ibn 'Ali came to Baghdad he asked for someone to select useful hadith for him, and he found no one like Abu Bakr [al-Athram].",
+    "note": "The book gives no year. 'Asim ibn 'Ali passed away in 221, and al-Athram was still young, so the map puts this in the last years before."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 607,
+  "stays": [],
+  "leave": {
+   "damascus": "Abu Zur'ah of Damascus says he came to them, no year or order"
+  }
+ },
+ {
+  "p": 615,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 246,
+    "to": 247,
+    "e": 615,
+    "q": "قال أبو داود في سننه شبرت قثاء بمصر ثلاثة عشر شبرا",
+    "say": "Abu Dawud is in Egypt with his young son, hearing hadith.",
+    "en": "Abu Dawud said in his Sunan: \"I measured a cucumber in Egypt, thirteen handspans.\"",
+    "note": "The book gives no year. Its entry on his son says that Abu Dawud had him hear from Ahmad ibn Salih, the scholar of Egypt, who passed away in 248."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 621,
+  "stays": [],
+  "leave": {
+   "baghdad": "he lived there for at least two years, but nothing dates it or puts it in order"
+  }
+ },
+ {
+  "p": 625,
+  "stays": [],
+  "leave": {
+   "isfahan": "taught there, no order",
+   "balkh": "taught there, no order"
+  }
+ },
+ {
+  "p": 635,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 260,
+    "to": 260,
+    "e": 635,
+    "q": "هو ثقة كتبت عنه بالري وبغداد والاسكندرية",
+    "say": "Ibn Abi Hatim writes hadith from Muhammad ibn Hammad al-Tihrani in Baghdad.",
+    "en": "He is trustworthy. I wrote from him in Rayy, Baghdad and Alexandria.",
+    "note": "Ibn Abi Hatim is speaking and gives no year. His own entry says that he made Hajj with Muhammad ibn Hammad in 260, so the map puts Baghdad in that year."
+   },
+   {
+    "city": "alexandria",
+    "from": 262,
+    "to": 262,
+    "e": 635,
+    "q": "هو ثقة كتبت عنه بالري وبغداد والاسكندرية",
+    "say": "Ibn Abi Hatim writes hadith from Muhammad ibn Hammad al-Tihrani in Alexandria.",
+    "en": "He is trustworthy. I wrote from him in Rayy, Baghdad and Alexandria.",
+    "note": "Ibn Abi Hatim is speaking and gives no year. His own entry dates his journey to Sham and Egypt to 262."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 636,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 211,
+    "to": 212,
+    "e": 636,
+    "q": "بشر كان أحمد بن حنبل يكرمه وكتب له إلى الحميدي إلى مكة",
+    "say": "Bishr ibn Musa goes to al-Humaydi in Makkah with a letter from Imam Ahmad.",
+    "en": "Ahmad ibn Hanbal used to honour Bishr, and he wrote for him to al-Humaydi in Makkah.",
+    "note": "The book gives no year. Bishr also heard from al-Muqri', who taught in Makkah and passed away in 213, so the map puts the journey just before that."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 645,
+  "stays": [],
+  "leave": {
+   "makkah": "only a Hajj visit, and the city is not named"
+  }
+ },
+ {
+  "p": 657,
+  "stays": [],
+  "leave": {
+   "samarra": "only passed through on his way to the frontier"
+  }
+ },
+ {
+  "p": 658,
+  "stays": [],
+  "leave": {
+   "makkah": "only on the road to Makkah, no year or order"
+  }
+ },
+ {
+  "p": 659,
+  "stays": [],
+  "leave": {
+   "kufah": "only listed, no order or year",
+   "basrah": "only listed, no order or year",
+   "makkah": "only listed, no order or year",
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 660,
+  "stays": [
+   {
+    "city": "balkh",
+    "from": 236,
+    "to": 237,
+    "e": 660,
+    "q": "رفيق مسلم في الرحلة إلى بلخ والى البصرة",
+    "q2": "وأراد ان يستشيره في خروجى إلى قتيبة",
+    "say": "Ahmad ibn Salamah travels to Balkh with Imam Muslim to hear from Qutaybah.",
+    "en": "[He was] the companion of Muslim on the journey to Balkh and to Basrah.",
+    "note": "His father first asked Ishaq ibn Rahuyah whether to let him go to Qutaybah. Ishaq passed away in 238, so the map puts the journey just before that."
+   }
+  ],
+  "leave": {
+   "basrah": "no year, and the text does not say whether it came before or after Balkh"
+  }
+ },
+ {
+  "p": 662,
+  "stays": [
+   {
+    "city": "balkh",
+    "from": 241,
+    "to": 241,
+    "e": 662,
+    "q": "فلما ماتت رحل إلى بلخ وقد مات قتيبة وكانوا يعزونه على هذا",
+    "say": "Al-Abbar travels to Balkh to hear from Qutaybah, who has already passed away.",
+    "en": "When she [his mother] passed away he travelled to Balkh, but Qutaybah had passed away, and people used to console him over this.",
+    "note": "The book does not date the journey. It has Qutaybah pass away in 240, so the map puts it in the year after."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 663,
+  "stays": [
+   {
+    "city": "basrah",
+    "from": 254,
+    "to": 257,
+    "e": 663,
+    "q": "وقيل ذهبت كتبه بالبصرة في فتنة الزنج فأعاد من حفظه خمسين ألف حديث",
+    "say": "Ibn Abi 'Asim is in Basrah, where his books are lost in the Zanj revolt.",
+    "en": "It is said that his books were lost in Basrah in the tribulation of the Zanj, and that he restored fifty thousand hadith from memory.",
+    "note": "The Zanj entered Basrah in 257, by another entry of this book. How long he had lived there is not stated, so the map counts a few years back."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 664,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 665,
+  "stays": [],
+  "leave": {
+   "basrah": "he came several times; the text speaks of the last visit and gives no year"
+  }
+ },
+ {
+  "p": 667,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 670,
+  "stays": [],
+  "leave": {
+   "fustat": "listed among the lands of his second journey, no year"
+  }
+ },
+ {
+  "p": 674,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 256,
+    "to": 259,
+    "e": 674,
+    "q": "كان قوتى بمصر وثيابى وكاغذى في السنة عشرين درهما",
+    "q2": "انصرف محمد بن نصر من الرحلة الثانية سنة ستين ومائتين فنزل نيسابور",
+    "say": "Muhammad ibn Nasr al-Marwazi lives in Egypt on twenty dirhams a year.",
+    "en": "My food in Egypt, my clothes and my paper came to twenty dirhams a year.",
+    "note": "He counts his costs by the year, so he stayed for some time. The book dates the end of his second journey to 260 and does not say when he was in Egypt; the map counts back from there."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 675,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 288,
+    "to": 289,
+    "e": 675,
+    "q": "فإنه ارتحل في آخر عمره إلى أصبهان والى الشام والنواحى ينشر علمه",
+    "q2": "توفي بالرملة سنة اثنتين وتسعين ومائتين",
+    "say": "Al-Bazzar travels to Isfahan late in life to spread his knowledge.",
+    "en": "At the end of his life he travelled to Isfahan, to Sham and to the lands around, spreading his knowledge.",
+    "note": "The book gives the order, not the years. He passed away in al-Ramlah in 292, so the map counts back from there."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 683,
+  "stays": [],
+  "leave": {
+   "damascus": "deputy judge there, but whether before or after Hims is not stated"
+  }
+ },
+ {
+  "p": 687,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 689,
+  "stays": [],
+  "leave": {
+   "makkah": "he spent every other year beside the Sanctuary, but no year is given and the city is not named"
+  }
+ },
+ {
+  "p": 693,
+  "stays": [],
+  "leave": {
+   "rayy": "Ibn Abi Hatim heard from him there, no year or order"
+  }
+ },
+ {
+  "p": 700,
+  "stays": [],
+  "leave": {
+   "makkah": "only listed, no order or year",
+   "madinah": "only listed, no order or year",
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 703,
+  "stays": [],
+  "leave": {
+   "makkah": "only listed, no order or year",
+   "madinah": "only listed, no order or year",
+   "fustat": "only listed, no order or year",
+   "kufah": "only listed, no order or year",
+   "basrah": "only listed, no order or year",
+   "baghdad": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 705,
+  "stays": [],
+  "leave": {
+   "fustat": "only named as the far end of his travels"
+  }
+ },
+ {
+  "p": 708,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 263,
+    "to": 266,
+    "e": 708,
+    "q": "وكان قد ارتحل إلى مصر وتفقه على أصحاب الشافعي وبرع في المذهب",
+    "q2": "وكان المرجوع اليه في الفتاوى والمعضلات بعد أحمد بن سيار",
+    "say": "'Abdan al-Marwazi studies fiqh in Egypt with the companions of Imam al-Shafi'i.",
+    "en": "He had travelled to Egypt, studied fiqh with the companions of al-Shafi'i and excelled in the school.",
+    "note": "The book gives no year. People in Khurasan turned to him for fatwa after Ahmad ibn Sayyar, who passed away in 268, so Egypt is placed before that."
+   }
+  ],
+  "leave": {
+   "makkah": "al-Tabarani met him there, no year",
+   "madinah": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 709,
+  "stays": [
+   {
+    "city": "askar-mukram",
+    "from": 305,
+    "to": 305,
+    "e": 709,
+    "q": "وقال بن حبان اتانا عبدان بعسكر مكرم",
+    "say": "'Abdan al-Ahwazi comes to 'Askar Mukram, where Ibn Hibban hears from him.",
+    "en": "Ibn Hibban said: \"'Abdan came to us at 'Askar Mukram.\"",
+    "note": "The book gives no year. The teachers it names for Ibn Hibban passed away from 301 on, and 'Abdan in 306, so the visit falls in his last years."
+   }
+  ],
+  "leave": {
+   "basrah": "he went there eighteen times, no years given"
+  }
+ },
+ {
+  "p": 710,
+  "stays": [
+   {
+    "city": "nishapur",
+    "from": 291,
+    "to": 291,
+    "e": 710,
+    "q": "وحدث في آخر عمره بنيسابور وبغداد",
+    "say": "'Abd Allah al-Balkhi teaches hadith in Nishapur late in his life.",
+    "en": "At the end of his life he taught hadith in Nishapur and Baghdad.",
+    "note": "The book gives no years, only the end of his life. He passed away in 294, so the map counts back from there."
+   },
+   {
+    "city": "baghdad",
+    "from": 292,
+    "to": 293,
+    "e": 710,
+    "q": "وحدث في آخر عمره بنيسابور وبغداد",
+    "say": "'Abd Allah al-Balkhi teaches hadith in Baghdad.",
+    "en": "At the end of his life he taught hadith in Nishapur and Baghdad.",
+    "note": "The book names Baghdad after Nishapur and gives no years. He passed away in 294, so the map counts back from there."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 712,
+  "stays": [],
+  "leave": {
+   "baghdad": "taught there, no year or order"
+  }
+ },
+ {
+  "p": 714,
+  "stays": [],
+  "leave": {
+   "fustat": "only named as the far end of his travels"
+  }
+ },
+ {
+  "p": 734,
+  "stays": [
+   {
+    "city": "marw",
+    "from": 239,
+    "to": 239,
+    "e": 734,
+    "q": "فلما عيدنا اذن لي فخرجت إلى مرو وسمعت بمرو الروذ من محمد بن هشام",
+    "q2": "فنعى إلينا قتيبة",
+    "say": "Ibn Khuzaymah leaves home for Marw, on his way to hear from Qutaybah.",
+    "en": "When we had kept the Eid he [my father] gave me leave, so I went out to Marw, and in Marw al-Rudh I heard from Muhammad ibn Hisham.",
+    "note": "He left home after the Eid. While he was in Marw al-Rudh, the next stop, news came that Qutaybah had passed away, which was in 240, so Marw is placed just before."
+   }
+  ],
+  "leave": {
+   "fustat": "he sat in the gathering of al-Muzani, before 264, but his entry does not name Egypt"
+  }
+ },
+ {
+  "p": 735,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 282,
+    "to": 286,
+    "e": 735,
+    "q": "وا اسفى على بغداد فقيل لم فارقتها قال أقام بها اخى خمسين سنة",
+    "q2": "فحملنى ذلك على فراقها",
+    "say": "Al-Sarraj lives in Baghdad until his brother passes away there.",
+    "en": "[He said:] \"How I grieve for Baghdad!\" He was asked: \"Why did you leave it?\" He said: \"My brother lived there for fifty years.\"",
+    "note": "He left after his brother passed away, and this book does not date that. Other books put the passing of his two brothers in 283 and 286, so the map ends the stay there."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 742,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 260,
+    "to": 261,
+    "e": 742,
+    "q": "لما رجعت من مصر أقمت ثانيا عند أبي زرعة فعرضت عليه كتاب المزني",
+    "say": "Sa'id al-Bardha'i is in Egypt, between two stays with Abu Zur'ah of Rayy.",
+    "en": "When I came back from Egypt I stayed a second time with Abu Zur'ah and presented the book of al-Muzani to him.",
+    "note": "He stayed with Abu Zur'ah of Rayy before Egypt and again after it. Abu Zur'ah passed away at the end of 264, so Egypt is placed a few years before."
+   }
+  ],
+  "leave": {}
+ }
+]

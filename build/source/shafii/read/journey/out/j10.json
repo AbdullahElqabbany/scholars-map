@@ -1,0 +1,245 @@
+[
+ {"p": 842,
+  "stays": [
+   {"city": "baghdad", "from": 472, "to": 474, "e": 5060,
+    "q": "وقدم بغداد فقرأ على أبى الحسن بن فضال المجاشعى، وتفقه على أبى إسحاق الشيرازى وابن الصباغ",
+    "say": "Al-Hariri comes to Baghdad and studies fiqh with Abu Ishaq al-Shirazi and Ibn al-Sabbagh.",
+    "en": "He came to Baghdad and read with Abu al-Hasan ibn Faddal al-Mujashi'i, and studied fiqh with Abu Ishaq al-Shirazi and Ibn al-Sabbagh.",
+    "note": "No year is given. Al-Mujashi'i was still in Nishapur in 469 and Abu Ishaq passed away in 476, so the map puts these studies between the two."}
+  ],
+  "leave": {}},
+
+ {"p": 844,
+  "stays": [
+   {"city": "jerusalem", "from": 593, "to": 597, "e": 2520,
+    "q": "ولي القضاء بالقدس، ثم ولي تدريس العمادية بدمشق ثم درس بالشامية البرانية",
+    "say": "Shams al-Din ibn al-Shirazi is judge of Jerusalem before his teaching posts in Damascus.",
+    "en": "He was made judge in Jerusalem, then he was given the teaching post at the 'Imadiyyah in Damascus, then he taught at al-Shamiyyah al-Barraniyyah.",
+    "note": "The books give the order, not the years. Al-'Imad al-Katib kept to the 'Imadiyyah until he passed away in 597, so the map puts Jerusalem in the years before that."}
+  ],
+  "leave": {"cairo": "only narrated hadith there, no order given"}},
+
+ {"p": 845,
+  "stays": [
+   {"city": "baghdad", "from": 462, "to": 476, "e": 2506,
+    "q": "قدم بغداد شابا، وتفقه بها على الشيخ أبي اسحاق إلى أن برع في المذهب، وأعاد بالمدرسة النظامية",
+    "say": "Abu Nasr al-Shirazi comes to Baghdad as a young man and studies with Abu Ishaq al-Shirazi.",
+    "en": "He came to Baghdad as a young man and studied fiqh there with Shaykh Abu Ishaq until he excelled in the school, and he was a repeater of lessons at the Nizamiyyah.",
+    "note": "The books say he came young, without a year, so the map takes the age of twenty. It keeps him there until Abu Ishaq passed away in 476."}
+  ],
+  "leave": {"makkah": "he lived beside the Sanctuary for a time, but no order, teacher or date is given"}},
+
+ {"p": 856,
+  "stays": [
+   {"city": "baghdad", "from": 488, "to": 489, "e": 6384,
+    "q": "درس بالنظامية ببغداد لما تركها أخوه زهدا فيها",
+    "say": "Ahmad al-Ghazali teaches at the Nizamiyyah in Baghdad after his brother leaves it.",
+    "en": "He taught at the Nizamiyyah in Baghdad when his brother left it, having turned away from it.",
+    "note": "The year is not given here. His brother Abu Hamid al-Ghazali left the Nizamiyyah in 488, and Ibn Kathir says that Ahmad taught there only a short while."},
+   {"city": "hamadhan", "from": 504, "to": 505, "e": 979,
+    "q": "قال الحافظ السلفي حضرت مجلس وعظه بهمذان وكنا في رباط واحد وبيننا ألفة وتودد",
+    "say": "Ahmad al-Ghazali preaches in Hamadhan, where al-Silafi lives in the same ribat.",
+    "en": "Al-Hafiz al-Silafi said: I attended his gathering for preaching in Hamadhan. We were in one ribat, and there was closeness and affection between us.",
+    "note": "The year is not given. Al-Silafi came to Hamadhan after he was in Basrah in 500 and before he reached Damascus in 509, so the map takes the middle."}
+  ],
+  "leave": {}},
+
+ {"p": 857,
+  "stays": [
+   {"city": "baghdad", "from": 468, "to": 476, "e": 285,
+    "q": "أقام ببغداد ، وتفقه بها على الإمام أبي إسحاق الشيرازي",
+    "q2": "ثم انتقل إلى مكة حرسها الله الكريم ، وولي قضاءها ، وجاور بها إلى أن توفي رحمه الله بها",
+    "say": "Tahir al-Barujirdi lives in Baghdad and studies fiqh with Abu Ishaq al-Shirazi.",
+    "en": "He stayed in Baghdad and studied fiqh there with Imam Abu Ishaq al-Shirazi.",
+    "note": "The books give no years. He heard hadith from Ibn Hazarmard, who passed away in 469 (a date from outside these books), and Abu Ishaq passed away in 476."},
+   {"city": "makkah", "from": 477, "to": 528, "e": 1192,
+    "q": "ثم انتقل إلى مكة وسكنها وولى قضاءها وأقام بها إلى حين وفاته",
+    "say": "Tahir al-Barujirdi moves to Makkah, becomes its judge and lives there from then on.",
+    "en": "Then he moved to Makkah and lived there, was made its judge, and stayed there until the time he passed away.",
+    "note": "The books put Makkah straight after Baghdad but give no year. The map takes it from when Abu Ishaq al-Shirazi, his teacher in Baghdad, passed away in 476."}
+  ],
+  "leave": {}},
+
+ {"p": 862,
+  "stays": [
+   {"city": "baghdad", "from": 463, "to": 465, "e": 3598,
+    "q": "تفقه بالشيخ أبي إسحاق الشيرازي ببغداد وسمع بها من أبي الحسن بن المهتدى بالله وعبد الصمد بن المأمون",
+    "say": "Abu Sa'd al-Barujirdi studies fiqh in Baghdad with Abu Ishaq al-Shirazi.",
+    "en": "He studied fiqh with Shaykh Abu Ishaq al-Shirazi in Baghdad, and heard hadith there from Abu al-Hasan ibn al-Muhtadi billah and 'Abd al-Samad ibn al-Ma'mun.",
+    "note": "The books say he stayed for a time, with no year. Ibn al-Muhtadi and Ibn al-Ma'mun both passed away in 465, a date from outside these books, so the map ends there."}
+  ],
+  "leave": {}},
+
+ {"p": 869,
+  "stays": [
+   {"city": "baghdad", "from": 486, "to": 488, "e": 1270,
+    "q": "وسمع ببغداد أبا بكر بن الخاضبة وغيره وتفقه على الغزالي وإلكيا ومحمد بن ثابت الخجندي",
+    "say": "'Abd al-Karim al-Razi hears hadith in Baghdad and studies fiqh with al-Ghazali.",
+    "en": "He heard hadith in Baghdad from Abu Bakr ibn al-Khadibah and others, and studied fiqh with al-Ghazali, al-Kiya and Muhammad ibn Thabit al-Khujandi.",
+    "note": "The books give no year. Al-Ghazali taught in Baghdad from 484 to 488, and Ibn al-Khadibah passed away in 489, a date from outside these books."}
+  ],
+  "leave": {"marw-rudh": "he sat in al-Baghawi's lessons there before 516, but nothing places it before or after Herat"}},
+
+ {"p": 875,
+  "stays": [
+   {"city": "nishapur", "from": 466, "to": 469, "e": 111,
+    "q": "أقام بنيسابور عند أبي المعالي الجويني ، وتفقه عليه بعد أن كان قد تفقه على أبي الفضل محمد بن أحمد التميمي",
+    "say": "Abu al-Fadl al-Mahiyani stays in Nishapur and studies fiqh with Imam al-Haramayn.",
+    "en": "He stayed in Nishapur with Abu al-Ma'ali al-Juwayni and studied fiqh with him, after he had studied fiqh with Abu al-Fadl Muhammad ibn Ahmad al-Tamimi.",
+    "note": "Ibn al-Salah gives the order, Marw, Nishapur, then Baghdad, but no years. In Nishapur he heard hadith from al-Wahidi, who passed away in 468."},
+   {"city": "baghdad", "from": 470, "to": 473, "e": 111,
+    "q": "ثم سافر إلى بغداد ، أقام بها مدة عند أبي سعد المتولي ودرس الفقه عليه حتى برع فيه",
+    "say": "Abu al-Fadl al-Mahiyani travels to Baghdad and studies with al-Mutawalli until he excels.",
+    "en": "Then he travelled to Baghdad. He stayed there for a time with Abu Sa'd al-Mutawalli and studied fiqh with him until he excelled in it.",
+    "note": "Ibn al-Salah puts Baghdad straight after Nishapur but gives no year. Al-Mutawalli passed away in 478."}
+  ],
+  "leave": {"madinah": "one hearing of hadith on a visit, no order given", "bistam": "only heard hadith there on the way, no order given", "sawah": "only heard hadith there on the way, no order given"}},
+
+ {"p": 876,
+  "stays": [
+   {"city": "baghdad", "from": 473, "to": 476, "e": 2585,
+    "q": "تفقه على الشيخ أبي اسحاق الشيرازي ببغداد، وسمع بها من جماعة ثم سكن جرجان ومات بها",
+    "say": "'Abd al-Jalil al-Tabari studies fiqh in Baghdad with Abu Ishaq al-Shirazi.",
+    "en": "He studied fiqh with Shaykh Abu Ishaq al-Shirazi in Baghdad and heard hadith there from a number of teachers. Then he settled in Jurjan and passed away there.",
+    "note": "The books give the order, Baghdad and then Jurjan, but no years. Abu Ishaq passed away in 476, so the map puts these studies in his last years."}
+  ],
+  "leave": {}},
+
+ {"p": 879,
+  "stays": [
+   {"city": "baghdad", "from": 466, "to": 470, "e": 1898,
+    "q": "ورد بغداد وتفقه بالشيخ أبي إسحاق الشيرازي، وأعاد عنده، ثم رحل إلى نيسابور",
+    "say": "Abu al-Ghana'im al-Urmawi studies in Baghdad with Abu Ishaq al-Shirazi and repeats his lessons.",
+    "en": "He came to Baghdad and studied fiqh with Shaykh Abu Ishaq al-Shirazi, and was a repeater of lessons for him. Then he travelled to Nishapur.",
+    "note": "The books give the order, not the years. He heard hadith from Ibn Hazarmard, who passed away in 469, a date from outside these books."},
+   {"city": "nishapur", "from": 471, "to": 473, "e": 1898,
+    "q": "ثم رحل إلى نيسابور، وجلس إلى إمام الحرمين وسأله أن يقرأ عليه شيئا من علم الكلام",
+    "say": "Abu al-Ghana'im al-Urmawi travels on to Nishapur and studies with Imam al-Haramayn.",
+    "en": "Then he travelled to Nishapur and sat with Imam al-Haramayn, and asked him to let him read some of the science of kalam with him.",
+    "note": "The books put Nishapur after Baghdad but give no year. Imam al-Haramayn passed away in 478."}
+  ],
+  "leave": {}},
+
+ {"p": 906,
+  "stays": [
+   {"city": "baghdad", "from": 522, "to": 522, "e": 3617,
+    "q": "وحج، وحدث ببغداد، وكان لسنا فصيحا",
+    "q2": "وكذا سمع منه الحافظ ابن عساكر ببغداد",
+    "say": "Abu al-Muzaffar al-Talaqani narrates hadith in Baghdad, and Ibn 'Asakir hears from him.",
+    "en": "He performed the Hajj and narrated hadith in Baghdad, and he was fluent and eloquent.",
+    "note": "The year is not given. Ibn 'Asakir heard from him in Baghdad, and the books have Ibn 'Asakir there from 520, for the years up to about 526."}
+  ],
+  "leave": {}},
+
+ {"p": 911,
+  "stays": [
+   {"city": "nishapur", "from": 461, "to": 478, "e": 1064,
+    "q": "والشيخ أبي إسحاق الشيرازي لما قدم إلى نيسابور رسولا وإمام الحرمين أبي المعالي الجويني",
+    "q2": "ثم اختلف إلى مجلس إمام الحرمين ولازم درسه ما عاش",
+    "say": "Abu 'Abd Allah al-Furawi keeps to the lessons of Imam al-Haramayn in Nishapur.",
+    "en": "[He heard hadith from] Shaykh Abu Ishaq al-Shirazi, when he came to Nishapur as an envoy, and from Imam al-Haramayn Abu al-Ma'ali al-Juwayni.",
+    "note": "Al-Subki says he kept to the lessons of Imam al-Haramayn as long as the Imam lived. The Imam passed away in 478, so the map keeps al-Furawi in Nishapur until then."},
+   {"city": "baghdad", "from": 479, "to": 479, "e": 1064,
+    "q": "وحج وعقد المجلس ببغداد وسائر البلاد وأظهر العلم بالحرمين",
+    "q2": "وببغداد من أبي نصر الزينبي وعاصم بن الحسن",
+    "say": "Abu 'Abd Allah al-Furawi sets out for the Hajj and holds a gathering in Baghdad.",
+    "en": "He performed the Hajj, held gatherings in Baghdad and the other lands, and spread knowledge in the two Sanctuaries.",
+    "note": "No year is given. It comes after Imam al-Haramayn passed away in 478, and Abu Nasr al-Zaynabi, whom he heard there, passed away in 479, a date from outside these books."},
+   {"city": "madinah", "from": 480, "to": 480, "e": 170,
+    "q": "وسمع بالمدينة - حرسها الله - من أبي نصر ابن ودعان قاضي الموصل",
+    "q2": "وحج ، فسمع ببغداد من : أبي نصر الزينبي",
+    "say": "Abu 'Abd Allah al-Furawi hears hadith in Madinah on his journey for the Hajj.",
+    "en": "He heard hadith in Madinah, may Allah protect it, from Abu Nasr ibn Wad'an, the judge of Mosul.",
+    "note": "Ibn al-Salah names Madinah after Baghdad on this journey and gives no year. Ibn Kathir says he then stayed in the two Sanctuaries for thirty years."},
+   {"city": "nishapur", "from": 510, "to": 530, "e": 1064,
+    "q": "وكان منه بهما أثر وذكر ونشر العلم وعاد إلى نيسابور",
+    "say": "Abu 'Abd Allah al-Furawi returns to Nishapur, teaches, and dictates hadith every Sunday.",
+    "en": "He left a mark and a good name in both of them and spread knowledge, and he returned to Nishapur.",
+    "note": "No year is given for his return. Ibn Kathir gives thirty years in the two Sanctuaries, so the map counts them from about 480."}
+  ],
+  "leave": {}},
+
+ {"p": 917,
+  "stays": [
+   {"city": "bukhara", "from": 490, "to": 492, "e": 1368,
+    "q": "وببخارى القاضي أبا اليسر محمد بن محمد بن الحسن البزدوي",
+    "q2": "وتفقه على أبي المظفر ابن السمعاني ثم خرج إلى ما وارء النهر ولقي الأئمة",
+    "say": "Ibn Abi Tawbah al-Marwazi travels to Bukhara and hears hadith from al-Qadi Abu al-Yusr.",
+    "en": "And in Bukhara [he heard] al-Qadi Abu al-Yusr Muhammad ibn Muhammad ibn al-Hasan al-Bazdawi.",
+    "note": "He left Marw after studying with Abu al-Muzaffar ibn al-Sam'ani, who passed away in 489. Abu al-Yusr passed away in 493, a date from outside these books."}
+  ],
+  "leave": {}},
+
+ {"p": 921,
+  "stays": [
+   {"city": "baghdad", "from": 466, "to": 468, "e": 3593,
+    "q": "قاضي همذان تفقه ببغداد وسمع علي بن محمد بن محمد الخطيب الأنباري وجماعة",
+    "say": "Abu 'Ali al-Abhari studies fiqh in Baghdad.",
+    "en": "The judge of Hamadhan. He studied fiqh in Baghdad and heard hadith from 'Ali ibn Muhammad ibn Muhammad al-Khatib al-Anbari and others.",
+    "note": "The books give no year. He was born in 446, so the map puts his studies at about the age of twenty, and al-Anbari passed away in 486, a date from outside these books."}
+  ],
+  "leave": {}},
+
+ {"p": 925,
+  "stays": [],
+  "leave": {"baghdad": "the books say only the Nizamiyyah and do not name Baghdad; his father taught at the Nizamiyyah of Isfahan"}},
+
+ {"p": 929,
+  "stays": [],
+  "leave": {"nishapur": "he came and stayed there, but nothing places it before or after Amul or Marw", "bistam": "only heard hadith there, no order given", "sawah": "only in a list of places where he heard hadith", "isfahan": "only in a list of places where he heard hadith"}},
+
+ {"p": 931,
+  "stays": [
+   {"city": "madinah", "from": 531, "to": 531, "e": 3639,
+    "q": "ومات غريقا منصرفه من المدينة في سنة إحدى وثلاثين وخمس مائة",
+    "say": "Sahl ibn 'Ali al-Naysaburi visits Madinah in the last year of his life.",
+    "en": "He passed away by drowning on his way back from Madinah, in the year 531.",
+    "note": "Ibn Kathir gives the year in which he passed away, on the way back from Madinah. The map takes the visit to be in the same year."}
+  ],
+  "leave": {"region:andalus": "he entered it, but no order or date is given", "alexandria": "only narrated hadith there, no order given"}},
+
+ {"p": 934,
+  "stays": [],
+  "leave": {"hamadhan": "only in a list of places where he heard hadith", "isfahan": "only in a list of places where he heard hadith", "baghdad": "only in a list of places where he heard hadith", "makkah": "only in a list of places where he heard hadith"}},
+
+ {"p": 936,
+  "stays": [
+   {"city": "baghdad", "from": 468, "to": 468, "e": 1282,
+    "q": "وسافر بعد وفاة والده مع أخيه أبي نصر عبد الرحيم إلى الحج فسمع ببغداد أبا الحسين بن النقور وأبا نصر الزينبي",
+    "say": "Abu al-Muzaffar al-Qushayri sets out for the Hajj with his brother and hears hadith in Baghdad.",
+    "en": "He travelled after his father passed away, with his brother Abu Nasr 'Abd al-Rahim, to the Hajj, and heard hadith in Baghdad from Abu al-Husayn ibn al-Naqqur and Abu Nasr al-Zaynabi.",
+    "note": "The year is not given. His father passed away in 465, and al-Subki's entry on Abu Ishaq al-Shirazi has his brother Abu Nasr in Baghdad in 469."},
+   {"city": "makkah", "from": 469, "to": 469, "e": 1282,
+    "q": "وحج وسمع بمكة ثم ورد بغداد كرة بعد كرة وحدث بها",
+    "say": "Abu al-Muzaffar al-Qushayri performs the Hajj and hears hadith in Makkah.",
+    "en": "He performed the Hajj and heard hadith in Makkah. Then he came to Baghdad time after time and narrated hadith there.",
+    "note": "Al-Subki gives the order, Baghdad, the Hajj, then Baghdad again, but no years. The map works from his brother's time in Baghdad in 469."},
+   {"city": "baghdad", "from": 470, "to": 470, "e": 1282,
+    "q": "ثم ورد بغداد كرة بعد كرة وحدث بها",
+    "q2": "وعاد إلى نيسابور وحدث بها أكثر من عشرين سنة",
+    "say": "Abu al-Muzaffar al-Qushayri comes back to Baghdad and narrates hadith there.",
+    "en": "Then he came to Baghdad time after time and narrated hadith there.",
+    "note": "Al-Subki gives no years for these visits, so the map shows only the first. After the last one he narrated hadith in Nishapur for more than twenty years."}
+  ],
+  "leave": {}},
+
+ {"p": 956,
+  "stays": [
+   {"city": "makkah", "from": 494, "to": 494, "e": 1258,
+    "q": "وسمع بمكة صحيح مسلم من الحسين الطبري وكان فقيها أصوليا",
+    "say": "Abu al-Qasim al-Jili hears Sahih Muslim in Makkah from al-Husayn al-Tabari.",
+    "en": "He heard Sahih Muslim in Makkah from al-Husayn al-Tabari, and he was a scholar of fiqh and its principles.",
+    "note": "The books give no year and do not say if this was before or after Baghdad. Al-Husayn al-Tabari passed away in 495, so the map puts it just before."},
+   {"city": "baghdad", "from": 495, "to": 499, "e": 3644,
+    "q": "أقام بالنظامية ببغداد مدة يتفقه على أبي الحسن إلكيا الهراسي",
+    "q2": "ثم ولي قضاء البصرة",
+    "say": "Abu al-Qasim al-Jili lives at the Nizamiyyah in Baghdad and studies with al-Kiya al-Harrasi.",
+    "en": "He stayed at the Nizamiyyah in Baghdad for a time, studying fiqh with Abu al-Hasan al-Kiya al-Harrasi.",
+    "note": "The books say for a time, before he was judge of Basrah. Al-Kiya taught at the Nizamiyyah from the end of 493 until the start of 504, so the years fall within that."}
+  ],
+  "leave": {}},
+
+ {"p": 963,
+  "stays": [],
+  "leave": {"makkah": "he lived beside the Sanctuary for one year, but nothing places that year in his life", "baghdad": "only said that no better scholar came there, no order or date", "nishapur": "only in a list of teachers"}}
+]

@@ -1,0 +1,49 @@
+b075 and b076, second read
+
+New city keys: none.
+
+Same man: 1844 = 1845; 1853 = 1854; 1840 = 1856
+
+(1840 is in b075 and 1856 in b076, so that pair has no "same" field. The books differ on the year: 745 in al-Isnawi, 748 in Ibn Qadi Shuhbah, who quotes al-Isnawi's words about him.)
+
+Entries that hold two men:
+- 2954 (1844): the heading adds "وولدا أخيه", two sons of his brother. Only Diya' al-Din is in our text.
+- 2075 (1861): the heading adds "ووالده". The father gets one closing sentence, no dates.
+
+Doubtful points, b075:
+- 1819, 6052: age printed as 54, which gives 685. Al-Isnawi's same sentence has 74. Recorded as printed.
+- 1819, 1789: the stays of 706 and 739 say "الشام". I used damascus.
+- 1820: buried at al-Mizzah. I used damascus.
+- 1820: the khatib post in Jerusalem in 739 is left out as a stay, since a deputy filled it.
+- 1821, 5676: the date (4 Rabi' I) stands after the burial words. I took it for the night of Tuesday before.
+- 1823, 6749 and 1829, 6734: each gives a second month for the same year. Only the first is recorded.
+- 1827, 6763: 652 and 654 both stand under "قيل", with no name. No "how" on either.
+- 1827, 1715: born at مطخشارش near Granada, raised in Granada. Only granada recorded.
+- 1828, 2317: "وله في عشر المائة ثلاث سنين" read as 93. 5718 has 73, 6767 has 93.
+- 1835: birth 684 is only "past sixty" at his passing.
+- 1837: his arrest in 720 and release in 728 are left out.
+- 1839, 2772: "تولى القدس" may be a slip for قوص. Recorded as printed.
+- 1839, 2772: last day of Ramadan entered as day 30.
+- 1842: "أخذ عن البيضاوي" is only a report ("بلغنا") and does not say fiqh. Left out of fiqh.
+- 1843: his teachers are named without saying fiqh. Left out.
+- 1844, 1845: "مدينة مصر" is set against القاهرة, so I used fustat, then cairo.
+- 1846: buried in the family zawiyah, city not named. No diedCity.
+- 1847: the 747 stay joins two sentences (met on the Hajj; read to him in the Rawdah). sure false.
+- 1849: buried "بالصوفية". Taken as the Damascus cemetery.
+
+Doubtful points, b076:
+- 1851, 6751: 748, while the other three books have 749.
+- 1853: the 718 stay (company of Abu Hayyan) does not name the city. I used cairo, sure false.
+- 1853, 1854: 749 is recorded only because the text says "shortly before the plague of 749". 1957 then gives the exact date, 17 Safar 748.
+- 1855: "قرأ على" the two Fazaris, followed by "وبرع في الفقه". Counted as fiqh.
+- 1856: no home recorded, only the regional nisbah اليمني. His teacher is printed "ابن شعبان", perhaps Ibn Sufyan (1834).
+- 1858, 5684: the verb of passing is missing before the date.
+- 1859, 5687: "قارب التسعين" gives 659. The other two have السبعين, 679.
+- 1860, 5688: only "عام الطاعون", no year. Not recorded.
+- 1863: "تخرج به" for al-Jarabardi follows words on the rational sciences. Counted as the rules list it.
+- 1864, 6765: birth 694, while the other three have 674.
+- 1866: buried "خارج باب النصر". Taken as Cairo.
+- 1867, 1873: "اشتغل على" and "أخذ عن" without fiqh named. Left out of fiqh.
+- 1874, 1962: last Hajj printed 763, after he passed away in 750. 6732 and 5635 have 733. The 763 is not recorded.
+- 1874, 5635: printed "الأسوانى ... ولد بها", surely for الأصفوني. aswan not recorded.
+- 1874: passed away at Mina. I used makkah.

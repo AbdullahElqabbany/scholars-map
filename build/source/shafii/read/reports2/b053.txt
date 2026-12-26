@@ -1,0 +1,42 @@
+Second read, b053 and b054. Checker: BAD 0 in both.
+
+NEW CITY KEYS
+None used. Three places in the texts have no key and were left out or widened:
+- fadlan (فضلان), Yemen, named with Dhu Jiblah: 1260 [1194], 1263 [1990]. Only dhu-jiblah recorded.
+- kalahin (كلاهين), a village near Zanjan, Iran: 1237 [1261]. Recorded as zanjan, byName.
+- Ard al-Husayb (أرض الحصيب), Yemen, the land around Zabid: 1243 [1916]. Recorded as region:yemen; zabid may be better.
+
+SAME MAN
+- 1206 and 1210: Abu al-Qasim 'Abd Allah al-Shahrazuri, d. 575 in Mosul
+- 1211 and 1214: Abu Nasr Ahmad al-Shashi, grandson of Abu Bakr al-Shashi, d. 576
+- 1256 and 1258: Muhyi al-Din ibn al-Shahrazuri, d. 586 in Mosul
+- 1260 and 1263: Tahir ibn Yahya al-'Imrani, d. 587
+
+ENTRIES THAT HOLD TWO MEN
+- 4377 (1246, Ibn Abi 'Asrun): ends with his grandson Ya'qub ibn 'Abd al-Rahman, taught at al-Qutbiyyah in Cairo, d. 665 in al-Mahallah. Nothing recorded from that part.
+- 2615 (1246): heading names the grandson too, Sharaf al-Din Ya'qub, in one closing line only.
+- 2593 (1241): heading names his father and cousin; the text shown is about Abu Talib only.
+
+DOUBTFUL POINTS
+b053
+- 1208 [1421]: the shortened entry has no year of passing. Egypt in 564 is put at cairo, not fustat. Home damascus rests on "brought there as a nursing infant".
+- 1217 [968]: the passing in 577 is given as Ibn al-Sam'ani's words, but he passed away in 562. It also makes Abu Muti' 100 years old. Ibn Batish has 577 too, so no slip marked.
+- 1218: 577 in [1056] and [5096], 579 in [6452].
+- 1215: 576 in [3074], 579 in the other three.
+- 1219: 599 in [1110], 577 in the other three (تسع وتسعين / سبع وسبعين). 599 is inside the class, so no slip marked.
+- 1222 [2273]: the year is garbled in print, "ثمان وثمانين وتسعين بتاء ثم سين". Read as 598, which the spelling out supports. The same entry also gives the 12th (Ibn Khallikan) and Tuesday the 13th (Ibn al-Dubaythi) for the day; not recorded.
+- 1223: home umm-abidah rests on his father settling there. "تخرج بخاله الشيخ منصور" [6440] not recorded as fiqh, since it looks like Sufi training.
+- 1232: deputy vizier to the caliph al-Nasir, so surely Baghdad, but no entry names the city. No place recorded.
+- 1233 [4369]: printed الإردبيلى, read as al-Ardabili. Could be a slip for al-Irbili.
+- 1234 [5434]: "passed 580" cannot be right for a student of al-Razi and teacher of al-Dimyati. Probably his birth year with words missing. Marked slip.
+- 1235: Jumada I in three books, Jumada II in [6479].
+b054
+- 1236 [1091]: birth 555 marked slip; age 76 in the other books gives 505.
+- 1238, 1249: "al-Misri" put at cairo, by year of passing (581, 585). Fustat is possible.
+- 1237: his ribat was probably in Baghdad, but the text does not say so. Baghdad is under seen only.
+- 1250: 588 in [3785], 585 at the siege of Acre in the other two. "على علة" there looks like a misprint for "على عكا".
+- 1251 [6474]: teaching at al-Nizamiyyah is printed as 531; the other books have 581. The 531 stay was left out.
+- 1255: birth in 510 [5330] does not fit "came to Baghdad in his youth" in 540 [983].
+- 1258 [2499]: birth about 510, while the entries of 1256 give age 62 (524). Still plainly the same man.
+- 1259: 588 in [1124], 587 in the other four. "سلخ" (last day of the month) recorded without a day.
+- 1262: "al-Jazirah" as birthplace read as Jazirat Ibn 'Umar.

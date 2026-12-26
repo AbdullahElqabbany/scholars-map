@@ -1,0 +1,415 @@
+[
+ {
+  "p": 576,
+  "stays": [],
+  "leave": {
+   "marw": "a visit, some time after 500, no nearer year",
+   "nishapur": "a visit as a young man, no year and no order"
+  }
+ },
+ {
+  "p": 581,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 416,
+    "to": 417,
+    "e": 641,
+    "q": "وإلى نيسابور ابن ثلاث وعشرين سنة ثم إلى أصبهان ثم رحل في الكهولة إلى الشام",
+    "q2": "وأبا نعيم الحافظ وغيره بأصبهان",
+    "say": "Al-Khatib al-Baghdadi goes on from Nishapur to Isfahan and hears hadith from Abu Nu'aym.",
+    "en": "and to Nishapur when he was twenty-three years old, then to Isfahan, then in his middle years he travelled to Sham",
+    "note": "Al-Subki gives his age at Nishapur and says that Isfahan came next. No book says how long he stayed."
+   },
+   {
+    "city": "jerusalem",
+    "from": 459,
+    "to": 459,
+    "e": 3439,
+    "q": "فذهب إلى صور، فأقام بها، وفي كل وقت يذهب لزيارة بيت المقدس ويعود إلى سنة اثنتين وستين",
+    "say": "Al-Khatib al-Baghdadi goes from Tyre to visit Jerusalem, time after time, and returns.",
+    "en": "He went to Tyre and stayed there, and at all times he would go to visit Jerusalem and return, until the year sixty-two.",
+    "note": "He made this visit many times between 457 and 462 while he lived in Tyre. The map shows it once, in the middle of those years."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 589,
+  "stays": [
+   {
+    "city": "nishapur",
+    "from": 396,
+    "to": 430,
+    "e": 315,
+    "q": "فرأى في عنفوان شبابه أن يدخل البلد - وهو نيسابور - ويتعلم صناعة الاستيفاء",
+    "q2": "وصنف ' التفسير الكبير ' قبل العشر وأربع مئة",
+    "say": "Abu al-Qasim al-Qushayri comes to Nishapur in his youth and becomes a student of al-Daqqaq.",
+    "en": "In the prime of his youth he thought to enter the city, which is Nishapur, and to learn the craft of keeping accounts.",
+    "note": "No book gives the year. He was a young man, and his teacher there, Abu 'Ali al-Daqqaq, passed away in 405, so the map brings him at about twenty."
+   },
+   {
+    "city": "baghdad",
+    "from": 448,
+    "to": 448,
+    "e": 855,
+    "q": "وامتد في أثناء ذلك إلى بغداد وورد على أمير المؤمنين القائم بأمر الله ولقى فيها قبولا وعقد له المجلس",
+    "q2": "في عشر سنة أربعين إلى خمس وخمسين وأربعمائة",
+    "say": "Abu al-Qasim al-Qushayri comes to Baghdad, where the caliph al-Qa'im receives him with honour.",
+    "en": "During that time he went as far as Baghdad and came to the Commander of the Believers, al-Qa'im bi-Amr Allah. He was well received there, and a gathering was held for him.",
+    "note": "Al-Subki puts this between 440 and 455. The year 448 is from al-Khatib's history of Baghdad, not from the books quoted here."
+   },
+   {
+    "city": "tus",
+    "from": 452,
+    "to": 454,
+    "e": 855,
+    "q": "وعاد إلى نيسابور وكان يختلف منها إلى طوس بأهله وبعض أولاده",
+    "q2": "دولة السلطان ألب أرسلان في سنة خمس وخمسين وأربعمائة",
+    "say": "Abu al-Qasim al-Qushayri goes between Nishapur and Tus with his family.",
+    "en": "He returned to Nishapur, and he used to go back and forth from it to Tus with his family and some of his children.",
+    "note": "This was after Baghdad and until the reign of Alp Arslan, which al-Subki dates to 455. He lived between the two cities, so the map shows Tus for the last of those years only."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 605,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 414,
+    "to": 416,
+    "e": 3444,
+    "q": "تفقه على أبي الطيب الطبري ببغداد، وسمع من أبي الحسين بن بشران، وهبة الله بن اللالكائي، وجماعة كثيرة",
+    "say": "'Abd Allah al-Karuni studies fiqh in Baghdad with Abu al-Tayyib al-Tabari.",
+    "en": "He studied fiqh with Abu al-Tayyib al-Tabari in Baghdad, and heard from Abu al-Husayn ibn Bishran, Hibat Allah ibn al-Lalaka'i and many others.",
+    "note": "No book gives the year. Two of those he heard there passed away in 415 and 418, Ibn Bishran and al-Lalaka'i. Those two dates are not in the books quoted here."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 625,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 448,
+    "to": 450,
+    "e": 755,
+    "q": "تفقه ببغداد وسمع القاضي أبا الطيب والحسن بن علي الجوهري وأبا الحسين بن المهتدي",
+    "say": "Badil al-Barzandi studies fiqh in Baghdad and hears from the judge Abu al-Tayyib.",
+    "en": "He studied fiqh in Baghdad and heard from the judge Abu al-Tayyib, al-Hasan ibn 'Ali al-Jawhari and Abu al-Husayn ibn al-Muhtadi.",
+    "note": "No book gives the year. The judge Abu al-Tayyib passed away in 450, so the map counts back from there. He may have stayed longer."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 628,
+  "stays": [],
+  "leave": {
+   "baghdad": "came on the way to Hajj, no year and no order",
+   "nishapur": "only listed among the lands where he narrated",
+   "rayy": "only listed among the lands where he narrated",
+   "isfahan": "only listed among the lands where he narrated"
+  }
+ },
+ {
+  "p": 630,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 448,
+    "to": 448,
+    "e": 815,
+    "q": "وقدم بغداد مع والده فسمع من القاضي أبي الطيب وغيره",
+    "say": "Abu Sa'd al-Qushayri comes to Baghdad with his father and hears from Abu al-Tayyib.",
+    "en": "He came to Baghdad with his father and heard from the judge Abu al-Tayyib and others.",
+    "note": "No book gives the year of the son. The judge Abu al-Tayyib passed away in 450, and al-Khatib's history of Baghdad, not quoted here, dates the coming of the father to 448."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 638,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 420,
+    "to": 421,
+    "e": 713,
+    "q": "ثم رحل إلى العراق ومصر وحصل العلم وولاه أمير المؤمنين القائم بأمر الله القضاء بالنواحي المذكورة",
+    "q2": "وبمصر أبا عبد الله محمد بن الفضل بن نظيف الفراء",
+    "say": "Abu 'Umar al-Nasawi travels to Iraq and Egypt to gather knowledge.",
+    "en": "Then he travelled to Iraq and Egypt and gathered knowledge, and the Commander of the Believers, al-Qa'im bi-Amr Allah, appointed him judge over the regions mentioned.",
+    "note": "The journey came after his studies in Nasa and before al-Qa'im made him judge. The rule of al-Qa'im began in 422, a date not in the book quoted here, so the map counts back from there."
+   }
+  ],
+  "leave": {
+   "farawah": "he was its judge, but no book says he lived there or when",
+   "nishapur": "only heard hadith there, no order given",
+   "baghdad": "came as an envoy, passing visits without a year",
+   "isfahan": "called there under Malik Shah and sent on, no year"
+  }
+ },
+ {
+  "p": 640,
+  "stays": [
+   {
+    "city": "marw",
+    "from": 449,
+    "to": 451,
+    "e": 2082,
+    "q": "تفقه بمرو على الفوراني، وبرو الروذ على القاضي الحسين، وببخارى على أبي سهل الأبيوردي",
+    "say": "Al-Mutawalli studies fiqh in Marw with al-Furani, on whose book he later writes.",
+    "en": "He studied fiqh in Marw with al-Furani, in Marw al-Rudh with the judge al-Husayn, and in Bukhara with Abu Sahl al-Abiwardi.",
+    "note": "The books give the three teachers and no years. This is the order of al-Isnawi. All of it was before Baghdad, and al-Furani passed away in 461."
+   },
+   {
+    "city": "marw-rudh",
+    "from": 452,
+    "to": 454,
+    "e": 836,
+    "q": "عن القاضي الحسين بمرو الروذ وعن أبي سهل أحمد بن علي الأبيوردي ببخارى وعن الفوراني بمرو",
+    "say": "Al-Mutawalli studies in Marw al-Rudh with al-Qadi Husayn.",
+    "en": "from the judge al-Husayn in Marw al-Rudh, from Abu Sahl Ahmad ibn 'Ali al-Abiwardi in Bukhara, and from al-Furani in Marw",
+    "note": "No book gives the years. Al-Qadi Husayn passed away in 462, and the order of the three cities follows al-Isnawi."
+   },
+   {
+    "city": "bukhara",
+    "from": 455,
+    "to": 457,
+    "e": 2082,
+    "q": "وبرو الروذ على القاضي الحسين، وببخارى على أبي سهل الأبيوردي، وبرع في الفقه والأصول والخلاف",
+    "say": "Al-Mutawalli studies in Bukhara with Abu Sahl al-Abiwardi.",
+    "en": "and in Marw al-Rudh with the judge al-Husayn, and in Bukhara with Abu Sahl al-Abiwardi, and he excelled in fiqh, its foundations and the differences of the schools",
+    "note": "No book gives the years. Al-Isnawi names Bukhara last of the three cities, and Baghdad after it."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 642,
+  "stays": [
+   {
+    "city": "ghazna",
+    "from": 441,
+    "to": 443,
+    "e": 911,
+    "q": "تفقه على الفقيه أبي بكر محمد بن علي بن حامد الشاشي بغزنة وأقام بها مدة وسافر إلى ديار مصر والشام",
+    "say": "Al-Fadl al-Amuli studies fiqh in Ghaznah with Abu Bakr al-Shashi and stays for a time.",
+    "en": "He studied fiqh with the jurist Abu Bakr Muhammad ibn 'Ali ibn Hamid al-Shashi in Ghaznah and stayed there for a time, and he travelled to the lands of Egypt and Sham.",
+    "note": "The books put Ghaznah first and give no years. On the later journey he heard from Abu al-Tayyib in Baghdad, who passed away in 450, so the map counts back from there."
+   },
+   {
+    "city": "makkah",
+    "from": 446,
+    "to": 448,
+    "e": 911,
+    "q": "وسافر إلى ديار مصر والشام وأقام بمكة وسمع ببغداد من القاضي أبي الطيب",
+    "say": "Al-Fadl al-Amuli travels through Egypt and Sham and stays in Makkah.",
+    "en": "He travelled to the lands of Egypt and Sham, stayed in Makkah, and heard in Baghdad from the judge Abu al-Tayyib.",
+    "note": "The book gives the order and no years. The judge Abu al-Tayyib passed away in 450, so the map places this journey shortly before."
+   }
+  ],
+  "leave": {
+   "region:sham": "a region, only passed through",
+   "region:egypt": "a region, only passed through",
+   "fustat": "the book says only the lands of Egypt, no city and no length",
+   "baghdad": "only heard there before 450, order against Makkah not clear"
+  }
+ },
+ {
+  "p": 656,
+  "stays": [
+   {
+    "city": "ghazna",
+    "from": 430,
+    "to": 433,
+    "e": 766,
+    "q": "ثم خرج من عند أبيه إلى غزنة وخدم في الديوان السلطاني ورقت به الأحوال سفرا وحضرا",
+    "say": "Nizam al-Mulk leaves his father for Ghaznah and serves in the office of the sultan.",
+    "en": "Then he left his father for Ghaznah and served in the office of the sultan, and he rose in standing, in travel and at home.",
+    "note": "No book gives the years. Ghaznah came after his studies in Tus and well before he became vizier, so the map puts it in his twenties."
+   },
+   {
+    "city": "isfahan",
+    "from": 465,
+    "to": 484,
+    "about": true,
+    "sure": false,
+    "e": 766,
+    "q": "توجه السلطان من أصبهان إلى بغداد",
+    "say": "Nizam al-Mulk serves as vizier of Malikshah, whose court is in Isfahan.",
+    "en": "The sultan set out from Isfahan for Baghdad.",
+    "note": "The books give no years for the court. In 485 al-Subki has the sultan set out from Isfahan. Other histories have Malikshah become sultan in 465, so the map counts from there."
+   }
+  ],
+  "leave": {
+   "arran": "only dictated hadith there, no order"
+  }
+ },
+ {
+  "p": 675,
+  "stays": [
+   {
+    "city": "nishapur",
+    "from": 435,
+    "to": 437,
+    "e": 856,
+    "q": "تفقه بنيسابور على الشيخ أبي محمد ثم بمرو على أبي طاهر السنجي وبمرو الروذ على القاضي الحسين",
+    "say": "Abu al-Fadl al-Azjahi studies fiqh in Nishapur with Shaykh Abu Muhammad.",
+    "en": "He studied fiqh in Nishapur with Shaykh Abu Muhammad, then in Marw with Abu Tahir al-Sinji, and in Marw al-Rudh with the judge al-Husayn.",
+    "note": "The books give the order and no years. Shaykh Abu Muhammad al-Juwayni passed away in 438, so the map counts back from there."
+   },
+   {
+    "city": "marw",
+    "from": 438,
+    "to": 440,
+    "e": 856,
+    "q": "ثم بمرو على أبي طاهر السنجي وبمرو الروذ على القاضي الحسين",
+    "say": "Abu al-Fadl al-Azjahi goes on to Marw to study with Abu Tahir al-Sinji.",
+    "en": "then in Marw with Abu Tahir al-Sinji, and in Marw al-Rudh with the judge al-Husayn",
+    "note": "The books put Marw after Nishapur and give no years. The length is an estimate."
+   },
+   {
+    "city": "marw-rudh",
+    "from": 441,
+    "to": 443,
+    "e": 1885,
+    "q": "ثم بمرو على أبي طاهر السنجي وبمرو الروذ، على القاضي الحسين، سمع وأملى",
+    "say": "Abu al-Fadl al-Azjahi studies in Marw al-Rudh with al-Qadi Husayn.",
+    "en": "then in Marw with Abu Tahir al-Sinji, and in Marw al-Rudh with the judge al-Husayn. He heard [hadith] and dictated.",
+    "note": "The books name Marw al-Rudh last of the three cities and give no years. Al-Qadi Husayn passed away in 462."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 681,
+  "stays": [],
+  "leave": {
+   "damascus": "taught hadith there, no year and no order"
+  }
+ },
+ {
+  "p": 683,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 459,
+    "to": 462,
+    "e": 846,
+    "q": "ثم سافر إلى الشام ثم إلى مصر وأقام بها مدة ثم عاد إلى بغداد وهو يحصل في ذلك الكتب",
+    "q2": "وقيل إنه حصل غالبها من مصر في عام الغلاء المفرط",
+    "say": "Abu Yusuf al-Qazwini lives in Egypt for a time and gathers books, then returns to Baghdad.",
+    "en": "Then he travelled to Sham, then to Egypt, and stayed there for a time, then he returned to Baghdad, gathering books all the while.",
+    "note": "The book gives the order and says he gathered most of his books in Egypt in the year of the great scarcity. That scarcity was between about 457 and 464, dates not in the book quoted here."
+   }
+  ],
+  "leave": {
+   "region:sham": "a region, passed through on the way to Egypt"
+  }
+ },
+ {
+  "p": 688,
+  "stays": [
+   {
+    "city": "jurjan",
+    "from": 468,
+    "to": 469,
+    "e": 3556,
+    "q": "ثم ارتحل إلى جرجان إلى أبي نصر الإسماعيلي، فأقام عنده حتى كتب عنه التعليقة",
+    "say": "Al-Ghazali travels to Jurjan and writes down the lessons of Abu Nasr al-Isma'ili.",
+    "en": "Then he travelled to Jurjan to Abu Nasr al-Isma'ili, and stayed with him until he had written down his lessons.",
+    "note": "No book gives the year. Jurjan came before three years of study in Tus and before Nishapur, so the map counts back from there."
+   },
+   {
+    "city": "tus",
+    "from": 470,
+    "to": 472,
+    "e": 1079,
+    "q": "فلما وافيت طوس أقبلت على الاشتغال ثلاث سنين حتى حفظت جميع ما علقته",
+    "say": "Al-Ghazali returns to Tus and spends three years learning by heart all he had written.",
+    "en": "When I reached Tus I gave myself to study for three years, until I had memorized all that I had written down.",
+    "note": "Al-Subki gives the three years in the words of al-Ghazali. They stand between Jurjan and Nishapur, and no year is given."
+   },
+   {
+    "city": "nishapur",
+    "from": 473,
+    "to": 478,
+    "e": 2664,
+    "q": "ثم إلى إمام الحرمين بنيسابور فاشتغل عليه ولازمه حتى صار أنظر أهل زمانه",
+    "q2": "فلما مات إمامه خرج إلى المعسكر",
+    "say": "Al-Ghazali studies in Nishapur with Imam al-Haramayn and stays close to him.",
+    "en": "then to Imam al-Haramayn in Nishapur. He studied with him and stayed close to him until he became the ablest of the people of his time in debate.",
+    "note": "He stayed until Imam al-Haramayn passed away in 478. The year he came is an estimate."
+   },
+   {
+    "city": "jerusalem",
+    "from": 490,
+    "to": 490,
+    "e": 1079,
+    "q": "ثم توجه إلى بيت المقدس فجاور به مدة ثم عاد إلى دمشق واعتكف بالمنارة الغربية من الجامع",
+    "q2": "ودخل دمشق في سنة تسع وثمانين فلبث فيها يويمات يسيرة",
+    "say": "Al-Ghazali goes from Damascus to Jerusalem and stays there in devotion for a time.",
+    "en": "Then he set out for Jerusalem and stayed there in devotion for a time, then he returned to Damascus and secluded himself in the western minaret of the mosque.",
+    "note": "Al-Subki says he entered Damascus in 489, stayed a few days and went on to Jerusalem. Other books name Jerusalem after his years in Damascus."
+   },
+   {
+    "city": "alexandria",
+    "from": 496,
+    "to": 496,
+    "e": 1079,
+    "q": "فدخل منها إلى مصر وتوجه منها إلى الإسكندرية فأقام بها مدة",
+    "say": "Al-Ghazali leaves Damascus for Egypt and stays in Alexandria for a time.",
+    "en": "From there he entered Egypt, and from it he went on to Alexandria and stayed there for a time.",
+    "note": "The books put Egypt after Damascus and before his return home, and count about ten years for all these travels. No year is given."
+   },
+   {
+    "city": "baghdad",
+    "from": 497,
+    "to": 497,
+    "e": 1079,
+    "q": "ثم رجع إلى بغداد وعقد بها مجلس الوعظ وتكلم على لسان أهل الحقيقة وحدث بكتاب الإحياء",
+    "say": "Al-Ghazali returns to Baghdad, gives counsel to the people and teaches his Ihya'.",
+    "en": "Then he returned to Baghdad and held a gathering of counsel there, spoke in the language of the people of inner truth, and taught the book al-Ihya'.",
+    "note": "Al-Subki puts this return between Egypt and Khurasan and gives no year."
+   },
+   {
+    "city": "tus",
+    "from": 498,
+    "to": 498,
+    "e": 2664,
+    "q": "ثم عاد إلى وطنه بطوس، مقبلا على التصنيف، والعبادة، وملازمة التلاوة، ونشر العلم",
+    "say": "Al-Ghazali comes home to Tus and gives himself to writing, worship and teaching.",
+    "en": "Then he returned to his home in Tus, devoted to writing, worship, constant recitation and spreading knowledge.",
+    "note": "The books count about ten years from his leaving Baghdad in 488, and put this return before he taught in Nishapur."
+   },
+   {
+    "city": "nishapur",
+    "from": 499,
+    "to": 500,
+    "e": 1079,
+    "q": "ثم عاد الغزالي إلى خراسان ودرس بالمدرسة النظامية بنيسابور مدة يسيرة",
+    "say": "Al-Ghazali teaches at al-Nizamiyyah of Nishapur for a short time.",
+    "en": "Then al-Ghazali returned to Khurasan and taught at the Nizamiyyah school in Nishapur for a short time.",
+    "note": "The books quoted here give no year. Al-Ghazali himself, in al-Munqidh, dates his coming to Nishapur to 499."
+   },
+   {
+    "city": "tus",
+    "from": 501,
+    "to": 505,
+    "e": 1079,
+    "q": "ثم رجع إلى مدينة طوس واتخذ إلى جانب داره مدرسة للفقهاء وخانقاه للصوفية",
+    "say": "Al-Ghazali returns to Tus and builds a school and a Sufi lodge beside his house.",
+    "en": "Then he returned to the city of Tus and set up beside his house a school for the jurists and a lodge for the Sufis.",
+    "note": "He stayed in Tus until he passed away in 505. The year of this return is an estimate, after his short time in Nishapur."
+   }
+  ],
+  "leave": {
+   "fustat": "only passed through Egypt on the way to Alexandria"
+  }
+ }
+]

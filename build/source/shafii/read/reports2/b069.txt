@@ -1,0 +1,22 @@
+New city keys: none.
+
+Same man: 1673 = 1675; 1679 = 1680
+
+Entries that hold two men:
+[5490] (1677) also gives his son Taqi al-Din Abu al-Baqa' (born at Qus 645; year of passing printed 628, must be 728) and two grandsons: 'Izz al-Din (passed away in Cairo 711) and Fath al-Din (passed away at Qus 708). Nothing recorded from them.
+[3007] and [2943] (1668) are two entries by al-Isnawi for one man.
+
+Doubtful points:
+1668 [5486] prints "past ninety"; [2943] and [3987] have "past seventy". No birth year worked out from either.
+1672 [4437] calls him Taj al-Din, his father's title; the other books have Taqi al-Din.
+1676 [4000] "born in Muharram 610, and there he grew up": the name of the city is missing in the print. The last day of Rabi' I is recorded as day 30.
+1677 [3991] prints "gave fatwa in San'a' for forty years"; [5490] and [6604], which quotes Ibn Kathir, have "for forty-odd years". San'a' not recorded. Day of passing: 18 in [2357], 12 in [3991].
+1680 [3997] prints "judge of Nishapur in the land of Rum", [5497] "Tankishar in the land of Rum". Probably Niksar. Recorded as region:rum.
+1680 [5497] the year 696 stands beside his coming to Damascus; the word for his passing may have dropped out. Recorded as a stay, not as a year of passing.
+1681 age at passing: seventy in [1948], sixty in [5473], so two worked birth years (627, 637). [1948] places his passing in al-Mizzah, [6621] in Damascus.
+1683 [6616] sets 700 (al-Subki) beside 697 (al-Udfuwi) without choosing.
+1684 [5499] prints a slip in the word before the year 697. Quoted as printed.
+1684 "reached ninety" in [3064], [5499] and [6624] does not match his birth in 604. No birth year worked out from it.
+1686 [1432] prints al-Basri, probably a slip for al-Misri. Not recorded as a home.
+1687 taken captive in 646 ([2716], [3989]); no place is given, so no stay recorded.
+1688 the village is printed Nakh'un in [2949]; recorded as bakhun.

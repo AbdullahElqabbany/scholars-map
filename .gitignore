@@ -1,2 +1,18 @@
-build/source/
+# book texts and working files stay on this computer, the readings are kept
+build/source/*
+!build/source/shafii/
+build/source/shafii/*
+!build/source/shafii/read/
+build/source/shafii/read/*
+!build/source/shafii/read/out/
+!build/source/shafii/read/out2/
+!build/source/shafii/read/reports2/
+!build/source/shafii/read/reports.md
+!build/source/shafii/read/SECOND.md
+build/source/shafii/read/out/pilot.json
 __pycache__/
+!build/source/shafii/read/verdict/
+!build/source/shafii/read/doubles.json
+!build/source/shafii/read/journey/
+build/source/shafii/read/journey/*
+!build/source/shafii/read/journey/out/

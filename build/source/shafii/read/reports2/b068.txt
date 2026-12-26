@@ -1,0 +1,26 @@
+New city keys: none.
+
+Same man: 1643 = 1644; 1660 = 1662
+
+Entries that hold two men:
+- [5451] mulaqqin, under 1656: also his son Fath al-Din Ahmad (passed away 725). Not recorded.
+- Headings that announce a second man whose text is not in the file: [2062] isnawi (1644, his son), [2764] isnawi (1656, his son), [2712] isnawi (1661, his brother and son), [2946] isnawi (1663, his son and grandson).
+
+Doubtful points:
+- 1642: kathir prints "بستانه بحمص" (his garden at Hims) as the place where he passed away; shuhba has him buried on Qasiyun, isnawi only says his garden. Both hims and damascus are written down. "حمص" may be a misprint.
+- 1643: mulaqqin prints "فتبرك" for "بتبوك". kathir prints "ثلاث ثمانين" without the و, read as 683. He was carried to Madinah and buried there, so the city is tabuk.
+- 1644: isnawi calls him 'Abd al-Rahman, the others 'Abd al-Rahim. Same man by everything else.
+- 1645: the city dhual rests on "his town" (ببلده) just after the words on Dhu'al, a district half a day from Zabid. The town itself is not named.
+- 1646: 691 (al-Subki, al-Isnawi) and 685 (Ibn Kathir, al-Kutubi, Ibn Habib) stand side by side in shuhba, and he does not choose.
+- 1647: fustat and cairo are kept apart because the text sets Misr against Cairo. subki has Jumada al-Akhirah, shuhba Jumada al-Ula. Father al-Husayn in subki, al-Hasan in the others.
+- 1648: damascus as the burial place rests on "beside Ibn al-'Arabi". His father and al-Tiflisi are left out of fiqh because the text says "the sciences" or "the rational sciences".
+- 1650: al-Zahiriyyah is taken as the one in Cairo, where he passed away.
+- 1651: he set out in 649 in isnawi, 647 in mulaqqin. Both are written as stays in region:sham. "بمصر" at his birth is taken as cairo by the rule. No city of passing is given outright (he headed al-Kamiliyyah in Cairo until then).
+- 1654: the day is 21 in subki, 25 in isnawi. Born about 607 is worked out from "about eighty".
+- 1655: shuhba prints "سنة عشرة وستمائة", the word ست is missing. Kept as 610 with a slip. The name الهرقلي is read as al-Hiraqli.
+- 1656: 691 is only the last year he is known to be alive (al-Subki), so it is marked about. "al-'Asqalani, then al-Misri" is not taken as a home in Asqalan.
+- 1657: "سلخ" (last day of the month) is left without a day number.
+- 1659: kathir prints "وحدث ببخارى وكرمان من مسموعاته", which looks like a misprint for "بالبخاري وكثير من مسموعاته". Bukhara and Kirman are not recorded.
+- 1660: isnawi does not name the family, only "his son 'Ala' al-Din". Taken as Ibn al-Zamlakani from 1662.
+- 1665: the entry has no nisbah. al-Khuwayyi comes from [6613] under 1647, which gives the same judgeship. The years 637, 658 and 685 are worked out (his age, Hulagu, the passing of Ibn al-Zaki in 1648).
+- Ages given only as "past fifty", "forty-odd" or "in the decade of eighty" are not turned into birth years (1647, 1652, 1660, 1662, 1663).

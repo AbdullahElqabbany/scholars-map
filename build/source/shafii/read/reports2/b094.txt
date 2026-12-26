@@ -1,0 +1,15 @@
+New city keys
+jiddah, جدة, on the Red Sea coast of Saudi Arabia, near Makkah. 267, entry 3417.
+
+Same man: none
+
+Entries that hold two men: none
+
+Doubtful points
+174: entry 4171 prints 450 (خمسين وأربعمائة), marked as a slip for 405; the same entry says Abu Bakr al-Hiri prayed over him. The day of his passing differs: 3 Safar in 711, 8 Safar in 2170 and 6925. Entry 6925 has two lines for 405, one for the author's correction of 403 and one for the day. The heading of 6953 has [321 - 405] in brackets, which looks like the modern editor's, so it is not recorded. The years 341, 359 and 368 are printed without the hundred.
+200: his age is given only as fifty and some years, so no birth year is worked out. Nishapur as home rests on his nisbah.
+266: the two stays (369 and 387) do not name the city in the quote; Nishapur is taken from "mufti of Nishapur" in the same entry. The 387 of Ibn Khallikan is rejected by both al-Isnawi and Ibn al-Mulaqqin.
+267: the books differ on the place: al-Jar (102), or drowned off the coast of Jiddah on the way back from the Hajj (2320, 3417, 4236, 6325). Both are recorded. Entry 2320 also passes on from Ibn Khallikan that he was buried on an island near al-Jar. His age is given only as past eighty, so no birth year is worked out. Entries 279 and 797 give no year.
+283: in entry 47 the year 314 may belong to the burning of Qasr Ibn Hubayrah, with his arrival in Baghdad after it. Entries 2419 and 3288 leave out his return home, so they read as if he spread the school in Baghdad; 47, 479 and 4821 place that in Qasr Ibn Hubayrah.
+316: entry 72 calls him Abu al-Husayn, the other three Abu al-Hasan.
+329: entry 482 has only his name, followed by dots.

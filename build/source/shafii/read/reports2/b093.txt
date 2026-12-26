@@ -1,0 +1,20 @@
+New city keys
+baluz, بالوز, a village three farsakhs from Nasa (Turkmenistan, near Ashgabat). 103, entries 553 and 3176.
+
+Same man: none
+
+Entries that hold two men
+6476 (person 119): opens with Muhammad ibn 'Abd al-Karim, passed away in Rayy in Rabi' II 598, then passes to his father Muhammad (Ibn al-Sam'ani's notice, studied under his own father and Abu Bakr al-Khujandi, passed away in Rayy about 525), then to the forefather Abu Sa'd 'Abd al-Karim (born 391, passed away 468 or 469). Only the 598 man is recorded.
+2277 (person 97): the heading names Abu Zur'ah and his son; the text left here names the son al-Husayn only in its last sentence. Nothing recorded from it.
+
+Doubtful points
+3: entry 1818 prints 266 as al-Nawawi's year, while entry 6145 gives al-Nawawi's year as 260. Kept as printed, no slip marked.
+11: entry 6148 prints 207 (سبعة ومائتين), marked as a slip for 270. In 409 and 6963 the 21st of Shawwal stands beside the burial on Tuesday, so no day is given for his passing; 1823 gives the 20th.
+32: no home recorded. The texts give Baghdad only as the place where he passed away; Bab al-Taq is named in one story. His companionship with al-Shafi'i is denied by Ibn al-Salah, and his training under Ibn Kullab is in kalam, so neither is under fiqh.
+48: entry 4020 gives no year, only "fourteen years before al-Rabi' al-Muradi". Its place name is misprinted (الجمزة).
+52: the entry has no year; it refers back to an earlier mention.
+97: entry 3197 prints 330, outside its class of 301 to 325, marked as a slip. The end year 292 of his time in Egypt is counted from "eight years, the first of them 284". The entries say he was appointed by Ahmad ibn Tulun, which does not fit 284.
+103: entry 6989 says he passed seventy, entry 553 has him say he was ninety. No birth year worked out from either.
+105: the arrival in Nishapur (300 in 2526, 303 in 6174) is al-Hakim's, about Ahmad ibn Yusuf al-Sabuni. Both authors say only that he may be the same man.
+166: entry 4726 says he was 76, against 96 in 2177. The birth year 262 worked out from it is probably a misprint of the age. Entry 3214 prints 328 against 338 elsewhere; it is inside its class, so no slip marked. 4726 misprints his names (جبير, الحطائرى).
+167: both entries call him al-Husayn ibn Ahmad. The day (12 Jumada II, a Friday) is Ibn Khallikan's, who also passes on the 14th.

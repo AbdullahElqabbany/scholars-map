@@ -1,0 +1,349 @@
+[
+{"p":1508,"name":"Shihab al-Din al-Suhrawardi","ar":"شهاب الدين السهروردي","full":"'Umar ibn Muhammad ibn 'Abd Allah al-Bakri","about":"Author of 'Awarif al-Ma'arif and leading shaykh of the Sufis in Iraq",
+ "born":[
+  {"y":539,"month":7,"e":1614,"q":"ولد في رجب سنة تسع وثلاثين وخمسائة بسهرورد"},
+  {"y":539,"e":2457,"q":"ولد في سنة تسع وثلاثين وخمسمائة بسهرورد"},
+  {"y":539,"month":7,"e":3905,"q":"ولد في رجب سنة تسع وثلاثين وخمس مائة ببلده سهرورد"},
+  {"y":539,"e":5411,"q":"ولد ببلده سنة تسع وثلاثين وخمسمائة"},
+  {"y":539,"month":7,"e":6518,"q":"ولد في رجب سنة تسع وثلاثين وخمسمائة بسهرورد"}],
+ "died":[
+  {"y":632,"month":1,"day":1,"week":"Wed","night":true,"e":2457,"q":"توفي ليلة الأربعاء مستهل المحرم سنة اثنتين وثلاثين وستمائة ببغداد"},
+  {"y":632,"month":1,"day":1,"e":3905,"q":"وكانت وفاته في أول ليلة من محرم سنة ثنتين وثلاثين وست مائة ببغداد"},
+  {"y":632,"e":5411,"q":"مات سنة اثنين وثلاثين وستمائة ببغداد"},
+  {"y":632,"month":1,"e":6518,"q":"مات في المحرم سنة اثنتين وثلاثين وستمائة ببغداد"}],
+ "diedCity":[{"city":"baghdad","e":2457,"q":"توفي ليلة الأربعاء مستهل المحرم سنة اثنتين وثلاثين وستمائة ببغداد"}],
+ "homes":[
+  {"city":"suhraward","e":2457,"q":"ولد في سنة تسع وثلاثين وخمسمائة بسهرورد، ونشأ بها"},
+  {"city":"baghdad","e":1614,"q":"وقدم بغداد فصحب عمه الشيخ أبا النجيب عبد القاهر"}],
+ "stays":[{"city":"baghdad","from":555,"sure":false,"about":true,"say":"Shihab al-Din al-Suhrawardi goes to Baghdad at about sixteen and joins his uncle.","en":"He grew up there until he reached nearly sixteen years; he set out for Baghdad and kept the company of his uncle","e":2457,"q":"ونشأ بها إلى أن بلغ قريبا من ستة عشر سنة توجه إلى بغداد وصحب عمه"}],
+ "seen":[{"city":"basrah","e":1614,"q":"وصحب بالبصرة الشيخ أبا محمد بن عبد"}],
+ "fiqh":[
+  {"name":"Abu al-Najib al-Suhrawardi","ar":"أبو النجيب السهروردي","e":1614,"q":"والفقه عن عمه أبي النجيب أيضا وعن أبي القاسم ابن فضلان"},
+  {"name":"Abu al-Qasim ibn Fadlan","ar":"أبو القاسم ابن فضلان","e":1614,"q":"والفقه عن عمه أبي النجيب أيضا وعن أبي القاسم ابن فضلان"}]
+},
+{"p":1509,"name":"Baha' al-Din Ibn Shaddad","ar":"بهاء الدين ابن شداد","full":"Yusuf ibn Rafi' ibn Tamim al-Asadi","about":"Chief qadi of Aleppo; author of Dala'il al-Ahkam and Sirat Salah al-Din",
+ "born":[
+  {"y":539,"month":9,"e":1639,"q":"ولد في رمضان سنة تسع وثلاثين وخمسمائة بالموصل"},
+  {"y":539,"month":9,"day":10,"e":2519,"q":"ولد بالموصل، ليلة العاشر من شهر رمضان، سنة تسع وثلاثين وخمسمائة"},
+  {"y":539,"month":9,"day":10,"e":3917,"q":"ولد في ليلة العاشر في رمضان سنة تسع وثلاثين وخمس مائة"},
+  {"y":539,"e":4409,"q":"ولد سنة تسع وثلاثين وخمسمائة، سمع وحدث وأعاد بالنظامية"},
+  {"y":539,"month":9,"spelled":true,"e":6535,"q":"ولد في رمضان سنة تسع بتقديم التاء وثلاثين وخمسمائة"}],
+ "died":[
+  {"y":632,"month":2,"day":14,"week":"Wed","by":"Ibn Khallikan","e":1639,"q":"وقال إنه توفي بحلب يوم الأربعاء رابع عشر صفر سنة اثنتين وثلاثين وستمائة"},
+  {"y":632,"month":2,"day":14,"week":"Wed","e":2519,"q":"وتوفي يوم الأربعاء، رابع عشر صفر سنة اثنتين وثلاثين وستمائة بحلب"},
+  {"y":632,"month":2,"day":14,"week":"Wed","by":"Ibn Khallikan","e":3917,"q":"ومات يوم الأربعاء رابع عشر صفر سنة اثنتين وثلاثين وست مائة بحلب"},
+  {"y":632,"e":4409,"q":"مات سنة اثنين وثلاثين وستمائة"},
+  {"y":632,"month":2,"e":6535,"q":"توفي في صفر سنة اثنتين وثلاثين وستمائة ودفن بتربته"}],
+ "diedCity":[{"city":"aleppo","e":2519,"q":"وتوفي يوم الأربعاء، رابع عشر صفر سنة اثنتين وثلاثين وستمائة بحلب"}],
+ "homes":[
+  {"city":"mosul","e":3917,"q":"الموصلي المولد والمنشأ، ثم الحاكم بحلب وأعمالها"},
+  {"city":"aleppo","e":2519,"q":"ثم تولى قضاء حلب بعد موت صلاح الدين"}],
+ "stays":[
+  {"city":"baghdad","from":570,"sure":true,"about":true,"say":"Ibn Shaddad assists in teaching at al-Nizamiyyah in Baghdad.","en":"He assisted in teaching at al-Nizamiyyah around the year seventy, then went down to Mosul","e":6535,"q":"وأعاد بالنظامية في حدود سنة سبعين ثم انحدر إلى الموصل"},
+  {"city":"jerusalem","from":584,"sure":false,"about":true,"say":"Ibn Shaddad visits Jerusalem on his way back from the Hajj.","en":"Then he performed the Hajj in the year eighty-three, and returned by the road of al-Sham to visit Jerusalem","e":3917,"q":"ثم حج سنة ثلاث وثمانين وعاد على طريق الشام لزيارة بيت المقدس"},
+  {"city":"aleppo","from":590,"sure":true,"about":true,"say":"Ibn Shaddad becomes qadi of Aleppo under al-Malik al-Zahir.","en":"So he [al-Zahir] appointed him over the judgeship of his kingdom and the care of its endowments in the year ninety-odd","e":1639,"q":"فولاه قضاء مملكته ونظر أوقافها سنة نيف وتسعين"}],
+ "seen":[
+  {"city":"damascus","e":2519,"q":"وزار القدس والخليل ثم دخل دمشق"},
+  {"city":"hebron","e":2519,"q":"وزار القدس والخليل ثم دخل دمشق"},
+  {"city":"cairo","e":1639,"q":"وقدم مصر رسولا غير مرة"}],
+ "fiqh":[{"name":"Abu al-Barakat ibn al-Shirji","ar":"أبو البركات ابن الشيرجي","e":2519,"q":"وقرأ الفقه على أبي البركات بن الشيرجي"}]
+},
+{"p":1510,"name":"Khalaf ibn Abi al-Majd","ar":"خلف بن أبي المجد","full":"Muwaffaq al-Din Khalaf ibn Abi al-Majd al-Ansari","about":"Held a teaching post at al-Aqmar Mosque in Cairo",
+ "died":[{"y":632,"month":5,"e":5811,"q":"مات في جمادى الأولى سنة اثنين وثلاثين وستمائة"}],
+ "homes":[{"city":"cairo","e":5811,"q":"وكان متصدرا بجامع الأقمر بالقاهرة"}]
+},
+{"p":1511,"name":"Sa'in al-Din al-Jili","ar":"صائن الدين الجيلي","full":"'Abd al-'Aziz ibn 'Abd al-Karim al-Jili","about":"Author of a well-known commentary on al-Tanbih",
+ "died":[{"y":632,"month":3,"by":"Ibn Kathir","e":6513,"q":"قال ابن كثير في التاريخ توفي في ربيع الأول سنة اثنتين وثلاثين وستمائة"}]
+},
+{"p":1512,"name":"'Abd al-Khaliq al-Arrani","ar":"عبد الخالق الأراني","full":"'Abd al-Khaliq ibn Abi al-Ma'ali al-Arrani","about":"Taught and gave fatwa in Khilat, then in Damascus",
+ "died":[
+  {"y":633,"month":10,"day":15,"e":1930,"q":"توفي بها في الخامسة عشر من شوال سنة ثلاث وثلاثين وستمائة"},
+  {"y":633,"e":5589,"q":"مات بدمشق سنة ثلاث وثلاثين وستمائة"}],
+ "diedCity":[{"city":"damascus","e":5589,"q":"مات بدمشق سنة ثلاث وثلاثين وستمائة"}],
+ "homes":[
+  {"city":"khilat","e":1930,"q":"ثم انتقل إلى خلاط يدرس بها ويفتي"},
+  {"city":"damascus","e":1930,"q":"فانتقل إلى دمشق على هذا النعت، الى أن توفي بها"}],
+ "seen":[{"city":"mosul","e":1930,"q":"وقدم الموصل، ولازم العماد ابن يونس"}],
+ "fiqh":[
+  {"name":"'Imad al-Din ibn Yunus","ar":"عماد الدين ابن يونس","e":1930,"q":"وقدم الموصل، ولازم العماد ابن يونس"},
+  {"name":"Ibn Hamawayh","ar":"ابن حمويه","e":1930,"q":"تفقه على شيخ الشيوخ ابن حمويه بالشام"}]
+},
+{"p":1513,"name":"Abu al-Tahir al-Mahalli","ar":"أبو الطاهر المحلي","full":"Muhammad ibn al-Husayn ibn 'Abd al-Rahman al-Ansari","about":"Khatib of the Old Mosque of Misr, known for scruple and worship",
+ "born":[
+  {"y":554,"e":6946,"q":"مولده سنة أربع وخمسين وخمسمائة بجوجر"},
+  {"y":554,"about":true,"e":6522,"q":"مولده سنة أربع وخمسين وخمسمائة تقريبا"}],
+ "died":[
+  {"y":633,"month":11,"day":7,"week":"Sun","e":6946,"q":"توفي الفقيه أبو الطاهر سحر يوم الأحد سابع ذي القعدة سنة ثلاث وثلاثين وستمائة بمصر"},
+  {"y":633,"month":11,"e":6522,"q":"توفي في ذي القعدة سنة ثلاث وثلاثين وستمائة بمصر"}],
+ "diedCity":[{"city":"cairo","e":6946,"q":"سابع ذي القعدة سنة ثلاث وثلاثين وستمائة بمصر ودفن بسفح المقطم"}],
+ "homes":[
+  {"city":"jawjar","e":6946,"q":"مولده سنة أربع وخمسين وخمسمائة بجوجر"},
+  {"city":"cairo","e":6522,"q":"أبو طاهر المحلي خطيب جامع مصر العتيق"}],
+ "seen":[{"city":"damascus","e":6946,"q":"وقد دخل دمشق رسولا أرسله الملك الكامل إلى أخيه الأشرف موسى"}],
+ "fiqh":[
+  {"name":"Abu Ishaq al-'Iraqi","ar":"أبو إسحاق العراقي","e":6522,"q":"تفقه على أبي إسحاق العراقي شارح المهذب وابن زين التجار وغيرهما"},
+  {"name":"Ibn Zayn al-Tujjar","ar":"ابن زين التجار","e":6522,"q":"تفقه على أبي إسحاق العراقي شارح المهذب وابن زين التجار وغيرهما"}]
+},
+{"p":1514,"name":"Abu 'Abd Allah al-Humami","ar":"أبو عبد الله الهمامي","full":"Muhammad ibn 'Abd al-Rahman ibn 'Abd Allah","about":"Knew the madhhab by heart; declined the judgeship of Wasit",
+ "died":[
+  {"y":634,"month":11,"e":1470,"q":"توفي في ذي القعدة سنة أربع وثلاثين وستمائة"},
+  {"y":694,"e":5313,"q":"مات سنة أربع وتسعين وستمائة"}],
+ "homes":[{"city":"humamiyyah","e":1470,"q":"ولد بالهمامية من قرى واسط"}]
+},
+{"p":1515,"name":"Sharaf al-Din ibn al-Baghdadi","ar":"شرف الدين ابن البغدادي","full":"'Abd al-Qadir ibn Muhammad ibn al-Hasan al-Misri","about":"Taught at al-Qutbiyyah in Cairo",
+ "died":[
+  {"y":634,"month":8,"day":22,"e":1573,"q":"توفي في الثاني والعشرين من شعبان سنة أربع وثلاثين وستمائة"},
+  {"y":634,"e":5947,"q":"توفي سنة أربع وثلاثين وستمائة"}],
+ "homes":[{"city":"cairo","e":1573,"q":"رحل من الشام في الصبا وسكن القاهرة"}],
+ "seen":[{"city":"damascus","e":1573,"q":"بعد أن تفقه بدمشق على قطب الدين النيسابوري"}],
+ "fiqh":[
+  {"name":"Qutb al-Din al-Nisaburi","ar":"قطب الدين النيسابوري","e":1573,"q":"بعد أن تفقه بدمشق على قطب الدين النيسابوري"},
+  {"name":"Shihab al-Din al-Tusi","ar":"شهاب الدين الطوسي","e":1573,"q":"وتفقه بها على الشيخ شهاب الدين الطوسي"}]
+},
+{"p":1516,"name":"al-Sharif al-'Abbasi","ar":"الشريف العباسي","full":"al-Muzaffar ibn 'Abd Allah al-Hashimi al-'Abbasi","about":"Preacher who taught hadith in Egypt and Damascus",
+ "died":[{"y":634,"month":10,"by":"al-Mundhiri","e":1653,"q":"قال الحافظ عبد العظيم توفي في شوال سنة أربع وثلاثين وستمائة"}],
+ "homes":[{"city":"irbil","e":1653,"q":"المعروف بالشريف العباسي ولد بإربل"}],
+ "seen":[
+  {"city":"baghdad","e":1653,"q":"سمع ببغداد من ذاكر بن كامل وغيره"},
+  {"city":"cairo","e":1653,"q":"وحدث بمصر ودمشق"},
+  {"city":"damascus","e":1653,"q":"وحدث بمصر ودمشق"}],
+ "same":1519
+},
+{"p":1517,"name":"Najm ibn Abi al-Faraj al-Kinani","ar":"نجم بن أبي الفرج الكناني","full":"Najm ibn Abi al-Faraj ibn Salim al-Kinani","about":"Taught at the Old Mosque of Misr and compiled works in fiqh",
+ "born":[
+  {"y":559,"e":1662,"q":"ولد سنة تسع وخمسين وخمسمائة وسمع من عبد الله بن بري"},
+  {"y":559,"e":2802,"q":"ولد سنة تسع وخمسين وخمسمائة"},
+  {"y":559,"by":"al-Mundhiri","e":6102,"q":"وسألته عن مولده فذكر ما يدل على أنه ولد سنة تسع وخمسين وخمسمائة"}],
+ "died":[
+  {"y":634,"month":3,"e":1662,"q":"توفي في شهر ربيع الأول سنة أربع وثلاثين وستمائة"},
+  {"y":634,"e":2802,"q":"وتوفي في سنة أربع وثلاثين وستمائة"},
+  {"y":634,"e":6102,"q":"مات سنة أربع وثلاثين وستمائة"}],
+ "homes":[{"city":"cairo","e":1662,"q":"تصدر بالجامع العتيق بمصر مدة وأعاد بالمدرسة السيفية"}]
+},
+{"p":1518,"name":"Ibn al-Hubayr","ar":"ابن الحبير","full":"Abu Bakr Muhammad ibn Yahya al-Baghdadi","about":"Professor at al-Nizamiyyah in Baghdad and deputy qadi",
+ "born":[{"y":559,"e":5417,"q":"ولد سنة تسع وخمسين وخمسمائة"}],
+ "died":[{"y":634,"e":5417,"q":"ومات سنة أربع وثلاثين وستمائة"}],
+ "homes":[{"city":"baghdad","e":5417,"q":"القاضى أبو بكر البغدادى المعروف بابن الحبير"}],
+ "fiqh":[{"name":"al-Mujir al-Baghdadi","ar":"المجير البغدادي","e":5417,"q":"وتفقه على المجير وغيره"}],
+ "same":1534
+},
+{"p":1519,"name":"al-Sharif al-'Abbasi","ar":"الشريف العباسي","full":"al-Muzaffar ibn 'Abd Allah al-Hashimi al-'Abbasi","about":"Preacher who taught hadith in Egypt and Damascus",
+ "died":[{"y":634,"by":"al-Mundhiri","e":6084,"q":"ومات سنة أربع وثلاثين وستمائة قاله المنذرى"}],
+ "homes":[{"city":"irbil","e":6084,"q":"الواعظ المعروف بالشريف العباسى بإربل"}],
+ "seen":[
+  {"city":"baghdad","e":6084,"q":"سمع ببغداد من ذاكر بن كامل وغيره"},
+  {"city":"cairo","e":6084,"q":"وحدث بمصر ودمشق"},
+  {"city":"damascus","e":6084,"q":"وحدث بمصر ودمشق"}],
+ "same":1516
+},
+{"p":1520,"name":"'Abd Allah ibn 'Alwan al-Halabi","ar":"عبد الله بن علوان الحلبي","full":"'Abd Allah ibn 'Abd al-Rahman al-Asadi","about":"Taught at several madrasas of Aleppo; pupil of Ibn Shaddad",
+ "born":[
+  {"y":578,"e":1533,"q":"ولد سنة ثمان وسبعين وخسمائة"},
+  {"y":578,"e":5874,"q":"ولد سنة ثمان وسبعين وخمسمائة"}],
+ "died":[
+  {"y":635,"e":1533,"q":"وتوفي سنة خمس وثلاثين وستمائة"},
+  {"y":635,"e":5874,"q":"ومات سنة خمس وثلاثين وستمائة"}],
+ "homes":[{"city":"aleppo","e":1533,"q":"الأسدي أبو محمد من أهل حلب"}],
+ "seen":[{"city":"baghdad","e":1533,"q":"ودخل بغداد وناظر بها"}],
+ "fiqh":[{"name":"Baha' al-Din Ibn Shaddad","ar":"بهاء الدين ابن شداد","e":1533,"q":"وتفقه على قاضي حلب أبي المحاسن يوسف بن رافع بن تميم"}]
+},
+{"p":1521,"name":"Shams al-Din Ibn Sani al-Dawla","ar":"شمس الدين ابن سني الدولة","full":"Yahya ibn Hibat Allah ibn al-Hasan al-Dimashqi","about":"Chief qadi of Damascus, praised for his conduct",
+ "born":[
+  {"y":552,"e":1636,"q":"ولد سنة اثنتين وخمسين وخمسمائة وتفقه على القاضي أبي سعد"},
+  {"y":552,"e":2310,"q":"ولد سنة ثنتين وخمسين وخمسمائة"},
+  {"y":552,"e":3916,"q":"ولد سنة اثنتين وخمسين وخمس مائة"},
+  {"y":552,"e":4408,"q":"ولد سنة اثنين وخمسين وخمسمائة"},
+  {"y":552,"e":6534,"q":"ولد سنة اثنتين وخمسين وخمسمائة"}],
+ "died":[
+  {"y":635,"month":11,"day":5,"e":1636,"q":"توفي في خامس ذي القعدة سنة خمس وثلاثين وستمائة"},
+  {"y":635,"month":11,"day":5,"e":2310,"q":"وتوفي خامس ذي القعدة سنة خمس وثلاثين وستمائة"},
+  {"y":635,"month":11,"day":5,"e":3916,"q":"وتوفي، خامس ذي القعدة سنة خمس وثلاثين وست مائة"},
+  {"y":635,"e":4408,"q":"مات سنة خمس وثلاثين وستمائة"},
+  {"y":635,"month":11,"e":6534,"q":"توفي في ذي القعدة سنة خمس وثلاثين وستمائة"}],
+ "homes":[{"city":"damascus","e":2310,"q":"قاضي دمشق، الملقب: شمس الدين"}],
+ "seen":[
+  {"city":"makkah","e":1636,"q":"وحدث بمكة والقدس ودمشق وحمص"},
+  {"city":"jerusalem","e":1636,"q":"وحدث بمكة والقدس ودمشق وحمص"},
+  {"city":"hims","e":1636,"q":"وحدث بمكة والقدس ودمشق وحمص"}],
+ "fiqh":[
+  {"name":"Ibn Abi 'Asrun","ar":"ابن أبي عصرون","e":1636,"q":"وتفقه على القاضي أبي سعد بن أبي عصرون"},
+  {"name":"Qutb al-Din al-Nisaburi","ar":"قطب الدين النيسابوري","e":2310,"q":"وتفقه على ابن أبي عصرون والقطب النيسابوري وغيرهما"},
+  {"name":"Sharaf al-Din ibn al-Shahrazuri","ar":"شرف الدين ابن الشهرزوري","e":3916,"q":"وتفقه على ابن سعدان، والقطب النيسابوري، والشرف بن الشهرزوري وغيرهم"}]
+},
+{"p":1522,"name":"'Abd Allah ibn 'Alwan al-Halabi","ar":"عبد الله بن علوان الحلبي","about":"Taught at several madrasas of Aleppo",
+ "born":[{"y":578,"e":1936,"q":"ولد سنة ثمان وسبعين وخمسمائة"}],
+ "died":[{"y":635,"e":1936,"q":"وتوفي سنة خمس وثلاثين وستمائة"}],
+ "homes":[{"city":"aleppo","e":1936,"q":"وكان أبوه إماما فاضلا تولى عدة مدارس بحلب"}],
+ "seen":[{"city":"baghdad","e":1936,"q":"ودخل بغداد وناظر بها"}],
+ "same":1520
+},
+{"p":1523,"name":"al-Malik al-Kamil","ar":"الملك الكامل","full":"Muhammad ibn al-'Adil Abi Bakr ibn Ayyub","about":"Ayyubid sultan of Egypt who founded Dar al-Hadith al-Kamiliyyah",
+ "born":[
+  {"y":575,"about":true,"e":3907,"q":"مولده سنة خمس أو ست وسبعين وخمس مائة"},
+  {"y":576,"about":true,"e":3907,"q":"مولده سنة خمس أو ست وسبعين وخمس مائة"}],
+ "died":[{"y":635,"month":7,"day":21,"e":3907,"q":"في الحادي والعشرين من رجب سنة خمس وثلاثين وست مائة"}],
+ "diedCity":[{"city":"damascus","e":3907,"q":"وتربته مشهورة شمالي جامع دمشق"}],
+ "homes":[{"city":"cairo","e":3907,"q":"أبو المظفر وأبو المعالي صاحب مصر"}],
+ "seen":[{"city":"damietta","e":3907,"q":"وأقام بدمياط مرابطا نحوا من ثلاث سنين"}]
+},
+{"p":1524,"name":"Jamal al-Din al-Dawla'i","ar":"جمال الدين الدولعي","full":"Muhammad ibn Abi al-Fadl ibn Zayd al-Taghlibi","about":"Khatib of Damascus and professor at al-Ghazzaliyyah",
+ "born":[
+  {"y":555,"e":3909,"q":"ولد سنة خمس وخمسين وخمس مائة"},
+  {"y":555,"e":4404,"q":"ولد سنة خمس وخمسين وخمسمائة"},
+  {"y":555,"month":6,"e":6526,"q":"في جمادى الآخرة سنة خمس وخمسين وخمسمائة"}],
+ "died":[
+  {"y":635,"month":5,"day":14,"e":3909,"q":"في رابع عشر جمادى الأولى سنة خمس وثلاثين وست مائة"},
+  {"y":635,"e":4404,"q":"مات سنة خمس وثلاثين وستمائة"},
+  {"y":635,"month":5,"e":6526,"q":"مات في جمادى الأولى سنة خمس وثلاثين وستمائة"}],
+ "diedCity":[{"city":"damascus","e":3909,"q":"ودفن في المدرسة التي أنشأها بجيرون"}],
+ "homes":[
+  {"city":"dawlaiyyah","e":6526,"q":"ولد بقرية الدولعية من قرى الموصل"},
+  {"city":"damascus","e":3909,"q":"الدولعي ثم الدمشقي خطيبها الشافعي"}],
+ "fiqh":[{"name":"Diya' al-Din al-Dawla'i","ar":"ضياء الدين الدولعي","e":3909,"q":"فتفقه على عمه ضياء الدين الدولعي، خطيب دمشق"}]
+},
+{"p":1525,"name":"al-Malik al-Ashraf Musa","ar":"الملك الأشرف موسى","full":"Musa ibn al-'Adil Abi Bakr ibn Ayyub","about":"Ayyubid ruler of Damascus who founded Dar al-Hadith al-Ashrafiyyah",
+ "born":[{"y":576,"e":3914,"q":"ولد بالقصر سنة ست وسبعين وخمس مائة"}],
+ "died":[{"y":635,"week":"Thu","e":3914,"q":"وتوفي رحمه الله تعالى يوم الخميس سنة خمس وثلاثين وست مائة"}],
+ "homes":[{"city":"damascus","from":620,"e":3914,"q":"ثم تملك دمشق وصار إليها في سنة عشرين وست مائة"}],
+ "stays":[{"city":"damascus","from":620,"sure":true,"say":"Al-Malik al-Ashraf Musa becomes ruler of Damascus and moves there.","en":"Then he came to rule Damascus and moved to it in the year six hundred and twenty","e":3914,"q":"ثم تملك دمشق وصار إليها في سنة عشرين وست مائة"}]
+},
+{"p":1526,"name":"Shams al-Din Hamid al-Qazwini","ar":"شمس الدين حامد القزويني","full":"Hamid ibn Abi al-'Amid ibn Amiri al-Qazwini","about":"Qadi of Hims, then professor in Aleppo",
+ "born":[
+  {"y":548,"by":"al-Taflisi","e":2758,"q":"ذكره التفليسي فقال: ولد بقزوين سنة ثمان وأربعين وخمسمائة"},
+  {"y":548,"by":"al-Taflisi","e":5756,"q":"وكان مولده فيما ذكر التفليسى سنة ثمان وأربعين وخمسمائة"}],
+ "died":[
+  {"y":636,"e":2758,"q":"إلى أن توفي بها سنة ست وثلاثين وستمائة"},
+  {"y":636,"e":5756,"q":"مات ست وثلاثين وستمائة"}],
+ "diedCity":[{"city":"aleppo","e":2758,"q":"ثم انتقل إلى حلب ودرس بها، إلى أن توفي بها"}],
+ "homes":[
+  {"city":"qazvin","e":2758,"q":"ولد بقزوين سنة ثمان وأربعين وخمسمائة"},
+  {"city":"hims","e":2758,"q":"وولى قضاء حمص، ثم انتقل إلى حلب ودرس بها"},
+  {"city":"aleppo","e":2758,"q":"ثم انتقل إلى حلب ودرس بها، إلى أن توفي بها"}],
+ "stays":[{"city":"region:sham","from":576,"sure":true,"say":"Hamid al-Qazwini comes to al-Sham with his teacher Qutb al-Din al-Nisaburi.","en":"He studied under al-Qutb al-Nisaburi, and came with him to al-Sham in the year seventy-six","e":2758,"q":"قرأ على القطب النيسابوري، وقدم معه الشام سنة ست وسبعين"}],
+ "seen":[
+  {"city":"maragha","e":2758,"q":"وتفقه بمراغة على المجد الجيلي"},
+  {"city":"baghdad","e":2758,"q":"وببغداد على السديد السلماسي، والفخر النوقاني"}],
+ "fiqh":[
+  {"name":"Qutb al-Din al-Nisaburi","ar":"قطب الدين النيسابوري","e":2758,"q":"قرأ على القطب النيسابوري، وقدم معه الشام"},
+  {"name":"Fakhr al-Din al-Nawqani","ar":"فخر الدين النوقاني","e":2758,"q":"وببغداد على السديد السلماسي، والفخر النوقاني"},
+  {"name":"al-Sadid al-Salamasi","ar":"السديد السلماسي","e":2758,"q":"وببغداد على السديد السلماسي، والفخر النوقاني"},
+  {"name":"Majd al-Din al-Jili","ar":"مجد الدين الجيلي","e":2758,"q":"وتفقه بمراغة على المجد الجيلي"}]
+},
+{"p":1527,"name":"Shams al-Din al-Khuwayyi","ar":"شمس الدين الخويي","full":"Ahmad ibn al-Khalil ibn Sa'ada ibn Ja'far","about":"Chief qadi of Damascus; wrote on usul, grammar and prosody",
+ "born":[
+  {"y":583,"month":10,"e":1427,"q":"ولد في شوال سنة ثلاث وثمانين وخمسمائة"},
+  {"y":583,"e":5401,"q":"وهى من مدن أذربيجان سنة ثلاث وثمانين وخمسمائة"},
+  {"y":583,"month":10,"e":6507,"q":"ولد بخوي في شوال سنة ثلاث وثمانين وخمسمائة"}],
+ "died":[
+  {"y":637,"month":8,"day":7,"e":1427,"q":"توفي في سابع شعبان سنة سبع وثلاثين وستمائة بدمشق"},
+  {"y":637,"month":8,"by":"al-Dhahabi","e":2263,"q":"قال في: «العبر» في شعبان سنة سبع وثلاثين وستمائة"},
+  {"y":637,"e":5401,"q":"مات سنة سبع وثلاثين وستمائة"},
+  {"y":637,"month":8,"spelled":true,"e":6507,"q":"توفي في شعبان سنة سبع بتقديم السين وثلاثين وستمائة"}],
+ "diedCity":[{"city":"damascus","e":1427,"q":"توفي في سابع شعبان سنة سبع وثلاثين وستمائة بدمشق ودفن بسفح قاسيون"}],
+ "homes":[
+  {"city":"khuy","e":6507,"q":"ولد بخوي في شوال سنة ثلاث وثمانين وخمسمائة"},
+  {"city":"damascus","e":1427,"q":"وكان وهو قاضي القضاة يجيء إلى الجامع بدمشق"}],
+ "seen":[{"city":"region:khurasan","e":1427,"q":"ودخل إلى خراسان وقرأ بها الكلام والأصول"}],
+ "fiqh":[{"name":"al-Rafi'i","ar":"الرافعي","e":1427,"q":"وقرأ الفقه على الرافعي"}]
+},
+{"p":1528,"name":"Ibn al-Dubaythi","ar":"ابن الدبيثي","full":"Muhammad ibn Sa'id ibn Yahya al-Wasiti","about":"Hadith master and historian; author of a history of Wasit",
+ "born":[
+  {"y":558,"month":7,"e":1456,"q":"ولد في رجب سنة ثمان وخمسين وخمسمائة"},
+  {"y":558,"month":7,"day":26,"week":"Mon","e":2305,"q":"ولد يوم الاثنين السادس والعشرين من رجب سنة ثمان وخمسين وخمسمائة بواسط"},
+  {"y":558,"month":7,"e":3910,"q":"ولد في رجب سنة ثمان وخمسين وخمس مائة"},
+  {"y":558,"e":5415,"q":"ولد سنة ثمان وخمسين وخمسمائة"},
+  {"y":558,"month":7,"e":6523,"q":"ولد في رجب سنة ثمان وخمسين وخمسمائة"}],
+ "died":[
+  {"y":637,"month":4,"day":8,"e":1456,"q":"وتوفي ببغداد في ثامن شهر ربيع الآخر سنة سبع وثلاثين وستمائة"},
+  {"y":637,"month":4,"day":8,"by":"Ibn Khallikan","e":2305,"q":"وتوفي ببغداد في ثامن من ربيع الآخر سنة سبع وثلاثين وستمائة، قاله ابن خلكان وغيره"},
+  {"y":637,"month":4,"day":8,"by":"Ibn al-Najjar","e":3910,"q":"وتوفي ببغداد في ثامن ربيع الآخر سنة سبع وثلاثين وست مائة"},
+  {"y":637,"e":5415,"q":"ومات سنة سبع وثلاثين وستمائة"},
+  {"y":637,"month":4,"spelled":true,"e":6523,"q":"توفي ببغداد في ربيع الآخر سنة سبع بتقديم السين وثلاثين وستمائة"}],
+ "diedCity":[{"city":"baghdad","e":1456,"q":"وتوفي ببغداد في ثامن شهر ربيع الآخر سنة سبع وثلاثين وستمائة"}],
+ "homes":[
+  {"city":"wasit","e":2305,"q":"ولد يوم الاثنين السادس والعشرين من رجب سنة ثمان وخمسين وخمسمائة بواسط"},
+  {"city":"baghdad","e":3910,"q":"الدبيثي ثم الواسطي الشافعي المعدل ببغداد"}],
+ "fiqh":[{"name":"Hibat Allah ibn al-Buqi","ar":"هبة الله ابن البوقي","e":1456,"q":"رحل إلى بغداد وتفقه بها على الإمام هبة الله بن البوقي"}]
+},
+{"p":1529,"name":"Sa'd ibn Muzaffar al-Sufi","ar":"سعد بن مظفر الصوفي","full":"Abu Talib Sa'd ibn Muzaffar al-Sufi","about":"Jurist who took up the path of zuhd with al-Suhrawardi",
+ "died":[
+  {"y":637,"e":1521,"q":"توفي سنة سبع وثلاثين وستمائة"},
+  {"y":637,"e":5830,"q":"مات سنة سبع وثلاثين وستمائة"}],
+ "homes":[{"city":"yazd","e":1521,"q":"أبو طالب الصوفي من أهل يزد"}],
+ "seen":[{"city":"baghdad","e":1521,"q":"تفقه ببغداد وصحب عمر بن محمد السهروردي"}]
+},
+{"p":1530,"name":"Diya' al-Din Ibn al-Athir","ar":"ضياء الدين ابن الأثير","about":"Man of letters and vizier; author of al-Mathal al-Sa'ir",
+ "born":[{"y":558,"e":1925,"q":"فإنه ولد بالجزيرة سنة ثمان وخمسين وخمسمائة"}],
+ "died":[{"y":637,"e":1925,"q":"فتوفي بها في إحدى الجماديين سنة سبع وثلاثين وستمائة"}],
+ "diedCity":[{"city":"baghdad","e":1925,"q":"فاتفق أن صاحبها أرسله إلى بغداد، فتوفي بها"}],
+ "homes":[
+  {"city":"jazirat-ibn-umar","e":1925,"q":"فإنه ولد بالجزيرة سنة ثمان وخمسين وخمسمائة"},
+  {"city":"mosul","e":1925,"q":"وانتقل مع والده إلى الموصل واشتغل"}],
+ "seen":[{"city":"damascus","e":1925,"q":"فاستوزره ولده الأفضل بدمشق واستقر أخيرا بالموصل"}]
+},
+{"p":1531,"name":"Abu Bakr al-Hamadhani","ar":"أبو بكر الهمذاني","full":"'Abd al-Hamid ibn 'Abd al-Rashid al-Hamadhani","about":"Qadi in Baghdad who assisted in teaching at al-Nizamiyyah",
+ "born":[
+  {"y":564,"e":3041,"q":"ولد بهمذان، سنة أربع وستين وخمسمائة"},
+  {"y":564,"e":3902,"q":"ولد سنة أربع وستين وخمس مائة"}],
+ "died":[
+  {"y":637,"month":10,"day":7,"e":3041,"q":"قدم دمشق وتوفي بها سابع شوال سنة سبع وثلاثين وستمائة"},
+  {"y":637,"month":10,"day":7,"e":3902,"q":"توفي في سابع شوال سنة سبع وثلاثين وست مائة"},
+  {"y":637,"e":5407,"q":"مات سنة سبع وثلاثين وستمائة"}],
+ "diedCity":[{"city":"damascus","e":3041,"q":"قدم دمشق وتوفي بها سابع شوال"}],
+ "homes":[
+  {"city":"hamadhan","e":3041,"q":"ولد بهمذان، سنة أربع وستين وخمسمائة"},
+  {"city":"baghdad","e":3902,"q":"ثم عاد إلى بغداد وولي قضاء الجانب الشرقي"}],
+ "stays":[{"city":"damascus","from":621,"sure":true,"say":"Abu Bakr al-Hamadhani teaches hadith in Damascus and stays at al-Ghazzaliyyah.","en":"He came to Damascus, and taught hadith there in the year six hundred and twenty-one, and stayed at al-Ghazzaliyyah in the Mosque","e":3902,"q":"وقدم دمشق، وحدث بها في سنة إحدى وعشرين وست مائة، ونزل بالغزالية من الجامع"}]
+},
+{"p":1532,"name":"Ibn al-Faqih Nasr","ar":"ابن الفقيه نصر","full":"Burhan al-Din Ibrahim ibn Nasr ibn Taqa","about":"Jurist and poet who supervised the endowments in Egypt",
+ "born":[
+  {"y":571,"about":true,"e":1494,"q":"مولده سنة إحدى أو اثنتين وسبعين وخمسمائة"},
+  {"y":572,"about":true,"e":1494,"q":"مولده سنة إحدى أو اثنتين وسبعين وخمسمائة"}],
+ "died":[{"y":638,"month":5,"day":2,"e":1494,"q":"في ليلة ثاني جمادى الأولى سنة ثمان وثلاثين وستمائة"}],
+ "homes":[{"city":"cairo","e":1494,"q":"وولي نظر الأحباس بالديار المصرية"}]
+},
+{"p":1533,"name":"Najm al-Din al-Maqdisi","ar":"نجم الدين المقدسي","full":"Ahmad ibn Muhammad ibn Khalaf al-Maqdisi","about":"Professor at al-'Adhrawiyyah and al-Shamiyyah; wrote on khilaf",
+ "born":[
+  {"y":598,"month":8,"day":15,"slip":"heard Ibn al-Jawzi at seventeen, who passed away in 597","e":2209,"q":"ولد ليلة النصف من شعبان سنة ثمان وتسعين وخمسمائة"},
+  {"y":578,"month":8,"day":15,"e":3900,"q":"ولد ليلة النصف من شعبان سنة ثمان وسبعين وخمس مائة"},
+  {"y":598,"e":5403,"q":"وكان مولده سنة ثمان وتسعين وخمسمائة"},
+  {"y":578,"month":8,"e":6508,"q":"ولد في شعبان سنة ثمان وسبعين وخمسمائة"}],
+ "died":[
+  {"y":638,"month":10,"day":5,"e":2209,"q":"إلى أن مات خامس شوال سنة ثمان وثلاثين وستمائة"},
+  {"y":638,"month":10,"day":5,"week":"Fri","by":"al-Diya' al-Maqdisi","e":3900,"q":"وقرأت وفاته بخط الحافظ الضياء يوم الجمعة خامس شوال سنة ثمان وثلاثين وست مائة"},
+  {"y":638,"e":5403,"q":"مات سنة ثمان وثلاثين وستمائة"},
+  {"y":638,"month":10,"e":6508,"q":"مات في شوال سنة ثمان وثلاثين وستمائة"}],
+ "homes":[{"city":"damascus","e":2209,"q":"ثم عاد إلى دمشق وقد ارتفع شأنه"}],
+ "stays":[{"city":"baghdad","from":595,"sure":false,"say":"Najm al-Din al-Maqdisi travels to Baghdad at seventeen and hears Ibn al-Jawzi.","en":"He travelled to Baghdad when he was seventeen years old, in the company of Shaykh al-Diya', and heard from Ibn al-Jawzi and others","e":3900,"q":"وسافر إلى بغداد وله سبع عشرة سنة، صحبه الشيخ الضياء فسمع من ابن الجوزي وغيره"}],
+ "seen":[
+  {"city":"hamadhan","e":3900,"q":"ورحل إلى همذان فأخذ عن الركن الطاوسي الأصول"},
+  {"city":"bukhara","e":3900,"q":"ثم سافر هو وأخوه إبراهيم إلى بخارى، واشتغلا بها مدة"}],
+ "fiqh":[{"name":"Muwaffaq al-Din Ibn Qudama","ar":"موفق الدين ابن قدامة","e":3900,"q":"وقرأ المقنع على الشيخ موفق الدين سنة ثلاث عشرة"}]
+},
+{"p":1534,"name":"Ibn al-Hubayr","ar":"ابن الحبير","full":"Abu Bakr Muhammad ibn Yahya al-Baghdadi","about":"Professor at al-Nizamiyyah in Baghdad and deputy qadi",
+ "born":[
+  {"y":559,"e":1482,"q":"ولد سنة تسع وخمسين وسمع من شهدة"},
+  {"y":559,"e":2210,"q":"ولد سنة تسع وخمسين وخمسمائة"}],
+ "died":[
+  {"y":639,"month":10,"day":7,"e":1482,"q":"توفي في سابع شوال سنة تسع وثلاثين وستمائة"},
+  {"y":639,"month":10,"day":7,"e":2210,"q":"وتوفي في سابع شوال سنة تسع وثلاثين وستمائة"},
+  {"y":639,"month":10,"day":7,"e":3913,"q":"توفي في سابع شوال سنة تسع وثلاثين وست مائة"}],
+ "homes":[{"city":"baghdad","e":2210,"q":"محمد بن يحيى بن مظفر البغدادي المعروف بابن الحبير"}],
+ "stays":[{"city":"baghdad","from":626,"sure":true,"say":"Ibn al-Hubayr is appointed professor at al-Nizamiyyah in Baghdad.","en":"Then he was given the professorship of al-Nizamiyyah in the year six hundred and twenty-six","e":2210,"q":"ثم ولي تدريس النظامية سنة ست وعشرين وستمائة"}],
+ "fiqh":[
+  {"name":"al-Mujir al-Baghdadi","ar":"المجير البغدادي","e":1482,"q":"تفقه على الشيخ المجير البغدادي وأبي المفاخر النوقاني"},
+  {"name":"Abu al-Mafakhir al-Nawqani","ar":"أبو المفاخر النوقاني","e":1482,"q":"تفقه على الشيخ المجير البغدادي وأبي المفاخر النوقاني"}],
+ "same":1518
+},
+{"p":1535,"name":"Ja'far ibn Makki al-Baghdadi","ar":"جعفر بن مكي البغدادي","full":"Abu Muhammad Ja'far ibn Makki al-Baghdadi","about":"Jurist and man of letters who became a chamberlain of the caliph",
+ "born":[
+  {"y":573,"month":1,"day":10,"by":"Ibn al-Najjar","e":1510,"q":"سألته عن مولده فقال في يوم عاشوراء سنة ثلاث وسبعين وخمسمائة"},
+  {"y":573,"e":5751,"q":"ولد سنة ثلاث وسبعين وخمسمائة"}],
+ "died":[
+  {"y":639,"month":2,"day":2,"week":"Mon","by":"Ibn al-Najjar","e":1510,"q":"وتوفي يوم الاثنين ثاني صفر سنة تسع وثلاثين وستمائة"},
+  {"y":639,"e":5751,"q":"ومات سنة تسع وثلاثين وستمائة"}],
+ "homes":[{"city":"baghdad","e":1510,"q":"ثم رد إلى بغداد وأقام بالنظامية"}],
+ "seen":[{"city":"mosul","e":1510,"q":"وسافر إلى الموصل فتفقه عند أبي حامد بن يونس"}],
+ "fiqh":[{"name":"Abu Hamid ibn Yunus","ar":"أبو حامد ابن يونس","e":1510,"q":"وسافر إلى الموصل فتفقه عند أبي حامد بن يونس"}]
+}
+]

@@ -1,0 +1,21 @@
+New city keys
+dizmar, دزمار, fortress town north of Tabriz, Iranian Azerbaijan (1545, by name only)
+dirin, ديرين, village in the Gharbiyyah province of Egypt, near al-Mahallah (1556, by name only)
+
+Same man: 1548 = 1550
+
+Entries that hold two men
+1564 (subki, under 1556 al-Dirini): from "وكان قد قرأ على ابن أبي عصرون القراءات العشر" to "توفي في يوم الخميس رابع عشري ذي الحجة سنة تسع وأربعين وستمائة بمصر وقد كمل التسعين" is the lost end of al-Subki's entry on Ibn al-Jummayzi (1557, entry 1587). So al-Subki's year for Ibn al-Jummayzi is 24 Dhu al-Hijjah 649, a Thursday, in Misr. It could not be recorded under 1557.
+2315 (isnawi, under 1556): the end is about another man, 'Abd al-'Aziz al-Manufi, passed away Dhu al-Hijjah 703.
+2207 (isnawi, under 1548): the entry is headed "his son" and depends on the entry before it, on his father.
+
+Doubtful points
+1540: Kathir gives the year 659 with no city for his passing, so none is recorded.
+1543: no book gives a year of passing for Rafi' al-Din al-Jili. 642 is the year of his aide Ibn al-Rawwas. He was taken from his house on 12 Dhu al-Hijjah, it seems of 641, and was not heard of again. No year recorded.
+1547: Isnawi says he was past ninety, Ibn al-Mulaqqin past seventy (likely a slip for ninety). Not turned into a birth year. Kathir gives day and month but no year.
+1549: home Cairo rests on "his father's madrasah", which is al-Fadiliyyah in Cairo; the entry does not name the city.
+1550: Kathir (3955) has 665, where the others have 662. The words "as will come" and al-Nawawi following him fit Abu Shamah, who passed away in 665, so a line on Abu Shamah may have dropped out. Recorded as printed, without "slip".
+1536: Kathir puts him over the chief judgeship in 624, Isnawi in 633. Both recorded. Kathir's city for the Marzubaniyyah ribat is taken as Baghdad.
+1537: Fez is by name only; he came to Egypt in his youth.
+1556: Ibn Habib's report has him pass away in Misr; not used as a city because the author does not accept that report's year.
+1557: fustat for his birth in Misr in 559, cairo for his later life.

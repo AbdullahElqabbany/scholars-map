@@ -1,0 +1,473 @@
+{
+ "1562": {
+  "why": "Tabriz is only said to be near his village. Al-Subki gives the order: al-Sham after Fakhr al-Din al-Razi passed away (606), al-Karak under al-Nasir Dawud, then Damascus.",
+  "drop": [
+   [
+    "homes",
+    "tabriz"
+   ],
+   [
+    "homes",
+    "karak"
+   ]
+  ],
+  "add": [
+   {
+    "city": "damascus",
+    "from": 607,
+    "to": 626,
+    "about": true,
+    "sure": false,
+    "e": 1541,
+    "q": "ثم قدم الشام بعد وفاة الإمام ودرس وأفاد",
+    "say": "'Abd al-Hamid al-Khusrawshahi comes to al-Sham and teaches.",
+    "en": "Then he came to al-Sham after the passing of the Imam [Fakhr al-Din al-Razi], and taught and was of benefit.",
+    "note": "The book names al-Sham and gives no year. Fakhr al-Din al-Razi passed away in 606."
+   },
+   {
+    "city": "karak",
+    "from": 627,
+    "to": 640,
+    "about": true,
+    "sure": false,
+    "e": 1541,
+    "q": "ثم توجه إلى الكرك فأقام عند صاحبها الملك الناصر داود فإنه استدعاه ليقرأ عليه",
+    "say": "'Abd al-Hamid al-Khusrawshahi goes to al-Karak, where its ruler al-Nasir Dawud studies with him.",
+    "en": "Then he went to al-Karak and stayed with its ruler, al-Malik al-Nasir Dawud, who had called him so that he could study with him.",
+    "note": "The book gives the order and no years, so the years are an estimate."
+   },
+   {
+    "city": "damascus",
+    "from": 641,
+    "to": 652,
+    "about": true,
+    "sure": false,
+    "e": 1541,
+    "q": "ثم عاد إلى دمشق فأقام بها إلى أن توفي",
+    "say": "'Abd al-Hamid al-Khusrawshahi returns to Damascus and stays there for the rest of his life.",
+    "en": "Then he returned to Damascus and stayed there until he passed away.",
+    "note": "The book gives the order and no year for his return."
+   }
+  ]
+ },
+ "1681": {
+  "why": "Ibn Qadi Shuhbah names al-Rayy, Baghdad and al-Rum before Damascus.",
+  "add": [
+   {
+    "city": "damascus",
+    "from": 668,
+    "to": 683,
+    "about": true,
+    "sure": false,
+    "e": 6621,
+    "q": "ثم قدم دمشق ودرس بالغزالية",
+    "say": "Shams al-Din al-Ayki comes to Damascus and teaches at al-Ghazaliyyah.",
+    "en": "Then he came to Damascus and taught at al-Ghazaliyyah.",
+    "note": "The book puts Damascus after al-Rum and before Cairo, and gives no year."
+   }
+  ]
+ },
+ "311": {
+  "why": "He is from Nishapur and came back to it in 345. Al-Shash and Tus are the two judgeships before that.",
+  "drop": [
+   [
+    "homes",
+    "shash"
+   ],
+   [
+    "homes",
+    "tus"
+   ]
+  ]
+ },
+ "1687": {
+  "why": "Al-Dhahabi puts Egypt before Damascus. The 650 is only the start of 'fifty-odd'.",
+  "drop": [
+   [
+    "stays",
+    "cairo",
+    650
+   ]
+  ]
+ },
+ "688": {
+  "why": "The map has the visit to Jerusalem inside these years, so the caption does not count them.",
+  "say": [
+   [
+    "damascus",
+    489,
+    "Al-Ghazali returns from Hajj, comes to Damascus and gives himself to worship and writing."
+   ]
+  ]
+ },
+ "118": {
+  "why": "The books say he left Amul as a youth, and name his teachers in Baghdad and Egypt.",
+  "add": [
+   {
+    "city": "baghdad",
+    "from": 244,
+    "to": 252,
+    "about": true,
+    "sure": false,
+    "e": 3189,
+    "q": "ورحل ابن جرير لما ترعرع من آمل، وسمح له أبوه في السفر",
+    "say": "The young al-Tabari leaves Amul with his father's leave and travels for knowledge.",
+    "en": "Ibn Jarir set out from Amul when he had grown up, and his father gave him leave to travel.",
+    "note": "The books give no year. They name al-Za'farani of Baghdad among his teachers."
+   },
+   {
+    "city": "fustat",
+    "from": 253,
+    "to": 255,
+    "about": true,
+    "sure": false,
+    "e": 4069,
+    "q": "أخذ الفقه عن الزعفرانى والربيع المرادى",
+    "say": "Al-Tabari studies the school of al-Shafi'i in Egypt with al-Rabi' al-Muradi.",
+    "en": "He learned fiqh from al-Za'farani and al-Rabi' al-Muradi.",
+    "note": "The book names the teacher and gives no year. Al-Rabi' taught in al-Fustat."
+   },
+   {
+    "city": "baghdad",
+    "from": 256,
+    "to": 310,
+    "about": true,
+    "sure": false,
+    "e": 122,
+    "q": "استوطن الطبري بغداد ، وأقام بها إلى حين وفاته",
+    "say": "Al-Tabari settles in Baghdad and stays there for the rest of his life.",
+    "en": "Al-Tabari settled in Baghdad and stayed there until the time he passed away.",
+    "note": "The book gives no year for his coming, so the map estimates it."
+   }
+  ]
+ },
+ "21": {
+  "why": "He was in Basra when he left the Mu'tazilah, after forty years, by the report al-Subki gives.",
+  "add": [
+   {
+    "city": "basrah",
+    "from": 300,
+    "to": 304,
+    "about": true,
+    "sure": false,
+    "e": 3183,
+    "q": "فصعد منبر البصرة يوم الجمعة، ونادى بأعلى صوته",
+    "say": "Abu al-Hasan al-Ash'ari leaves the Mu'tazilah and says so from the pulpit in Basrah.",
+    "en": "He went up the pulpit of Basrah on a Friday and called out at the top of his voice.",
+    "note": "The books give no year. Al-Subki passes on that he had been with them for forty years."
+   },
+   {
+    "city": "baghdad",
+    "from": 305,
+    "to": 324,
+    "about": true,
+    "sure": false,
+    "e": 3183,
+    "q": "وهو بصري سكن بغداد إلى أن توفي بها",
+    "say": "Abu al-Hasan al-Ash'ari lives in Baghdad and sits on Fridays in the circle of Abu Ishaq al-Marwazi.",
+    "en": "He was from Basrah and lived in Baghdad until he passed away there.",
+    "note": "The book gives the order and no year for his coming."
+   }
+  ]
+ },
+ "1359": {
+  "why": "Al-Subki gives the order of his journeys.",
+  "add": [
+   {
+    "city": "khwarazm",
+    "from": 578,
+    "to": 579,
+    "about": true,
+    "sure": false,
+    "e": 6961,
+    "q": "وعبر إلى خوارزم بعد ما مهر في العلوم",
+    "say": "Fakhr al-Din al-Razi goes to Khwarazm and debates the Mu'tazilah.",
+    "en": "He crossed to Khwarazm after he had mastered the sciences.",
+    "note": "The book gives the order and no years, so the map estimates them."
+   },
+   {
+    "city": "region:transoxiana",
+    "from": 580,
+    "to": 582,
+    "about": true,
+    "sure": false,
+    "e": 6961,
+    "q": "ثم قصد ما وراء النهر",
+    "say": "Fakhr al-Din al-Razi goes on to Transoxiana.",
+    "en": "Then he set out for Transoxiana.",
+    "note": "The book gives the order and no years, so the map estimates them."
+   },
+   {
+    "city": "rayy",
+    "from": 583,
+    "to": 592,
+    "about": true,
+    "sure": false,
+    "e": 6961,
+    "q": "فعاد إلى الري",
+    "say": "Fakhr al-Din al-Razi returns to al-Rayy.",
+    "en": "So he returned to al-Rayy.",
+    "note": "The book gives the order and no years, so the map estimates them."
+   },
+   {
+    "city": "ghazna",
+    "from": 593,
+    "to": 597,
+    "about": true,
+    "sure": false,
+    "e": 6961,
+    "q": "ثم اتصل بالسلطان شهاب الدين الغوري وحظي عنده",
+    "say": "Fakhr al-Din al-Razi is honoured by the Ghurid sultan Shihab al-Din.",
+    "en": "Then he came to the sultan Shihab al-Din al-Ghuri and was held in favour by him.",
+    "note": "The book names the sultan, whose seat was Ghaznah, and gives no year."
+   },
+   {
+    "city": "herat",
+    "from": 598,
+    "to": 606,
+    "about": true,
+    "sure": false,
+    "e": 6961,
+    "q": "وأقام بهراة وكان يلقب بها شيخ الإسلام",
+    "say": "Fakhr al-Din al-Razi lives in Herat, where he is called Shaykh al-Islam.",
+    "en": "He lived in Herat, and there he was called Shaykh al-Islam.",
+    "note": "The book gives no year for his coming."
+   }
+  ]
+ },
+ "1922": {
+  "why": "His teachers named in the entry, al-Fazari and Ibn Qadi Shuhbah, taught in Damascus and passed away in 729 and 726.",
+  "add": [
+   {
+    "city": "damascus",
+    "from": 707,
+    "to": 774,
+    "about": true,
+    "sure": false,
+    "e": 6775,
+    "q": "وتفقه على الشيخين برهان الدين الفزاري وكمال الدين ابن قاضي شهبة",
+    "say": "Ibn Kathir comes to Damascus as a boy and later studies with Burhan al-Din al-Fazari.",
+    "en": "He studied fiqh with the two shaykhs Burhan al-Din al-Fazari and Kamal al-Din Ibn Qadi Shuhbah.",
+    "note": "The seven books give no year. In his own history, al-Bidayah wa al-Nihayah, he says his family moved to Damascus in 707."
+   }
+  ]
+ },
+ "1500": {
+  "why": "Baghdad was missing between Amid and al-Sham.",
+  "add": [
+   {
+    "city": "baghdad",
+    "from": 571,
+    "to": 581,
+    "about": true,
+    "sure": false,
+    "e": 1589,
+    "q": "ثم قدم بغداد فقرأ بها القراءات أيضا وتفقه على أبي الفتح ابن المني الحنبلي",
+    "say": "Sayf al-Din al-Amidi studies in Baghdad and later takes the school of al-Shafi'i.",
+    "en": "Then he came to Baghdad, where he also studied the readings, and studied fiqh with Abu al-Fath Ibn al-Manni al-Hanbali.",
+    "note": "The book puts Baghdad after Amid and gives no year. He came to Damascus in 582."
+   }
+  ]
+ },
+ "1880": {
+  "why": "He went back to Egypt between his two comings to Damascus.",
+  "add": [
+   {
+    "city": "cairo",
+    "from": 742,
+    "to": 744,
+    "about": true,
+    "sure": false,
+    "e": 6727,
+    "q": "ثم رجع إلى مصر ودرس بالهكارية",
+    "say": "Jamal al-Din al-Subki returns to Cairo and teaches at al-Hakkariyyah.",
+    "en": "Then he returned to Misr and taught at al-Hakkariyyah.",
+    "note": "The book puts this between his coming to Damascus in 739 and his return there by 745."
+   }
+  ]
+ },
+ "2392": {
+  "why": "He is from Tihamah, and Zabid is where he studied. He first entered Egypt in 550.",
+  "drop": [
+   [
+    "stays",
+    "zabid",
+    531
+   ],
+   [
+    "stays",
+    "fustat",
+    552
+   ]
+  ],
+  "add": [
+   {
+    "city": "zabid",
+    "from": 531,
+    "to": 548,
+    "about": true,
+    "sure": false,
+    "e": 3073,
+    "q": "ورحل إلى زبيد، سنة إحدى وثلاثين، فاشتغل في بعض مدارسها مدة أربع سنين",
+    "say": "'Umarah al-Yamani comes to Zabid and studies there for four years.",
+    "en": "He travelled to Zabid in the year thirty-one and studied in one of its schools for four years.",
+    "note": "The four years end in 535. The next date the book gives is his Hajj in 549, so the map keeps him in Zabid until then."
+   },
+   {
+    "city": "fustat",
+    "from": 552,
+    "to": 569,
+    "about": true,
+    "sure": false,
+    "e": 3073,
+    "q": "فأرسله قاسم صاحب مكة إلى مصر في رسالته ثانية فاستوطنها ولم يفارقه",
+    "say": "'Umarah al-Yamani settles in Egypt.",
+    "en": "Qasim, the ruler of Makkah, sent him to Egypt with a second letter, and he settled there.",
+    "note": "The book puts this after his Hajj, following his return to Zabid in 551."
+   }
+  ]
+ },
+ "1000": {
+  "why": "The books say he came to Baghdad as a boy, then was qadi at home, then lived in Amid.",
+  "add": [
+   {
+    "city": "baghdad",
+    "from": 466,
+    "to": 472,
+    "about": true,
+    "sure": false,
+    "e": 3630,
+    "q": "قدم في صباه بغداد، فتفقه بها على مذهب الإمام الشافعي",
+    "say": "Abu 'Ali al-Jazari comes to Baghdad in his youth and studies fiqh.",
+    "en": "He came to Baghdad in his youth and studied fiqh there in the school of Imam al-Shafi'i.",
+    "note": "The book gives no year."
+   }
+  ]
+ },
+ "1949": {
+  "why": "He came to Damascus as a boy.",
+  "add": [
+   {
+    "city": "damascus",
+    "from": 749,
+    "to": 789,
+    "about": true,
+    "sure": false,
+    "e": 6823,
+    "q": "وقدم دمشق صغيرا وحفظ محفوظات",
+    "say": "Sadr al-Din al-Yasufi comes to Damascus as a boy.",
+    "en": "He came to Damascus when he was young and learned texts by heart.",
+    "note": "The book gives no year. He was born about 739."
+   }
+  ]
+ },
+ "1750": {
+  "why": "He came to Egypt as a boy.",
+  "add": [
+   {
+    "city": "cairo",
+    "from": 639,
+    "to": 719,
+    "about": true,
+    "sure": false,
+    "e": 2467,
+    "q": "وقدم إلى الديار المصرية وهو صغير، فاشتغل بها",
+    "say": "Ibn Bint Abi Sa'd comes to Egypt as a boy and studies there.",
+    "en": "He came to the Egyptian lands when he was young, and studied there.",
+    "note": "The book gives no year. He was born in 629."
+   }
+  ]
+ },
+ "581": {
+  "why": "Damascus in 445 was a stop on the way to Hajj. He left Baghdad for it in 451.",
+  "add": [
+   {
+    "city": "baghdad",
+    "from": 447,
+    "to": 450,
+    "about": true,
+    "sure": false,
+    "e": 1979,
+    "q": "خرج من بغداد في فتنة ارسلان التركي",
+    "say": "Al-Khatib al-Baghdadi is in Baghdad until the revolt of al-Basasiri.",
+    "en": "He left Baghdad in the troubles of Arslan the Turk.",
+    "note": "He came to Damascus in 445 on his way to Hajj, and left Baghdad for it again in 451. The map takes him to have gone home in between."
+   }
+  ]
+ },
+ "1153": {
+  "why": "Al-Subki has him go back to Baghdad after Isfahan.",
+  "add": [
+   {
+    "city": "baghdad",
+    "from": 537,
+    "to": 542,
+    "about": true,
+    "sure": false,
+    "e": 1071,
+    "q": "وقدم بغداد فتفقه على أبي منصور بن الرزاز",
+    "say": "Al-'Imad al-Katib comes to Baghdad and studies fiqh with Ibn al-Razzaz.",
+    "en": "He came to Baghdad and studied fiqh with Abu Mansur ibn al-Razzaz.",
+    "note": "The book gives no year. Ibn al-Razzaz passed away in 539, so he had come by then."
+   },
+   {
+    "city": "baghdad",
+    "from": 544,
+    "to": 561,
+    "about": true,
+    "sure": false,
+    "e": 1071,
+    "q": "ثم عاد إلى بغداد واشتغل بصناعة الكتابة",
+    "say": "Al-'Imad al-Katib returns to Baghdad and works as a writer.",
+    "en": "Then he returned to Baghdad and took up the craft of writing.",
+    "note": "The book gives the order and no year. He came to Damascus in 562."
+   }
+  ]
+ },
+ "1177": {
+  "why": "The books have him building in Cairo in these years.",
+  "add": [
+   {
+    "city": "cairo",
+    "from": 572,
+    "to": 577,
+    "about": true,
+    "sure": false,
+    "e": 3803,
+    "q": "وأمر ببناء قلعة على جبل المقطم بمصر سنة ست وسبعين",
+    "say": "Salah al-Din is in Egypt and orders the citadel on al-Muqattam built.",
+    "en": "He ordered a citadel built on Mount al-Muqattam in Misr in the year seventy-six.",
+    "note": "The book dates the order to build to 576 and has him cross the Euphrates in 578. How long he stayed in Egypt is an estimate."
+   },
+   {
+    "city": "damascus",
+    "from": 578,
+    "to": 582,
+    "about": true,
+    "sure": false,
+    "e": 3803,
+    "q": "وفي سنة ثمان وسبعين عبر الفرات، وفتح حران، وسروج، والرها",
+    "say": "Salah al-Din crosses the Euphrates and takes Harran, Saruj and al-Ruha.",
+    "en": "In the year seventy-eight he crossed the Euphrates and took Harran, Saruj and al-Ruha.",
+    "note": "The book has him campaigning in al-Sham and the Jazirah in these years. The map places him in Damascus."
+   }
+  ]
+ },
+ "1910": {
+  "why": "He came to Cairo in 736 and came again in 738.",
+  "add": [
+   {
+    "city": "bulqinah",
+    "from": 737,
+    "to": 737,
+    "about": true,
+    "sure": false,
+    "e": 6874,
+    "q": "ثم قدمها في سنة ثمان وثلاثين",
+    "say": "Siraj al-Din al-Bulqini goes home before he settles in Cairo.",
+    "en": "Then he came to it [again] in the year thirty-eight.",
+    "note": "The book has him come to Cairo in 736 and again in 738, so the map takes him home in between."
+   }
+  ]
+ }
+}

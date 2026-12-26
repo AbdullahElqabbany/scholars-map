@@ -1,0 +1,201 @@
+[
+ {"p": 8, "stays": [
+   {"city": "hims", "from": 15, "to": 18, "e": 8,
+    "q": "دخلت مسجد حمص فإذا فيه نحو من ثلاثين كهلا من الصحابة وفيهم شاب أكحل",
+    "q2": "فإذا امتروا في شيء سألوه فقيل لي هذا معاذ",
+    "say": "Mu'adh ibn Jabal teaches in the mosque of Hims, among some thirty Companions.",
+    "en": "I entered the mosque of Hims, and in it were about thirty mature men of the Companions, and among them a young man with dark-lined eyes.",
+    "note": "The book gives no year. By the general histories Hims was opened in 15, and Mu'adh passed away in al-Urdunn, also in Sham, in 18."}
+  ], "leave": {}},
+ {"p": 17, "stays": [], "leave": {"makkah": "the entry names no stay there, only a prayer in the Ka'bah and his last days, without the city's name"}},
+ {"p": 18, "stays": [
+   {"city": "basrah", "from": 36, "to": 39, "e": 18,
+    "q": "قدم بن عباس علينا البصرة وما في العرب مثله جسما وعلما وبيانا وجمالا وكمالا",
+    "say": "Ibn 'Abbas comes to Basrah, admired for his learning and eloquence.",
+    "en": "Ibn 'Abbas came to us in Basrah, and there was no one among the Arabs like him in build, knowledge, eloquence, beauty and perfection.",
+    "note": "The book gives no year. By the general histories he governed Basrah for 'Ali, who was caliph from 35 to 40, so the map puts it there."}
+  ], "leave": {}},
+ {"p": 21, "stays": [
+   {"city": "makkah", "from": 70, "to": 70, "e": 21,
+    "q": "لقى عطاء وعمر وجابر بن عبد الله سنة جاور بمكة",
+    "say": "Jabir ibn 'Abd Allah lives beside the Sanctuary in Makkah for a year.",
+    "en": "'Ata' and 'Amr [ibn Dinar] met Jabir ibn 'Abd Allah in the year he lived beside the Sanctuary in Makkah.",
+    "note": "The book does not say which year. 'Amr ibn Dinar was born about 46 and Jabir passed away in 78, so the map takes a year between, when 'Amr was grown."}
+  ], "leave": {}},
+ {"p": 26, "stays": [], "leave": {"makkah": "a Hajj without a year"}},
+ {"p": 29, "stays": [], "leave": {"makkah": "many Hajj journeys, no year"}},
+ {"p": 38, "stays": [], "leave": {"makkah": "forty Hajj journeys, no year"}},
+ {"p": 55, "stays": [], "leave": {"makkah": "many Hajj journeys, no year"}},
+ {"p": 56, "stays": [], "leave": {"makkah": "two pilgrimages before Islam, no year"}},
+ {"p": 61, "stays": [
+   {"city": "jerusalem", "from": 16, "to": 16, "e": 61,
+    "q": "شهد فتح بيت المقدس",
+    "say": "Malik ibn Aws is present at the opening of Jerusalem.",
+    "en": "He was present at the opening of Jerusalem.",
+    "note": "The book gives the event, not the year. The general histories put the opening of Jerusalem about 16."}
+  ], "leave": {}},
+ {"p": 65, "stays": [
+   {"city": "jabiyah", "from": 16, "to": 16, "e": 65,
+    "q": "سمع عمر وكان معه بالجابية",
+    "say": "Rib'i ibn Hirash is with the caliph 'Umar at al-Jabiyah.",
+    "en": "He heard from 'Umar and was with him at al-Jabiyah.",
+    "note": "The book gives no year. The general histories put 'Umar's coming to al-Jabiyah in 16 or 17."}
+  ], "leave": {}},
+ {"p": 67, "stays": [], "leave": {"makkah": "met Ibn 'Umar in tawaf, no year"}},
+ {"p": 73, "stays": [], "leave": {"makkah": "one night in the Ka'bah, no year"}},
+ {"p": 76, "stays": [
+   {"city": "damascus", "from": 78, "to": 78, "e": 76,
+    "q": "قعدت إلى الشعبي بدمشق في خلافة عبد الملك",
+    "say": "Al-Sha'bi teaches in Damascus during the caliphate of 'Abd al-Malik.",
+    "en": "I sat with al-Sha'bi in Damascus in the caliphate of 'Abd al-Malik.",
+    "note": "The book gives the caliph, not the year. By the general histories 'Abd al-Malik ruled from 65 to 86 and held Kufah from 72, so the map takes a year between."},
+   {"city": "farghana", "from": 86, "to": 86, "e": 76,
+    "q": "وخرجت فلم أزل مع قتيبة حتى أتينا فرغانة",
+    "say": "Al-Sha'bi travels with Qutaybah ibn Muslim as far as Farghanah.",
+    "en": "I set out and stayed with Qutaybah until we came to Farghanah.",
+    "note": "The book gives the order, not the year. By the general histories Qutaybah took charge of Khurasan about 86 and al-Hajjaj passed away in 95, so the journey lies between."},
+   {"city": "wasit", "from": 87, "to": 87, "e": 76,
+    "q": "وإذا وصلت إلى قرب واسط أمرهم ان يقيدونى فلما قدمت استقبلنى بن أبي مسلم",
+    "q2": "فهذا أوان حقنت دمى واستقبلت بي التوبة قال قد فعلت ذلك",
+    "say": "Al-Sha'bi is sent back to al-Hajjaj at Wasit, who pardons him.",
+    "en": "He ordered them to bind me when I came near Wasit, and when I arrived Ibn Abi Muslim met me.",
+    "note": "The book puts this straight after Farghanah and gives no year. The map counts from the stop before it."}
+  ], "leave": {}},
+ {"p": 78, "stays": [], "leave": {"kufah": "repeated trading journeys, no year"}},
+ {"p": 83, "stays": [], "leave": {"hadramawt": "a visit, no year or order", "babil": "a visit, no year or order"}},
+ {"p": 92, "stays": [
+   {"city": "fustat", "from": 100, "to": 101, "e": 92,
+    "q": "بعث عمر بن عبد العزيز نافعا إلى أهل مصر يعلمهم السنن",
+    "say": "'Umar ibn 'Abd al-'Aziz sends Nafi' to Egypt to teach the Sunnah.",
+    "en": "'Umar ibn 'Abd al-'Aziz sent Nafi' to the people of Egypt to teach them the sunnahs.",
+    "note": "The book gives no year and no length. By the general histories 'Umar ibn 'Abd al-'Aziz was caliph from 99 to 101, so the map puts it there."}
+  ], "leave": {}},
+ {"p": 94, "stays": [
+   {"city": "taif", "from": 66, "to": 68, "e": 94,
+    "q": "بعثني بن الزبير على قضاء الطائف فكنت أسأل بن عباس",
+    "say": "Ibn Abi Mulaykah serves as judge of al-Ta'if and asks Ibn 'Abbas for guidance.",
+    "en": "Ibn al-Zubayr sent me to be judge of al-Ta'if, and I used to ask Ibn 'Abbas.",
+    "note": "The book gives no years. By the general histories Ibn al-Zubayr ruled the Hijaz from 64 to 73, and Ibn 'Abbas passed away in al-Ta'if in 68."}
+  ], "leave": {}},
+ {"p": 96, "stays": [
+   {"city": "fustat", "from": 66, "to": 70, "e": 96,
+    "q": "عتقت بمصر فلم أدع بها علما إلا حويته في ما أرى",
+    "q2": "ثم أتيت العراق ثم المدينة",
+    "say": "Makhul is freed in Egypt and gathers the knowledge found there.",
+    "en": "I was freed in Egypt, and I left no knowledge there without gathering it, as far as I could see.",
+    "note": "The book gives the order: Egypt, Iraq, Madinah, then Sham. It gives no years, so the map counts back from its estimate for Damascus."},
+   {"city": "madinah", "from": 71, "to": 72, "e": 96,
+    "q": "ثم أتيت العراق ثم المدينة فلم أدع بهما علما إلا حويت عليه فيما أرى ثم أتيت الشام فغربلتها",
+    "say": "Makhul studies in Madinah, after Iraq and before settling in Sham.",
+    "en": "Then I came to Iraq, then to Madinah, and I left no knowledge in them without gathering it, as far as I could see. Then I came to Sham and sifted it through.",
+    "note": "The book gives the order and no years. The map counts back from its estimate for Damascus."}
+  ], "leave": {}},
+ {"p": 97, "stays": [
+   {"city": "makkah", "from": 123, "to": 123, "e": 97,
+    "q": "مررت على الزهري وهو جالس على سارية عند باب الصفا",
+    "q2": "فقال يا صبي قرأت القرآن قلت بلى",
+    "say": "Al-Zuhri is in Makkah, where the young Sufyan ibn 'Uyaynah comes to him.",
+    "en": "I passed by al-Zuhri as he was sitting at a pillar by the Door of al-Safa.",
+    "note": "The book gives no year. Sufyan ibn 'Uyaynah, who is speaking, was born in 107, and al-Zuhri passed away in Ramadan 124. The map takes the last Hajj season before that."}
+  ], "leave": {}},
+ {"p": 100, "stays": [], "leave": {"taif": "a visit, no year or order"}},
+ {"p": 102, "stays": [], "leave": {"madinah": "repeated visits, no year", "makkah": "Hajj, no year"}},
+ {"p": 107, "stays": [], "leave": {"madinah": "eight days with Sa'id ibn al-Musayyib, no year, and the city is not named"}},
+ {"p": 117, "stays": [], "leave": {"makkah": "forty Hajj journeys, no year"}},
+ {"p": 130, "stays": [
+   {"city": "makkah", "from": 130, "to": 130, "e": 130,
+    "q": "سمعت صائحا يصيح بمكة في أيام مروان بن محمد لا يفتي الحاج إلا يحيى بن سعيد وعبيد الله بن عمرو ومالك بن أنس",
+    "say": "A crier in Makkah names Yahya ibn Sa'id among the few who may give fatwa.",
+    "en": "I heard a crier calling out in Makkah in the days of Marwan ibn Muhammad: \"No one is to give fatwa to the pilgrims except Yahya ibn Sa'id, 'Ubayd Allah ibn 'Amr and Malik ibn Anas.\"",
+    "note": "The book gives the caliph, not the year. By the general histories Marwan ibn Muhammad ruled from 127 to 132, so the map takes a Hajj between."}
+  ], "leave": {}},
+ {"p": 156, "stays": [], "leave": {"madinah": "rode there with al-Zuhri more than once, no year"}},
+ {"p": 157, "stays": [
+   {"city": "rusafah", "from": 114, "to": 124, "e": 157,
+    "q": "أقمت بالرصافة مع الزهري عشر سنين",
+    "say": "Al-Zubaydi lives at al-Rusafah for ten years, studying with al-Zuhri.",
+    "en": "I stayed at al-Rusafah with al-Zuhri for ten years.",
+    "note": "The book gives the ten years, not the dates. Al-Zuhri passed away in 124, so the map counts back from there."}
+  ], "leave": {}},
+ {"p": 158, "stays": [], "leave": {"makkah": "repeated Hajj, no year"}},
+ {"p": 164, "stays": [
+   {"city": "basrah", "from": 144, "to": 144, "e": 164,
+    "q": "وكان بن جريج قد قدم في آخر أيامه البصرة وحدث بها",
+    "say": "Ibn Jurayj comes to Basrah late in his life and teaches hadith there.",
+    "en": "Ibn Jurayj had come to Basrah at the end of his days and narrated hadith there.",
+    "note": "This book says only that it was late in his life. Another biographical record places his arrival about a year before 145, and the map follows it."}
+  ], "leave": {}},
+ {"p": 177, "stays": [
+   {"city": "yamamah", "from": 109, "to": 109, "e": 177,
+    "q": "خرج الأوزاعي في بعث إلى اليمامة فقال له يحيى بن أبي كثير بادر إلى البصرة لتدرك الحسن وابن سيرين",
+    "say": "Al-Awza'i is in al-Yamamah, where Yahya ibn Abi Kathir urges him on to Basrah.",
+    "en": "Al-Awza'i went out with an expedition to al-Yamamah, and Yahya ibn Abi Kathir said to him: \"Hurry to Basrah, so that you may reach al-Hasan and Ibn Sirin.\"",
+    "note": "The book puts al-Yamamah just before Basrah. He found that al-Hasan had passed away, which was in 110, so the map counts back from there."}
+  ], "leave": {"makkah": "a meeting with Sufyan some time after 132, no year"}},
+ {"p": 181, "stays": [], "leave": {"basrah": "judge there, but no year and no order"}},
+ {"p": 184, "stays": [
+   {"city": "madinah", "from": 115, "to": 115, "e": 184,
+    "q": "فقدمت المدينة فنزلت دارا فرأيت شيخا والناس يعرضون عليه العلم فعرضت معهم",
+    "q2": "قلت لمعمر كيف سمعت من بن شهاب",
+    "say": "Ma'mar ibn Rashid is sent to sell cloth in Madinah and joins al-Zuhri's circle.",
+    "en": "I came to Madinah and stayed in a house, and I saw a shaykh to whom the people were reading [what they had] of knowledge, so I read along with them.",
+    "note": "He is telling how he heard from al-Zuhri and gives no year. He began to study in 110 and al-Zuhri passed away in 124, so the map takes a year between."},
+   {"city": "rusafah", "from": 120, "to": 121, "e": 184,
+    "q": "وجئت الزهري بالرصافة",
+    "q2": "طلبت العلم سنة مات الحسن",
+    "say": "Ma'mar ibn Rashid goes to al-Zuhri at al-Rusafah.",
+    "en": "I came to al-Zuhri at al-Rusafah.",
+    "note": "The book gives no year. He began to study in 110 and al-Zuhri passed away in 124. That this came after Madinah is the map's estimate."}
+  ], "leave": {}},
+ {"p": 185, "stays": [
+   {"city": "makkah", "from": 152, "to": 152, "e": 185,
+    "q": "حججت عام حج أبو جعفر ومعه بن أبي ذئب ومالك",
+    "q2": "فاقعده معه على دار الندوة",
+    "say": "Ibn Abi Dhi'b performs the Hajj in the same year as the caliph al-Mansur.",
+    "en": "I performed the Hajj in the year that Abu Ja'far performed it, and with him were Ibn Abi Dhi'b and Malik.",
+    "note": "The book gives no year. By the general histories al-Mansur performed the Hajj in 152, while al-Hasan ibn Zayd, whom the report mentions, was governor of Madinah."}
+  ], "leave": {}},
+ {"p": 187, "stays": [
+   {"city": "kufah", "from": 110, "to": 112, "e": 187,
+    "q": "منشأ شعبة واسط وعلمه كوفي",
+    "q2": "هؤلاء مشيخة شعبة الذين فاتوا سفيان بالكوفة",
+    "say": "Shu'bah ibn al-Hajjaj studies in Kufah with teachers whom Sufyan did not reach.",
+    "en": "Shu'bah grew up in Wasit, and his learning is from Kufah.",
+    "note": "The book gives no years. It names al-Hakam among his teachers in Kufah, and he passed away in 115, so the map puts the stay before that."},
+   {"city": "baghdad", "from": 159, "to": 159, "e": 187,
+    "q": "قدم شعبة بغداد مرتين اكتب عنه فيهما",
+    "q2": "وهب المهدي شعبة ثلاثين ألف درهم فقسمها",
+    "say": "Shu'bah ibn al-Hajjaj visits Baghdad, and 'Ali ibn al-Ja'd writes hadith from him.",
+    "en": "Shu'bah came to Baghdad twice, and I wrote from him both times.",
+    "note": "The book gives no years. The History of Baghdad puts one visit in the days of al-Mahdi, who became caliph at the end of 158. Shu'bah passed away in 160."}
+  ], "leave": {}},
+ {"p": 205, "stays": [
+   {"city": "makkah", "from": 112, "to": 112, "e": 205,
+    "q": "وحج فسأل عطاء بن أبي رباح",
+    "say": "Sa'id ibn 'Abd al-'Aziz performs the Hajj and puts his questions to 'Ata'.",
+    "en": "He performed the Hajj and asked 'Ata' ibn Abi Rabah.",
+    "note": "The book gives no year. Sa'id was born in 90, and 'Ata', the mufti of Makkah, passed away in 114, so the map takes a year shortly before that."}
+  ], "leave": {}},
+ {"p": 207, "stays": [], "leave": {"makkah": "one journey with al-Zuhri, no year"}},
+ {"p": 229, "stays": [
+   {"city": "baghdad", "from": 163, "to": 163, "e": 229,
+    "q": "وقد قدم على المهدي بغداد فاكرمه",
+    "say": "Muhammad ibn Mutarrif visits the caliph al-Mahdi in Baghdad, who honours him.",
+    "en": "He came to al-Mahdi in Baghdad, and he honoured him.",
+    "note": "The book gives the caliph, not the year. By the general histories al-Mahdi ruled from 158 to 169, so the map takes a year in the middle."}
+  ], "leave": {}},
+ {"p": 232, "stays": [
+   {"city": "kufah", "from": 130, "to": 146, "e": 232,
+    "q": "ولد بخراسان وسمع بالكوفة ثم تعبد ونزل مكة",
+    "say": "Al-Fudayl ibn 'Iyad hears hadith in Kufah, before settling in Makkah.",
+    "en": "He was born in Khurasan and heard hadith in Kufah. Then he gave himself to worship and settled in Makkah.",
+    "note": "The book gives the order, not the years. His teacher Mansur ibn al-Mu'tamir of Kufah passed away in 132, so he was there before that. The map keeps him there until its estimate for Makkah."}
+  ], "leave": {}},
+ {"p": 235, "stays": [
+   {"city": "makkah", "from": 123, "to": 123, "e": 235,
+    "q": "كان هشيم سمع من الزهري وأبي الزبير وعمرو بمكة أيام الموسم",
+    "say": "Hushaym ibn Bashir hears from al-Zuhri and 'Amr ibn Dinar in Makkah at Hajj.",
+    "en": "Hushaym had heard from al-Zuhri, Abu al-Zubayr and 'Amr in Makkah in the days of the Hajj season.",
+    "note": "The book gives no year. Hushaym was born in 104 and al-Zuhri passed away in Ramadan 124, so the map takes the last Hajj season before that."}
+  ], "leave": {}}
+]

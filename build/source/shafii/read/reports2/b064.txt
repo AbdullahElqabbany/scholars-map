@@ -1,0 +1,27 @@
+New city keys
+murcia, مرسية, Murcia, Spain (1569; already in cities.py, not in the rules)
+region:armenia, أرمينية, Armenia (1559; already in extra.py, not in the rules)
+khusrawshah and zaqah are in the rules.
+
+Same man: 1575 = 1578
+
+Entries that hold two men
+3931 (kathir, under 1566 al-Qusi): the second half, from "إسماعيل بن أبي البركات هبة الله", is Ibn Kathir's whole entry on Ibn Batish (1567). It gives his passing as 14 Jumada al-Akhirah 654 and says he was past eighty. It could not be recorded under 1567.
+
+Not a person
+1571: entry 1803 is al-Isnawi's introduction to his book. Listed under "not", nothing recorded.
+
+Doubtful points
+1558: day 28 in Isnawi, day 18 in Kathir. 656 is recorded as rejected by Isnawi.
+1559: Ibn Qadi Shuhbah has him born in Armenia (بأرمينية), all the books call him al-Urmawi. Both recorded; the first may be a slip for Urmiyah.
+1560: Ibn al-Mulaqqin has him judge in Misr (بمصر), the other three in Salkhad (بصرخد). Taken as a misprint and not recorded.
+1561: born in al-'Umariyyah, a village of Nasibin; recorded as nasibin.
+1562: Kathir's birth year 508 marked as a slip for 580.
+1565: Isnawi, Ibn al-Mulaqqin and Ibn Qadi Shuhbah say only "before the Tatar event" of Muharram 656; recorded as about 656. Al-Dhahabi's "lived close to eighty years" was not turned into a birth year, as his year of passing is not settled.
+1567: Ibn al-Mulaqqin's year of passing is blank in the print.
+1568: ninety years in Kathir and Ibn al-Mulaqqin, about seventy in Ibn Qadi Shuhbah, so the birth years are 564 and 584.
+1570: 655 in three books, 654 in Kathir and Ibn al-Mulaqqin. The stay as qadi in 655 is worked out from "after fifteen days". The books spell his name with an undotted dal, so al-Badara'i.
+1576: Ibn Qadi Shuhbah gives the birth year 586 and also the age sixty in 656, which makes 596. Both recorded.
+1577: Isnawi's year is "the year named in the entry before", which is 656 (his entry 128, here 1576).
+1579: no book names the city. Damascus rests on al-'Asruniyyah madrasah.
+1581: Kathir's birth year 570 marked as a slip for 590, because the same entry makes him 68 in 658. The city for his teaching in 615 is taken as Damascus.

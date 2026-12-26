@@ -1,0 +1,459 @@
+[
+ {
+  "p": 36,
+  "name": "Ahmad ibn Nasr al-Naysaburi",
+  "ar": "أحمد بن نصر النيسابوري",
+  "full": "Ahmad ibn Nasr ibn Ziyad al-Qurashi al-Naysaburi",
+  "about": "Qur'an reciter, ascetic and leading jurist of the hadith scholars of Nishapur",
+  "died": [
+   {"y":245,"e":426,"q":"توفى سنة خمس وأربعين ومائتين"}
+  ],
+  "homes": [
+   {"city":"nishapur","e":426,"q":"وكان يفتى بنيسابور على مذهبه"}
+  ],
+  "fiqh": [
+   {"name":"Abu 'Ubayd al-Qasim ibn Sallam","ar":"أبو عبيد القاسم بن سلام","e":426,"q":"رحل إلى أبى عبيد على كبر السن متفقها فأخذ عنه"}
+  ]
+ },
+ {
+  "p": 37,
+  "name": "al-Karabisi",
+  "ar": "الكرابيسي",
+  "about": "Imam who joined fiqh and hadith and wrote many books",
+  "died": [
+   {"y":245,"e":1816,"q":"توفي سنة خمس وأربعين ومائتين"},
+   {"y":248,"how":"prefers","by":"Ibn Khallikan","e":1816,"q":"وقيل سنة ثمان وأربعين ومائتين. قال ابن خلكان: وهو أشبه بالصواب"}
+  ],
+  "homes": [
+   {"city":"baghdad","byName":true,"e":1816,"q":"أبو علي، الحسن بن علي بن يزيد البغدادي، الكرابيسي"}
+  ]
+ },
+ {
+  "p": 38,
+  "name": "'Amr ibn Sawwad",
+  "ar": "عمرو بن سواد",
+  "full": "'Amr ibn Sawwad ibn al-Aswad al-Qurashi al-'Amiri",
+  "about": "Trusted Egyptian hadith narrator; Muslim and al-Nasa'i narrated from him",
+  "died": [
+   {"y":245,"month":7,"day":10,"week":"Fri","by":"Ibn Yunus","e":3134,"q":"توفي يوم الجمعة لعشرين بقين من رجب سنة خمس وأربعين ومائتين"},
+   {"y":245,"e":4713,"q":"مات سنة خمس وأربعين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":3134,"q":"القرشي العامري السرجي أبو محمد المصري"}
+  ]
+ },
+ {
+  "p": 39,
+  "name": "Ahmad ibn Salih al-Misri",
+  "ar": "أحمد بن صالح المصري",
+  "full": "Abu Ja'far Ahmad ibn Salih ibn al-Tabari",
+  "about": "Hadith master of Egypt; al-Bukhari narrated from him in his Sahih",
+  "born": [
+   {"y":170,"by":"Ibn Yunus","e":383,"q":"فولد له أحمد بمصر سنة سبعين ومائة"},
+   {"y":170,"e":3102,"q":"مولده سنة سبعين ومائة"}
+  ],
+  "died": [
+   {"y":248,"e":383,"q":"توفى أحمد بن صالح سنة ثمان وأربعين ومائتين"},
+   {"y":248,"by":"al-Bukhari","e":3102,"q":"ومات سنة ثمان وأربعين ومائتين , قاله البخاري وغيره"},
+   {"y":248,"e":4689,"q":"مات سنة ثمان وأربعين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","e":3102,"q":"أحمد بن حنبل ببغداد، وأحمد بن صالح بمصر"}
+  ],
+  "seen": [
+   {"city":"baghdad","e":383,"q":"ودخل بغداد وناظر بها أحمد بن حنبل"}
+  ]
+ },
+ {
+  "p": 40,
+  "name": "Abu Hafs al-Fallas",
+  "ar": "أبو حفص الفلاس",
+  "full": "'Amr ibn 'Ali ibn Bahr al-Fallas",
+  "about": "Imam of hadith; the authors of the six books narrated from him",
+  "died": [
+   {"y":249,"e":3135,"q":"ومات سنة تسع وأربعين ومائتين"},
+   {"y":249,"e":4714,"q":"ومات سنة تسع وأربعين ومائتين"}
+  ]
+ },
+ {
+  "p": 41,
+  "name": "Abu al-Tahir ibn al-Sarh",
+  "ar": "أبو الطاهر بن السرح",
+  "full": "Ahmad ibn 'Amr ibn 'Abd Allah al-Misri",
+  "about": "Egyptian jurist who wrote a commentary on the Muwatta of Malik",
+  "died": [
+   {"y":250,"month":11,"day":14,"e":386,"q":"توفى أبو الطاهر لأربع عشرة خلت من ذى القعدة سنة خمسين ومائتين"},
+   {"y":250,"by":"Ibn Yunus","e":3104,"q":"وقال ابن يونس: كان من الصالحين الأثبات، ومات سنة خمسين ومائتين"},
+   {"y":250,"e":4691,"q":"مات سنة خمسين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":386,"q":"القرشى الأموى مولاهم أبو الطاهر المصرى الفقيه"}
+  ]
+ },
+ {
+  "p": 42,
+  "name": "Ahmad ibn Yahya ibn al-Wazir",
+  "ar": "أحمد بن يحيى بن الوزير",
+  "full": "Ahmad ibn Yahya ibn al-Wazir al-Tujibi al-Misri",
+  "about": "Egyptian jurist and grammarian, learned in poetry, language and history",
+  "born": [
+   {"y":171,"e":391,"q":"ولد سنة إحدى وسبعين ومائة"},
+   {"y":171,"worked":true,"by":"Ibn Yunus","e":3108,"q":"وتوفي سنة خمسين ومائتين عن تسع وسبعين سنة"},
+   {"y":171,"e":4695,"q":"وكان مولده سنة إحدى وسبعين ومائة"}
+  ],
+  "died": [
+   {"y":251,"month":10,"day":6,"e":391,"q":"لست خلون من شوال سنة إحدى وخمسين ومائتين فيما ذكر بعضهم"},
+   {"y":250,"month":10,"e":391,"q":"وذكر آخرون أنه إنما مات سنة خمسين ومائتين فى الشهر المذكور"},
+   {"y":250,"by":"Ibn Yunus","e":3108,"q":"وتوفي سنة خمسين ومائتين عن تسع وسبعين سنة"},
+   {"y":250,"e":4695,"q":"مات سنة خمسين ومائتين"}
+  ],
+  "diedCity": [
+   {"city":"fustat","e":391,"q":"أنه إنما مات سنة خمسين ومائتين فى الشهر المذكور فى السجن بمصر"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":391,"q":"التجيبى أبو عبد الله المصرى الحافظ النحوى"}
+  ],
+  "fiqh": [
+   {"name":"al-Shafi'i","ar":"الشافعي","e":391,"q":"وصحب الشافعى وتفقه له"}
+  ]
+ },
+ {
+  "p": 43,
+  "name": "al-Harith ibn Miskin",
+  "ar": "الحارث بن مسكين",
+  "full": "Abu 'Amr al-Harith ibn Miskin al-Umawi",
+  "about": "Egyptian jurist and hadith scholar, most likely of the Maliki school",
+  "born": [
+   {"y":154,"e":403,"q":"وكان مولده سنة أربع وخمسين ومائة"}
+  ],
+  "died": [
+   {"y":250,"month":3,"day":27,"e":403,"q":"توفى لثلاث بقين من شهر ربيع الأول سنة خمسين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":403,"q":"محمد بن يوسف الأموى أبو عمرو المصرى"}
+  ],
+  "fiqh": [
+   {"name":"al-Shafi'i","ar":"الشافعي","e":403,"q":"أخذ عن الشافعى وقال راددته حيث يقول الكفاءة فى الدين"}
+  ]
+ },
+ {
+  "p": 44,
+  "name": "Ishaq ibn Buhlul",
+  "ar": "إسحاق بن بهلول",
+  "full": "Ishaq ibn Buhlul ibn Hassan al-Tanukhi al-Anbari",
+  "about": "Hadith master of al-Anbar; wrote a Musnad and a book on fiqh",
+  "born": [
+   {"y":164,"by":"al-Khatib","e":3110,"q":"ولد بالأنبار سنة أربع وستين ومائة"}
+  ],
+  "died": [
+   {"y":252,"month":12,"by":"al-Khatib","e":3110,"q":"وتوفي بها سنة اثنتين وخمسين ومائتين في ذي الحجة منها"},
+   {"y":252,"e":4696,"q":"مات بالأنبار سنة اثنتين وخمسين ومائتين"}
+  ],
+  "diedCity": [
+   {"city":"anbar","e":3110,"q":"ولد بالأنبار سنة أربع وستين ومائة، وتوفي بها"},
+   {"city":"anbar","e":4696,"q":"مات بالأنبار سنة اثنتين وخمسين ومائتين"}
+  ],
+  "homes": [
+   {"city":"anbar","e":3110,"q":"ولد بالأنبار سنة أربع وستين ومائة، وتوفي بها"}
+  ],
+  "seen": [
+   {"city":"samarra","e":3110,"q":"استدعى المتوكل أبي إلى سر من رأى حتى سمع منه"},
+   {"city":"baghdad","e":3110,"q":"وحدث ببغداد من حفظه بخمسين ألف حديث"}
+  ]
+ },
+ {
+  "p": 45,
+  "name": "'Ali ibn Salamah al-Labaqi",
+  "ar": "علي بن سلمة اللبقي",
+  "full": "'Ali ibn Salamah ibn Shaqiq al-Labaqi al-Naysaburi",
+  "about": "Hadith narrator of Nishapur whom al-Bukhari and Muslim both trusted",
+  "died": [
+   {"y":252,"month":5,"day":28,"week":"Fri","e":3131,"q":"مات يوم الجمعة قبل الصلاة، ودفن من يومه لليلتين بقيتا من جمادى الأولى سنة اثنتين وخمسين ومائتين"},
+   {"y":252,"e":4711,"q":"ومات سنة اثنتين وخمسن ومائتين"}
+  ],
+  "homes": [
+   {"city":"nishapur","byName":true,"e":3131,"q":"القرشي اللبقي أبو الحسن النيسابوري"}
+  ]
+ },
+ {
+  "p": 46,
+  "name": "Abu al-Rabi' al-Mahri",
+  "ar": "أبو الربيع المهري",
+  "full": "Sulayman ibn Dawud ibn Hammad al-Mahri al-Misri",
+  "about": "Egyptian ascetic and jurist of the Maliki school, praised by Abu Dawud",
+  "born": [
+   {"y":178,"by":"Ibn Yunus","e":3123,"q":"وولد سنة ثمان وسبعين ومائة"}
+  ],
+  "died": [
+   {"y":253,"by":"Ibn Yunus","e":3123,"q":"وتوفي سنة ثلاث وخمسين ومائتين"},
+   {"y":253,"e":4705,"q":"مات سنة ثلاث وخمسين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":3123,"q":"بن سعد المهري أبو الربيع المصري"}
+  ]
+ },
+ {
+  "p": 47,
+  "name": "Harun ibn Sa'id al-Ayli",
+  "ar": "هارون بن سعيد الأيلي",
+  "full": "Harun ibn Sa'id ibn Muhammad al-Sa'di al-Ayli",
+  "about": "Jurist among the companions of Ibn Wahb; Muslim narrated from him",
+  "born": [
+   {"y":170,"about":true,"by":"al-Kindi","e":3145,"q":"ولد بعد السبعين ومائة"},
+   {"y":170,"by":"Ibn Yunus","e":3145,"q":"وقال ابن يونس: كان مولده سنة سبعين ومائة"}
+  ],
+  "died": [
+   {"y":253,"month":3,"day":6,"week":"Sun","by":"Ibn Yunus","e":3145,"q":"توفي يوم الأحد لست خلون من شهر ربيع الأول سنة ثلاث وخمسين ومائتين"},
+   {"y":253,"e":4720,"q":"ومات سنة ثلاث وخمسين ومائتين"}
+  ],
+  "homes": [
+   {"city":"aylah","byName":true,"e":3145,"q":"بن فيروز السعدي أبو جعفر الأيلي"},
+   {"city":"fustat","e":3145,"q":"في كتاب أشراف الموالي من أهل مصر: ومنهم: هارون بن سعيد الأيلي"}
+  ]
+ },
+ {
+  "p": 48,
+  "name": "al-Rabi' al-Jizi",
+  "ar": "الربيع الجيزي",
+  "full": "al-Rabi' ibn Sulayman ibn Dawud al-Azdi",
+  "about": "Companion of al-Shafi'i and narrator from him; a pious jurist",
+  "died": [
+   {"y":256,"month":12,"e":408,"q":"توفى فى ذى الحجة سنة ست وخمسين ومائتين"},
+   {"y":257,"how":"other","e":408,"q":"وقيل سنة سبع وخمسين"},
+   {"y":256,"month":12,"by":"al-Nawawi","e":1817,"q":"توفي في ذي الحجة، سنة ست وخمسين ومائتين، قاله النووي"},
+   {"y":256,"month":12,"day":28,"by":"Ibn Yunus","e":3121,"q":"ومات لليلتين بقيتا من ذي الحجة سنة ست وخمسين ومائتين"},
+   {"y":256,"month":12,"e":6147,"q":"مات في ذي الحجة سنة ست وخمسين ومائتين"}
+  ],
+  "diedCity": [
+   {"city":"giza","e":1817,"q":"أنه توفي بالجيزة، ودفن بها"},
+   {"city":"giza","e":4020,"q":"مات بالجمزة كما قاله القضاعى"}
+  ],
+  "homes": [
+   {"city":"giza","byName":true,"e":1817,"q":"بن داود الأزدي مولاهم، المصري الجيزي"}
+  ],
+  "fiqh": [
+   {"name":"al-Shafi'i","ar":"الشافعي","e":6147,"q":"المصري الأعرج أحد أصحاب الشافعي والرواة عنه"}
+  ]
+ },
+ {
+  "p": 49,
+  "name": "al-Bukhari",
+  "ar": "البخاري",
+  "full": "Muhammad ibn Isma'il ibn Ibrahim al-Ju'fi al-Bukhari",
+  "about": "Imam of the hadith scholars and author of the Sahih",
+  "born": [
+   {"y":194,"e":431,"q":"ولد البخارى سنة أربع وتسعين ومائة ونشأ يتيما"},
+   {"y":194,"e":4122,"q":"ولد سنة أربع وتسعين ومائة"},
+   {"y":194,"month":10,"e":6166,"q":"مولده في شوال سنة أربع وتسعين ومائة"}
+  ],
+  "died": [
+   {"y":256,"month":10,"day":1,"by":"al-Hakim","e":431,"q":"ليلة الفطر أول ليلة من شوال سنة ست وخمسين ومائتين"},
+   {"y":276,"e":4122,"q":"ومات سنة ست وسبعين ومائتين"},
+   {"y":256,"month":10,"day":1,"e":6166,"q":"وتوفي بقرية خرتنك ليلة عيد الفطر سنة ست وخمسين ومائتين"}
+  ],
+  "diedCity": [
+   {"city":"khartank","e":6166,"q":"وتوفي بقرية خرتنك ليلة عيد الفطر"}
+  ],
+  "homes": [
+   {"city":"bukhara","byName":true,"e":431,"q":"أبو عبد الله الجعفى مولاهم البخارى صاحب الجامع الصحيح"}
+  ],
+  "stays": [
+   {"city":"bukhara","from":210,"sure":true,"say":"Al-Bukhari sets out on his travels after hearing much hadith in his home town.","en":"He set out in the year 210, after he had heard much in his town from Muhammad ibn Salam al-Bikandi","e":431,"q":"ورحل سنة عشر ومائتين بعد أن سمع الكثير ببلده من محمد بن سلام البيكندى"}
+  ],
+  "seen": [
+   {"city":"region:iraq","e":431,"q":"محمد بن إسماعيل أعلم من دخل العراق"}
+  ],
+  "fiqh": [
+   {"name":"al-Humaydi","ar":"الحميدي","e":6166,"q":"أخذ عن أصحاب الشافعي الحميدي والزعفراني والكرابيسي وأبي ثور"},
+   {"name":"Abu Thawr","ar":"أبو ثور","e":6166,"q":"أخذ عن أصحاب الشافعي الحميدي والزعفراني والكرابيسي وأبي ثور"},
+   {"name":"al-Za'farani","ar":"الزعفراني","e":6166,"q":"أخذ عن أصحاب الشافعي الحميدي والزعفراني والكرابيسي وأبي ثور"},
+   {"name":"al-Karabisi","ar":"الكرابيسي","e":6166,"q":"أخذ عن أصحاب الشافعي الحميدي والزعفراني والكرابيسي وأبي ثور"}
+  ]
+ },
+ {
+  "p": 50,
+  "name": "'Ali ibn Ma'bad al-Raqqi",
+  "ar": "علي بن معبد الرقي",
+  "full": "'Ali ibn Ma'bad ibn Shaddad al-'Abdi al-Raqqi",
+  "about": "Trusted hadith narrator who settled in Egypt and narrated from al-Shafi'i",
+  "homes": [
+   {"city":"raqqah","byName":true,"e":3133,"q":"علي بن معبد بن شداد العبدي الرقي"},
+   {"city":"fustat","e":3133,"q":"سكن مصر، روى عن الشافعي"}
+  ]
+ },
+ {
+  "p": 51,
+  "name": "Ahmad ibn Sinan al-Wasiti",
+  "ar": "أحمد بن سنان الواسطي",
+  "full": "Ahmad ibn Sinan ibn Asad al-Qattan al-Wasiti",
+  "about": "Trusted hadith master of Wasit who compiled a Musnad",
+  "died": [
+   {"y":256,"by":"Ibn 'Asakir","e":382,"q":"توفى سنة ست ويقال سنة ثمان ويقال سنة تسع وخمسين ومائتين"},
+   {"y":258,"how":"other","by":"Ibn 'Asakir","e":382,"q":"ويقال سنة ثمان ويقال سنة تسع وخمسين ومائتين"},
+   {"y":259,"how":"other","by":"Ibn 'Asakir","e":382,"q":"ويقال سنة تسع وخمسين ومائتين"},
+   {"y":256,"e":3101,"q":"مات سنة ست، وقيل: ثمان، وقيل: تسع وخمسين ومائتين"},
+   {"y":258,"how":"other","e":3101,"q":"وقيل: ثمان، وقيل: تسع وخمسين ومائتين"},
+   {"y":259,"how":"other","e":3101,"q":"وقيل: تسع وخمسين ومائتين"},
+   {"y":260,"about":true,"e":4688,"q":"ومات قبل سنة ستين"}
+  ],
+  "homes": [
+   {"city":"wasit","byName":true,"e":382,"q":"بن حبان القطان أبو جعفر الواسطي الحافظ"}
+  ]
+ },
+ {
+  "p": 52,
+  "name": "Ahmad ibn Hanbal",
+  "ar": "أحمد بن حنبل",
+  "full": "Abu 'Abd Allah Ahmad ibn Muhammad ibn Hanbal",
+  "about": "Counted by al-Shirazi first among the Baghdad companions of al-Shafi'i",
+  "homes": [
+   {"city":"baghdad","e":10,"q":"ومن أصحابه البغداديين أبو عبد الله أحمد بن محمد بن حنبل"}
+  ],
+  "fiqh": [
+   {"name":"al-Shafi'i","ar":"الشافعي","e":10,"q":"الشافعي أستاذ الأستاذين، أليس هو أستاذ أحمد؟"}
+  ]
+ },
+ {
+  "p": 53,
+  "name": "Abu Yahya al-'Attar",
+  "ar": "أبو يحيى العطار",
+  "full": "Muhammad ibn Sa'id ibn Ghalib al-'Attar al-Baghdadi",
+  "about": "Trusted hadith narrator of Baghdad; Ibn Surayj narrated from him",
+  "died": [
+   {"y":261,"month":10,"by":"al-Khatib","e":3138,"q":"وأرخ وفاته في شوال سنة إحدى وستين ومائتين"},
+   {"y":261,"e":4716,"q":"مات سنة إحدى وستين ومائتين"}
+  ],
+  "homes": [
+   {"city":"baghdad","byName":true,"e":3138,"q":"أبو يحيى العطار الضرير البغدادي"}
+  ]
+ },
+ {
+  "p": 54,
+  "name": "al-Muzani",
+  "ar": "المزني",
+  "full": "Abu Ibrahim Isma'il ibn Yahya ibn Isma'il",
+  "about": "Champion of the school of al-Shafi'i and author of the Mukhtasar",
+  "born": [
+   {"y":175,"e":400,"q":"ولد سنة خمس وسبعين ومائة"},
+   {"y":175,"e":1820,"q":"ولد سنة خمس وسبعين ومائة"},
+   {"y":175,"e":4016,"q":"ولد سنة خمس وسبعين ومائة"},
+   {"y":175,"e":6141,"q":"ولد سنة خمس وسبعين ومائة"}
+  ],
+  "died": [
+   {"y":264,"e":1,"q":"مات بمصر سنة أربع وستين ومائتين"},
+   {"y":264,"month":9,"day":24,"e":400,"q":"وتوفى لست بقين من شهر رمضان سنة أربع وستين ومائتين"},
+   {"y":264,"month":9,"day":24,"e":1820,"q":"وتوفي لست بقين من شهر رمضان سنة أربع وستين ومائتين"},
+   {"y":264,"month":3,"day":24,"week":"Wed","by":"Ibn Yunus","e":3111,"q":"وتوفي المزني يوم الأربعاء لأربع وعشرين ليلة خلت من شهر ربيع الأول سنة أربع وستين ومائتين"},
+   {"y":264,"e":4016,"q":"ومات سنة أربع وستين ومائتين بمصر"},
+   {"y":264,"month":9,"e":6141,"q":"وتوفي في رمضان وقيل في ربيع الأول سنة أربع وستين ومائتين"}
+  ],
+  "diedCity": [
+   {"city":"fustat","e":1,"q":"مات بمصر سنة أربع وستين ومائتين"},
+   {"city":"fustat","e":1820,"q":"ودفن بالقرافة، بالقرب من قبر الإمام الشافعي"},
+   {"city":"fustat","e":4016,"q":"ومات سنة أربع وستين ومائتين بمصر"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":1820,"q":"أبو إبراهيم إسماعيل بن يحيى بن إسماعيل المزني، المصري"}
+  ],
+  "fiqh": [
+   {"name":"al-Shafi'i","ar":"الشافعي","e":6141,"q":"أخذ عن الشافعي وكان يقول أنا خلق من أخلاق الشافعي"}
+  ]
+ },
+ {
+  "p": 55,
+  "name": "Yunus ibn 'Abd al-A'la",
+  "ar": "يونس بن عبد الأعلى",
+  "full": "Abu Musa Yunus ibn 'Abd al-A'la al-Sadafi",
+  "about": "Companion of al-Shafi'i, Qur'an reciter, and leader of learning in Egypt",
+  "born": [
+   {"y":170,"month":12,"e":420,"q":"ولد فى ذى الحجة سنة سبعين ومائة"},
+   {"y":170,"month":12,"by":"al-Nawawi","e":1819,"q":"ولد في ذي الحجة، سنة سبعين ومائة"},
+   {"y":170,"month":12,"by":"Ibn Yunus","e":3147,"q":"وكان مولده في ذي الحجة سنة سبعين ومائة"},
+   {"y":170,"month":12,"e":6155,"q":"مولده في ذي الحجة سنة سبعين ومائة"}
+  ],
+  "died": [
+   {"y":264,"e":5,"q":"مات سنة أربع وستين ومائتين، السنة التي مات فيها المزني"},
+   {"y":264,"month":4,"e":420,"q":"مات يونس فى ربيع الآخر سنة أربع وستين ومائتين"},
+   {"y":264,"month":4,"by":"al-Nawawi","e":1819,"q":"وتوفي في ربيع الاخر، سنة اربع وستين ومائتين قاله النووي"},
+   {"y":264,"month":4,"day":2,"week":"Mon","by":"Ibn Yunus","e":3147,"q":"توفي غداة يوم الاثنين ليومين مضيا من ربيع الآخر سنة أربع وستين ومائتين"},
+   {"y":264,"month":4,"e":6155,"q":"ومات في ربيع الآخر سنة أربع وستين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","e":420,"q":"وانتهت إليه رياسة العلم بديار مصر"}
+  ],
+  "fiqh": [
+   {"name":"al-Shafi'i","ar":"الشافعي","e":420,"q":"والشافعى وأخذ عنه الفقه وطائفة أخرى"}
+  ]
+ },
+ {
+  "p": 56,
+  "name": "Bahshal",
+  "ar": "بحشل",
+  "full": "Ahmad ibn 'Abd al-Rahman ibn Wahb al-Misri",
+  "about": "Nephew of Ibn Wahb; Muslim narrated from him in his Sahih",
+  "died": [
+   {"y":264,"e":385,"q":"توفي سنة أربع وستين ومائتين"},
+   {"y":264,"by":"Ibn Yunus","e":3103,"q":"توفي سنة أربع وستين ومائتين"},
+   {"y":264,"e":4690,"q":"مات سنة أربع وستين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":385,"q":"القرشى أبو عبيد الله المصرى الملقب ببحشل"}
+  ]
+ },
+ {
+  "p": 57,
+  "name": "Bahr ibn Nasr al-Khawlani",
+  "ar": "بحر بن نصر الخولاني",
+  "full": "Bahr ibn Nasr ibn Sabiq al-Khawlani al-Misri",
+  "about": "Trusted Egyptian narrator who took fiqh from al-Shafi'i",
+  "born": [
+   {"y":180,"about":true,"e":401,"q":"مولده سنة ثمانين أو إحدى وثمانين ومائة"},
+   {"y":181,"about":true,"e":401,"q":"مولده سنة ثمانين أو إحدى وثمانين ومائة"},
+   {"y":174,"how":"other","by":"al-Tahawi","e":401,"q":"وقال الطحاوى ولد بحر بن نصر والربيع المرادى والمزنى ثلاثتهم فى سنة أربع وسبعين ومائة"},
+   {"y":181,"e":4697,"q":"ولد لسنة إحدى وثمانين ومائة"}
+  ],
+  "died": [
+   {"y":267,"month":8,"e":401,"q":"توفى بمصر فى شعبان سنة سبع وستين ومائتين"},
+   {"y":267,"by":"Ibn Yunus","e":3112,"q":"وتوفي سنة سبع وستين ومائتين"},
+   {"y":267,"e":4697,"q":"ومات سنة سبع وستين ومائتين"}
+  ],
+  "diedCity": [
+   {"city":"fustat","e":401,"q":"توفى بمصر فى شعبان سنة سبع وستين ومائتين"}
+  ],
+  "homes": [
+   {"city":"fustat","byName":true,"e":401,"q":"بحر بن نصر بن سابق الخولانى أبو عبد الله المصرى"}
+  ],
+  "fiqh": [
+   {"name":"al-Shafi'i","ar":"الشافعي","e":401,"q":"وأيوب بن سويد الرملى والشافعى وبه تفقه"}
+  ]
+ },
+ {
+  "p": 58,
+  "name": "Ahmad ibn Sayyar",
+  "ar": "أحمد بن سيار",
+  "full": "Ahmad ibn Sayyar ibn Ayyub al-Marwazi",
+  "about": "Imam of the hadith scholars of Marw and author of its history",
+  "born": [
+   {"y":198,"worked":true,"e":422,"q":"سنة ثمان وستين ومائتين وقد استكمل سبعين سنة"},
+   {"y":198,"worked":true,"by":"al-Hakim","e":3148,"q":"سنة ثمان وستين ومائتين عن سبعين سنة"},
+   {"y":198,"worked":true,"e":4037,"q":"مات سنة ثمان وستين ومائتين عن سبعين سنة"},
+   {"y":198,"worked":true,"e":6157,"q":"سنة ثمان وستين ومائتين عن سبعين سنة"}
+  ],
+  "died": [
+   {"y":268,"by":"al-Hakim","e":210,"q":"يذكر أن جده أحمد توفي سنة ثمان وستين ومئتين"},
+   {"y":268,"month":4,"e":422,"q":"وتوفى فى ربيع الآخر سنة ثمان وستين ومائتين"},
+   {"y":268,"month":4,"day":15,"week":"Mon","night":true,"by":"al-Hakim","e":2398,"q":"توفي سنة ثمان وستين ومائتين، نقله النووي في: «تهذيبه» و«طبقاته» ورأيت في: «تأريخ نيسابور» للحاكم: «أن وفاته كانت في ليلة الاثنين، النصف من شهر ربيع الآخر"},
+   {"y":268,"month":3,"by":"al-Hakim","e":3148,"q":"وقد أرخ الحاكم النيسابوري وغيره، وفاته بربيع الأول سنة ثمان وستين ومائتين"},
+   {"y":268,"e":4037,"q":"مات سنة ثمان وستين ومائتين"},
+   {"y":268,"month":4,"e":6157,"q":"توفي في ربيع الآخر سنة ثمان وستين ومائتين"}
+  ],
+  "homes": [
+   {"city":"marw","byName":true,"e":210,"q":"ابن أيوب ، أبو الحسن الفقيه المروزي"}
+  ],
+  "seen": [
+   {"city":"baghdad","e":210,"q":"وورد بغداد وحدث بها"},
+   {"city":"region:sham","e":210,"q":"رحل إلى الشام ومصر"},
+   {"city":"fustat","e":210,"q":"رحل إلى الشام ومصر"}
+  ]
+ }
+]

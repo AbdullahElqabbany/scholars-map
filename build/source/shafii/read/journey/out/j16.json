@@ -1,0 +1,625 @@
+[
+ {
+  "p": 1810,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 655,
+    "to": 692,
+    "e": 1786,
+    "q": "وقرأ أصول الفقه على البرهان المراغي بدمشق وأقام بدمشق مدة ثم انتقل إلى مصر",
+    "say": "Zayn al-Din Ibn al-Kattani grows up in Damascus, studies there and teaches.",
+    "en": "He studied the principles of fiqh with al-Burhan al-Maraghi in Damascus and lived in Damascus for a time, then he moved to Egypt.",
+    "note": "The books give no year for his move to Egypt. Ibn Daqiq al-'Id, who gave him his next posts, became chief judge in 695."
+   },
+   {
+    "city": "damietta",
+    "from": 695,
+    "to": 697,
+    "e": 2804,
+    "q": "ثم ولاه ابن دقيق العيد دمياط وبلبيس، ثم النيابة بمصر",
+    "say": "Zayn al-Din Ibn al-Kattani is judge of Dimyat, appointed by Ibn Daqiq al-'Id.",
+    "en": "Then Ibn Daqiq al-'Id appointed him over Dimyat and Bilbays, then as deputy judge in Misr.",
+    "note": "The book gives the order and no years. Ibn Daqiq al-'Id was chief judge for eight years, until he passed away in 702."
+   },
+   {
+    "city": "bilbays",
+    "from": 698,
+    "to": 700,
+    "e": 2804,
+    "q": "ثم ولاه ابن دقيق العيد دمياط وبلبيس، ثم النيابة بمصر",
+    "say": "Zayn al-Din Ibn al-Kattani is judge of Bilbays, appointed by Ibn Daqiq al-'Id.",
+    "en": "Then Ibn Daqiq al-'Id appointed him over Dimyat and Bilbays, then as deputy judge in Misr.",
+    "note": "The book gives the order and no years. Ibn Daqiq al-'Id was chief judge for eight years, until he passed away in 702."
+   },
+   {
+    "city": "mahallah",
+    "from": 703,
+    "to": 706,
+    "e": 1786,
+    "q": "وتولى قضاء المحلة فانصرف إليها وأقام بها مدة ثم عاد إلى القاهرة",
+    "say": "Zayn al-Din Ibn al-Kattani is judge of al-Mahallah for a time.",
+    "en": "He was appointed judge of al-Mahallah, so he left for it and lived there for a time, then he returned to Cairo.",
+    "note": "The books say Ibn Jama'ah gave him this post. Ibn Jama'ah became chief judge in Cairo in 702, after Ibn Daqiq al-'Id."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1811,
+  "stays": [],
+  "leave": {
+   "baghdad": "taught hadith there, no order given"
+  }
+ },
+ {
+  "p": 1812,
+  "stays": [],
+  "leave": {
+   "madinah": "taught his hadith there, no year or order"
+  }
+ },
+ {
+  "p": 1821,
+  "stays": [],
+  "leave": {
+   "alexandria": "the entries do not mention it"
+  }
+ },
+ {
+  "p": 1822,
+  "stays": [
+   {
+    "city": "tripoli-sham",
+    "from": 733,
+    "to": 736,
+    "e": 6675,
+    "q": "وناب في الحكم بدمشق وولي قضاء طرابلس مدة ثم عزل منها وعاد إلى دمشق",
+    "say": "Muhyi al-Din Ibn Jahbal is judge of Tripoli for a time.",
+    "en": "He was deputy judge in Damascus and was appointed judge of Tripoli for a time, then he was relieved of it and returned to Damascus.",
+    "note": "The book gives the order and no years. Ibn al-Naqib was judge of Tripoli until about 730, so the map places this post after him."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1827,
+  "stays": [
+   {
+    "city": "bijayah",
+    "from": 677,
+    "to": 677,
+    "e": 1715,
+    "q": "وببجاية أبا عبد الله محمد بن صالح الكناني",
+    "q2": "وجال في بلاد المغرب ثم قدم مصر قبل سنة ثمانين وستمائة",
+    "say": "Abu Hayyan al-Andalusi hears hadith in Bijayah on his way through the Maghrib.",
+    "en": "And in Bijayah [he heard from] Abu 'Abd Allah Muhammad ibn Salih al-Kinani.",
+    "note": "The books give no year. They say he travelled through the lands of the Maghrib and then came to Cairo in 679."
+   },
+   {
+    "city": "tunis",
+    "from": 678,
+    "to": 678,
+    "e": 1715,
+    "q": "وبتونس أبا محمد عبد الله بن هارون وغيره",
+    "q2": "وجال في بلاد المغرب ثم قدم مصر قبل سنة ثمانين وستمائة",
+    "say": "Abu Hayyan al-Andalusi hears hadith in Tunis before he comes to Egypt.",
+    "en": "And in Tunis [he heard from] Abu Muhammad 'Abd Allah ibn Harun and others.",
+    "note": "The books give no year. They say he travelled through the lands of the Maghrib and then came to Cairo in 679."
+   }
+  ],
+  "leave": {
+   "malaga": "heard hadith there near his home, no year or length",
+   "alexandria": "heard hadith there, no order given",
+   "makkah": "heard hadith there, no order given"
+  }
+ },
+ {
+  "p": 1836,
+  "stays": [
+   {
+    "city": "hims",
+    "from": 721,
+    "to": 725,
+    "e": 6748,
+    "q": "وولي قضاء حمص ثم طرابلس ثم حلب ثم صرف عنها وعاد إلى دمشق",
+    "say": "Shams al-Din Ibn al-Naqib is judge of Hims.",
+    "en": "He was appointed judge of Hims, then Tripoli, then Aleppo, then he was relieved of it and returned to Damascus.",
+    "note": "The books give the order and no years. He was judge of Aleppo until 736, and the map counts back from there."
+   },
+   {
+    "city": "tripoli-sham",
+    "from": 726,
+    "to": 729,
+    "e": 6748,
+    "q": "وولي قضاء حمص ثم طرابلس ثم حلب ثم صرف عنها وعاد إلى دمشق",
+    "say": "Shams al-Din Ibn al-Naqib is judge of Tripoli.",
+    "en": "He was appointed judge of Hims, then Tripoli, then Aleppo, then he was relieved of it and returned to Damascus.",
+    "note": "The books give the order and no years. He was judge of Aleppo until 736, and the map counts back from there."
+   },
+   {
+    "city": "aleppo",
+    "from": 730,
+    "to": 736,
+    "e": 6748,
+    "q": "وولي قضاء حمص ثم طرابلس ثم حلب ثم صرف عنها وعاد إلى دمشق",
+    "say": "Shams al-Din Ibn al-Naqib is judge of Aleppo.",
+    "en": "He was appointed judge of Hims, then Tripoli, then Aleppo, then he was relieved of it and returned to Damascus.",
+    "note": "Fakhr al-Din ibn al-Barizi was judge of Aleppo until he passed away in 730. Ibn Khatib Jibrin followed Ibn al-Naqib there in 736."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1850,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 707,
+    "to": 727,
+    "e": 6755,
+    "q": "خرج من مصر صحب القاضي علاء الدين القونوي وقد تضلع من العلوم وولي قضاء بعلبك مدة",
+    "say": "Shams al-Din al-Husri studies in Cairo until he is deeply versed in the sciences.",
+    "en": "He left Egypt in the company of the judge 'Ala' al-Din al-Qunawi, already deeply versed in the sciences, and was judge of Ba'labakk for a time.",
+    "note": "The book gives no year. 'Ala' al-Din al-Qunawi left Cairo in 727 to be judge of al-Sham. The beginning of the stay is an estimate."
+   },
+   {
+    "city": "balabakk",
+    "from": 728,
+    "to": 732,
+    "e": 6755,
+    "q": "وولي قضاء بعلبك مدة ثم نقل إلى قضاء صفد",
+    "say": "Shams al-Din al-Husri is judge of Ba'labakk for a time.",
+    "en": "He was judge of Ba'labakk for a time, then he was moved to the judgeship of Safad.",
+    "note": "The book gives the order and no years. He came from Egypt with 'Ala' al-Din al-Qunawi about 727, so the map counts on from there."
+   },
+   {
+    "city": "safad",
+    "from": 733,
+    "to": 737,
+    "e": 6755,
+    "q": "ثم نقل إلى قضاء صفد ثم تركه وولي قضاء حمص",
+    "say": "Shams al-Din al-Husri is judge of Safad and spreads knowledge there.",
+    "en": "Then he was moved to the judgeship of Safad, then he left it and was appointed judge of Hims.",
+    "note": "The book gives the order and no years. He passed away in Hims in 747."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1852,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 695,
+    "to": 695,
+    "e": 1688,
+    "q": "وبمصر من الأبرقوهي وعيسى بن عبد المنعم بن شهاب وشيخ الإسلام ابن دقيق العبيد والحافظين أبي محمد الدمياطي وأبي العباس بن الظاهري",
+    "q2": "وطلب الحديث وله ثماني عشرة سنة",
+    "say": "al-Dhahabi hears hadith in Egypt from Ibn Daqiq al-'Id and al-Dimyati.",
+    "en": "And in Egypt [he heard] from al-Abarquhi, 'Isa ibn 'Abd al-Mun'im ibn Shihab, Shaykh al-Islam Ibn Daqiq al-'Id, and the two hafiz scholars Abu Muhammad al-Dimyati and Abu al-'Abbas ibn al-Zahiri.",
+    "note": "He began to seek hadith at eighteen, about 691. Abu al-'Abbas ibn al-Zahiri passed away in 696, so the journey falls between the two."
+   }
+  ],
+  "leave": {
+   "alexandria": "part of the Egypt journey, no length given",
+   "region:hijaz": "heard hadith there, no year or order"
+  }
+ },
+ {
+  "p": 1857,
+  "stays": [],
+  "leave": {
+   "alexandria": "a teaching post there stayed his for fifty years while he lived in Cairo, no years of living there"
+  }
+ },
+ {
+  "p": 1861,
+  "stays": [
+   {
+    "city": "aleppo",
+    "from": 739,
+    "to": 740,
+    "e": 6743,
+    "q": "ثم ولي قضاء حلب فسار فيه سيرا حسنا",
+    "q2": "فعزل بعد سنة وشهور",
+    "say": "Zayn al-Din al-Bilfiya'i is judge of Aleppo for a year and some months.",
+    "en": "Then he was appointed judge of Aleppo and conducted himself well in it.",
+    "note": "The book gives the length and not the date. Ibn Khatib Jibrin, judge of Aleppo before him, passed away in 739."
+   },
+   {
+    "city": "hims",
+    "from": 741,
+    "to": 744,
+    "e": 1784,
+    "q": "وورد دمشق فولاه الوالد تدريس المدرسة النورية بحمص فأقام بها مدة ثم دخل مصر",
+    "say": "Zayn al-Din al-Bilfiya'i teaches at the Nuriyyah school in Hims.",
+    "en": "He came to Damascus, and my father appointed him to teach at the Nuriyyah school in Hims. He stayed there for a time, then he entered Egypt.",
+    "note": "The books place this after Aleppo and give no years. Taqi al-Din al-Subki, who appointed him, was judge in Damascus from 739."
+   }
+  ],
+  "leave": {
+   "damascus": "only passed through between Aleppo and Hims"
+  }
+ },
+ {
+  "p": 1893,
+  "stays": [],
+  "leave": {
+   "makkah": "lived beside the Sanctuary, no year or order given"
+  }
+ },
+ {
+  "p": 1894,
+  "stays": [
+   {
+    "city": "qus",
+    "from": 709,
+    "to": 712,
+    "e": 1964,
+    "q": "قرأ في صباه بقوص على قاضيها نور الدين الأسنائي",
+    "say": "Najm al-Din al-Isna'i studies in Qus as a boy with its judge.",
+    "en": "In his youth he studied in Qus with its judge, Nur al-Din al-Isna'i.",
+    "note": "The book says in his youth, before he went to Cairo. The years are worked out from his age."
+   },
+   {
+    "city": "cairo",
+    "from": 713,
+    "to": 717,
+    "e": 1964,
+    "q": "ثم رحل إلى القاهرة. فلازم الاشتغال بها ملازمة كثيرة شديدة",
+    "q2": "وأقام على ذلك مدة ثم عاد إلى بلده ودرس فيها",
+    "say": "Najm al-Din al-Isna'i studies hard in Cairo, about twelve lessons a day.",
+    "en": "Then he travelled to Cairo and kept to his studies there constantly and with great effort.",
+    "note": "The book says he did this for a time and then went home to Isna to teach. The years are worked out from his age."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1900,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 730,
+    "to": 733,
+    "e": 6778,
+    "q": "وباشر كتابة الإنشاء بمصر ودمشق ثم ولي كتابة السر بحلب",
+    "say": "Salah al-Din al-Safadi works in the chancery in Egypt.",
+    "en": "He worked in the chancery in Egypt and Damascus, then he was made head of the chancery in Aleppo.",
+    "note": "The book names Egypt first and gives no years. He kept to Ibn Sayyid al-Nas, who lived in Cairo and passed away in 734."
+   },
+   {
+    "city": "aleppo",
+    "from": 759,
+    "to": 760,
+    "e": 1735,
+    "q": "ثم ساعدته فولي كتابة السر بحلب ثم ساعدته فحضر إلى دمشق على وكالة بيت المال",
+    "q2": "وكنت قد ساعتده آخر عمره",
+    "say": "Salah al-Din al-Safadi is head of the chancery in Aleppo.",
+    "en": "Then I helped him and he was made head of the chancery in Aleppo, then I helped him and he came to Damascus in charge of the treasury.",
+    "note": "Al-Subki places this near the end of his life and gives no year. He passed away in Damascus in 764."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1908,
+  "stays": [
+   {
+    "city": "hamah",
+    "from": 728,
+    "to": 730,
+    "e": 6795,
+    "q": "ورحل إلى القاضي شرف الدين البارزي قاضي حماة وأجازه بالفتوى والتدريس",
+    "say": "Taqi al-Din al-Harazi studies in Hamah with its judge, Sharaf al-Din al-Barizi.",
+    "en": "He travelled to the judge Sharaf al-Din al-Barizi, the judge of Hamah, who licensed him to give fatwa and to teach.",
+    "note": "The book gives no year. The map works it out from his age, and al-Barizi passed away in 738."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1911,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 719,
+    "to": 733,
+    "e": 3093,
+    "q": "ثم عاد إلى مكة سنة ثمان عشرة وجاور بها، وتزوج",
+    "q2": "وتجرد نحو عشر سنين، وتردد في تلك المدة بين الحرمين الشريفين",
+    "say": "'Afif al-Din al-Yafi'i lives in Makkah, studies, marries and gives himself to worship.",
+    "en": "Then he returned to Makkah in the year eighteen [718], lived beside the Sanctuary and married.",
+    "note": "Al-Isnawi says he stayed, then went between Makkah and Madinah for about ten years, and left for al-Sham in 734."
+   },
+   {
+    "city": "madinah",
+    "from": 735,
+    "to": 735,
+    "e": 3093,
+    "q": "ثم عاد إلى الحجاز وجاور بالمدينة النبوية مدة، ثم عاد إلى مكة",
+    "say": "'Afif al-Din al-Yafi'i lives in Madinah for a time.",
+    "en": "Then he returned to the Hijaz and lived in the Prophet's city for a time, then he returned to Makkah.",
+    "note": "The book places this after his journey to Egypt in 734 and before his journey to Yemen in 738. The year is an estimate."
+   },
+   {
+    "city": "makkah",
+    "from": 736,
+    "to": 742,
+    "e": 3093,
+    "q": "ثم عاد إلى مكة شرفها الله تعالى ملازما للعلم والعمل، وتزوج وأولد عدة أولاد",
+    "say": "'Afif al-Din al-Yafi'i returns to Makkah and raises a family there.",
+    "en": "Then he returned to Makkah, may Allah the Exalted honour it, keeping to knowledge and good works. He married and had several children.",
+    "note": "The book gives no year for the return. He visited his shaykh in Yemen in 738 and then came back to Makkah to stay."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1915,
+  "stays": [],
+  "leave": {
+   "makkah": "often lived beside the Sanctuary, no years given",
+   "madinah": "often stayed there, no years given"
+  }
+ },
+ {
+  "p": 1917,
+  "stays": [
+   {
+    "city": "jerusalem",
+    "from": 734,
+    "to": 735,
+    "e": 6801,
+    "q": "وأخذ بالقدس عن الشيخ تقي الدين القلقشندي وقدم دمشق واشتغل بها",
+    "say": "Shams al-Din al-Ghazzi studies in Jerusalem with Taqi al-Din al-Qalqashandi.",
+    "en": "He studied in Jerusalem with Shaykh Taqi al-Din al-Qalqashandi, and he came to Damascus and studied there.",
+    "note": "The book gives the order and no years. The map counts back from al-Barizi, his teacher in Hamah, who passed away in 738."
+   },
+   {
+    "city": "damascus",
+    "from": 736,
+    "to": 736,
+    "e": 6801,
+    "q": "وقدم دمشق واشتغل بها ثم رحل إلى القاضي شرف الدين البارزي فتفقه عليه وأذن له بالفتيا",
+    "say": "Shams al-Din al-Ghazzi comes to Damascus to study.",
+    "en": "He came to Damascus and studied there, then he travelled to the judge Sharaf al-Din al-Barizi, studied fiqh with him and was permitted by him to give fatwa.",
+    "note": "The book gives the order and no years. The map counts back from al-Barizi, his teacher in Hamah, who passed away in 738."
+   },
+   {
+    "city": "hamah",
+    "from": 737,
+    "to": 738,
+    "e": 1698,
+    "q": "ثم رحل إلى قاضي حماة شرف الدين البارزي فتفقه عليه وأذن له بالفتيا ثم عاد إلى دمشق",
+    "say": "Shams al-Din al-Ghazzi studies fiqh in Hamah with Sharaf al-Din al-Barizi.",
+    "en": "Then he travelled to the judge of Hamah, Sharaf al-Din al-Barizi, studied fiqh with him and was permitted by him to give fatwa, then he returned to Damascus.",
+    "note": "Al-Barizi passed away in 738, and al-Subki studied beside al-Ghazzi in Damascus from 739, so the stay falls just before."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1930,
+  "stays": [
+   {
+    "city": "hamah",
+    "from": 724,
+    "to": 724,
+    "e": 6788,
+    "q": "ورحل إلى حماة وسمع بها ثم إلى دمشق وسمع بها صحيح البخاري من الحجار",
+    "say": "Kamal al-Din ibn al-'Ajami travels to Hamah to hear hadith.",
+    "en": "He travelled to Hamah and heard [hadith] there, then to Damascus, where he heard Sahih al-Bukhari from al-Hajjar.",
+    "note": "The book gives the order and no years. The map works them out from his age and from his teachers in Damascus."
+   },
+   {
+    "city": "damascus",
+    "from": 725,
+    "to": 727,
+    "e": 6788,
+    "q": "ثم إلى دمشق وسمع بها صحيح البخاري من الحجار",
+    "say": "Kamal al-Din ibn al-'Ajami hears Sahih al-Bukhari in Damascus from al-Hajjar.",
+    "en": "Then to Damascus, where he heard Sahih al-Bukhari from al-Hajjar.",
+    "note": "The book gives no year. He also studied fiqh with Burhan al-Din ibn al-Firkah, who passed away in 729."
+   }
+  ],
+  "leave": {
+   "cairo": "visited after his Hajj, no clear order or length",
+   "alexandria": "visited after his Hajj, no clear order or length"
+  }
+ },
+ {
+  "p": 1931,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 749,
+    "to": 750,
+    "e": 6793,
+    "q": "ثم توجه إلى الديار المصرية فصادف وفاة الشيخ شمس الدين ابن اللبان فاستقر عوضه في تدريس قبة الشافعي وتدريس جامع الحاكم فباشرهما مدة سنة",
+    "say": "Ibn Khatib Yabrud teaches in Cairo beside the grave of Imam al-Shafi'i for a year.",
+    "en": "Then he went to Egypt at the time when Shaykh Shams al-Din Ibn al-Labban passed away. He took his place teaching at the dome of al-Shafi'i and at the mosque of al-Hakim, and did so for a year.",
+    "note": "The book gives one year. Ibn al-Labban passed away in 749, so the map counts from there."
+   },
+   {
+    "city": "madinah",
+    "from": 761,
+    "to": 765,
+    "e": 6793,
+    "q": "وتوجه إلى الحجاز في سنة ستين فجاور بالمدينة مدة وولي القضاء بها",
+    "say": "Ibn Khatib Yabrud stays on in Madinah and is appointed its judge.",
+    "en": "He went to the Hijaz in the year sixty [760], lived in Madinah for a time and was appointed judge there.",
+    "note": "The book dates his coming to 760 and says for a time. How long he stayed is an estimate."
+   },
+   {
+    "city": "cairo",
+    "from": 766,
+    "to": 769,
+    "e": 6793,
+    "q": "ثم قدم إلى مصر وولي تدريس الناصرية الجوانية بعد وفاة القاضي شمس الدين الغزي",
+    "say": "Ibn Khatib Yabrud comes to Egypt after his time in Madinah.",
+    "en": "Then he came to Egypt, and he was appointed to teach at al-Nasiriyyah al-Jawwaniyyah after the judge Shams al-Din al-Ghazzi passed away.",
+    "note": "The book gives no years for Egypt. He took his next post, in Damascus, after al-Ghazzi passed away in 770."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1940,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 736,
+    "to": 738,
+    "e": 6815,
+    "q": "ودخل القاهرة وحضر درس الشيخ مجد الدين السنكلومي ثم سكن حلب وناب في الحكم بها",
+    "say": "Shihab al-Din al-Adhra'i attends the lessons of Majd al-Din al-Zankaluni in Cairo.",
+    "en": "He entered Cairo and attended the lessons of Shaykh Majd al-Din al-Sankalumi, then he settled in Aleppo and was deputy judge there.",
+    "note": "The book places this after 735, when he was permitted to give fatwa. Al-Zankaluni passed away in 740."
+   },
+   {
+    "city": "aleppo",
+    "from": 745,
+    "to": 755,
+    "e": 6815,
+    "q": "ثم سكن حلب وناب في الحكم بها مدة عن ابن الصائغ أول ما قدم فلما مات ترك ذلك",
+    "say": "Shihab al-Din al-Adhra'i settles in Aleppo and is deputy judge there.",
+    "en": "Then he settled in Aleppo and was deputy judge there for a time for Ibn al-Sa'igh when he first came. When Ibn al-Sa'igh passed away he left that.",
+    "note": "The book gives no year. Ibn al-Sa'igh, the judge of Aleppo, passed away in 749, so he had come some years before that."
+   },
+   {
+    "city": "cairo",
+    "from": 773,
+    "to": 773,
+    "e": 6815,
+    "q": "وقدم القاهرة بعد موت الإسنوي وأخذ عنه بعض أهلها ثم رجع",
+    "say": "Shihab al-Din al-Adhra'i visits Cairo, and some of its people learn from him.",
+    "en": "He came to Cairo after al-Isnawi passed away, and some of its people studied with him, then he went back.",
+    "note": "Al-Isnawi passed away in 772, so the map places the visit just after."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1944,
+  "stays": [
+   {
+    "city": "jerusalem",
+    "from": 756,
+    "to": 757,
+    "e": 6835,
+    "q": "واشتغل بالقدس أيضا",
+    "say": "Badr al-Din al-Hakkari studies in Jerusalem as a young man.",
+    "en": "He also studied in Jerusalem.",
+    "note": "The book gives no year, only that it was in his student days. The map works it out from his age."
+   },
+   {
+    "city": "damascus",
+    "from": 765,
+    "to": 767,
+    "e": 6835,
+    "q": "ثم قدم علينا دمشق فسمع بها الحديث على جماعة وترافقنا في السماع زمانا",
+    "say": "Badr al-Din al-Hakkari hears hadith in Damascus together with Ibn Hajji.",
+    "en": "Then he came to us in Damascus and heard hadith there from a number of scholars, and we were companions in hearing it for a while.",
+    "note": "The speaker is Ibn Hajji, who was born in 751. The stay comes before the judgeship of Husban in 769."
+   },
+   {
+    "city": "husban",
+    "from": 769,
+    "to": 771,
+    "e": 6835,
+    "q": "وولاه البلقيني قضاء حسبان",
+    "say": "Badr al-Din al-Hakkari is judge of Husban, appointed by al-Bulqini.",
+    "en": "Al-Bulqini appointed him judge of Husban.",
+    "note": "The book gives no year. Al-Bulqini was chief judge in Damascus in 769."
+   },
+   {
+    "city": "jerusalem",
+    "from": 772,
+    "to": 775,
+    "e": 6835,
+    "q": "وولي القدس والخليل ونابلس وآخر ما ولي حمص",
+    "say": "Badr al-Din al-Hakkari is judge of Jerusalem.",
+    "en": "He was appointed over Jerusalem, al-Khalil and Nabulus, and the last post he was given was Hims.",
+    "note": "Ibn Qadi Shuhba lists these posts in this order between Husban and Hims. He gives no years, so these are estimates."
+   },
+   {
+    "city": "hebron",
+    "from": 776,
+    "to": 778,
+    "e": 6835,
+    "q": "وولي القدس والخليل ونابلس وآخر ما ولي حمص",
+    "say": "Badr al-Din al-Hakkari is judge of al-Khalil.",
+    "en": "He was appointed over Jerusalem, al-Khalil and Nabulus, and the last post he was given was Hims.",
+    "note": "Ibn Qadi Shuhba lists these posts in this order between Husban and Hims. He gives no years, so these are estimates."
+   },
+   {
+    "city": "nabulus",
+    "from": 779,
+    "to": 781,
+    "e": 6835,
+    "q": "وولي القدس والخليل ونابلس وآخر ما ولي حمص",
+    "say": "Badr al-Din al-Hakkari is judge of Nabulus.",
+    "en": "He was appointed over Jerusalem, al-Khalil and Nabulus, and the last post he was given was Hims.",
+    "note": "Ibn Qadi Shuhba lists these posts in this order between Husban and Hims. He gives no years, so these are estimates."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1947,
+  "stays": [
+   {
+    "city": "jerusalem",
+    "from": 769,
+    "to": 770,
+    "e": 6831,
+    "q": "وآخر ما ولي قضاء القدس في أيام البلقيني",
+    "q2": "وقدم دمشق وأقام بها",
+    "say": "Badr al-Din ibn Shajarah is judge of Jerusalem.",
+    "en": "The last post he was given was the judgeship of Jerusalem, in the days of al-Bulqini.",
+    "note": "The book gives no year. Al-Bulqini was chief judge in Damascus in 769, and the map takes his days to mean that time."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1981,
+  "stays": [
+   {
+    "city": "tabriz",
+    "from": 778,
+    "to": 786,
+    "e": 6892,
+    "q": "وتفنن في العلوم ومهر ودرس وشرح منهاج البيضاوي ثم تحول من تبريز",
+    "say": "'Izz al-Din al-Halwa'i teaches in Tabriz and writes on al-Baydawi's Minhaj.",
+    "en": "He mastered many sciences, excelled, taught and wrote a commentary on the Minhaj of al-Baydawi, then he moved away from Tabriz.",
+    "note": "The book says he left when the followers of Toqtamish laid Tabriz waste, which was in 787."
+   },
+   {
+    "city": "mardin",
+    "from": 787,
+    "to": 789,
+    "e": 6892,
+    "q": "ثم تحول من تبريز لما أخربها أتباع طقتمر خان إلى ماردين فأقام بها مدة ثم عاد إلى تبريز",
+    "say": "'Izz al-Din al-Halwa'i lives in Mardin for a time.",
+    "en": "Then he moved from Tabriz, when the followers of Tuqtamur Khan laid it waste, to Mardin. He stayed there for a time, then he returned to Tabriz.",
+    "note": "The book gives the event and not the year. The army of Toqtamish took Tabriz in 787, and the length of the stay is an estimate."
+   },
+   {
+    "city": "tabriz",
+    "from": 790,
+    "to": 794,
+    "e": 6892,
+    "q": "ثم عاد إلى تبريز فأكرمه صاحبها حينئذ وكتب على الكشاف حواشي مفيدة",
+    "say": "'Izz al-Din al-Halwa'i returns to Tabriz, where its ruler honours him.",
+    "en": "Then he returned to Tabriz, and its ruler at that time honoured him. He wrote useful notes on al-Kashshaf.",
+    "note": "The book gives the order and no years. After this he moved to Jazirat Ibn 'Umar and stayed there until he passed away in 804."
+   }
+  ],
+  "leave": {
+   "madinah": "stayed a year on his Hajj, no order against the other cities"
+  }
+ }
+]

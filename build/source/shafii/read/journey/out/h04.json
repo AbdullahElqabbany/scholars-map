@@ -1,0 +1,766 @@
+[
+ {
+  "p": 745,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 747,
+  "stays": [],
+  "leave": {
+   "makkah": "the one report dates it to 303, and al-Dhahabi answers that he passed away in 301"
+  }
+ },
+ {
+  "p": 752,
+  "stays": [
+   {
+    "city": "mosul",
+    "from": 306,
+    "to": 306,
+    "e": 752,
+    "q": "ثنا جعفر بن محمد النيسابوري الأعرج بالموصل",
+    "say": "Ja'farak teaches hadith in Mosul, where Ibn al-Muqri' hears him.",
+    "en": "Ja'far ibn Muhammad al-Naysaburi al-A'raj narrated to us in Mosul.",
+    "note": "The book gives no year. Ibn al-Muqri', who is speaking, was born in 285 and also heard Abu Ya'la in Mosul, who passed away in 307, so the map puts it just before that."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 755,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 257,
+    "to": 258,
+    "e": 755,
+    "q": "جمعت الرحلة بمصر بين بن جرير وابن أبي خزيمة ومحمد بن نصر والرويانى",
+    "say": "Al-Ruyani is in Egypt with al-Tabari, Ibn Khuzaymah and Muhammad ibn Nasr.",
+    "en": "Travel brought together in Egypt Ibn Jarir, Ibn Khuzaymah, Muhammad ibn Nasr and al-Ruyani.",
+    "note": "The story has no year. Muhammad ibn Nasr came home from his second journey in 260, by his own entry, so the map puts it shortly before."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 760,
+  "stays": [],
+  "leave": {
+   "makkah": "only the road on which he passed away",
+   "madinah": "only the road on which he passed away",
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 762,
+  "stays": [
+   {
+    "city": "mosul",
+    "from": 301,
+    "to": 302,
+    "e": 762,
+    "q": "انه رحل على كبر السن إلى الموصل إلى أبي يعلى من أجل حديث محمد بن عباد عن بن عيينة",
+    "say": "Abu Ja'far al-Hiri travels to Mosul in his old age to hear one hadith.",
+    "en": "In his old age he travelled to Mosul, to Abu Ya'la, for the hadith of Muhammad ibn 'Abbad from Ibn 'Uyaynah.",
+    "note": "The book says he was already old and gives no year. Abu Ya'la passed away in 307 and Abu Ja'far in 311, so the map puts it a few years before."
+   },
+   {
+    "city": "jurjan",
+    "from": 304,
+    "to": 304,
+    "e": 762,
+    "q": "ورحل إلى جرجان إلى عمران بن موسى بن مجاشع لحديث تحويل القبله",
+    "q2": "رحل على كبر السن",
+    "say": "Abu Ja'far al-Hiri travels to Jurjan for the hadith of the turning of the qiblah.",
+    "en": "He travelled to Jurjan, to 'Imran ibn Musa ibn Mujashi', for the hadith of the turning of the qiblah.",
+    "note": "The book names Jurjan after Mosul and gives no year. 'Imran ibn Musa passed away in 305, by his own entry."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 768,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 246,
+    "to": 247,
+    "e": 768,
+    "q": "فطوف به شرقا وغربا بخراسان والجبال وأصبهان وفارس والبصرة وبغداد والكوفة والمدينة ومكة والشام ومصر والجزيرة والثغور يسمع ويكتب",
+    "q2": "وسمع عيسى بن حماد وأحمد بن صالح وابن السرح",
+    "say": "The young Ibn Abi Dawud hears hadith in Egypt, brought there by his father.",
+    "en": "[His father] took him around, east and west, in Khurasan, the Jibal, Isfahan, Fars, Basrah, Baghdad, Kufah, Madinah, Makkah, Sham, Egypt, al-Jazirah and the frontier towns, hearing and writing.",
+    "note": "The book gives no year for Egypt. He began to hear hadith in 240, and his teacher Ahmad ibn Salih, the scholar of Egypt, passed away in 248."
+   },
+   {
+    "city": "kufah",
+    "from": 249,
+    "to": 249,
+    "e": 768,
+    "q": "دخلت الكوفة ومعي درهم واحد فاشتريت به ثلاثين مدا باقلاء فكنت آكل منه واكتب عن الأشج",
+    "q2": "واستوطن بغداد",
+    "say": "Ibn Abi Dawud lives on broad beans in Kufah while he writes from al-Ashajj.",
+    "en": "I entered Kufah with one dirham. I bought thirty mudds of broad beans with it, and I would eat from them and write from al-Ashajj.",
+    "note": "The book gives no year. Al-Ashajj passed away in 257, and the journeys came before Ibn Abi Dawud settled in Baghdad, which the map estimates at 250."
+   }
+  ],
+  "leave": {
+   "isfahan": "taught there from memory, no year",
+   "basrah": "only listed, no order or year",
+   "madinah": "only listed, no order or year",
+   "makkah": "only listed, no order or year",
+   "wasit": "sent there by the vizier Ibn al-Furat, who held office three times; the book does not say which"
+  }
+ },
+ {
+  "p": 773,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year",
+   "aden": "heard one teacher there, no year or order"
+  }
+ },
+ {
+  "p": 779,
+  "stays": [],
+  "leave": {
+   "baghdad": "three cities named together, before 257, no order between them",
+   "kufah": "three cities named together, before 257, no order between them",
+   "basrah": "three cities named together, before 257, no order between them"
+  }
+ },
+ {
+  "p": 780,
+  "stays": [],
+  "leave": {
+   "qazvin": "taught there, no year or order"
+  }
+ },
+ {
+  "p": 781,
+  "stays": [
+   {
+    "city": "kufah",
+    "from": 277,
+    "to": 278,
+    "e": 781,
+    "q": "انا الحسين بن الحكم الحيري بالكوفة",
+    "q2": "واكبر شيخ لحقه صاحب وكيع إبراهيم بن عبد الله العبسي القصار",
+    "say": "The young Abu Bakr al-Razi hears hadith in Kufah.",
+    "en": "Al-Husayn ibn al-Hakam al-Hiri told us in Kufah.",
+    "note": "The book gives no year. The oldest teacher he reached, Ibrahim al-Qassar of Kufah, passed away in 279, when Abu Bakr al-Razi was eighteen."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 782,
+  "stays": [],
+  "leave": {
+   "harran": "heard one teacher there, no year or order",
+   "fustat": "he walked there with his books in his sleeve, no year or order"
+  }
+ },
+ {
+  "p": 785,
+  "stays": [
+   {
+    "city": "kufah",
+    "from": 256,
+    "to": 257,
+    "e": 785,
+    "q": "وبالكوفة هارون بن إسحاق الهمداني",
+    "say": "Abu Bakr al-Munkadiri hears from Harun ibn Ishaq in Kufah.",
+    "en": "And in Kufah [he met] Harun ibn Ishaq al-Hamdani.",
+    "note": "The book gives no year. Harun ibn Ishaq passed away in 258, a date that is general knowledge and not in this book, so the map puts Kufah just before."
+   },
+   {
+    "city": "fustat",
+    "from": 259,
+    "to": 260,
+    "e": 785,
+    "q": "وبمصر يونس بن عبد الأعلى",
+    "say": "Abu Bakr al-Munkadiri hears from Yunus ibn 'Abd al-A'la in Egypt.",
+    "en": "And in Egypt [he met] Yunus ibn 'Abd al-A'la.",
+    "note": "The book gives no year, and does not say whether Egypt came before or after Kufah. Yunus passed away in 264, so the map puts Egypt a few years before."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 787,
+  "stays": [],
+  "leave": {
+   "fustat": "Egypt and Sham named together, no year or order",
+   "baghdad": "he recalls a gathering there, no year or order"
+  }
+ },
+ {
+  "p": 792,
+  "stays": [
+   {
+    "city": "qayrawan",
+    "from": 257,
+    "to": 257,
+    "e": 792,
+    "q": "وأكثر عن أهل الحرم وأهل مصر والقيروان",
+    "q2": "وارتحل كما ذكره بن الفرضي وغيره في سنة سبع وخمسين",
+    "say": "Ibn Futays sets out from al-Andalus and hears hadith in Qayrawan.",
+    "en": "He narrated much from the people of the Sanctuary [Makkah], the people of Egypt and those of Qayrawan.",
+    "note": "The book dates his setting out to 257 and gives no order for the cities. The map follows the road east, which reaches Qayrawan first."
+   },
+   {
+    "city": "fustat",
+    "from": 258,
+    "to": 259,
+    "e": 792,
+    "q": "وأكثر عن أهل الحرم وأهل مصر والقيروان",
+    "q2": "وارتحل كما ذكره بن الفرضي وغيره في سنة سبع وخمسين",
+    "say": "Ibn Futays hears hadith in Egypt and studies fiqh with al-Muzani.",
+    "en": "He narrated much from the people of the Sanctuary [Makkah], the people of Egypt and those of Qayrawan.",
+    "note": "The book dates his setting out to 257 and gives no order for the cities. Al-Muzani, his teacher in fiqh there, passed away in 264."
+   },
+   {
+    "city": "makkah",
+    "from": 260,
+    "to": 260,
+    "e": 792,
+    "q": "وأكثر عن أهل الحرم وأهل مصر والقيروان",
+    "q2": "وارتحل كما ذكره بن الفرضي وغيره في سنة سبع وخمسين",
+    "say": "Ibn Futays hears hadith from the scholars of Makkah.",
+    "en": "He narrated much from the people of the Sanctuary [Makkah], the people of Egypt and those of Qayrawan.",
+    "note": "The book dates his setting out to 257 and gives no order for the cities. The map puts Makkah after Egypt, as the road runs."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 798,
+  "stays": [],
+  "leave": {
+   "shiraz": "judge there, but no year or order in this book"
+  }
+ },
+ {
+  "p": 800,
+  "stays": [],
+  "leave": {
+   "baghdad": "taught there, no year or order"
+  }
+ },
+ {
+  "p": 802,
+  "stays": [],
+  "leave": {
+   "makkah": "his teacher there taught until 286, twenty years too wide to place"
+  }
+ },
+ {
+  "p": 803,
+  "stays": [],
+  "leave": {
+   "makkah": "only listed, no order or year",
+   "madinah": "only listed, no order or year",
+   "fustat": "only listed, no order or year",
+   "nishapur": "only passed through on the way to Bukhara, no year"
+  }
+ },
+ {
+  "p": 804,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 262,
+    "to": 263,
+    "e": 804,
+    "q": "وصحب أبا زكريا الأعرج بمصر والشام",
+    "q2": "ويونس بن عبد الأعلى",
+    "say": "Abu 'Imran al-Juwayni travels in Egypt with Abu Zakariyya al-A'raj.",
+    "en": "He accompanied Abu Zakariyya al-A'raj in Egypt and Sham.",
+    "note": "The book gives no year. He heard from Yunus ibn 'Abd al-A'la, the scholar of Egypt, who passed away in 264."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 806,
+  "stays": [
+   {
+    "city": "rayy",
+    "from": 262,
+    "to": 262,
+    "e": 806,
+    "q": "ثم ارتحل وأخذ بالري عن أبي حاتم",
+    "say": "Ibn al-Sharqi sets out on his journey and studies with Abu Hatim in Rayy.",
+    "en": "Then he travelled, and took hadith in Rayy from Abu Hatim.",
+    "note": "The book names the cities in this order without years. He left home after hearing from Muhammad ibn Yahya, who passed away in 258, and his teacher al-Saghani in Baghdad passed away in 270."
+   },
+   {
+    "city": "makkah",
+    "from": 263,
+    "to": 263,
+    "e": 806,
+    "q": "وبمكة عن عبد الله بن أبي مسرة",
+    "say": "Ibn al-Sharqi studies in Makkah with 'Abd Allah ibn Abi Masarrah.",
+    "en": "And in Makkah from 'Abd Allah ibn Abi Masarrah.",
+    "note": "The book names the cities in this order without years. He left home after hearing from Muhammad ibn Yahya, who passed away in 258, and his teacher al-Saghani in Baghdad passed away in 270."
+   },
+   {
+    "city": "baghdad",
+    "from": 264,
+    "to": 265,
+    "e": 806,
+    "q": "وببغداد عن أبي بكر الصاغاني وعبد الله بن محمد بن شاكر",
+    "say": "Ibn al-Sharqi studies in Baghdad with Abu Bakr al-Saghani.",
+    "en": "And in Baghdad from Abu Bakr al-Saghani and 'Abd Allah ibn Muhammad ibn Shakir.",
+    "note": "The book names the cities in this order without years. He left home after hearing from Muhammad ibn Yahya, who passed away in 258, and his teacher al-Saghani in Baghdad passed away in 270."
+   },
+   {
+    "city": "kufah",
+    "from": 266,
+    "to": 266,
+    "e": 806,
+    "q": "وبالكوفة عن أبي حازم أحمد بن أبي غرزة",
+    "say": "Ibn al-Sharqi studies in Kufah with Ibn Abi Gharazah.",
+    "en": "And in Kufah from Abu Hazim Ahmad ibn Abi Gharazah.",
+    "note": "The book names the cities in this order without years. He left home after hearing from Muhammad ibn Yahya, who passed away in 258, and his teacher al-Saghani in Baghdad passed away in 270."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 818,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 267,
+    "to": 268,
+    "e": 818,
+    "q": "سمع الربيع بن سليمان المرادي والعباس بن الوليد البيروتي ومحمد بن حماد الطهراني والحسن بن مكرم ومحمد بن عوف الحمصي وطبقتهم بمصر والشام والعراق",
+    "q2": "وانما طلب هذا الشان وقد تكهل",
+    "say": "Muhammad ibn Yusuf al-Harawi hears from al-Rabi' ibn Sulayman in Egypt.",
+    "en": "He heard from al-Rabi' ibn Sulayman al-Muradi, al-'Abbas ibn al-Walid al-Bayruti, Muhammad ibn Hammad al-Tihrani, al-Hasan ibn Mukram, Muhammad ibn 'Awf al-Himsi and their generation, in Egypt, Sham and Iraq.",
+    "note": "The book says he was already in middle age when he began to seek hadith. He was born in 230, and al-Rabi' passed away in 270, so Egypt falls shortly before that."
+   },
+   {
+    "city": "damascus",
+    "from": 311,
+    "to": 314,
+    "e": 818,
+    "q": "انا محمد بن يوسف بن بشر الهروي بدمشق",
+    "say": "Muhammad ibn Yusuf al-Harawi teaches hadith in Damascus.",
+    "en": "Muhammad ibn Yusuf ibn Bishr al-Harawi told us in Damascus.",
+    "note": "The book gives no year. Abu Ahmad al-Hakim, who is speaking, was born in 285 and began his studies in his twenties, and another of his teachers in Damascus passed away in 315."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 827,
+  "stays": [
+   {
+    "city": "bukhara",
+    "from": 332,
+    "to": 334,
+    "e": 827,
+    "q": "روى عنه أبو عبد الله بن منده وارتحل اليه إلى بخارى",
+    "say": "Al-Shashi teaches in Bukhara, and Ibn Mandah travels there to hear him.",
+    "en": "Abu 'Abd Allah ibn Mandah narrated from him, and travelled to him in Bukhara.",
+    "note": "The book gives no year. Ibn Mandah set out on his journeys about 330 and al-Shashi passed away in 335. The entry on Ibn Mandah says he heard him in Samarqand."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 831,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 275,
+    "to": 275,
+    "e": 831,
+    "q": "وبمكة محمد بن إسماعيل الصائغ",
+    "say": "Qasim ibn Asbagh hears hadith in Makkah on his journey to the east.",
+    "en": "And in Makkah [he heard from] Muhammad ibn Isma'il al-Sa'igh.",
+    "note": "Another entry of this book, on his companion Ibn Ayman, dates their setting out to 274. Al-Sa'igh passed away in 276."
+   },
+   {
+    "city": "baghdad",
+    "from": 276,
+    "to": 277,
+    "e": 831,
+    "q": "وببغداد محمد بن الجهم السمري وجعفر بن محمد بن شاكر وأبا محمد بن قتيبة",
+    "q2": "وفاته أبو داود",
+    "say": "Qasim ibn Asbagh studies in Baghdad with Ibn Qutaybah and others.",
+    "en": "And in Baghdad [he heard from] Muhammad ibn al-Jahm al-Simmari, Ja'far ibn Muhammad ibn Shakir and Abu Muhammad ibn Qutaybah.",
+    "note": "The book names Baghdad after Makkah, without a year. Ibn Qutaybah passed away in 276 and al-Simmari in 277."
+   },
+   {
+    "city": "kufah",
+    "from": 278,
+    "to": 278,
+    "e": 831,
+    "q": "وبالكوفة إبراهيم بن عبد الله العبسي صاحب وكيع",
+    "say": "Qasim ibn Asbagh hears hadith in Kufah.",
+    "en": "And in Kufah [he heard from] Ibrahim ibn 'Abd Allah al-'Absi, the companion of Waki'.",
+    "note": "The book names Kufah after Baghdad, without a year. Ibrahim al-'Absi passed away in 279."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 834,
+  "stays": [],
+  "leave": {
+   "damascus": "narrated there, no year",
+   "jabalah": "sailed for it to hear one teacher, no year"
+  }
+ },
+ {
+  "p": 835,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 266,
+    "to": 266,
+    "e": 835,
+    "q": "وبمكة من أحمد بن شيبان الرملي",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in Makkah on the journey with his father.",
+    "en": "And in Makkah from Ahmad ibn Shayban al-Ramli.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "fustat",
+    "from": 267,
+    "to": 267,
+    "e": 835,
+    "q": "وبمصر من بن عبد الحكم والربيع وبحر بن نصر وإبراهيم بن منقذ وبكار بن قتيبة",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears the books of Imam al-Shafi'i from al-Rabi' in Egypt.",
+    "en": "And in Egypt from Ibn 'Abd al-Hakam, al-Rabi', Bahr ibn Nasr, Ibrahim ibn Munqidh and Bakkar ibn Qutaybah.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. Bahr ibn Nasr passed away in 267."
+   },
+   {
+    "city": "asqalan",
+    "from": 268,
+    "to": 268,
+    "e": 835,
+    "q": "وبعسقلان من أحمد بن الفضل الصائغ",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in 'Asqalan.",
+    "en": "And in 'Asqalan from Ahmad ibn al-Fadl al-Sa'igh.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "beirut",
+    "from": 268,
+    "to": 268,
+    "e": 835,
+    "q": "وببيروت من العباس بن الوليد",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in Beirut.",
+    "en": "And in Beirut from al-'Abbas ibn al-Walid.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "damascus",
+    "from": 268,
+    "to": 268,
+    "e": 835,
+    "q": "وبدمشق من بن ملاس ويزيد بن عبد الصمد",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in Damascus.",
+    "en": "And in Damascus from Ibn Mallas and Yazid ibn 'Abd al-Samad.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "hims",
+    "from": 268,
+    "to": 268,
+    "e": 835,
+    "q": "وبحمص من أبي عتبة الحجازي ومحمد بن عوف الطائي",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in Hims.",
+    "en": "And in Hims from Abu 'Utbah al-Hijazi and Muhammad ibn 'Awf al-Ta'i.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "tarsus",
+    "from": 269,
+    "to": 269,
+    "e": 835,
+    "q": "وبطرسوس من الحافظ أبي أمية",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in Tarsus.",
+    "en": "And in Tarsus from the hafiz Abu Umayyah.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "raqqah",
+    "from": 269,
+    "to": 269,
+    "e": 835,
+    "q": "وبالرقة من محمد بن علي بن ميمون",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in al-Raqqah.",
+    "en": "And in al-Raqqah from Muhammad ibn 'Ali ibn Maymun.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "kufah",
+    "from": 269,
+    "to": 269,
+    "e": 835,
+    "q": "وبالكوفة من الحسن بن علي بن عفان وسعيد بن محمد الحجواني",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in Kufah.",
+    "en": "And in Kufah from al-Hasan ibn 'Ali ibn 'Affan and Sa'id ibn Muhammad al-Hajwani.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. His teacher al-Saghani, in the last of them, passed away in 270."
+   },
+   {
+    "city": "baghdad",
+    "from": 270,
+    "to": 270,
+    "e": 835,
+    "q": "وببغداد من زكريا بن يحيى المروزي وأبي جعفر بن المنادي والدوري والصاغاني وعدة",
+    "q2": "رحل به أبوه المحدث يعقوب الوراق في سنة خمس وستين",
+    "say": "Abu al-'Abbas al-Asamm hears hadith in Baghdad, the last city of his journey.",
+    "en": "And in Baghdad from Zakariyya ibn Yahya al-Marwazi, Abu Ja'far ibn al-Munadi, al-Duri, al-Saghani and a number of others.",
+    "note": "His father took him on the journey in 265, and the book names the cities in this order without years. Al-Saghani passed away in 270."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 839,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 290,
+    "to": 291,
+    "e": 839,
+    "q": "وبمصر من النسائي وأحمد بن عمرو البزار",
+    "say": "Thabit ibn Hazm hears from al-Nasa'i and al-Bazzar in Egypt.",
+    "en": "And in Egypt from al-Nasa'i and Ahmad ibn 'Amr al-Bazzar.",
+    "note": "The book gives no year. Al-Bazzar left Basrah to teach in other lands at the end of his life and passed away in 292, by his own entry."
+   }
+  ],
+  "leave": {
+   "makkah": "same journey, but whether before or after Egypt is not stated"
+  }
+ },
+ {
+  "p": 840,
+  "stays": [],
+  "leave": {
+   "makkah": "teachers in four lands, no order and no narrow date",
+   "fustat": "teachers in four lands, no order and no narrow date",
+   "basrah": "teachers in four lands, no order and no narrow date"
+  }
+ },
+ {
+  "p": 845,
+  "stays": [],
+  "leave": {
+   "baghdad": "taught there, no order",
+   "ahwaz": "taught there; one student heard him in 341, but the city is not stated"
+  }
+ },
+ {
+  "p": 848,
+  "stays": [],
+  "leave": {
+   "baghdad": "only listed, no order or year",
+   "kufah": "only listed, no order or year",
+   "basrah": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 849,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year"
+  }
+ },
+ {
+  "p": 850,
+  "stays": [
+   {
+    "city": "herat",
+    "from": 278,
+    "to": 279,
+    "e": 850,
+    "q": "وعثمان بن سعيد الدارمي بهراة",
+    "say": "The young Da'laj ibn Ahmad hears from 'Uthman al-Darimi in Herat.",
+    "en": "And [from] 'Uthman ibn Sa'id al-Darimi in Herat.",
+    "note": "The book gives the cities and his teachers there, not the years. Al-Darimi passed away in 280, when Da'laj was twenty."
+   },
+   {
+    "city": "baghdad",
+    "from": 282,
+    "to": 282,
+    "e": 850,
+    "q": "ومحمد بن ربح وتمتام ببغداد",
+    "say": "Da'laj ibn Ahmad hears hadith in Baghdad for the first time.",
+    "en": "And [from] Muhammad ibn Rabh and Tamtam in Baghdad.",
+    "note": "The book gives the cities and his teachers there, not the years. Tamtam passed away in 283."
+   },
+   {
+    "city": "basrah",
+    "from": 283,
+    "to": 283,
+    "e": 850,
+    "q": "وهشام بن علي السيرافي وطبقته بالبصرة",
+    "say": "Da'laj ibn Ahmad hears hadith in Basrah.",
+    "en": "And [from] Hisham ibn 'Ali al-Sirafi and his generation in Basrah.",
+    "note": "The book gives the cities and his teachers there, not the years. Al-Sirafi passed away in 284."
+   },
+   {
+    "city": "makkah",
+    "from": 285,
+    "to": 285,
+    "e": 850,
+    "q": "وسمع من علي بن عبد العزيز وطائفة بمكة",
+    "say": "Da'laj ibn Ahmad hears from 'Ali ibn 'Abd al-'Aziz in Makkah.",
+    "en": "He heard from 'Ali ibn 'Abd al-'Aziz and a group in Makkah.",
+    "note": "The book gives the cities and his teachers there, not the years. 'Ali ibn 'Abd al-'Aziz passed away in 286."
+   }
+  ],
+  "leave": {
+   "rayy": "his teacher there lived to 294, too wide to place",
+   "nishapur": "no year or order, his teachers there lived long after"
+  }
+ },
+ {
+  "p": 854,
+  "stays": [],
+  "leave": {
+   "ardistan": "he dictated there and came home, no year"
+  }
+ },
+ {
+  "p": 857,
+  "stays": [],
+  "leave": {
+   "cordoba": "came there as a known scholar, no year"
+  }
+ },
+ {
+  "p": 858,
+  "stays": [
+   {
+    "city": "rayy",
+    "from": 289,
+    "to": 290,
+    "e": 858,
+    "q": "وبالري محمد بن أيوب وعلي بن الحسين بن الجنيد",
+    "q2": "سمع ببلده من يوسف بن يعقوب القزويني",
+    "say": "Abu 'Umar al-Qazwini hears hadith in Rayy, after his own town.",
+    "en": "And in Rayy [from] Muhammad ibn Ayyub and 'Ali ibn al-Husayn ibn al-Junayd.",
+    "note": "The book puts Rayy after his own town and gives no year. Ibn al-Junayd passed away in 291, by his own entry."
+   },
+   {
+    "city": "fustat",
+    "from": 300,
+    "to": 301,
+    "e": 858,
+    "q": "وبمصر أبا عبد الرحمن النسائي",
+    "say": "Abu 'Umar al-Qazwini hears from al-Nasa'i in Egypt.",
+    "en": "And in Egypt [from] Abu 'Abd al-Rahman al-Nasa'i.",
+    "note": "The book names Egypt after Rayy and Baghdad and gives no year. Al-Nasa'i left Egypt in 302, by his own entry."
+   }
+  ],
+  "leave": {
+   "baghdad": "between Rayy and Egypt, but the year of his teacher there is not known",
+   "basrah": "named last, no teacher and no year"
+  }
+ },
+ {
+  "p": 863,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 303,
+    "to": 306,
+    "e": 863,
+    "q": "تفقه ببغداد على أبي العباس بن سريج",
+    "say": "Abu al-Walid al-Naysaburi studies fiqh in Baghdad with Ibn Surayj.",
+    "en": "He studied fiqh in Baghdad with Abu al-'Abbas ibn Surayj.",
+    "note": "In the entry on Ibn Surayj he says they came to his circle in 303. Al-Dhahabi thinks this is a slip for 306, the year Ibn Surayj passed away, so the map covers both."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 864,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 299,
+    "to": 300,
+    "e": 864,
+    "q": "نا أحمد بن محمد بن عبد العزيز الوشاء ببغداد",
+    "q2": "وجعفر بن محمد الفريابي",
+    "say": "Abu al-Husayn al-Razi hears hadith in Baghdad.",
+    "en": "Ahmad ibn Muhammad ibn 'Abd al-'Aziz al-Washsha' narrated to us in Baghdad.",
+    "note": "The book gives no year. He also heard from Ja'far al-Firyabi, a teacher in Baghdad who stopped narrating in 300, by his own entry."
+   },
+   {
+    "city": "nasa",
+    "from": 302,
+    "to": 302,
+    "e": 864,
+    "q": "والحسن بن سفيان بفسا",
+    "say": "Abu al-Husayn al-Razi hears from al-Hasan ibn Sufyan in Nasa.",
+    "en": "And [from] al-Hasan ibn Sufyan in Fasa [that is, Nasa].",
+    "note": "The print has Fasa, but al-Hasan ibn Sufyan was the scholar of Nasa. The book gives no year; he passed away in 303."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 866,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 343,
+    "to": 343,
+    "e": 866,
+    "q": "مات عند قدومه من الحج سنة أربع وأربعين وثلاث مائة",
+    "say": "Ibn al-Haddad makes Hajj in the last months of his life.",
+    "en": "He passed away as he arrived from the Hajj, in the year 344.",
+    "note": "The Hajj he was coming home from in 344 is the one at the end of 343."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 867,
+  "stays": [],
+  "leave": {
+   "fustat": "heard there, no year or order",
+   "damascus": "heard there, no year or order"
+  }
+ },
+ {
+  "p": 868,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year",
+   "mosul": "only listed, no order or year",
+   "basrah": "he recalls days of hunger there, no year",
+   "baghdad": "taught there, no year"
+  }
+ },
+ {
+  "p": 869,
+  "stays": [],
+  "leave": {
+   "fustat": "only listed, no order or year"
+  }
+ }
+]

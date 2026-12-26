@@ -1,0 +1,50 @@
+b051 and b052, second read. Both files at BAD 0.
+b051: 23 people, 23 with a death year, 6 with a dated stay.
+b052: 32 people, 31 with a death year, 2 with a dated stay.
+
+NEW CITY KEYS
+None.
+
+SAME MAN
+1179 and 1181: Malik al-Nuhah, al-Hasan ibn Safi (isnawi 2996 stands alone under 1181).
+1198 and 1201: Zayd or Ahmad ibn Nasr al-Hamawi (mulaqqin 5232 gives both names).
+
+ENTRIES THAT HOLD MORE THAN ONE MAN
+2385 isnawi (1158): from "وكان والده زكي الدين" on it is the father, Zaki al-Din, our 1167. It has data 1167 lacks: back in Baghdad summer 563, passed away Thursday 28 Shawwal 564. Not recorded under 1167, the entry is not his in the list.
+2642 isnawi (1161): second half is the Hafiz Abu al-Qasim Ibn 'Asakir (born 499, passed away 571, with dated travels).
+5957 mulaqqin (1175): last lines are his brother 'Abd al-Rahim Abu al-Rida, our 1176 (passed away in Damascus 567).
+5318 mulaqqin (1158): also his sons al-Tahir (617) and Yahya (668), and Yahya's son Yusuf (640 to 685).
+4363 mulaqqin (1163): also his son 'Ali Zayn al-Din, qadi in Egypt (passed away 622 aged 72).
+5215 mulaqqin (1168): also his son Abu al-Hasan (born 544 or 542, passed away 602).
+5414 mulaqqin (1171): also his son Muhyi al-Din 'Abd Allah (597 to 678).
+5245 mulaqqin (1172): also his sons Muhyi al-Din Ahmad (our 1194) and Jalal al-Din 'Abd al-Rahman (passed away in Mosul 566).
+2301 isnawi and 5359 mulaqqin (1184): also Sa'id ibn al-Mubarak Ibn al-Dahhan (569, Mosul) and Fakhr al-Din Muhammad ibn 'Ali Ibn al-Dahhan (590, Hillah).
+2048 isnawi and 5251 mulaqqin (1189): also his son Abu 'Ali al-Hasan (523 to 588).
+
+DOUBTFUL
+1148: 2202 says he passed away "بها" after "رجع إلى الشام". Recorded as region:sham, probably Damascus.
+1152: burial near the grave of al-Shafi'i in 562, given as fustat. Home only as region:egypt.
+1153: birth 517 in kathir 3830, 519 in the other four. 517 is likely a misreading of تسع as سبع.
+1154: kathir 3727 names his teacher as Nasr al-Maqdisi, shuhba 6443 as Nasr Allah al-Missisi. Nasr al-Maqdisi is too early for a man born in 486, so only al-Missisi is recorded. The stay for 518 has no city in the quote; Damascus is from his posts.
+1158: kathir 6936 has 588, outside its class 591 to 600, marked slip. mulaqqin 5318 lacks the word "مات" before 598; read as the year of passing because of the age 48. Jerusalem 583 is worked out from his age of 33.
+1159: month is Rabi' II in subki and isnawi, Rabi' I in kathir.
+1161: kathir 3745 prints "وقع في حمام ببلخ". Isnawi has "ففلج", so Balkh is a misprint and is not recorded.
+1162: mulaqqin 5597 "ثم قيل: مات" looks like a misprint of "قتل ظلما" in isnawi. Aswan is by name only.
+1165: birth printed as 58 with no hundred. 458 makes him 106; 558 is impossible. Perhaps a word is wrong.
+1167: kathir has Friday 28 Shawwal 564, isnawi 2385 has Thursday. The Baghdad stay from 563 is worked out from "فأقام بها سنة".
+1170: mulaqqin 5210 "قضاء قريته" is a misprint of "قونية".
+1171: day is 17 in subki, 19 in isnawi and kathir. isnawi 2306 lacks the verb before the date.
+1172: birth 492 in isnawi, 491 in the others.
+1173: birth month Dhu al-Hijjah in subki, 15 Dhu al-Qa'dah in isnawi.
+1176: his father's school is not placed by the text, so no home is recorded (it was in Baghdad).
+1177: kathir prints "بقلعة الجبل" but the same passage has him back in Damascus. Damascus recorded.
+1180: no dates of his own. 568 and 576 are dates of manuscript copies.
+1185: isnawi 2600 has 569, before his birth, marked slip. mulaqqin has 669, subki and shuhba 667 (shuhba spelled). Birth 587 or 589.
+1186: birth 499 (subki, kathir) or 497 (isnawi, mulaqqin). Passing about 570 (kathir), about 590 (isnawi), 579 (mulaqqin); the first two both go back to 'Abd al-Rahim ibn al-Sam'ani. Kathir says he studied with al-Baghawi himself, the other three say with his brother al-Hasan. Both recorded.
+1191, 1193, 1198, 1201: only rough ages ("في عشر الثمانين", "لم يكمل الأربعين", "جاوز السبعين"), so no birth year.
+1192: no city named, so no place at all. "ا ثنتين" is split in the print and the quote keeps it.
+1193: Misr given as fustat (before about 570). Name is ibn al-Hasan in kathir, ibn al-Muhassin in mulaqqin.
+1194: mulaqqin 5245 passes on another report from Ibn Batish, 510 to 586, against 527 to 573. That may be a different son. Not recorded, it is under 1172.
+1196: reading of the name "طلاي" is uncertain.
+1198, 1201: the post in Misr is undated, given as fustat under seen.
+1199: only his passing and burial place him in Baghdad, so no home is recorded.

@@ -1,0 +1,34 @@
+First read of b097 and b098. Both at BAD 0.
+
+NEW CITY KEYS
+fayd (فيد): Saudi Arabia, south-east of Ha'il, on the old Kufah to Makkah road. Used for 2052.
+
+SAME MAN
+None.
+
+ENTRIES THAT STILL HOLD TWO MEN
+6959 (2791, subki): al-Subki sets this al-Wazzan (d. about 525) beside a later namesake, and the last line (commentary on al-Wajiz) is about the later man. Only the earlier man is recorded.
+3020, 4488, 6397 (2171): each also reports Muhammad ibn Nasr ibn Mansur, who lost his life at Hamadhan in 518 and may or may not be Abu Sa'd al-Harawi. Ibn Qadi Shuhbah says he is certainly another man. 518 is recorded as "other" twice and "rejects" once; Hamadhan is not recorded as place of passing.
+
+DOUBTFUL POINTS
+1359: 1469 and 6961 are one entry on al-Razi cut in two, both about him. His father is listed under fiqh from "اشتغل على والده"; al-Majd al-Jili is left out because subki says he taught him hikmah.
+1360: no year. Cairo is by nisbah only (المصري).
+1395: kathir 3856 prints "ابن البخاري" where isnawi has "ابن النجار"; "by" is kept as printed. After the Hajj of 601 "قدم مع الركب" names no city, so nothing is recorded.
+1397: Cairo as a home rests on "ويشتو بمصر".
+1495: shuhba 6529 prints "قضاء القاهرة" where the others have "قضاء القضاة" (Baghdad). Taken as a misprint, Cairo not recorded.
+1549: Cairo rests on "بمدرسة أبيه". The entry does not name the school or the city.
+1566: home and stay in Damascus from 591: shuhba says "الشام", isnawi says "دمشق".
+1712: "توفي بمصر" is recorded as cairo by the rule, though the entry separates Misr from al-Qahirah.
+1724: kathir 4009 stands in the chapter 691 to 700 but gives 710, as the other books do. No slip marked.
+1739: Nasha (نشا, al-Gharbiyyah, Egypt) is only explained as the source of the nisbah, so it is not recorded as a home.
+1797: neither entry names Ibn Razin. The name comes from "ابن بدر الدين المذكور" and the same posts as 1724.
+1839: "آخر يوم من شهر رمضان": month recorded, day left out.
+1886: "بالشام" (6978) is taken as Damascus. The father is listed under fiqh from "واشتغل على والده".
+1919: 734, 735 and 736 are three unnamed reports side by side, so "how" and "by" are both left out.
+1921: 6977 "ودرس بالمنصورية خمس وثلاثين" could be the year 735 or a length of 35 years. Not recorded. In the same entry Rajab 773 is when the news arrived, so no month is given.
+1933: Damascus as place of passing rests on "ودفن بتربة السبكيين" and his post at the Umayyad mosque a month before.
+2145: no year of passing. isnawi says a copy dated 471 was made shortly after he passed away, and that a copyist read to him in 436; he also says he found no date. Nothing recorded.
+2152, 2169: about 400 is al-Subki's own estimate. shuhba 6233 says there is no evidence for it; marked "other".
+2171: Herat as a home rests on the nisbah and on his carrying a letter from the judge of Herat.
+2186: he passed away in an unnamed village between Hamadhan and al-Karaj and was carried to Isfahan, so no place of passing. The stay in Baghdad (552) is worked out from the year of his passing.
+2187: Isfahan as place of passing is read from "وقتله متولي أصبهان"; no entry states it outright.

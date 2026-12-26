@@ -1,0 +1,22 @@
+New city keys not in the rules: ras-al-ayn, رأس العين, on the Syrian-Turkish border (Ceylanpinar / Ras al-Ayn), nearest big city Hasakah.
+
+Same man: none.
+
+Entries that hold two men:
+2618 (isnawi): al-'Izz ibn 'Abd al-Salam and his son 'Abd al-Latif; the son has no dates in the text given.
+2559 (isnawi): al-Kamal al-Darir, and at the end another man, al-Kamal al-Darir al-Mahalli, passed away 672.
+5450 (mulaqqin): Badr al-Din al-Sinjari and his brother al-Khidr Burhan al-Din, born 516 as printed (616 meant), passed away 686.
+2213 (isnawi) and 4424 (mulaqqin): 'Abd al-Ghaffar al-Qazwini and his son Jalal al-Din Muhammad, passed away 709.
+
+Doubtful points:
+1583: "سلخ رجب" is recorded as day 30. The stay in 'Alam in 656 is worked out from "the year in which Baghdad was taken".
+1584: Subki gives both the 9th and the 10th of Jumada I 660; only the 10th, his own closing statement, is recorded. Ibn Kathir (3938) prints the journey to Baghdad as 577, which cannot be right; the stay is taken from shuhba (597).
+1586: Ibn Kathir's "حدث بحران عرفة" is a misprint for the Juz' of Ibn 'Arafah, so Harran is not recorded.
+1587: Subki and Ibn al-Mulaqqin put the school of Ibn al-Mashtub in Hamah, Isnawi and Ibn Kathir in Ras al-'Ayn. Both are under seen. "قصر كنانة" and "قصر عبد الكريم" are taken as Qasr Kutamah.
+1589: 5450 prints "ثلاثة وسنة وستمائة"; read as 663. The two ages (85 and 75) give two birth years.
+1590: "الجزيرة" is read as Jazirat Ibn 'Umar, since he moved there from Mosul and Sinjar.
+1591: Subki prints 664, the other two 674.
+1592: the text of Ibn Kathir (3952) as given has no year of passing. "أخذ عن" al-'Izz and Ibn al-Salah is taken as fiqh.
+1593: 4424 "عاش نحوا من ثمانين سنة" seems to be about the son, so no birth year is worked out.
+1596: he passed away "on the coast facing the Franks"; recorded as region:sham.
+1597: 667 is al-Dhahabi's correction, passed on by shuhba; marked "prefers" with al-Dhahabi's name.
