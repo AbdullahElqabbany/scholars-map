@@ -2,9 +2,10 @@
 import json,os,sys
 os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.stdout.reconfigure(encoding='utf8')
 R=json.load(open('../rulers/rulers.json',encoding='utf8')); c=R['c']; clay,yellow,lilac=c['M'],c['i'],c['m']
-for k,n,col in(('t','Timurids',clay),('j','Jalayirids',lilac),('z','Muzaffarids',yellow),('q','Qara Qoyunlu',yellow)): assert k not in R['n']; R['n'][k]=n; c[k]=col
-MORE={'iraq':'j740 q814','jibal':'z758 t795','fars':'z754 t795','kirman':'z741 t795','khuzistan':'t795','adharbayjan':'j761 t788 q810','mosul':'j766 t796 q810','nishapur':'t783','khurasan-east':'t783','sijistan':'t785','ghaznah':'t794','daylam':'t794',
- 'transoxiana':'t771','khwarazm':'t790','central-maghrib':'-749'}
+for k,n,col in(('t','Timurids',clay),('j','Jalayirids',lilac),('z','Muzaffarids',yellow),('q','Qara Qoyunlu',c['A'])): assert k not in R['n']; R['n'][k]=n; c[k]=col
+# checked against Bosworth's tables and the pages named in shafii/RULERS.md; states of a single province stay off the map, as before
+MORE={'iraq':'j740 q814','jibal':'z758 t795','fars':'z754 t795','kirman':'z741 t795','khuzistan':'j740 t795 j811 t825','adharbayjan':'j761 t788 q810','mosul':'j766 q785 t803 q808','nishapur':'t783','khurasan-east':'t783','sijistan':'t785','ghaznah':'t794','daylam':'t794',
+ 'transoxiana':'t771','khwarazm':'-762 t781 m808 t815','central-maghrib':'-749 a753 -760'}
 for u,s in MORE.items():
     T=R['t'][u]
     for x in s.split():

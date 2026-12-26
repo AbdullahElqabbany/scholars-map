@@ -1,4 +1,5 @@
 # puts the two separate reads side by side.   compare.py          -> source/shafii/read/agree.json and read/diff/dNN.txt, one file per judge
+#                                             compare.py wait 93  -> the same, leaving out the people of in/b093.txt onwards, who are still being read. Lines already judged are never given out again
 #                                             compare.py sofar    -> read/sofar.json, a page to look at before the judges are done
 #                                             compare.py settle   -> source/shafii/read/final.json, once the judges' answers are in read/verdict/dNN.json
 import json,re,sys,os,glob,collections
@@ -105,11 +106,17 @@ if __name__=='__main__':
     elif sys.argv[1:]!=['settle']:
         json.dump(AG,open(R+'agree.json','w',encoding='utf8'),ensure_ascii=False); os.makedirs(R+'diff',exist_ok=True); os.makedirs(R+'verdict',exist_ok=True)
         SRC=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(R+'in/b*.txt'))); T={int(m[1]):(m[2],m[3].strip()) for m in re.finditer(r'^--- \[(\d+)\] ([^\n]*)\n(.*?)(?=^---|^===|\Z)',SRC,re.M|re.S)}
-        cur='';w=0;f=0;ITEMS={}
+        DONE={k for g in glob.glob(R+'verdict/d*.json') for k in json.load(open(g,encoding='utf8'))}; LAST=[int(re.search(r'd(\d+)',g)[1]) for g in glob.glob(R+'verdict/d*.json')]
+        WAIT={int(v) for g in glob.glob(R+'in/b*.txt') if sys.argv[1:2]==['wait'] and int(os.path.basename(g)[1:4])>=int(sys.argv[2]) for v in re.findall(r'^=== (\d+)',open(g,encoding='utf8').read(),re.M)}
+        cur='';w=0;f=max(LAST,default=0);first=f;ITEMS={}
+        for g in glob.glob(R+'diff/d*.txt'):
+            if int(os.path.basename(g)[1:-4])>f: os.remove(g)   # an earlier run's files, never judged
         def flush():
             global cur,w,f
             if cur: f+=1; open(R+f'diff/d{f:02d}.txt','w',encoding='utf8').write(cur); cur='';w=0
         for p,d in NO.items():
+            for j,(x,k,c) in enumerate(d): ITEMS[f'{p}.{j+1}']=(x,k,c)
+            if p in WAIT or all(f'{p}.{j+1}' in DONE for j in range(len(d))): continue
             es=set(c['e'] for x,k,c in d) if all(k!='order' for x,k,c in d) else set(P[p])
             if any(k in('not',) for x,k,c in d): es=set(P[p])
             def part(e):   # the opening, and 45 words on each side of every quote in question; the whole entry where the question is who it is about
@@ -121,11 +128,11 @@ if __name__=='__main__':
                 for i in sorted(i for i in on if 0<=i<len(w_)): r+=['[...]']*(i!=last_+1)+[w_[i]]; last_=i
                 return ' '.join(r)
             s=f"=== {p}  {A[p]['name']} / {A[p]['ar']}\n"+''.join(f'--- [{e}] {T[e][0]}\n{part(e)}\n' for e in P[p] if e in es and e in T)+'DIFFERENCES\n'
-            for j,(x,k,c) in enumerate(d): ITEMS[f'{p}.{j+1}']=(x,k,c); s+=f"{j+1}. {x} {k} [{c['e']}] {short(c)}"+(f" say=\"{c['say']}\" en=\"{c['en']}\"" if k=='stays' else '')+(f" «{c['q']}»" if c.get('q') else '')+'\n'
+            for j,(x,k,c) in enumerate(d): s+=f"{j+1}. {x} {k} [{c['e']}] {short(c)}"+(f" say=\"{c['say']}\" en=\"{c['en']}\"" if k=='stays' else '')+(f" «{c['q']}»" if c.get('q') else '')+'\n'
             m=len(s.split())
             if w+m>WORDS: flush()
             cur+=s+'\n'; w+=m
-        flush(); json.dump(ITEMS,open(R+'items.json','w',encoding='utf8'),ensure_ascii=False); print(f,'files for judges')
+        flush(); json.dump(ITEMS,open(R+'items.json','w',encoding='utf8'),ensure_ascii=False); print(f-first,'files for judges, from',first+1)
     else:
         V={k:v for f in sorted(glob.glob(R+'verdict/d*.json')) for k,v in json.load(open(f,encoding='utf8')).items()}
         F,miss=settle(A,B,AG,NO,V); json.dump(F,open(R+'final.json','w',encoding='utf8'),ensure_ascii=False); print(len(F),'people settled;',len(miss),'still open',miss[:20])

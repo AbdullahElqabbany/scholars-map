@@ -126,7 +126,7 @@ for p,x in sorted(L.items()):
         S=sorted((SPAN[e][1]-SPAN[e][0],e) for e in x['es'] if e in SPAN)
         if not S or S[0][0]>30: left['no year']+=1; continue
         e=S[0][1]; a,z=SPAN[e]; d=(a+z)//2; da=True; dq=cite(e)+', by its chapter'; head=(E[e]['sub'] if E[e]['b']=='kathir' and E[e]['sub'] else E[e]['sec']).strip()
-        end=[dict(q=[dict(ar=head,at=cite(e))],note=f'No book gives the year. {NAMES[E[e]["b"]]} has {him} in the chapter of those who passed away from {a} to {z}, so the map takes the middle.')]
+        end=[dict(q=[dict(ar=head,at=cite(e))],note=(f"The printed copy has {x['died'][0]['y']}, which cannot be the year." if x['died'] else 'No book gives the year.')+f' {NAMES[E[e]["b"]]} has {him} in the chapter of those who passed away from {a} to {z}, so the map takes the middle.')]
     b=B['y'] if B else None; ba=bool(B and B['use'].get('about'))
     if b is not None and not 5<d-b<=130: odd.append((p,n,'born',b,'passed away',d)); b=B=None
     C=place(x['diedCity'],book,knew); dc=C['city'] if C and ok(C['city']) and not C['city'].startswith('region:') else None

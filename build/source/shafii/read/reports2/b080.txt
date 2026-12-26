@@ -1,0 +1,27 @@
+New city keys: none
+
+Same man: none
+
+Entries that hold two men
+6906 (2012): from "وأخوه زين الدين عبد الرحمن" on it is about his brother Zayn al-Din 'Abd al-Rahman, who passed away in Dhu al-Qa'dah 826. Nothing recorded from that part.
+6881 (1992): ends with a few lines on his brother Burhan al-Din, no years.
+
+Doubtful points
+1967: printed 799, outside the book's class (691 to 700) and 182 years after his birth; marked as a slip for 699. The village is printed نخعون; I took it as bakhun (بخعون).
+1969: "بأسفل العقبة" on the way to the Hajj from Damascus, taken as aqabah-shamiyyah. The entry does not say which Aqabah.
+1973: passed away "in one of the districts of Aleppo", so no diedCity.
+1975: buried in "مقبرة الصوفية" with no city named; he lived in Cairo but Damascus has a cemetery of that name, so no diedCity.
+1977, 1979: passed away in the Tatar invasion of 803, place not named, so no diedCity.
+1983: "ولم أر في جميع مشايخي أحسن صلاة منه" seems to be Ibn Hajar's words, not the author's, so not under knew.
+1985: cairo as a home is by name only (المصري).
+1987: Gaza is printed عزة in the sentence with the year 744; "نزيل غزة" stands earlier in the entry.
+1989: his two journeys are to "الشام" with no city, written as region:sham.
+1995: siryaqus is the only place in the entry, a post of his last years; his nisbah points to Qalyub.
+2000, 2001, 2002: cairo as a home rests on "المصري ثم ...". For 2002, Maragha was not recorded; the entry does not say which one.
+2001: "قبيل السبعين" gives 770 with about, and his age of about 47 gives 768; both recorded.
+2002: qadi of Madinah at eighty, worked out as 808 with about.
+2003: buried beside his father "على جادة الطريق", no city named, so no diedCity.
+2008: "either 55 or the year after" for his arrival in al-Sham, written as 755 with about.
+2012: the entry says only "ببلده"; jerusalem comes from his father's entry (1992). He passed away at the end of 820, while the class begins with 821; not marked as a slip.
+بضع is written as the round number with about: 1971 (750), 1979 (730), 2005 (760). "قبل" likewise: 1985 (750), 2006 (760).
+Cities of burial taken from the name of a cemetery, gate or hospital, where the entry does not name the city: Damascus 1968, 1970, 1972, 1974, 1997, 1999, 2001, 2004, 2009; Cairo 1980, 1983, 2010.

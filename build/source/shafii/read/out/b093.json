@@ -1,0 +1,202 @@
+[
+{
+ "p": 3,
+ "name": "al-Za'farani",
+ "ar": "الزعفراني",
+ "full": "al-Hasan ibn Muhammad ibn al-Sabbah al-Baghdadi",
+ "about": "Companion of al-Shafi'i and the firmest narrator of his old school",
+ "died": [
+  {"y":260,"e":6952,"q":"مات سنة ستين ومائتين"},
+  {"y":260,"month":9,"e":404,"q":"توفى فى شهر رمضان سنة ستين ومائتين"},
+  {"y":266,"month":9,"by":"al-Nawawi","e":1818,"q":"قال النووي في تهذيبه، توفي في شهر رمضان، سنة ست وستين ومائتين"},
+  {"y":249,"month":4,"by":"Ibn al-Sam'ani","e":1818,"q":"وقال ابن السمعاني في الأنساب: إنه في ربيع الآخر، سنة تسع وأربعين ومائتين"},
+  {"y":260,"by":"Ibn al-Munadi","e":3118,"q":"ومات بالجانب الغربي من مدينة السلام سنة ستين ومائتين"},
+  {"y":260,"e":4018,"q":"مات سنة ستين ومائتين"},
+  {"y":249,"how":"other","by":"Ibn al-Sam'ani","e":4018,"q":"وقال ابن السمعانى في \"الأنساب\" سنة تسع وأربعين ومائتين"},
+  {"y":260,"month":9,"by":"al-Nawawi","e":6145,"q":"توفي في رمضان سنة ستين ومائتين قاله النووي في تهذيبه"}
+ ],
+ "diedCity": [ {"city":"baghdad","e":3118,"q":"ومات بالجانب الغربي من مدينة السلام"} ],
+ "homes": [
+  {"city":"zafaraniyyah","e":1818,"q":"من قرية يقال لها: الزعفرانية، بقرب بغداد"},
+  {"city":"baghdad","e":404,"q":"ثم سكن المشار إليه بغداد فى بعض دروبها فنسب الدرب إليه"}
+ ],
+ "fiqh": [ {"name":"al-Shafi'i","ar":"الشافعي","e":404,"q":"قدم علينا الشافعى فاجتمعنا إليه فقال التمسوا من يقرأ لكم فلم يجترئ أحد أن يقرأ عليه غيرى"} ]
+},
+{
+ "p": 11,
+ "name": "al-Rabi' al-Muradi",
+ "ar": "الربيع المرادي",
+ "full": "al-Rabi' ibn Sulayman ibn 'Abd al-Jabbar al-Muradi",
+ "about": "Main narrator of al-Shafi'i's books; muezzin of the great mosque of Fustat",
+ "born": [
+  {"y":174,"e":409,"q":"ولد الربيع سنة أربع وسبعين ومائة"},
+  {"y":174,"e":1823,"q":"ولد سنة أربع وسبعين ومائة"},
+  {"y":173,"about":true,"e":6963,"q":"ولد سنة ثلاث، أو أربع وسبعين ومائة"},
+  {"y":174,"about":true,"e":6963,"q":"ولد سنة ثلاث، أو أربع وسبعين ومائة"},
+  {"y":173,"about":true,"e":4021,"q":"ومولده سنة ثلاث أو أربع وسبعين ومائة"},
+  {"y":174,"about":true,"e":4021,"q":"ومولده سنة ثلاث أو أربع وسبعين ومائة"},
+  {"y":173,"about":true,"e":6148,"q":"ولد سنة ثلاث أو أربع وسبعين ومائة"},
+  {"y":174,"about":true,"e":6148,"q":"ولد سنة ثلاث أو أربع وسبعين ومائة"}
+ ],
+ "died": [
+  {"y":270,"e":2,"q":"مات بمصر سنة سبعين ومائتين"},
+  {"y":270,"month":10,"week":"Mon","by":"al-Tahawi","e":409,"q":"مات الربيع بن سليمان مؤذن جامع الفسطاط يوم الاثنين ودفن يوم الثلاثاء لإحدى وعشرين ليلة خلت من شوال سنة سبعين ومائتين"},
+  {"y":270,"month":10,"day":20,"week":"Mon","e":1823,"q":"وتوفي بمصر يوم الاثنين لعشر بقين من شوال، سنة سبعين ومائتين"},
+  {"y":270,"month":10,"week":"Mon","by":"al-Tahawi","e":6963,"q":"ومات يوم الاثنين، ودفن يوم الثلاثاء، لإحدى وعشرين ليلة خلت من شوال سنة سبعين ومائتين"},
+  {"y":270,"e":4021,"q":"مات سنة سبعين ومائتين"},
+  {"y":207,"month":10,"slip":"seven printed for seventy; the entry calls him al-Shafi'i's last narrator in Egypt","e":6148,"q":"وتوفي في شوال سنة سبعة ومائتين"}
+ ],
+ "diedCity": [ {"city":"fustat","e":2,"q":"مات بمصر سنة سبعين ومائتين"} ],
+ "homes": [ {"city":"fustat","e":1823,"q":"المصري، المؤذن بجامع مدينة مصر"} ],
+ "fiqh": [ {"name":"al-Shafi'i","ar":"الشافعي","e":1823,"q":"خادم الشافعي رضي الله عنه وراوي (الأم) وغيرها من كتبه"} ]
+},
+{
+ "p": 32,
+ "name": "al-Harith al-Muhasibi",
+ "ar": "الحارث المحاسبي",
+ "full": "Abu 'Abd Allah al-Harith ibn Asad al-Muhasibi",
+ "about": "Early Sufi master and teacher of al-Junayd; wrote many books",
+ "died": [
+  {"y":243,"by":"al-Khatib","e":260,"q":"بلغني أن الحارث المحاسبي مات سنة ثلاث وأربعين ومئتين"},
+  {"y":243,"e":442,"q":"توفى الحارث سنة ثلاث وأربعين ومائتين"},
+  {"y":243,"e":1814,"q":"توفي سنة ثلاث وأربعين ومائتين ببغداد"},
+  {"y":243,"e":3113,"q":"وأنه مات سنة ثلاث وأربعين ومائتين ببغداد"},
+  {"y":243,"e":4698,"q":"مات سنة ثلاث وأربعين ومائتين ببغداد"},
+  {"y":243,"e":6142,"q":"مات ببغداد سنة ثلاث وأربعين ومائتين"}
+ ],
+ "diedCity": [ {"city":"baghdad","e":1814,"q":"توفي سنة ثلاث وأربعين ومائتين ببغداد"} ]
+},
+{
+ "p": 48,
+ "name": "al-Rabi' al-Jizi",
+ "ar": "الربيع الجيزي",
+ "full": "al-Rabi' ibn Sulayman ibn Dawud al-Azdi al-Jizi",
+ "about": "Companion of al-Shafi'i; Abu Dawud and al-Nasa'i narrated from him",
+ "died": [
+  {"y":256,"month":12,"e":408,"q":"توفى فى ذى الحجة سنة ست وخمسين ومائتين"},
+  {"y":257,"how":"other","e":408,"q":"وقيل سنة سبع وخمسين"},
+  {"y":256,"month":12,"by":"al-Nawawi","e":1817,"q":"توفي في ذي الحجة، سنة ست وخمسين ومائتين، قاله النووي"},
+  {"y":256,"month":12,"day":28,"e":3121,"q":"ومات لليلتين بقيتا من ذي الحجة سنة ست وخمسين ومائتين"},
+  {"y":256,"month":12,"e":6147,"q":"مات في ذي الحجة سنة ست وخمسين ومائتين"}
+ ],
+ "diedCity": [ {"city":"giza","e":1817,"q":"أنه توفي بالجيزة، ودفن بها"} ],
+ "homes": [ {"city":"giza","byName":true,"e":1817,"q":"الربيع بن سليمان بن داود الأزدي مولاهم، المصري الجيزي"} ],
+ "fiqh": [ {"name":"al-Shafi'i","ar":"الشافعي","e":3121,"q":"أحد أصحاب الشافعي، والرواة عنه"} ]
+},
+{
+ "p": 52,
+ "name": "Ahmad ibn Hanbal",
+ "ar": "أحمد بن حنبل",
+ "full": "Ahmad ibn Muhammad ibn Hanbal",
+ "about": "Imam Ahmad, one of the Baghdadi companions of al-Shafi'i",
+ "homes": [ {"city":"baghdad","e":10,"q":"ومن أصحابه البغداديين أبو عبد الله أحمد بن محمد بن حنبل"} ],
+ "fiqh": [ {"name":"al-Shafi'i","ar":"الشافعي","e":10,"q":"ما قرأت على الشافعي حرفا إلا وأحمد حاضر، وما ذهبت إلى الشافعي مجلسا إلا وجدت أحمد فيه"} ]
+},
+{
+ "p": 97,
+ "name": "Abu Zur'ah al-Dimashqi",
+ "ar": "أبو زرعة الدمشقي",
+ "full": "Muhammad ibn 'Uthman ibn Ibrahim al-Thaqafi",
+ "about": "Qadi of Egypt, then Damascus, where he introduced the Shafi'i school",
+ "died": [
+  {"y":302,"e":540,"q":"توفى أبو زرعة القاضى بدمشق سنة اثنتين وثلاثمائة"},
+  {"y":302,"e":2277,"q":"توفي سنة ثنتين وثلثمائة"},
+  {"y":330,"slip":"outside the chapter's own span, 301 to 325","e":3197,"q":"مات سنة ثلاثين وثلاث مائة"},
+  {"y":302,"e":4072,"q":"مات سنة اثنتين وثلثمائة"},
+  {"y":302,"e":6184,"q":"توفي سنة اثنتين وثلاثمائة"}
+ ],
+ "diedCity": [ {"city":"damascus","e":540,"q":"توفى أبو زرعة القاضى بدمشق"} ],
+ "homes": [
+  {"city":"fustat","e":2277,"q":"ولي أبو زرعة قضاء مصر عن أحمد بن طولون، فأقام فيها ثمان سنين"},
+  {"city":"damascus","e":2277,"q":"ثم ولي قضاء دمشق، فأدخل فيها مذهب الشافعي وحكم به القضاة"}
+ ],
+ "stays": [
+  {"city":"fustat","from":284,"to":292,"sure":true,"say":"Abu Zur'ah becomes qadi of Egypt and holds the post for eight years.","en":"over the judgeship of Egypt for Ahmad ibn Tulun for a period of eight years, the first of them from the year 284","e":3197,"q":"على قضاء مصر لأحمد بن طولون مدة ثماني سنين، أولها من سنة أربع وثمانين ومائتين"}
+ ]
+},
+{
+ "p": 103,
+ "name": "al-Hasan ibn Sufyan al-Nasawi",
+ "ar": "الحسن بن سفيان النسوي",
+ "full": "al-Hasan ibn Sufyan ibn 'Amir al-Shaybani al-Nasawi",
+ "about": "Leading hadith scholar of Khurasan in his time; author of the Musnad",
+ "died": [
+  {"y":303,"month":9,"e":553,"q":"فى شهر رمضان سنة ثلاث وثلاثمائة"},
+  {"y":303,"month":9,"e":3176,"q":"مات في قرية بالوز، في شهر رمضان سنة ثلاث وثلاث مائة"},
+  {"y":303,"e":4054,"q":"مات سنة ثلاث وثلثمائة"},
+  {"y":303,"month":9,"e":6989,"q":"مات في شهر رمضان سنة ثلاث وثلاثمائة"}
+ ],
+ "diedCity": [ {"city":"baluz","e":553,"q":"توفى الحسن بن سفيان بقرية بالوز وكان مقيما بها وهى على ثلاثة فراسخ من نسا"} ],
+ "homes": [ {"city":"baluz","e":553,"q":"بقرية بالوز وكان مقيما بها وهى على ثلاثة فراسخ من نسا"} ],
+ "fiqh": [
+  {"name":"Abu Thawr","ar":"أبو ثور","e":553,"q":"تفقه على أبى ثور وحرملة"},
+  {"name":"Harmalah","ar":"حرملة","e":553,"q":"تفقه على أبى ثور وحرملة"}
+ ]
+},
+{
+ "p": 105,
+ "name": "Abu al-Hasan al-Sabuni",
+ "ar": "أبو الحسن الصابوني",
+ "full": "Ahmad ibn Muhammad al-Sabuni",
+ "about": "Early Shafi'i jurist whose own views are cited in the school",
+ "stays": [
+  {"city":"nishapur","from":300,"sure":true,"say":"Abu al-Hasan al-Sabuni arrives in Nishapur.","en":"He came to Nishapur in the year 300","e":2526,"q":"ورد نيسابور سنة ثلثمائة"},
+  {"city":"nishapur","from":303,"sure":true,"say":"Abu al-Hasan al-Sabuni arrives in Nishapur.","en":"He came to Nishapur in the year 303","e":6174,"q":"ورد نيسابور سنة ثلاث وثلاثمائة"}
+ ]
+},
+{
+ "p": 119,
+ "name": "Ibn al-Wazzan al-Razi",
+ "ar": "ابن الوزان الرازي",
+ "full": "Muhammad ibn 'Abd al-Karim ibn Ahmad al-Razi",
+ "about": "Jurist and chief of Rayy; wrote a commentary on al-Wajiz",
+ "born": [ {"y":533,"by":"Ibn al-Najjar","e":1037,"q":"ومولده سنة ثلاث وثلاثين وخمسمائة هذا مختصر من تاريخ ابن النجار"} ],
+ "died": [
+  {"y":598,"by":"Ibn al-Najjar","e":1037,"q":"توفي سنة ثمان وتسعين وخمسمائة"},
+  {"y":598,"month":4,"by":"al-Dhahabi","e":6476,"q":"توفي بالري في ربيع الآخر سنة ثمان وتسعين وخمسمائة"}
+ ],
+ "diedCity": [ {"city":"rayy","e":6476,"q":"توفي بالري في ربيع الآخر"} ],
+ "homes": [ {"city":"rayy","e":1037,"q":"من أهل الري"} ]
+},
+{
+ "p": 166,
+ "name": "Abu 'Ali al-Hasa'iri",
+ "ar": "أبو علي الحصائري",
+ "full": "al-Hasan ibn Habib ibn 'Abd al-Malik al-Dimashqi",
+ "about": "Narrated al-Umm from al-Rabi'; imam at Bab al-Jabiyah in Damascus",
+ "born": [
+  {"y":242,"e":551,"q":"ولد سنة اثنتين وأربعين ومائتين"},
+  {"y":242,"worked":true,"e":2177,"q":"ومات في ذي القعدة سنة ثمان وثلاثين وثلثمائة، وله ست وتسعون سنة"},
+  {"y":242,"e":3214,"q":"وقال غيره: كان مولده سنة ثنتين وأربعين ومائتين"},
+  {"y":262,"worked":true,"e":4726,"q":"مات سنة ثمان وثلاثين وثلثمائة عن ست وسبعين سنة"}
+ ],
+ "died": [
+  {"y":338,"month":11,"e":551,"q":"مات فى ذى القعدة سنة ثمان وثلاثين وثلاثمائة"},
+  {"y":338,"month":11,"e":2177,"q":"ومات في ذي القعدة سنة ثمان وثلاثين وثلثمائة"},
+  {"y":328,"month":11,"by":"al-Kattani","e":3214,"q":"ومات في ذي القعدة سنة ثمان وعشرين وثلاث مائة"},
+  {"y":338,"e":4726,"q":"مات سنة ثمان وثلاثين وثلثمائة"},
+  {"y":338,"e":6972,"q":"مات سنة ثمان وثلاثين وثلثمائة"}
+ ],
+ "homes": [ {"city":"damascus","e":551,"q":"إمام مسجد باب الجابية بدمشق"} ],
+ "seen": [ {"city":"fustat","e":3214,"q":"وسمع بمصر مكان ابن قتيبة"} ],
+ "fiqh": [ {"name":"al-Rabi' al-Muradi","ar":"الربيع المرادي","e":4726,"q":"أخذ عن الربيع روى عنه الأم، وكان حافظا للمذهب"} ]
+},
+{
+ "p": 167,
+ "name": "Abu Sa'id al-Istakhri",
+ "ar": "أبو سعيد الإصطخري",
+ "full": "al-Husayn ibn Ahmad al-Istakhri",
+ "about": "Leading Shafi'i of Baghdad beside Ibn Surayj; author of Adab al-Qada'",
+ "born": [ {"y":244,"e":1832,"q":"ولد سنة أربع وأربعين ومائتين"} ],
+ "died": [
+  {"y":328,"month":6,"day":12,"week":"Fri","e":1832,"q":"وتوفي ببغداد، سنة ثمان وعشرين وثلاثمائة وكذا قاله الشيخ أبو إسحاق في «طبقاته» ونقله عنه النووي في «تهذيبه» زاد ابن خلكان أنه توفي يوم الجمعة، ثاني عشر لجمادى الآخرة"},
+  {"y":328,"e":4087,"q":"مات سنة ثمان وعشرين وثلثمائة"}
+ ],
+ "diedCity": [ {"city":"baghdad","e":1832,"q":"وتوفي ببغداد، سنة ثمان وعشرين وثلاثمائة"} ],
+ "homes": [ {"city":"baghdad","e":1832,"q":"كان هو وابن سريج شيخي الشافعية، ببغداد"} ],
+ "seen": [
+  {"city":"sijistan","e":1832,"q":"ولاه المقتدر بالله قضاء سجستان"},
+  {"city":"qum","e":4087,"q":"شيخ الشافعية ببغداد ومفتيها وقاضى قم"}
+ ]
+}
+]
