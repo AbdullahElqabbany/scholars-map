@@ -54,8 +54,10 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 .dim .city:not(.on) span{opacity:0}
 @media(hover:hover){.dim .city:not(.on):hover span{opacity:1}}
 .solo .city i{background:#fff;box-shadow:0 0 0 2px var(--pick)}
-#way path{fill:none;stroke:var(--pick);stroke-width:1.8;stroke-linecap:round;opacity:.55}
-#way path.guess{stroke-dasharray:1 6}
+#way g{opacity:.62;transition:opacity .35s} #way g.cur{opacity:1} #way g.next{opacity:.2}
+#way .leg{fill:none;stroke:var(--pick);stroke-width:1.8;stroke-linecap:round;transition:stroke-width .35s} #way .cur .leg{stroke-width:2.8}
+#way .guess .leg{stroke-dasharray:1 6}
+#way .head{fill:var(--pick);stroke:var(--land);stroke-width:2.4;stroke-linejoin:round;paint-order:stroke}
 #me{fill:var(--pick);stroke:#fff;stroke-width:2.5}
 .trace{fill:var(--dot);stroke:var(--land);stroke-width:1.5}
 #top{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;pointer-events:none;z-index:5}
@@ -150,7 +152,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
 <p>Each circle is a city with hadith scholars living in that year. A bigger circle means more of them. Move the year, press play, or tap a city, then a name. Move or zoom the map freely, and the Whole map button zooms back out. While a city is open, the red bar runs from its first scholar to its last, and play shows who arrives and leaves. A hollow dot is a move without a stated year.</p>
 <p>The people come from Tadhkirat al-Huffaz, the book in which Imam al-Dhahabi (d. 748) gathered the great memorisers of hadith. Where it gives no year for someone, the year is from his larger books, Siyar A'lam al-Nubala' and Tarikh al-Islam. 11 people without a known year or home are not shown. The journeys of five Imams were read from five books: Malik, al-Shafi'i, Ahmad, al-Bukhari and Muslim.</p>
 <h3>What is stated and what is estimated</h3>
-<p>The book usually gives a home city and a year of passing away, and seldom the years of a journey. A row with a year is stated in the source. A row marked undated is placed by estimate: a scholar counts from the age of about 20, or for 40 years before passing away when no birth year is given, and two homes share that time equally. Solid lines lead to dated stops, dotted lines to estimated ones.</p>
+<p>The book usually gives a home city and a year of passing away, and seldom the years of a journey. A row with a year is stated in the source. A row marked undated is placed by estimate: a scholar counts from the age of about 20, or for 40 years before passing away when no birth year is given, and two homes share that time equally. On a journey the arrows show the direction of travel. Solid lines lead to dated stops, dotted lines to estimated ones.</p>
 <div id="ruled" hidden><h3>Who ruled</h3>
 <p>The colours show the large states of that year, and the crown button hides them. The borders are approximate: a whole province takes the colour of the state that held most of it, and small states are left plain. The colour shows who governed, so Iraq under the Buyids and Seljuks has their name, though the Abbasid caliph was still in Baghdad.</p></div>
 <h3>Please check before relying on it</h3>
@@ -195,18 +197,19 @@ const within=v=>{const[a,z]=limits();return Math.max(a,Math.min(z-(sel?.k==='per
 const box=()=>{const r=$('#map').getBoundingClientRect();return{w:r.width,h:r.height}};
 const LANDS=[-8.6,-43.2,63.2,-12.4];
 // on a phone the card takes room from the map; the home view is worked out as if it did not, so opening one does not move the map
-const full=()=>{const b=box();if(small.matches&&sel)b.h+=$('#card').offsetHeight;return b};
+const full=()=>{const b=box();if(small.matches){if(sel)b.h+=$('#card').offsetHeight;b.h+=$('#line').offsetHeight-20}return b};
 function home(){const b=full(),s=small.matches,l=s?6:22,tp=s?56:44,bt=s?16:20,[x0,y0,x1,y1]=LANDS,k=Math.min((b.w-2*l)/(x1-x0),Math.max(60,b.h-tp-bt)/(y1-y0));return{k,x:b.w/2-(x0+x1)/2*k,y:tp+(b.h-tp-bt)/2-(y0+y1)/2*k}}
 const least=()=>home().k;
 // the map can be moved as far as the edges of the home view, and a little further once zoomed in, so a city at the edge can clear the card
 const hold=c=>{const b=box(),H=full().h,h=home(),more=40*(1-h.k/c.k),x0=-h.x/h.k-more,x1=(b.w-h.x)/h.k+more,y0=-h.y/h.k-more/2,y1=(H-h.y)/h.k+more/2;return{k:c.k,x:Math.min(-x0*c.k,Math.max(b.w-x1*c.k,c.x)),y:Math.min(-y0*c.k,Math.max(b.h-y1*c.k,c.y))}};
-function fit([x0,y0,x1,y1],maxK){const b=box(),s=small.matches,side=sel&&!s?336:0,l=s?30:60+(left?side:0),r=s?44:70+(left?0:side),tp=s?64:72,bt=s?34:54,w=Math.max(60,b.w-l-r),h=Math.max(60,b.h-tp-bt);
+let rows_=0;
+function fit([x0,y0,x1,y1],maxK){const b=box(),s=small.matches;b.h-=Math.max(0,rows_-$('#line').offsetHeight);const side=sel&&!s?336:0,l=s?30:60+(left?side:0),r=s?44:70+(left?0:side),tp=s?64:72,bt=s?34:54,w=Math.max(60,b.w-l-r),h=Math.max(60,b.h-tp-bt);
  const k=Math.max(least(),Math.min(maxK,w/Math.max(1,x1-x0),h/Math.max(1,y1-y0)));return hold({k,x:l+w/2-(x0+x1)/2*k,y:tp+h/2-(y0+y1)/2*k})}
 // opening a city leaves the map where it is; only a scholar's route is framed. own = the view the reader chose by dragging or zooming, null = home
-let own=null,far_=false,left=false,lift=0;
+let own=null,far_=false,left=false,lift=0,rise=0;
 function goal(){const m=small.matches;
  if(!far_)if(sel?.k==='person'){const L=[...new Set(byId.get(sel.id).s.map(s=>s[0]))].map(k=>C[k]);return fit([Math.min(...L.map(c=>c.x)),Math.min(...L.map(c=>c.y)),Math.max(...L.map(c=>c.x)),Math.max(...L.map(c=>c.y))],m?26:38)}
- const v=own?hold({...own,k:Math.max(least(),own.k)}):home();if(m&&sel?.k==='city'){lift=Math.max(lift,v.y+C[sel.id].y*v.k+30-box().h);v.y-=lift}return v}
+ const v=own?hold({...own,k:Math.max(least(),own.k)}):home();if(m&&sel?.k==='city'){rise=Math.max(rise,v.y+C[sel.id].y*v.k+30-box().h);if(glide||still.matches)lift=rise;v.y-=lift}return v}
 // the card moves to the other side when it would cover the open city
 function side(){const b=box(),c=sel?.k==='city'&&!small.matches&&C[sel.id];if(!sel)left=false;if(c){const g=goal(),x=g.x+c.x*g.k,R=x>b.w-356,L=x<356;if(left?L&&!R:R)left=!left}$('#card').classList.toggle('left',left)}
 function aim(wide){far_=wide===true;if(far_)own=null;moved=false;side();$('#whole').hidden=!own||sel?.k==='person';glide={from:cam||goal(),t0:performance.now()};kick()}
@@ -241,7 +244,7 @@ const ce={};for(const k in C){const e=el('button','city');e.append(el('i'),el('s
 const size=n=>n?Math.min(1,Math.max(.6,(cam?cam.k:9)/9))*(small.matches?(n<2?1.9:1.9+2.1*Math.sqrt(n)):(n<2?2.4:2.4+2.8*Math.sqrt(n))):0;
 const kick=()=>{raf=raf||requestAnimationFrame(frame)};
 const traces=[];
-function frame(now){raf=0;let more=false;const g=goal();
+function frame(now){raf=0;let more=false;if(!glide&&rise>lift){lift=rise-lift<.4?rise:lift+(rise-lift)*.1;more=true}const g=goal();
  if(glide){const f=still.matches?1:Math.min(1,(now-glide.t0)/700),e=ease(f),A=glide.from,k=A.k*(g.k/A.k)**e,b=box(),cx=b.w/2,cy=b.h/2,ax=(cx-A.x)/A.k,ay=(cy-A.y)/A.k,bx=(cx-g.x)/g.k,by=(cy-g.y)/g.k;cam={k,x:cx-(ax+(bx-ax)*e)*k,y:cy-(ay+(by-ay)*e)*k};if(f<1)more=true;else glide=null}
  else if(!moved)cam=g;
  $('#geo').setAttribute('transform',`translate(${cam.x} ${cam.y}) scale(${cam.k})`);
@@ -257,22 +260,46 @@ function frame(now){raf=0;let more=false;const g=goal();
   o.e.hidden=false;const x=X(c.x),y=Yy(c.y);o.e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;o.i.style.width=o.i.style.height=2*o.r+'px';o.e.style.zIndex=Math.round(400-o.r*8);list.push([k,o,x,y,man?0:m[k]?.length||0])}
  // names: only the biggest few, and never one on top of another
  list.sort((a,b)=>(b[0]===sel?.id)-(a[0]===sel?.id)||b[4]-a[4]);
- const zoom=cam.k/goalK(),most=man?99:Math.round((small.matches?4:7)*Math.max(1,zoom)**1.6),hit=(q,u)=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1],used=list.map(([k,o,x,y,c])=>[x-o.r-1,y-o.r-1,x+o.r+1,y+o.r+1,o,!man&&c<2&&k!==sel?.id,c]),cover=[$('#top h1'),$('#top div')].map(e=>{const r=e.getBoundingClientRect(),q=$('#map').getBoundingClientRect();return[r.left-q.left-4,r.top-q.top-4,r.right-q.left+4,r.bottom-q.top+4]});let n=0;
+ const zoom=cam.k/goalK(),most=man?99:Math.round((small.matches?4:7)*Math.max(1,zoom)**1.6),hit=(q,u)=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1],used=list.map(([k,o,x,y,c])=>[x-o.r-1,y-o.r-1,x+o.r+1,y+o.r+1,o,!man&&c<2&&k!==sel?.id,c]),cover=[$('#top h1'),$('#top div')].map(e=>{const r=e.getBoundingClientRect(),q=$('#map').getBoundingClientRect();return[r.left-q.left-4,r.top-q.top-4,r.right-q.left+4,r.bottom-q.top+4]}).concat(lay(man,X,Yy));let n=0;
  for(const[k,o,x,y,c]of list){o.w=o.w||o.s.offsetWidth;const h=small.matches?16:18,on=x>4&&x<b.w-4&&y>4&&y<b.h-4;let ok=null;
   if(on&&n<most)for(const over of o===list[0][1]&&!man?[0,1,2]:[0,1]){for(const[dx,dy]of[[-o.w/2,o.r+2],[o.r+5,-h/2],[-o.r-5-o.w,-h/2],[-o.w/2,-o.r-2-h],[-o.w*.85,o.r+1],[-o.w*.15,o.r+1],[-o.w*.85,-o.r-1-h],[-o.w*.15,-o.r-1-h]]){const q=[x+dx,y+dy,x+dx+o.w,y+dy+h];if(q[0]>2&&q[2]<b.w-2&&q[1]>2&&q[3]<b.h-2&&![...used,...cover].some(u=>u[4]!==o&&!(over&&u[5])&&!(over>1&&(k===sel?.id||u[6]<c/2))&&hit(q,u))){ok=[dx,dy,q];break}}if(ok)break}
   if(ok){n++;used.push(ok[2])}o.e.classList.toggle('named',!!ok);const d=ok||[-o.w/2,o.r+2];o.s.style.left=d[0].toFixed(1)+'px';o.s.style.top=d[1].toFixed(1)+'px';o.e.classList.toggle('on',sel?.k==='city'&&sel.id===k);o.e.classList.toggle('one',!man&&(m[k]?.length||0)<2)}
  // the name of a big city may lie over a one-scholar town; that town steps back until there is room
  const words=used.slice(list.length);list.forEach(([,o],i)=>o.e.classList.toggle('under',!man&&words.some(q=>hit(q,used[i]))));
  $('#map').classList.toggle('dim',sel?.k==='city');$('#map').classList.toggle('solo',!!man);
- if(RU&&realms(X,Yy,b,[...used,...cover,...(man?.v||[]).map(k=>[X(C[k].x)-6,Yy(C[k].y)-6,X(C[k].x)+6,Yy(C[k].y)+6])]))more=true;way(man,X,Yy);if(run(now,X,Yy))more=true;
+ if(RU&&realms(X,Yy,b,[...used,...cover,...(man?.v||[]).map(k=>[X(C[k].x)-6,Yy(C[k].y)-6,X(C[k].x)+6,Yy(C[k].y)+6])]))more=true;if(way(man,X,Yy,now))more=true;if(run(now,X,Yy))more=true;
  if(more)kick()}
 const goalK=()=>sel?.k==='person'?goal().k:home().k;
 const bend=(a,b)=>{const dx=b.x-a.x,dy=b.y-a.y;return[(a.x+b.x)/2-dy*.16,(a.y+b.y)/2+dx*.16]};
-function way(p,X,Yy){const g=$('#way'),me=$('#me');if(!p){if(g.firstChild)g.replaceChildren();me.setAttribute('cx',-50);return}
- const seen=new Set(),out=[];for(let i=1;i<p.s.length;i++){const a=C[p.s[i-1][0]],b=C[p.s[i][0]],id=p.s[i-1][0]+p.s[i][0];if(a===b||seen.has(id))continue;seen.add(id);const q=bend(a,b);out.push(`<path class="${p.s[i][3]?'':'guess'}" d="M${X(a.x).toFixed(1)} ${Yy(a.y).toFixed(1)}Q${X(q[0]).toFixed(1)} ${Yy(q[1]).toFixed(1)} ${X(b.x).toFixed(1)} ${Yy(b.y).toFixed(1)}"/>`)}
- g.innerHTML=(p.v||[]).map(k=>`<circle class="seen" r="3.4" cx="${X(C[k].x).toFixed(1)}" cy="${Yy(C[k].y).toFixed(1)}"/>`).join('')+out.join('');const w=spot(p,t);me.setAttribute('cx',w?X(w[0]):-50);me.setAttribute('cy',w?Yy(w[1]):0)}
-// where the followed person is, moving along the curve during the last part of a stop
-function spot(p,y){const i=p.s.findIndex(s=>s[1]<=y&&y<s[2]);if(i<0){const z=p.s[p.s.length-1];return y>=z[2]?null:null}const s=p.s[i],n=p.s[i+1],a=C[s[0]];if(!n||n[0]===s[0])return[a.x,a.y];const len=Math.min(.45,(s[2]-s[1])/2),u=Math.max(0,(y-(n[1]-len))/len);if(!u)return[a.x,a.y];const e=ease(Math.min(1,u)),q=bend(a,C[n[0]]),b=C[n[0]],v=1-e;return[v*v*a.x+2*v*e*q[0]+e*e*b.x,v*v*a.y+2*v*e*q[1]+e*e*b.y]}
+const along=(a,b,e)=>{const q=bend(a,b),v=1-e;return[v*v*a.x+2*v*e*q[0]+e*e*b.x,v*v*a.y+2*v*e*q[1]+e*e*b.y]};
+const nu=(t,o)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in o)e.setAttribute(k,o[k]);return e};
+// the stop someone is at; a gap of less than a year between two stops counts as the first of them
+const idx=(p,y)=>{const S=p.s,i=S.findIndex(s=>s[1]<=y&&y<s[2]);if(i>=0)return i;const j=S.findIndex(s=>s[1]>y);return j>0&&S[j][1]-S[j-1][2]<1?j-1:-1};
+let road=null,heads=[];
+// the lines of a route, with arrows along each one. Returns the places of the arrows, so names keep clear of them
+function lay(p,X,Yy){const g=$('#way');if(road?.p!==p){g.replaceChildren();road=null;heads=[];if(p){road={p,at:'',legs:[],seen:(p.v||[]).map(k=>({c:C[k],e:nu('circle',{class:'seen',r:3.4})}))};
+   p.s.forEach((s,i)=>{const o=p.s[i-1];if(!o||o[0]===s[0])return;const id=o[0]+'>'+s[0];let l=road.legs.find(l=>l.id===id);if(!l){l={id,n:[],a:C[o[0]],b:C[s[0]],g:nu('g'),e:nu('path',{class:'leg'}),h:[]};l.g.classList.toggle('guess',!s[3]);l.g.append(l.e);road.legs.push(l)}l.n.push(i)});
+   g.append(...road.seen.map(o=>o.e),...road.legs.map(l=>l.g))}}
+ if(!road)return heads;const at=[cam.k,cam.x,cam.y]+'';if(at===road.at)return heads;road.at=at;heads=[];const dots=[...new Set(p.s.map(s=>s[0]))].map(k=>[X(C[k].x),Yy(C[k].y)]);
+ for(const o of road.seen){o.e.setAttribute('cx',X(o.c.x).toFixed(1));o.e.setAttribute('cy',Yy(o.c.y).toFixed(1))}
+ for(const l of road.legs){const q=bend(l.a,l.b),A=[X(l.a.x),Yy(l.a.y)],B=[X(l.b.x),Yy(l.b.y)],Q=[X(q[0]),Yy(q[1])];l.e.setAttribute('d',`M${A[0].toFixed(1)} ${A[1].toFixed(1)}Q${Q[0].toFixed(1)} ${Q[1].toFixed(1)} ${B[0].toFixed(1)} ${B[1].toFixed(1)}`);
+  const N=24,on=e=>{const v=1-e;return[v*v*A[0]+2*v*e*Q[0]+e*e*B[0],v*v*A[1]+2*v*e*Q[1]+e*e*B[1]]},D_=[0];for(let i=1,o=A;i<=N;i++){const c=on(i/N);D_.push(D_[i-1]+Math.hypot(c[0]-o[0],c[1]-o[1]));o=c}
+  const len=D_[N],n=len<30?0:Math.min(4,Math.max(1,Math.round((len-20)/120)));while(l.h.length<n){const e=nu('path',{class:'head',d:'M6 0-4-4.8-2 0-4 4.8Z'});l.h.push(e);l.g.append(e)}while(l.h.length>n)l.h.pop().remove();
+  // a single arrow sits past the middle, so the arrows there and back do not meet; one that would touch a city moves along the line
+  const spot=d=>{let k=1;while(D_[k]<d)k++;const u=(k-1+(d-D_[k-1])/(D_[k]-D_[k-1]))/N;return[u,...on(u)]};
+  l.h.forEach((e,i)=>{const d=n===1?len*.58:12+(len-24)*(i+.62)/n;let c=null;for(const o of[0,12,-12,24,-24]){if(d+o<9||d+o>len-9)continue;const q=spot(d+o),gap=Math.min(...dots.map(c=>Math.hypot(c[0]-q[1],c[1]-q[2])));if(!c||gap>c[3])c=[...q,gap];if(gap>15)break}
+   const[u,x,y]=c||spot(d),v=1-u,dx=v*(Q[0]-A[0])+u*(B[0]-Q[0]),dy=v*(Q[1]-A[1])+u*(B[1]-Q[1]);e.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(Math.atan2(dy,dx)*180/Math.PI).toFixed(1)})${small.matches?' scale(.86)':''}`);heads.push([x-6,y-6,x+6,y+6,null,true])})}
+ return heads}
+// while someone is followed, the dot moves along the line to stop i. A longer line takes longer
+let hop=null;
+function travel(p,i,o={}){const a=p.s[i-1],b=p.s[i];hop=null;if(!a||a[0]===b[0]||still.matches)return 0;const A=C[a[0]],B=C[b[0]],d=Math.hypot(A.x-B.x,A.y-B.y)*cam.k;
+ hop={p,i,back:o.back,y:b[1],t0:performance.now(),ms:o.quick?450:Math.min(2800,Math.max(1200,800+d*4.5))*(p.s.length>9?.8:1)};kick();return hop.ms}
+// what lies ahead is faint while it plays, and the line being travelled is strong
+function way(p,X,Yy,now){const me=$('#me');if(!p){me.setAttribute('cx',-50);return false}
+ const i=idx(p,t),f=hop&&Math.min(1,Math.max(0,(now-hop.t0)/hop.ms));let w=i<0?null:[C[p.s[i][0]].x,C[p.s[i][0]].y];
+ if(hop){const e=ease(hop.back?1-f:f);w=along(C[p.s[hop.i-1][0]],C[p.s[hop.i][0]],e)}
+ for(const l of road.legs){const c=hop&&l.n.includes(hop.i);l.g.classList.toggle('cur',!!c);l.g.classList.toggle('next',!!playing&&!c&&!l.n.some(n=>n<=i))}
+ me.setAttribute('cx',w?X(w[0]).toFixed(1):-50);me.setAttribute('cy',w?Yy(w[1]).toFixed(1):0);if(f===1)hop=null;return!!f||f===0}
 
 /* ---------- small dots that glide between cities while the whole map plays ---------- */
 const MOVES=[];for(const p of P)for(let i=1;i<p.s.length;i++)if(p.s[i][0]!==p.s[i-1][0]&&p.s[i][3]&&p.s[i][1]>=p.on&&!(p.s[i][0]+p.s[i-1][0]).includes('region:'))MOVES.push({t:p.s[i][1],p,a:p.s[i-1][0],b:p.s[i][0]});MOVES.sort((a,b)=>a.t-b.t);
@@ -295,8 +322,11 @@ function flowRows(){const L=lastOf(sel.id,Y()),now=performance.now();return L.ma
 /* ---------- the card ---------- */
 const X_='<svg viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12"/></svg>';
 // play goes on through every change of view; near the end of what was opened it rests, so it does not jump back to the start
-function choose(s,y){const on=playing;stop();sel=s;open=null;all=false;lift=0;if(y!=null)t=y;else if(s?.k==='person'){const p=byId.get(s.id);if(t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}if(s)t=within(t);card();draw();aim();if(on&&t<limits()[1]-2)play()}
+function choose(s,y){const on=playing;stop();hop=null;sel=s;open=null;all=false;lift=rise=0;if(y!=null)t=y;else if(s?.k==='person'){const p=byId.get(s.id);if(t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}if(s)t=within(t);card();room();draw();aim();if(on&&t<limits()[1]-2)play()}
 let all=false,last='';
+const rest=p=>`${p.n} passes away${C[p.dc]?' in '+C[p.dc].en:''}. ${p.co?'May Allah be pleased with '+(p.f?'her':'him'):'May Allah have mercy on '+(p.f?'her':'him')}.`;
+// on a phone a route is framed as if its longest caption were already showing, so the map stays still while it plays
+function room(){const l=$('#line'),p=small.matches&&sel?.k==='person'&&byId.get(sel.id);rows_=0;if(!p)return;const was=l.textContent;let h=0;for(const x of [...p.l,rest(p)]){l.textContent=x;h=Math.max(h,l.offsetHeight)}l.textContent=was;rows_=h}
 const yrs=p=>(p.b>0?`${p.ba?'about ':''}${p.b} to `:'Passed away ')+(p.da?'about ':'')+p.d+' AH';
 function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!sel;last='';if(!sel)return;h.replaceChildren();b.replaceChildren();b.scrollTop=0;
  const x=el('button');x.id='shut';x.setAttribute('aria-label','Close');x.innerHTML=X_;x.onclick=()=>choose(null);
@@ -308,11 +338,11 @@ function fill(){if(sel?.k==='city'){const L=here(Y())[sel.id]||[],b=$('#cbody'),
   const few=small.matches?3:6,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
   if(show.length<L.length){const m=el('button','more',`${L.length-show.length} more`);m.onclick=()=>{all=true;last='';fill()};b.append(m)}
   const g=el('div','flow');for(const e of FL){const r=el('button','row'),x=el('span','',e.p.n);x.append(el('span','',e.to));r.append(el('small','',e.k),x);r.onclick=()=>choose({k:'person',id:e.p.i,back:sel.id},Math.min(e.t,e.p.s[e.p.s.length-1][2]-.01));g.append(r)}b.append(g)}
- if(sel?.k==='person'){const p=byId.get(sel.id),i=p.s.findIndex(s=>s[1]<=t&&t<s[2]);document.querySelectorAll('#cbody .row').forEach(r=>{const on=+r.dataset.i===i||r.dataset.i==='end'&&(t>=p.s[p.s.length-1][2]||i>0&&only(p,i));if(on&&!r.classList.contains('now')&&playing)r.scrollIntoView({block:'nearest'});r.classList.toggle('now',on)})}}
+ if(sel?.k==='person'){const p=byId.get(sel.id),i=idx(p,t);document.querySelectorAll('#cbody .row').forEach(r=>{const on=+r.dataset.i===i||r.dataset.i==='end'&&(t>=p.s[p.s.length-1][2]||i>0&&only(p,i));if(on&&!r.classList.contains('now')&&playing)r.scrollIntoView({block:'nearest'});r.classList.toggle('now',on)})}}
 // a last stop that is only the year and place of passing away is told by the last row alone
 const only=(p,i)=>i>0&&i===p.s.length-1&&p.s[i][0]===p.dc&&Math.floor(p.s[i][1])===p.d;
-function stops(p,b){p.s.forEach((s,i)=>{if(only(p,i))return;const r=el('button','row');r.dataset.i=i;r.append(el('small','',s[4]||'undated'),el('b','',C[s[0]].en));r.onclick=()=>{stop();t=s[1];open=open===i?null:i;show(p,b);draw()};b.append(r)});
- const e=el('button','row');e.dataset.i='end';e.append(el('small','',(p.da?'about ':'')+p.d),el('b','','Passes away'+(p.dc?' in '+C[p.dc].en:'')));e.onclick=()=>{stop();const z=p.s[p.s.length-1];if(z[1]<=p.d&&p.d<z[2])t=p.d;open=open==='end'?null:'end';show(p,b);draw()};b.append(e);
+function stops(p,b){p.s.forEach((s,i)=>{if(only(p,i))return;const r=el('button','row');r.dataset.i=i;r.append(el('small','',s[4]||'undated'),el('b','',C[s[0]].en));r.onclick=()=>{stop();t=s[1];open=open===i?null:i;if(open===i)travel(p,i);show(p,b);draw()};b.append(r)});
+ const e=el('button','row');e.dataset.i='end';e.append(el('small','',(p.da?'about ':'')+p.d),el('b','','Passes away'+(p.dc?' in '+C[p.dc].en:'')));e.onclick=()=>{stop();const n=p.s.length-1,z=p.s[n];if(z[1]<=p.d&&p.d<z[2])t=p.d;open=open==='end'?null:'end';if(open&&only(p,n))travel(p,n);show(p,b);draw()};b.append(e);
  if(p.v?.length)b.append(el('p','more','Also travelled to '+p.v.map(k=>C[k].en).join(', ')))}
 function show(p,b){b.querySelectorAll('.src').forEach(e=>e.remove());if(open==null)return;const r=b.querySelector(`[data-i="${open}"]`),d=el('div','src');details().then(all=>{for(const x of all[p.i]?.[open]||[]){if(x.say)d.append(el('p','',x.say));for(const q of x.q||[])d.append(el('p','ar',q.ar));if(x.en)d.append(el('p','','"'+x.en+'"'));for(const q of x.q||[])d.append(el('p','bk',q.at));if(x.note)d.append(el('p','nt',x.note))}if(!d.firstChild)d.append(el('p','nt','The source text could not be loaded.'));const R=r.getBoundingClientRect(),B=b.getBoundingClientRect(),E=d.getBoundingClientRect();if(E.bottom>B.bottom)b.scrollTop+=Math.min(E.bottom-B.bottom+6,R.top-B.top-2)});r.after(d)}
 let det=null;const details=()=>det=det||(D.detail?Promise.resolve(D.detail):fetch('detail.json').then(r=>r.json()).catch(()=>({})));
@@ -323,15 +353,18 @@ function draw(){const y=Y();$('#year b').textContent=y+' AH';$('#year small').te
  const L=$('#life'),f=v=>(Math.min(T1,v)-T0)/(T1-T0)*100;L.hidden=!sel;if(sel){const[a,z]=limits();L.style.left=f(a)+'%';L.style.width=Math.max(.6,f(z)-f(a))+'%'}
  if(!playing)say();fill();kick()}
 function say(s){const m=here(Y()),n=Object.values(m).reduce((a,v)=>a+v.length,0),k=Object.keys(m).length;$('#line').textContent=s??(sel?'':n?`About ${n} ${n===1?'scholar':'scholars'} in ${k} ${k===1?'city':'cities'}`:'')}
-function setT(v){stop();t=within(v);open=null;document.querySelectorAll('.src').forEach(e=>e.remove());draw()}
+function setT(v){stop();const p=sel?.k==='person'&&byId.get(sel.id),a=p&&idx(p,t);t=within(v);if(p){const b=idx(p,t);if(a>=0&&b===a+1)travel(p,b,{quick:1});else if(b>=0&&b===a-1)travel(p,a,{quick:1,back:1});else if(b!==a)hop=null}open=null;document.querySelectorAll('.src').forEach(e=>e.remove());draw()}
 
 /* ---------- play ---------- */
 const icon=()=>{$('#play').innerHTML=playing?'<svg viewBox="0 0 18 18"><rect x="3.5" y="2.5" width="4" height="13" rx="1"/><rect x="10.5" y="2.5" width="4" height="13" rx="1"/></svg>':'<svg viewBox="0 0 18 18"><path d="M5 2.6v12.8a.6.6 0 0 0 .9.5l10.2-6.4a.6.6 0 0 0 0-1L5.900 2.100a.6.6 0 0 0-.9.5z"/></svg>';$('#play').setAttribute('aria-label',playing?'Pause':'Play')};
-let tok=0;function stop(){if(!playing)return;playing=0;tok++;icon();say()}
-async function play(){const k=++tok;playing=1;open=null;document.querySelectorAll('.src').forEach(e=>e.remove());icon();const sleep=ms=>new Promise(r=>setTimeout(r,ms));
- if(sel?.k==='person'){const p=byId.get(sel.id),Z=p.s[p.s.length-1][2];if(t>=Z-1.01)t=p.s[0][1];
-  while(k===tok){let i=p.s.findIndex(s=>s[1]<=t+1e-6&&t<s[2]-1e-6);if(i<0){i=p.s.findIndex(s=>s[1]>t);if(i<0)break;t=p.s[i][1]}const s=p.s[i];say(line(p,i));draw();await sleep(1500);if(k!==tok)return;const a=t,z=s[2],ms=Math.min(1500,350+(z-a)*70),t0=performance.now();while(k===tok){const f=Math.min(1,(performance.now()-t0)/ms);t=a+(z-a)*f-(f===1&&z===Z?.02:0);draw();if(f===1)break;await new Promise(r=>requestAnimationFrame(r))}if(t>=Z-.05)break}
-  if(k===tok){say(`${p.n} passes away${C[p.dc]?' in '+C[p.dc].en:''}. ${p.co?'May Allah be pleased with '+(p.f?'her':'him'):'May Allah have mercy on '+(p.f?'her':'him')}.`);playing=0;tok++;icon()}return}
+let tok=0;function stop(){if(!playing)return;if(hop&&hop.y>t)t=hop.y;playing=0;tok++;icon();say()}
+async function play(){const k=++tok;playing=1;open=null;document.querySelectorAll('.src').forEach(e=>e.remove());icon();const tick=()=>new Promise(r=>requestAnimationFrame(r));
+ if(sel?.k==='person'){const p=byId.get(sel.id),S=p.s,N=S.length-1,Z=S[N][2],over=async(ms,f)=>{const a=performance.now();while(k===tok){const x=Math.min(1,(performance.now()-a)/ms);f(x);draw();if(x===1)break;await tick()}};
+  if(t>=Z-1.01){t=S[0][1];hop=null}let i=idx(p,t),first=700;if(i<0){i=Math.max(0,S.findIndex(s=>s[1]>t));t=S[i][1]}say(line(p,i));while(hop&&k===tok)await tick();
+  // the years pass while he stays in a city, then the dot sets out for the next one
+  for(;k===tok;i++){const a=t,z=Math.max(a,i===N?Z-.02:Math.min(S[i][2],S[i+1][1])-.01);await over(700+first+Math.min(1600,(z-a)*70),x=>{t=a+(z-a)*x});first=0;if(k!==tok||i===N)break;
+   const n=S[i+1],from=t,ms=travel(p,i+1);say(line(p,i+1));if(ms)await over(ms,x=>{t=n[1]-S[i][2]>1?from+(n[1]-from)*x:n[1]});if(k===tok)t=n[1]}
+  if(k===tok){say(rest(p));playing=0;tok++;icon()}return}
  const city=sel?.k==='city'?sel.id:null,[lo,hi]=limits(),end=hi-1;if(t>=end-(city?.5:1))t=lo;
  // the line tells one thing at a time: an event waits its turn, and gives way to a bigger one that comes within the same few seconds
  const rate=city?4:5,E=EV.filter(e=>city?e.c===city:!e.c.startsWith('region:'));let was=t-1,t0=performance.now(),from=t,told=-9;say('');
@@ -373,8 +406,8 @@ $('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#fi
 $('#whole').onclick=()=>aim(true);
 $('#ask').onclick=()=>{stop();$('#about').showModal();$('#about').scrollTop=0};
 addEventListener('keydown',e=>{if($('#about').open||e.target.id==='q')return;if(e.key==='Escape'&&sel)choose(sel.back?{k:'city',id:sel.back}:null);if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();playing?stop():play()}});
-new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;if(moved)cam=hold({...cam,k:Math.max(least(),cam.k)});kick()}).observe($('#map'));
-document.fonts?.ready.then(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;kick()});
+new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;room();if(moved)cam=hold({...cam,k:Math.max(least(),cam.k)});kick()}).observe($('#map'));
+document.fonts?.ready.then(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;room();kick()});
 icon();draw();
 </script>
 </body>
