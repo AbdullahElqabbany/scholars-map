@@ -20,6 +20,7 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 | `build/cities.py`, `build/extra.py` | city names, extra places, spellings to join |
 | `build/rulers/table.py` | who governed each province, by year; `corrections.json` lists what was fixed and the source |
 | `build/rulers/shapes.json` | the province shapes, made once by `shapes.py` from al-Thurayya's places and regions |
+| `build/geo.json` | coastline, lakes and rivers; the coastline is made by `coast.py` from Natural Earth 1:50m |
 | `build/template.html` | the page |
 
 Then run `bash build/run.sh`. It writes `index.html` and `detail.json`, and stops on a quote it cannot find in the book.
