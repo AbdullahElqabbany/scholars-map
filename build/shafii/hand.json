@@ -469,5 +469,112 @@
     "note": "The book has him come to Cairo in 736 and again in 738, so the map takes him home in between."
    }
   ]
+ },
+ "66": {
+  "why": "His own account gives the order: Bahrayn, Misr, al-Ramlah, Damascus, Antioch, Tarsus, Hims, al-Raqqah, all at the age of twenty.",
+  "order": {
+   "215": [
+    "bahrayn",
+    "fustat",
+    "ramlah",
+    "damascus",
+    "antioch",
+    "tarsus",
+    "hims",
+    "raqqah"
+   ]
+  },
+  "drop": [
+   [
+    "stays",
+    "tarsus",
+    216
+   ]
+  ]
+ },
+ "559": {
+  "why": "He was sent to Ghaznah, and the sessions of debate were held in Nishapur, Herat and Ghaznah.",
+  "order": {
+   "411": [
+    "nishapur",
+    "herat",
+    "ghazna"
+   ]
+  }
+ },
+ "1911": {
+  "why": "Al-Isnawi: Jerusalem, Hebron for about a hundred days, then Misr in the same year.",
+  "order": {
+   "734": [
+    "jerusalem",
+    "hebron",
+    "cairo"
+   ]
+  }
+ },
+ "1492": {
+  "why": "Ibn Kathir has him leave Baghdad in 572, reach Hims, then go back to al-Ma'arrah.",
+  "order": {
+   "572": [
+    "baghdad",
+    "hims",
+    "maarrah"
+   ]
+  },
+  "add": [
+   {
+    "city": "baghdad",
+    "from": 572,
+    "sure": true,
+    "e": 3889,
+    "q": "وخرج من بغداد سنة ثنتين وسبعين وخمس مائة",
+    "say": "Abu Bakr Ibn Bahruz leaves Baghdad.",
+    "en": "He left Baghdad in the year 572."
+   }
+  ]
+ },
+ "1655": {
+  "why": "The books give the order Manbij, Qus, al-Karak, Cairo.",
+  "add": [
+   {
+    "city": "qus",
+    "from": 657,
+    "to": 662,
+    "about": true,
+    "sure": false,
+    "e": 1477,
+    "q": "ثم قدم القاهرة فولاه قاضي القضاة تاج الدين ابن بنت الأعز قضاء قوص فباشرها مباشرة حسنة",
+    "say": "Shams al-Din al-Isfahani serves as judge of Qus.",
+    "en": "Then he came to Cairo, and the chief judge Taj al-Din Ibn Bint al-A'azz appointed him judge of Qus, and he carried it out well.",
+    "note": "The books give the order and no years. The chief judge who appointed him passed away in 665."
+   }
+  ]
+ },
+ "893": {
+  "why": "Ibn Kathir has him going back and forth to Baghdad while he lived in Makkah.",
+  "seen": [
+   {
+    "city": "baghdad",
+    "e": 3621,
+    "q": "وكان يجاور بمكة ويتردد إلى بغداد"
+   }
+  ]
+ },
+ "10": {
+  "why": "His card opens with whose son he is, so no one takes him for the Imam.",
+  "about": "Son of Imam al-Shafi'i and a jurist in Egypt"
+ },
+ "27": {
+  "why": "The Imam's cousin. Under the name Ibrahim ibn Muhammad al-Shafi'i he was taken for the Imam himself.",
+  "name": "Ibrahim ibn Muhammad ibn al-'Abbas",
+  "ar": "إبراهيم بن محمد بن العباس",
+  "full": "Ibrahim ibn Muhammad ibn al-'Abbas ibn 'Uthman al-Shafi'i",
+  "about": "Cousin of Imam al-Shafi'i; trusted narrator whose hadith Ibn Majah recorded"
+ },
+ "1125": {
+  "why": "Al-Shafi'i is his given name. The map shows his kunyah, so no one takes him for the Imam.",
+  "name": "Abu Muhammad al-Marwazi al-Khayyat",
+  "ar": "أبو محمد المروزي الخياط",
+  "full": "al-Shafi'i ibn Muhammad ibn Muhammad ibn 'Ali"
  }
 }

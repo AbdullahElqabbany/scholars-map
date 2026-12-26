@@ -1,6 +1,6 @@
 # To do
 
-Updated 26 December 2026. The map has 2,908 scholars, 11 to 840 AH. Both readings of the seven Shafi'i books are settled, the undated journeys are in, and doubles are joined. How each step works is in `build/shafii/NEXT.md`.
+Updated 26 December 2026. The map has 2,881 scholars, 11 to 840 AH. Both readings of the seven Shafi'i books are settled, the undated journeys are in, and doubles are joined. How each step works is in `build/shafii/NEXT.md`.
 
 ## Needs a person
 

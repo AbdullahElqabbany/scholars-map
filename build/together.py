@@ -27,6 +27,15 @@ for p in S['p']:
     if i in FIVE: continue
     W[i]=max(round(p['w']*size),hw.get(i,0)); P.append(dict(p,i=i,t='hs' if p['i'] in both else 's',w=W[i])); DET[i]=SD[str(p['i'])]
 EV=[e for e in H['ev'] if e['i'] not in ours]+[dict(e,i=new(e['i']),w=round(W[new(e['i'])]*(1 if 'passes away' in e['say'] else 1.15))) for e in S['ev'] if new(e['i']) not in FIVE]
+# every town on the hadith list's card is still on the joint one
+gone=[(p['n'],sorted(k)) for p in H['p'] for k in [{s[0] for s in p['s']}-{x for q in P if q['i']==p['i'] for x in [s[0] for s in q['s']]+q.get('v',[])}] if k]
+if gone: print('TOWNS LOST IN THE JOIN',*gone,sep='\n  ')
+# the Imam is always "Imam al-Shafi'i" in the map's own words, so his relatives and the titles of books are not taken for him
+imam=lambda t:re.sub(r"(?<!Imam )(?<!Bakr )(?<!ibn )(?<!Idris )(?<!Manaqib )(?<!Musnad )(?<!Fada'il )al-Shafi'i(?!\w| al-)","Imam al-Shafi'i",t)
+for p in P: p['o']=imam(p['o']); p['l']=[imam(s) for s in p['l']]
+for e in EV: e['say']=imam(e['say'])
+for d in DET.values():
+    for x in (x for v in d.values() for x in v if x.get('say')): x['say']=imam(x['say'])
 EV.sort(key=lambda e:(e['t'],-e['w'])); P.sort(key=lambda p:p['i'])
 used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}; C={k:H['c'].get(k) or S['c'][k] for k in sorted(used)}
 end=max(p['d'] for p in P); left=H['left']+S['left']
@@ -35,7 +44,7 @@ idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'
 HE={x['i']:x['text'] for x in load('source/entries.json')}; SE=load('source/shafii/out/entries3.json'); GR=load('source/shafii/out/people2.json')['people']; back={h:s for s,h in both.items()}; clean=lambda t:re.sub(r'PageV\d+P\d+|DIC_NIS\$|---|~:\w+:|[\[\]]|\s+',' ',t)
 def arabic(i):
     s=i-10000 if i>=10000 else back.get(i); return clean(HE.get(i,''))+' | '+' | '.join(clean(SE[e]['raw']) for e in (GR[s] if s is not None else []))
-idx['tale'],bad=tell(idx,KINDS,arabic)
+idx['tale'],bad=tell(idx,KINDS,arabic); idx['tale']={k:[[*x[:1],imam(x[1]),*x[2:]] for x in v] for k,v in idx['tale'].items()}
 if bad: print('CAPTIONS TO FIX',*bad,sep='\n  ')
 if __name__=='__main__':
     ids=[p['i'] for p in P]; assert len(set(ids))==len(ids); assert all(str(e['i']).isdigit() and e['i'] in set(ids) for e in EV[:50])
