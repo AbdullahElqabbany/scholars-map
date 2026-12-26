@@ -5,6 +5,7 @@ sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8'); sys.path.
 XY=json.load(open('coords.json',encoding='utf8'))
 from cities import CITY
 from extra import EXTRA,DROP,BIG,ALIAS
+from share import share
 E=json.load(open('source/entries.json',encoding='utf8')); TX={e['i']:e for e in E}
 FIVE={199:'malik',354:'shafii',438:'ahmad',578:'bukhari',613:'muslim'}
 H=json.load(open('five.json',encoding='utf8'))
@@ -43,6 +44,7 @@ def place(k):
 # cities founded after the map begins, with the year usually given; an estimate never puts anyone there before it
 FOUNDED=dict(basrah=14,kufah=17,fustat=21,qayrawan=50,wasit=83,ramlah=96,hashimiyyah=132,sijilmasa=140,baghdad=145,fez=172,murcia=210,samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495)
 BOOK=dict(siyar="Siyar A'lam al-Nubala'",ti='Tarikh al-Islam',tb='Tarikh Baghdad',tadh='Tadhkirat al-Huffaz')
+ORDER={}   # number: {year: towns}, where the towns of one year came in another order than the book names them
 YEARS={y['i']:y for y in json.load(open('years.json',encoding='utf8'))}   # the year found in another book
 JOURNEY=json.load(open('journeys.json',encoding='utf8')) if os.path.exists('journeys.json') else {}   # stays the book puts in order without a year
 P=[];DET={};EV=[];left=[]
@@ -118,27 +120,27 @@ for _ in (0,):
             r=yr[y]
             if runs and cityof(runs[-1][0])==cityof(r): runs[-1][2]=y; r in runs[-1][3] or runs[-1][3].append(r)
             else: runs.append([r,y,y,[r]])
-        S=[];L=[];D=[]
-        for k,(r,a,z,ev) in enumerate(runs):
+        S=[];L=[];D=[]; runs=share(runs,onmap,cityof,ORDER.get(i)); lands=set()
+        for k,(r,a,z,ev,p0,p1) in enumerate(runs):
             c=cityof(r); src=(homes[r[1]] if r[0]=='h' else onmap[r[1]] if r[0]=='s' else {})
             sure=r[0]=='s' and bool(src.get('sure')) or r[0]=='d' and not e.get('diedAbout') or r[0]=='h' and bool(src.get('from')) and src.get('from')==a
             lab=(str(a) if a==z else f'{a} to {z}') if r[0]!='h' and all(x[0]!='h' for x in ev) else f'from {a}' if sure else ''
             if lab and not sure: lab='about '+str(a)
-            S.append([c,a,z+1,int(sure),lab]); items=[]
+            S.append([c,p0,p1,int(sure),lab]); items=[]
             for x in ev:
                 if x[0]=='h':
                     h=homes[x[1]]; items.append(dict(q=Q(i,h.get('q')),**({} if h.get('q') else dict(note='The entry does not name this city. It is general knowledge.'))))
                 elif x[0]=='s':
                     s=onmap[x[1]]; items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q')),**({} if s.get('sure') else dict(note=s.get('note') or 'The year is worked out, the book does not state it with the place.'))))
-            for s in stays:
-                if s not in onmap and a<=s['from']<=z: items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q'))))
+            for j,s in enumerate(stays):
+                if s not in onmap and a<=s['from']<=z and j not in lands: lands.add(j); items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q'))))
             if any(x[0]=='h' for x in ev) and not sure and (len(runs)>1): items.append(dict(note='The book gives no years here, so the map estimates them.'))
             en=(EXTRA.get(c) or CITY.get(c))[1]
             if c in early and a==FOUNDED[c]: items.append(dict(note=f'{en} was founded about {a} AH, so the map does not show anyone there earlier.'))
             D.append(items)
             say=next((onmap[x[1]].get('say') for x in ev if x[0]=='s' and x==r),'')
             L.append(say or (f'{n} passes away in {en}.' if r[0]=='d' else f'{n} in {en}.' if k==0 or r[0]!='h' else f'Then {en}, by estimate.' if not sure else f'{n} moves to {en}.'))
-            if r[0]=='s' and sure and say: EV.append(dict(t=a,c=c,i=i,say=say))
+            if r[0]=='s' and sure and say: EV.append(dict(t=p0,c=c,i=i,say=say))
         end=dict(q=[dict(ar=Y['q'],at=f"{BOOK[Y['book']]}, vol. {Y['vol']}, p. {Y['page']}")],en=Y.get('en','')) if Y else dict(q=Q(i,e.get('diedQ')))
         if e.get('diedNote'): end['note']=e['diedNote'].replace('He was killed','He lost his life')
         lastc=cityof(runs[-1][0]); w=len(JUNK.sub('',TX[i]['text'])); w=BIG.get(i,0) or w
@@ -148,7 +150,7 @@ for _ in (0,):
         if co: p['co']=1
         if e.get('woman'): p['f']=1
         if dc: p['dc']=dc
-        seen=[k for k in dict.fromkeys(e.get('seen',[])) if not k.startswith('region:') and k not in {s[0] for s in S} and place(k)]
+        seen=[k for k in dict.fromkeys(e.get('seen',[])+[s['city'] for s in onmap]) if not k.startswith('region:') and k not in {s[0] for s in S} and place(k)]
         if seen: p['v']=seen
         if b is not None and e.get('bornQ'): D[0].insert(0,dict(say='Birth: '+('about ' if e.get('bornNote') else '')+(f'{b} AH' if b>0 else f'{-b} years before the Hijrah' if b<0 else 'the year before the Hijrah'),q=Q(i,e['bornQ']),note=e.get('bornNote') or e.get('bornAt','')))
         D=[x or [end] for x in D]; P.append(p); DET[i]={**{k:[{a:v for a,v in x.items() if v} for x in it] for k,it in enumerate(D)},'end':[{a:v for a,v in end.items() if v}]}

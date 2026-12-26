@@ -17,6 +17,7 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 | File | What it holds |
 | --- | --- |
 | `build/scholars.json` | one line per person: names, years, homes, dated stays, each with its Arabic quote |
+| `build/share.py` | gives towns that the books date to one year each a part of it |
 | `build/journeys.json` | journeys the books give in order without a year, with the quote and how the years were worked out |
 | `build/shafii/` | the same for the Shafi'i scholars: the plan, the readings' rules, `journeys.json`, `hand.json` and the scripts; `NEXT.md` explains the steps |
 | `build/story.py` | the captions that show while the map plays |

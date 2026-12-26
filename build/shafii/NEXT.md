@@ -32,6 +32,8 @@ A city without a year used to sit only in "Also travelled to". Readers went back
 
 `hand.json` holds the few men corrected by eye after comparing the best-known scholars with outside biographies: what to leave out, what to add, and why. `MEANT` in `make.py` has the two men whose only printed year cannot be right.
 
+The map keeps one city a year. Where the books date several towns to one year, `../share.py` gives each its part of that year, in the order the books name them; `order` in `hand.json` is for the few named in another order. `together.py` prints TOWNS LOST IN THE JOIN if a town on the hadith list's card is missing from the joint one.
+
 An estimate no longer sends a man back to a city he had left, once the books date him in a later home. Four men who did go back are in `hand.json`.
 
 ## State of the readings

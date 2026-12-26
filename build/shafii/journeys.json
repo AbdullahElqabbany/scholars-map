@@ -601,30 +601,6 @@
  ],
  "210": [
   {
-   "city": "fustat",
-   "from": 266,
-   "to": 268,
-   "about": true,
-   "sure": false,
-   "e": 3246,
-   "q": "ودخل مصر، فسمع من إبراهيم بن منقذ، وبحر ابن نضر، وبكار بن قتيبة، والربيع بن سليمان، سمع منه كتب الشافعي",
-   "say": "Al-Asamm hears the books of al-Shafi'i in Egypt from al-Rabi' ibn Sulayman.",
-   "en": "He entered Egypt and heard from Ibrahim ibn Munqidh, Bahr ibn Nasr, Bakkar ibn Qutaybah and al-Rabi' ibn Sulayman, from whom he heard the books of al-Shafi'i.",
-   "note": "The books give no year for Egypt. His journey began in 265 and al-Rabi' passed away in 270, so the map places it between the two."
-  },
-  {
-   "city": "beirut",
-   "from": 269,
-   "to": 269,
-   "about": true,
-   "sure": false,
-   "e": 3246,
-   "q": "وسمع من بيروت: من العباس ابن الوليد مسائل الأوزاعي",
-   "say": "Al-Asamm hears the rulings of al-Awza'i in Beirut from al-'Abbas ibn al-Walid.",
-   "en": "And he heard in Beirut, from al-'Abbas ibn al-Walid, the questions of al-Awza'i.",
-   "note": "The books name Beirut after Egypt and give no year. Al-'Abbas ibn al-Walid passed away in 270."
-  },
-  {
    "city": "baghdad",
    "from": 270,
    "to": 276,
@@ -2688,21 +2664,6 @@
    "note": "The books give the order, Damascus and then Egypt, but no years. Ibn 'Asakir passed away in 571, so the map keeps him in Damascus until then."
   }
  ],
- "812": [
-  {
-   "city": "baghdad",
-   "from": 498,
-   "to": 500,
-   "about": true,
-   "sure": false,
-   "e": 3558,
-   "q": "وسمع تاريخ بغداد بها من أبي محمد بن الأبنوسي عن الخطيب، وكان يعظ بالنظامية",
-   "q2": "وذكر أنه رحل في طلب الحديث إلى الآفاق",
-   "say": "Abu Bakr al-Sam'ani hears the History of Baghdad in Baghdad and preaches at the Nizamiyyah.",
-   "en": "He heard the History of Baghdad there from Abu Muhammad ibn al-Abnusi, from al-Khatib, and he used to preach at the Nizamiyyah.",
-   "note": "The books give no year. His teachers Ibn Khushaysh and Ibn al-Abnusi passed away in 502 and 505, dates taken from outside these books, so the map puts Baghdad shortly before."
-  }
- ],
  "817": [
   {
    "city": "isfahan",
@@ -3403,32 +3364,6 @@
    "say": "'Abd al-Rahman al-Nu'aymi goes to Tus and stays with al-Ghazali for a time.",
    "en": "And he went out to Tus and stayed with Abu Hamid al-Ghazali for a time.",
    "note": "No year is given. Al-Subki names it after Bukhara. Al-Ghazali spent his last years in Tus and passed away in 505, so the map puts it there."
-  }
- ],
- "1021": [
-  {
-   "city": "nishapur",
-   "from": 529,
-   "to": 530,
-   "about": true,
-   "sure": false,
-   "e": 1301,
-   "q": "وارتحل إلى بلاد العجم فسمع بأصبهان ونيسابور ومرو",
-   "say": "Ibn 'Asakir travels through Khurasan and hears hadith in Nishapur and Marw.",
-   "en": "He travelled to the lands of the non-Arabs and heard [hadith] in Isfahan, Nishapur and Marw.",
-   "note": "Ibn Kathir dates the journey from 529 and gives it about four years. Al-Subki has him reading to al-Furawi, who passed away in Nishapur in 530."
-  },
-  {
-   "city": "isfahan",
-   "from": 531,
-   "to": 532,
-   "about": true,
-   "sure": false,
-   "e": 3758,
-   "q": "ثم عاد إلى الرحلة في سنة تسع وعشرين إلى خراسان وأصبهان وغيرهما من البلدان، وبقي نحو أربع سنين",
-   "say": "Ibn 'Asakir hears hadith in Isfahan before he returns home to Damascus.",
-   "en": "Then he went back to travelling in the year [5]29, to Khurasan, Isfahan and other lands, and he remained about four years.",
-   "note": "The books do not divide the four years. He was in Khurasan by 530, so the map puts Isfahan after it."
   }
  ],
  "1028": [
@@ -4576,46 +4511,6 @@
    "say": "Najm al-Din Kubra settles in Khwarazm after his journeys.",
    "en": "He settled in Khwarazm until the Tatars marched on it.",
    "note": "The books name his settling after the journeys and give no year. The map brings him there after Alexandria."
-  }
- ],
- "1419": [
-  {
-   "city": "baghdad",
-   "from": 605,
-   "to": 606,
-   "about": true,
-   "sure": false,
-   "e": 2535,
-   "q": "ورحل إلى بغداد وطاف البلاد، ثم رحل إلى خراسان، وأقام بها مدة",
-   "say": "Ibn al-Salah travels from Mosul to Baghdad to hear hadith.",
-   "en": "He travelled to Baghdad and went round the lands, then travelled to Khurasan and stayed there for a time.",
-   "note": "Al-Isnawi gives the order: Mosul, Baghdad, then Khurasan. His teachers in Baghdad, Ibn Sukaynah and Ibn Tabarzad, both passed away in 607."
-  },
-  {
-   "city": "nishapur",
-   "from": 607,
-   "to": 609,
-   "about": true,
-   "sure": false,
-   "e": 1611,
-   "q": "وبنيسابور من منصور الفراوي والمؤيد الطوسي وغيرهما",
-   "q2": "جال في بلاد خراسان واستفاد من مشايخها وعلق التعاليق المفيدة وورد دمشق",
-   "say": "Ibn al-Salah hears hadith in Nishapur from Mansur al-Furawi and al-Mu'ayyad al-Tusi.",
-   "en": "And in Nishapur from Mansur al-Furawi, al-Mu'ayyad al-Tusi and others.",
-   "note": "The books put Khurasan after Baghdad and say he stayed for a time. Mansur al-Furawi passed away in 608, so he had arrived by then."
-  },
-  {
-   "city": "marw",
-   "from": 610,
-   "to": 611,
-   "about": true,
-   "sure": false,
-   "e": 1611,
-   "q": "وبمرو من أبي المظفر السمعاني ومحمد بن عمر المسعودي وغيرهما",
-   "q2": "جال في بلاد خراسان واستفاد من مشايخها وعلق التعاليق المفيدة وورد دمشق",
-   "say": "Ibn al-Salah hears hadith in Marw from Abu al-Muzaffar al-Sam'ani.",
-   "en": "And in Marw from Abu al-Muzaffar al-Sam'ani, Muhammad ibn 'Umar al-Mas'udi and others.",
-   "note": "Marw belongs to the same stay in Khurasan, before he came to Sham. The books name it after Nishapur and give no years."
   }
  ],
  "1434": [

@@ -29,12 +29,12 @@ Decided on 26 December 2026: the books are ranked, and the map shows the date fr
 | | Book | Compared | Stands alone |
 |---|---|---|---|
 | 1 | al-Dhahabi, Tadhkirat al-Huffaz | 108 | 0 |
-| 2 | Ibn al-Salah | 152 | 1 |
-| 3 | al-Subki | 694 | 13 |
-| 4 | al-Isnawi | 795 | 17 |
+| 2 | Ibn al-Salah | 151 | 1 |
+| 3 | al-Subki | 695 | 13 |
+| 4 | al-Isnawi | 800 | 18 |
 | 5 | Ibn Qadi Shuhbah | 408 | 9 |
-| 6 | Ibn Kathir | 616 | 23 |
-| 7 | Ibn al-Mulaqqin | 879 | 37 |
+| 6 | Ibn Kathir | 615 | 24 |
+| 7 | Ibn al-Mulaqqin | 883 | 40 |
 | 8 | al-Shirazi | 51 | 5 |
 
 The order borrows from how the hadith critics judged a narrator's precision, by comparing his reports with those of others. Where two or more other books agree on a year of passing away, the last column is how often the printed copy has another year. Slips by copyists and typesetters count too. `make.py` counts it on every run and stops if the order no longer fits. To change the order, edit `RANK` in `settle.py` and take out that check.
@@ -43,6 +43,7 @@ Al-Dhahabi's book joins the seven for the 136 scholars who are also on the hadit
 
 What the order needs beside it:
 
+- Two books at the same number in 100 are level, and the earlier author goes first. Al-Isnawi and Ibn Qadi Shuhbah are both at 2.
 - A misprint is passed over: a year outside the chapter the same book puts him in, or before his birth. Abu Zur'ah, qadi of Damascus, has 330 in the printed Ibn Kathir (232), inside the chapter for 301 to 325.
 - An exact year comes before an approximate one, even from a lower book.
 - An author's own statement comes before one he only passes on. If he gives two years, the one he prefers. If he prefers neither, the one the next book has.

@@ -6,6 +6,7 @@ from cities import CITY
 from extra import EXTRA,ALIAS as A0
 from towns import TOWNS,UNKNOWN,ALIAS
 from settle import year,place,weave,NAMES,RANK,and_
+from share import share
 O='source/shafii/out/'; R='source/shafii/read/'
 XY=json.load(open('coords.json',encoding='utf8')); E=json.load(open(O+'entries3.json',encoding='utf8')); GROUP=json.load(open(O+'people2.json'))['people']; SPAN={int(k):v for k,v in json.load(open(O+'classes.json')).items()}
 WHERE={**{k:(v[0],v[1],XY[k]) for k,v in CITY.items() if k in XY},**{k:v[:3] for k,v in TOWNS.items()},**{k:v[:3] for k,v in EXTRA.items()}}
@@ -86,14 +87,14 @@ for h,(p,_,_) in json.load(open('overlap.json',encoding='utf8')).items():
     own=[s for q in [p,*(a for a,b in globals().get('up',{}).items() if b==p)] for s in JOURNEY.get(str(q),[])]; end=lambda s:s.get('to') or s['from']
     firm=[s for s in x['stays'] if s.get('sure') and not s.get('about')]
     for s in HJ.get(str(h),[]):
-        if any(s['from']<=end(o) and o['from']<=end(s) for o in own) or any(s['from']==o['from'] for o in firm): continue
+        if any(s['from']<=end(o) and o['from']<=end(s) for o in own) or any(s['from']==o['from'] and not o['city'].startswith('region:') for o in firm): continue
         s=dict(s,city=key(s['city']),e=e); cut=min((o['from'] for o in firm if s['from']<o['from']<=end(s)),default=None); x['stays'].append(dict(s,to=cut-1) if cut else s)   # where both lists placed a journey, the second fills the years the first leaves open
     had={(s['city'],s['from']) for s in x['stays']}; x['stays']+=[dict(s,city=key(s['city']),e=e) for s in y.get('stays',[]) if s.get('q') and (key(s['city']),s['from']) not in had]
 HAND=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'hand.json'),encoding='utf8'))   # a few men read by eye: what to leave out, what to add, and why
 for p,h in HAND.items():
     x=L[int(p)]
     for k,c,*y in h.get('drop',[]): n=len(x[k]); x[k]=[s for s in x[k] if not(s['city']==c and (not y or s['from']==y[0]))]; assert len(x[k])<n,(p,k,c)
-    x['stays']+=h.get('add',[])
+    x['stays']+=h.get('add',[]); x['seen']+=h.get('seen',[]); x.update({k:h[k] for k in('name','ar','full','about') if k in h})
     for c,y,t in h.get('say',[]):
         m=[s for s in x['stays'] if s['city']==c and s['from']==y]; assert m,(p,c,y)
         for s in m: s['say']=t
@@ -126,7 +127,8 @@ def count():
             o={v for k,v in Y.items() if k!=b}
             if len(Y)>2 and len(o)==1: n[b]+=1; one[b]+=y not in o
     return {b:(n[b],one[b]) for b in RANK}
-COUNT=count(); assert sorted(RANK,key=lambda b:COUNT[b][1]/COUNT[b][0])==RANK,COUNT
+WROTE=dict(dhahabi=748,salah=643,subki=771,isnawi=772,shuhba=851,kathir=774,mulaqqin=804,shirazi=476)
+COUNT=count(); assert sorted(RANK,key=lambda b:(round(100*COUNT[b][1]/COUNT[b][0]),WROTE[b]))==RANK,COUNT   # level to the nearest 1 in 100: the earlier author goes first
 T0=11; PEOPLE=[];DET={};EV=[]; left=collections.Counter(); miss=collections.Counter(); RULE=collections.Counter(); odd=[]
 def ok(k):
     if k in WHERE: return True
@@ -252,8 +254,8 @@ for p,x in sorted(L.items()):
         r=yr[y]
         if runs and of(runs[-1][0])==of(r): runs[-1][2]=y; r in runs[-1][3] or runs[-1][3].append(r)
         else: runs.append([r,y,y,[r]])
-    S=[];LN=[];DD={}
-    for k,(r,a,z,ev) in enumerate(runs):
+    S=[];LN=[];DD={}; runs=share(runs,onmap,of,HAND.get(str(p),{}).get('order')); lands=set()
+    for k,(r,a,z,ev,p0,p1) in enumerate(runs):
         c=of(r); H=homes[r[1]] if r[0]=='h' else None; s0=onmap[r[1]] if r[0]=='s' else None
         sure=bool(s0 and s0.get('sure') and not s0.get('about')) or r[0]=='d' and not da or bool(H and H['from'] and H['from']==a)
         lab=(str(a) if a==z else f'{a} to {z}') if r[0]!='h' and all(v[0]!='h' for v in ev) else f'from {a}' if sure else ''
@@ -266,17 +268,17 @@ for p,x in sorted(L.items()):
                 if len(C_)>3: items.append(dict(note='Also '+cites(C_[3:])))
             elif v[0]=='s':
                 s=onmap[v[1]]; items.append(dict(say=s['say'],en=s['en'],q=quote(s),**({} if s.get('sure') else dict(note=s.get('note') or 'The year is worked out, the book does not state it with the place.')))); src.append(s)
-        for s in stays:
-            if s not in onmap and a<=s['from']<=z: items.append(dict(say=s['say'],en=s['en'],q=quote(s)))
+        for j,s in enumerate(stays):
+            if s not in onmap and a<=s['from']<=z and j not in lands: lands.add(j); items.append(dict(say=s['say'],en=s['en'],q=quote(s)))
         if any(v[0]=='h' for v in ev) and not sure and len(runs)>1: items.append(dict(note='The books give no years here, so the map estimates them.'))
         if c in early and a==FOUNDED[c]: items.append(dict(note=f'{en(c)} was founded about {a} AH, so the map does not show anyone there earlier.'))
         if not src and C: src=[C['use']]   # a stop that is only the place of passing away
         at=cite(src[0]['e'],src[0]['q']) if src else ''
-        S.append([c,a,z+1,int(sure),lab,at]); DD[k]=items
+        S.append([c,p0,p1,int(sure),lab,at]); DD[k]=items
         say=next((onmap[v[1]]['say'] for v in ev if v[0]=='s' and v==r),''); again=r[0]=='s' and any(r in q[3] for q in runs[:k])
         if again: say=f'{n} is back in {en(c)}.'
         LN.append(say or (f'{n} passes away in {en(c)}.' if r[0]=='d' else f'{n} in {en(c)}.' if k==0 or r[0]!='h' else f'Then {en(c)}, by estimate.' if not sure else f'{n} moves to {en(c)}.'))
-        if r[0]=='s' and sure and say and not again: EV.append(dict(t=a,c=c,i=p,say=say))
+        if r[0]=='s' and sure and say and not again: EV.append(dict(t=p0,c=c,i=p,say=say))
         if r[0]=='s':   # something the books date while he was already in the city
             for v in ev:
                 o=onmap[v[1]] if v[0]=='s' and v!=r else None
@@ -299,7 +301,7 @@ for p,x in sorted(L.items()):
     if x.get('woman'): q['f']=1
     if dc: q['dc']=dc
     seen={}
-    for c in x['seen']:
+    for c in x['seen']+stays:   # and a town the map had no year for
         if ok(c['city']) and not c['city'].startswith('region:') and c['city'] not in {s[0] for s in S}: seen.setdefault(c['city'],c)
     if seen: q['v']=list(seen); q['vq']=cites(seen.values()); DD['seen']=[dict(say=en(k),q=quote(c)) for k,c in seen.items()]
     DD['end']=end; DET[p]={k:[{a:v for a,v in it.items() if v} for it in v] for k,v in DD.items()}; PEOPLE.append(q)

@@ -376,11 +376,13 @@ function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!s
   h.append(el('h2','',p.n),el('p','ar full',p.a+(p.co?p.f?' رضي الله عنها':' رضي الله عنه':'')),el('p','',yrs(p)));if(p.o)h.append(el('p','',p.o));if(K.length){const g=el('div','tags');for(const o of K)if(p.t.includes(o.i)){const r=el('button','',o.n);r.onclick=()=>pickKind(o.i);g.append(r)}h.append(g)}h.append(x);stops(p,b)}
  fill()}
 function fill(){if(sel?.k==='city'){const L=here(Y())[sel.id]||[],b=$('#cbody'),FL=flowRows(),key=sel.id+L.map(p=>p.i)+all+FL.map(e=>e.p.i+e.k);$('#chead p').textContent=L.length?`About ${L.length} ${L.length===1?'scholar':'scholars'} in ${Y()} AH`:`No one placed here in ${Y()} AH`;if(key===last)return;last=key;
-  const few=small.matches?3:6,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
+  const few=small.matches?3:6,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));if(twins.has(p.n)){const s=el('small','','d. '+p.d);s.style.marginLeft='auto';s.style.width='auto';r.append(s)}r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
   if(show.length<L.length){const m=el('button','more',`${L.length-show.length} more`);m.onclick=()=>{all=true;last='';fill()};b.append(m)}
   const g=el('div','flow');for(const e of FL){const r=el('button','row'),x=el('span','',e.p.n);x.append(el('span','',e.to));r.append(el('small','',e.k),x);r.onclick=()=>choose({k:'person',id:e.p.i,back:sel.id},Math.min(e.t,e.p.s[e.p.s.length-1][2]-.01));g.append(r)}b.append(g)}
  if(trip()){const p=trip(),i=idx(p,t);document.querySelectorAll('#cbody .row').forEach(r=>{const on=+r.dataset.i===i||r.dataset.i==='end'&&(t>=p.s[p.s.length-1][2]||i>0&&only(p,i));if(on&&!r.classList.contains('now')&&playing)r.scrollIntoView({block:'nearest'});r.classList.toggle('now',on)})}}
 // a last stop that is only the year and place of passing away is told by the last row alone
+// two scholars with one name: a list tells them apart by the year
+const twins=new Set(P.map(p=>p.n).filter((n,i,a)=>a.indexOf(n)!==i));
 const only=(p,i)=>i>0&&i===p.s.length-1&&p.s[i][0]===p.dc&&Math.floor(p.s[i][1])===p.d;
 const cited=(t,at)=>{const n=el('b','',t);if(at)n.append(el('span','in',at));return n};
 function stops(p,b){if(p.bq){const r=el('button','row');r.dataset.i='born';r.append(el('small','',(p.ba?'about ':'')+p.b),cited('Born',p.bq));r.onclick=()=>{stop();open=open==='born'?null:'born';show(p,b)};b.append(r)}
