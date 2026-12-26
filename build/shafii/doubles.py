@@ -17,7 +17,11 @@ def add(a,b,why):
     if a!=b: pairs.setdefault((min(a,b),max(a,b)),why)
 for p,x in X.items():
     if x.get('same'): add(p,x['same'],'reader')
-for m in re.finditer(r'same man: ([^\n]*)',open(R+'reports.md',encoding='utf8').read()):
+for f in glob.glob(R+'out2/b*.json'):   # the second readers' word counts as much as the first's
+    for x in json.load(open(f,encoding='utf8')):
+        if x.get('same'): add(x['p'],x['same'],'reader')
+SAID=''.join(open(f,encoding='utf8').read().replace('p','') if 'reports2' in f else open(f,encoding='utf8').read() for f in [R+'reports.md',*glob.glob(R+'reports2/*')])
+for m in re.finditer(r'(?i:same man): ([^\n]*)',SAID.replace(' = ','=')):
     for g in re.findall(r'\d+(?:=\d+)+',m[1]):
         n=[int(v) for v in g.split('=')]
         for v in n[1:]: add(n[0],v,'reader')

@@ -16,11 +16,12 @@ def load(d):
     return o
 FACT=('about','how','by','month','day','week','night','spelled','worked')   # a slip is a reason, not a reading: either reader may note it
 short=lambda c:' '.join(f"{k}={c[k]}" for k in('y','city','from','to','sure','about','how','by','month','day','week','spelled','worked','slip','byName') if c.get(k) not in(None,''))
-last=lambda v:(v or '').split()[-1:]   # "al-Shirazi" and "Abu Ishaq al-Shirazi" are one source
+def source(u,v):   # "al-Shirazi" and "Abu Ishaq al-Shirazi" are one source, and so are "'Abd al-Ghafir" and "'Abd al-Ghafir al-Farisi"
+    u,v=(re.sub(r'^al-| and .*','',w).replace('al-','').split() for w in(u,v)); return u[-1:]==v[-1:] or set(u)<=set(v) or set(v)<=set(u)
 def alike(x,y,split):
-    """the same reading? A detail only one reader noted (the day, the source) matters only where the years differ, since it is used to choose between them"""
+    """the same reading? The day, the source and the like only serve to choose between years, so they matter where the years differ"""
     if bool(x.get('about'))!=bool(y.get('about')): return False
-    return all(last(x.get(k))==last(y.get(k)) if k=='by' and x.get(k) and y.get(k) else x.get(k)==y.get(k) or not split and not(x.get(k) and y.get(k)) for k in FACT)
+    return not split or all(source(x['by'],y['by']) if k=='by' and x.get(k) and y.get(k) else x.get(k)==y.get(k) for k in FACT)
 def years(a,b,k):
     """-> agreed claims, disputed [(reader, claim)]"""
     A={(c['e'],c['y']):c for c in a.get(k,[])}; B={(c['e'],c['y']):c for c in b.get(k,[])}; ok=[];no=[]; split=len({y for e,y in [*A,*B]})>1
@@ -103,9 +104,17 @@ if __name__=='__main__':
             global cur,w,f
             if cur: f+=1; open(R+f'diff/d{f:02d}.txt','w',encoding='utf8').write(cur); cur='';w=0
         for p,d in NO.items():
-            es=set(c['e'] for x,k,c in d) if all(k not in('order','name') for x,k,c in d) else set(P[p])
+            es=set(c['e'] for x,k,c in d) if all(k!='order' for x,k,c in d) else set(P[p])
             if any(k in('not',) for x,k,c in d): es=set(P[p])
-            s=f"=== {p}  {A[p]['name']} / {A[p]['ar']}\n"+''.join(f'--- [{e}] {T[e][0]}\n{T[e][1]}\n' for e in P[p] if e in es and e in T)+'DIFFERENCES\n'
+            def part(e):   # the opening, and 45 words on each side of every quote in question; the whole entry where the question is who it is about
+                w_=T[e][1].split(); Q=[c['q'].split() for x,k,c in d if c['e']==e and c.get('q')]; whole=any(k in('not','order') for x,k,c in d) or len(w_)<150
+                if whole: return T[e][1]
+                on=set(range(30))
+                for q in Q: on|={i for a in range(len(w_)) if w_[a:a+len(q)]==q for i in range(a-45,a+len(q)+45)}
+                r=[];last_=-1
+                for i in sorted(i for i in on if 0<=i<len(w_)): r+=['[...]']*(i!=last_+1)+[w_[i]]; last_=i
+                return ' '.join(r)
+            s=f"=== {p}  {A[p]['name']} / {A[p]['ar']}\n"+''.join(f'--- [{e}] {T[e][0]}\n{part(e)}\n' for e in P[p] if e in es and e in T)+'DIFFERENCES\n'
             for j,(x,k,c) in enumerate(d): ITEMS[f'{p}.{j+1}']=(x,k,c); s+=f"{j+1}. {x} {k} [{c['e']}] {short(c)}"+(f" say=\"{c['say']}\" en=\"{c['en']}\"" if k=='stays' else '')+(f" «{c['q']}»" if c.get('q') else '')+'\n'
             m=len(s.split())
             if w+m>WORDS: flush()
