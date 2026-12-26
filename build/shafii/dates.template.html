@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the dates are chosen</title>
+<meta name="description" content="The order in which the Scholars map ranks its books, and every date they differ on.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f8f7f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23cfe0e4'/%3E%3Ccircle cx='13' cy='18' r='8' fill='%231b5a77'/%3E%3Ccircle cx='25' cy='9' r='3.5' fill='%231b5a77'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Readex+Pro:wght@300..600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--land:#f8f7f0;--ink:#12303f;--soft:#566d78;--paper:#fff;--line:#e3e9e9;--dot:#1b5a77}
+*{box-sizing:border-box}
+body{margin:0;background:var(--land);color:var(--ink);font:400 15px/1.6 "Readex Pro",system-ui,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:640px;margin:0 auto;padding:22px 18px 64px}
+a{color:var(--dot)} .back{font-size:13.5px}
+h1{font-size:23px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:20px 0 10px}
+h2{font-size:16px;font-weight:600;margin:34px 0 8px}
+p{margin:0 0 10px} .soft{color:var(--soft);font-size:13.5px}
+.box,.c{background:var(--paper);border-radius:14px}
+ol.box{list-style:none;counter-reset:n;margin:14px 0 12px;padding:4px 16px}
+ol.box li{counter-increment:n;display:flex;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid var(--line)} ol.box li:first-child{border:0}
+ol.box li::before{content:counter(n);color:var(--soft);width:14px;flex:none;font-variant-numeric:tabular-nums}
+ol.box div{flex:1} ol.box b{font-weight:500} ol.box small{display:block;color:var(--soft);font-size:13px;line-height:1.45} ol.box span{color:var(--soft);font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+ul{margin:0 0 10px;padding-left:19px} li{margin:0 0 7px}
+.ex{padding:12px 16px} .ex h3{font-size:15px;font-weight:500;margin:0 0 2px}
+.ar{font:400 20px/1.85 Amiri,"Traditional Arabic","Times New Roman",serif;direction:rtl;text-align:right;margin:4px 0 0}
+.at{color:var(--soft);font-size:13px;margin:0 0 8px} .say{margin:12px 0 0;font-weight:500}
+summary{cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent} summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #b8265f;outline-offset:2px;border-radius:8px}
+.c{margin:0 0 8px} .c>summary{display:flex;justify-content:space-between;padding:12px 16px;font-weight:500} .c small{color:var(--soft);font-weight:400;font-size:13.5px}
+.d{border-top:1px solid var(--line);margin:0 16px} .d summary{padding:10px 0} .d summary b{font-weight:500;display:block} .d summary span{display:block;color:var(--soft);font-size:13.5px;line-height:1.5}
+.d>div{padding:0 0 12px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">Scholars map</a>
+<h1>How the dates are chosen</h1>
+<p>The books sometimes give different dates for the same scholar. The map shows the date from the highest book on this list that gives one. The other dates are a tap away on his card, each with its Arabic and page.</p>
+
+<h2>The order of the books</h2>
+<ol class="box">{{ORDER}}</ol>
+<p class="soft">The number is how often the printed copy stands alone. "1 of 152" means that in 152 cases two or more other books agree on the year a scholar passed away, and this copy has another year once. Slips by copyists and typesetters count too, so it measures the printed copies and is no judgement on the authors.</p>
+
+<h2>Where the order needs help</h2>
+<ul>
+<li>A misprint is passed over. That is a year before the scholar's birth, or outside the chapter where the same book puts him.</li>
+<li>An exact year comes before an approximate one, even if the exact one is in a lower book.</li>
+<li>If one author gives two dates, the map takes the one he prefers. If he prefers neither, it takes the one the next book has.</li>
+<li>If an author says a date is mistaken, a lower book does not bring it back.</li>
+</ul>
+<p>The city where a scholar passed away follows the same order. Two cities of residence are both kept, since a man can live in both.</p>
+<p>Scholars who are only on the hadith list are read from al-Dhahabi alone. Malik, al-Shafi'i, Ahmad, al-Bukhari and Muslim were read separately from five books.</p>
+
+<h2>An example</h2>
+<div class="box ex"><h3>Al-Za'farani passes away, {{YEAR}} AH</h3>{{EXAMPLE}}</div>
+
+<h2>Every date the books differ on</h2>
+<p>{{DATES}} dates, for {{PEOPLE}} scholars. The centuries are Hijri, by the year he passed away.</p>
+{{LIST}}
+<p class="soft" style="margin-top:26px">AI read the books, and a program matched each quote to the text. No scholar has reviewed this page.</p>
+</main>
+</body>
+</html>
