@@ -1,4 +1,5 @@
 # puts the two separate reads side by side.   compare.py          -> source/shafii/read/agree.json and read/diff/dNN.txt, one file per judge
+#                                             compare.py sofar    -> read/sofar.json, a page to look at before the judges are done
 #                                             compare.py settle   -> source/shafii/read/final.json, once the judges' answers are in read/verdict/dNN.json
 import json,re,sys,os,glob,collections
 os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path.insert(0,'shafii'); sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8')
@@ -96,7 +97,10 @@ if __name__=='__main__':
         AG[p],d=compare(A[p],B[p]); n['agreed claims']+=sum(len(AG[p][k]) for k in('born','died','diedCity','homes','seen','stays'))
         if d: NO[p]=d; n.update(k for w,k,c in d)
     print(len(A),'read once',len(both),'twice;',len(NO),'people with a difference',dict(n))
-    if sys.argv[1:]!=['settle']:
+    if sys.argv[1:]==['sofar']:   # a page to look at before the judges are done: what both agree on, then what either one read, the first read alone where there is no second
+        V={f'{p}.{j}':'no' if k in('order','name') and w=='B' or k=='not' and w=='B' else 'yes' if w=='A' or not any(o=='A' and q==k and c2['e']==c['e'] for o,q,c2 in d) else 'no' for p,d in NO.items() for j,(w,k,c) in enumerate(d,1)}
+        F,_=settle(A,B,AG,NO,V); have={x['p'] for x in F}; F+=[x for p,x in A.items() if p not in have]; json.dump(F,open(R+'sofar.json','w',encoding='utf8'),ensure_ascii=False); print(len(F),'people,',len(have),'of them read twice')
+    elif sys.argv[1:]!=['settle']:
         json.dump(AG,open(R+'agree.json','w',encoding='utf8'),ensure_ascii=False); os.makedirs(R+'diff',exist_ok=True); os.makedirs(R+'verdict',exist_ok=True)
         SRC=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(R+'in/b*.txt'))); T={int(m[1]):(m[2],m[3].strip()) for m in re.finditer(r'^--- \[(\d+)\] ([^\n]*)\n(.*?)(?=^---|^===|\Z)',SRC,re.M|re.S)}
         cur='';w=0;f=0;ITEMS={}

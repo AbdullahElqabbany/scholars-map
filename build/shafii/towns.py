@@ -275,5 +275,5 @@ region:india|الهند|al-Hind|76.0,24.0
 region:egypt|مصر|Misr|31.0,30.0'''
 TOWNS={k:(a,e,tuple(map(float,xy.split()[0].split(','))),'~' in xy) for k,a,e,xy in (l.split('|') for l in TOWNS.split('\n'))}
 # places the books name that nobody can point to on a map
-UNKNOWN={'khuj','ash','qaws-karbaghan','bashq','hushrakhwan','dabil','zafar','martan','jubb','alwah','tarum'}
+UNKNOWN={'khuj','ash','qaws-karbaghan','bashq','hushrakhwan','dabil','zafar','martan','jubb','alwah','tarum','zaghul'}
 ALIAS={'mayhanah':'mihana','takrit':'tikrit','jur':'firuzabad','shahrastan':'shahristan','ghandajan':'ghundajan','saragossa':'zaragoza'}

@@ -1,5 +1,5 @@
 # the settled reading -> shafii/index.html and shafii/detail.json, the same map as the first one with a citation beside every fact.
-#   make.py        from source/shafii/read/final.json      make.py first   from the first read alone, to try the page
+#   make.py        from source/shafii/read/final.json      make.py sofar   from compare.py sofar, to look at the page before the reading is finished
 import json,re,sys,os,glob,collections
 os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path[:0]=['shafii','.']; sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8')
 from cities import CITY
@@ -39,19 +39,21 @@ def cites(L):
 book=lambda e:E[e]['b']
 
 # ---------- people ----------
-FIRST=sys.argv[1:]==['first']; L={}
-if FIRST:
-    for f in sorted(glob.glob(R+'out/b*.json')):
-        for x in json.load(open(f,encoding='utf8')): L[x['p']]=x
-else: L={x['p']:x for x in json.load(open(R+'final.json',encoding='utf8'))}
+SOFAR=sys.argv[1:]==['sofar']; L={x['p']:x for x in json.load(open(R+('sofar' if SOFAR else 'final')+'.json',encoding='utf8'))}
 LISTS=('born','died','diedCity','homes','stays','seen','fiqh','knew')
 for p,x in L.items():
     x['es']=[e for e in GROUP[p] if e not in x.get('not',[])]
     for k in LISTS: x.setdefault(k,[])
     for k in('diedCity','homes','stays','seen'):
         for c in x[k]: c['city']=key(c['city'])
-if os.path.exists(R+'doubles.json'):   # one man the program had split in two
-    J=json.load(open(R+'doubles.json')); up={}
+J=json.load(open(R+'doubles.json')) if os.path.exists(R+'doubles.json') else {}
+if SOFAR:   # pairs a reader named, where the years do not speak against it; the rest wait for someone to look
+    from doubles import pairs
+    y=lambda p:{c['y'] for c in L[p]['died']}
+    for (a,b),w in pairs.items():
+        if w=='reader' and a in L and b in L and (not y(a) or not y(b) or y(a)&y(b)): J.setdefault(f'{a}-{b}','same')
+if J:   # one man the program had split in two
+    up={}
     def top(p):
         while p in up: p=up[p]
         return p
@@ -187,6 +189,7 @@ for p,x in sorted(L.items()):
             if s not in onmap and a<=s['from']<=z: items.append(dict(say=s['say'],en=s['en'],q=quote(s)))
         if any(v[0]=='h' for v in ev) and not sure and len(runs)>1: items.append(dict(note='The books give no years here, so the map estimates them.'))
         if c in early and a==FOUNDED[c]: items.append(dict(note=f'{en(c)} was founded about {a} AH, so the map does not show anyone there earlier.'))
+        if not src and C: src=[C['use']]   # a stop that is only the place of passing away
         at=cite(src[0]['e'],src[0]['q']) if src else ''
         S.append([c,a,z+1,int(sure),lab,at]); DD[k]=items
         say=next((onmap[v[1]]['say'] for v in ev if v[0]=='s' and v==r),'')
