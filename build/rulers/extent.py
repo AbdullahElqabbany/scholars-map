@@ -1,4 +1,4 @@
-# the extent of Islam by year -> extent.json: one smooth outline for each span of years, in map units (x = lon*kx, y = -lat)
+# the extent of Islam by year -> extent.json: one smooth area for each span of years, filled faint green under the states, in map units (x = lon*kx, y = -lat)
 # Lands under Muslim rule, and coasts where Muslims had settled towns. Approximate on purpose: whole provinces, joined and rounded.
 # python extent.py   (needs shapely)
 import json,os,re,math
@@ -12,6 +12,7 @@ OWN={'hijaz':(11,),'najd':(11,),'oman':(11,),'yemen':(11,),'damascus':(16,),'fil
  'sicily':(212,484),'ghaznah':(258,)}
 # lands beyond those provinces, (lon, lat); a line with a width is a coast or a road
 MORE=[
+ (11,None,'the coast of Mahrah and Zafar',LineString([(49.5,15.4),(52.2,16.4),(55,17.6),(57.6,19.4),(59,21.5)]),1),
  (200,None,'Zayla\' and Berbera',LineString([(43.2,11.6),(45.1,10.5),(47.5,11.0)]),.7),
  (200,None,'the Lamu coast',LineString([(42.5,-.6),(41.2,-1.9),(40.2,-2.9)]),.7),
  (400,None,'the coast from Mogadishu to Kilwa',LineString([(47.5,11.0),(50.6,11.4),(50.2,8.5),(48.2,5.0),(45.4,2.1),(42.5,-.6),(40.1,-3.1),(38.9,-6.2),(39.5,-9.0),(40.4,-11.0)]),.75),
@@ -38,9 +39,9 @@ def prov(u):
 flat=lambda g:type(g)([(x*KX,-y) for x,y in (g.exterior.coords if g.geom_type=='Polygon' else g.coords)])
 L=[(v[0],v[1] if len(v)>1 else None,prov(u)) for u,v in OWN.items()]+[(a,z,flat(g).buffer(w) if w else flat(g).buffer(0)) for a,z,_,g,w in MORE]
 def outline(y):
-    U=unary_union([g for a,z,g in L if a<=y and (z is None or y<z)])
-    # join what nearly touches, step a little way out to sea, round the corners, drop the holes
-    U=U.buffer(1.5,quad_segs=6).buffer(-1.5,quad_segs=6).buffer(.9,quad_segs=6).buffer(-1.5,quad_segs=6).buffer(1.05,quad_segs=6)
+    A=U=unary_union([g for a,z,g in L if a<=y and (z is None or y<z)])
+    # join what nearly touches, round the corners, drop the holes. It keeps to the edge of the provinces, so no green shows around a state (the page covers what lies over the sea)
+    U=U.buffer(1.5,quad_segs=6).buffer(-2.1,quad_segs=6).buffer(.7,quad_segs=6)|A.buffer(.04,quad_segs=2)
     G=[Polygon(p.exterior) for p in (U.geoms if U.geom_type=='MultiPolygon' else [U])]
     out=[]
     for p in unary_union(G).geoms if unary_union(G).geom_type=='MultiPolygon' else [unary_union(G)]:

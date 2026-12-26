@@ -4,7 +4,7 @@
    "i": "path:shadhili",
    "n": "Shadhiliyyah",
    "a": "الطريقة الشاذلية",
-   "u": "shadhili shadhiliyya shadhiliya shadiliya shazili shazuli chadhili chadiliya sufi path tariqa tariqah silsila order tasawwuf",
+   "u": "darqawi darqawiyya alawi alawiyya shadhili shadhiliyya shadhiliya shadiliya shazili shazuli chadhili chadiliya sufi path tariqa tariqah silsila order tasawwuf",
    "o": "From Alexandria to the Maghrib, Yemen, Sham and Istanbul",
    "path": 1,
    "s": [
@@ -137,20 +137,65 @@
     [
      "acre",
      1266,
-     1291,
+     1284,
      1,
      "1266",
      13,
      "'Ali al-Yashruti"
     ],
     [
+     "karkar",
+     1284,
+     1291,
+     0,
+     "d. 1284",
+     12,
+     "Muhammad ibn Qaddur al-Wakili"
+    ],
+    [
      "istanbul",
      1291,
-     1317,
+     1327,
      1,
      "about 1291",
      13,
      "Muhammad Zafir al-Madani, his son"
+    ],
+    [
+     "mustaghanim",
+     1327,
+     1353,
+     1,
+     "d. 1327",
+     15,
+     "Muhammad al-Buzidi"
+    ],
+    [
+     "mustaghanim",
+     1353,
+     1381,
+     1,
+     "d. 1353",
+     17,
+     "Ahmad al-'Alawi"
+    ],
+    [
+     "damascus",
+     1381,
+     1425,
+     1,
+     "d. 1381",
+     18,
+     "Muhammad al-Hashimi"
+    ],
+    [
+     "damascus",
+     1425,
+     1426,
+     1,
+     "d. 1425",
+     19,
+     "'Abd al-Rahman al-Shaghuri"
     ]
    ],
    "l": [
@@ -166,12 +211,17 @@
     "'Ali ibn 'Umar al-Qurashi takes it to Mocha in Yemen.",
     "Imam al-Jazuli, author of Dala'il al-Khayrat, revives it in the far Maghrib.",
     "Ahmad Zarruq of Fez, a scholar of fiqh and tasawwuf, passes away at Misratah.",
-    "Al-'Arabi al-Darqawi teaches it in the hills north of Fez.",
+    "Al-'Arabi al-Darqawi teaches it north of Fez. The Darqawiyyah branch comes from him.",
     "Muhammad Hasan Zafir al-Madani spreads it from Madinah, and most of all in Tripoli.",
     "'Ali al-Yashruti of Bizerte brings it to Akka in Palestine.",
-    "Muhammad Zafir, son of al-Madani, teaches it in Istanbul."
+    "Muhammad ibn Qaddur al-Wakili teaches it on Jabal Karkar, in the eastern Rif.",
+    "Muhammad Zafir, son of al-Madani, teaches it in Istanbul.",
+    "His student Muhammad al-Buzidi brings it home to Mustaghanim.",
+    "Shaykh Ahmad al-'Alawi takes it from al-Buzidi, and teaches it in Mustaghanim.",
+    "Muhammad al-Hashimi of Tilimsan, authorised by al-'Alawi, teaches it in Damascus.",
+    "Shaykh 'Abd al-Rahman al-Shaghuri, al-Hashimi's student, carries it on in Damascus."
    ],
-   "e": "The map stops here, about 1300 AH. May Allah have mercy on them all."
+   "e": "The map stops here, in 1425 AH. May Allah have mercy on them all."
   },
   {
    "i": "path:qadiri",
@@ -794,6 +844,17 @@
    ],
    "15": [
     {
+     "note": "Two shaykhs stand between them, Abu Ya'za al-Mahaji and Muhammad ibn 'Abd al-Qadir al-Basha, and both took it from al-Darqawi. This is the chain Shaykh Ahmad al-'Alawi gives for himself in Irshad al-Raghibin, as Shaykh Nuh Keller quotes it."
+    },
+    {
+     "note": "The year is from the life of al-Buzidi kept by the 'Alawi path. Another account gives 1301."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "16": [
+    {
      "q": [
       {
        "ar": "أخذ عنه ابنه الشيخ محمد ظافر",
@@ -811,6 +872,38 @@
      ],
      "en": "[He came again in 1291,] and after that Sultan 'Abd al-Hamid did not permit him to leave Istanbul, out of his great love for him.",
      "note": "The books differ on the year he passed away: 1315, 1321 or about 1325."
+    }
+   ],
+   "17": [
+    {
+     "note": "Shaykh Ahmad al-'Alawi names Ibn Qaddur as his shaykh in the same chain."
+    },
+    {
+     "note": "He met his shaykh on Jabal Karkar, came home about 1291, and passed away on 10 Shawwal 1327, as his life kept by the 'Alawi path says."
+    }
+   ],
+   "18": [
+    {
+     "note": "In the same chain he says of al-Buzidi: \"he taught us, and he authorised us.\""
+    },
+    {
+     "note": "Al-A'lam, vol. 1, p. 258, says that he was born and passed away in Mustaghanim, and gives the year."
+    }
+   ],
+   "19": [
+    {
+     "note": "He came to Sham in 1329 with his shaykh Muhammad ibn Yallis, who also took from al-Buzidi. Al-'Alawi authorised him in 1350, when he passed through Damascus on his way to Hajj. He passed away on 12 Rajab 1381. This is from Tarikh 'Ulama' Dimashq, as quoted on tarajm.com."
+    },
+    {
+     "note": "Others put the meeting in 1348."
+    }
+   ],
+   "20": [
+    {
+     "note": "He kept to the lessons of al-Hashimi for nearly thirty years and took the path from him. His written authorisation to guide others came through Muhammad Sa'id al-Kurdi, whom al-Hashimi had authorised."
+    },
+    {
+     "note": "He passed away on 20 Rabi' II 1425 and is buried in Damascus. This is from his life kept by the 'Alawi path, and from Shaykh Nuh Keller, his student."
     }
    ]
   },

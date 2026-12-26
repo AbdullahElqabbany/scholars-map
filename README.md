@@ -10,9 +10,9 @@ A dated stop has its year in the source. A home without years is placed by estim
 
 The three paths of tasawwuf (Shadhiliyyah, Qadiriyyah, Naqshbandiyyah) have their own sources, shown with each stop. A solid line joins a student to his teacher. A dotted line passes over shaykhs who are not shown.
 
-The green dotted line is drawn by hand from general history, and is only a rough picture of how far Islam had reached in a year.
+The faint green land is drawn by hand from general history, and is only a rough picture of how far Islam had reached in a year.
 
-The coloured lands are approximate: a whole province takes the colour of the state that held most of it, and small states are left plain. About half of the dates in the table were checked against a source.
+The coloured lands are approximate: a whole province takes the colour of the state that held most of it, and small states are left in the plain green. About half of the dates in the table were checked against a source.
 
 ## Changing something
 
@@ -25,7 +25,7 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 | `build/cities.py`, `build/extra.py` | city names, extra places, spellings to join |
 | `build/rulers/table.py` | who governed each province, by year; `corrections.json` lists what was fixed and the source |
 | `build/rulers/shapes.json` | the province shapes, made once by `shapes.py` from al-Thurayya's places and regions |
-| `build/rulers/extent.py` | the green dotted line, by year; it needs shapely and writes `extent.json` |
+| `build/rulers/extent.py` | the green land, by year; it needs shapely and writes `extent.json` |
 | `build/geo.json` | coastline, lakes and rivers; the coastline is made by `coast.py` from Natural Earth 1:50m |
 | `build/template.html` | the page |
 

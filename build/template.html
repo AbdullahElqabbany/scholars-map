@@ -39,7 +39,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 .realm{position:absolute;left:0;top:0;white-space:pre;text-align:center;font-size:13px;line-height:17px;letter-spacing:.07em;color:#6a7467;pointer-events:none;opacity:0;transition:opacity .4s}
 .realm.in{opacity:1}
 #rule[aria-pressed=true]{background:var(--ink);color:#fff}
-#extent path{fill:none;stroke:#5ea877;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:.1 6.4;vector-effect:non-scaling-stroke;opacity:0;transition:opacity .8s} #extent path.in{opacity:.85}
+#extent path{fill:#dcebd8;fill-rule:evenodd;opacity:0;transition:opacity .9s} #extent path.in{opacity:1}
 #lakes{fill:var(--sea);stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke}
 #rivers{fill:none;stroke:var(--river);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .city{position:absolute;left:0;top:0;display:block;width:0;height:0}
@@ -69,6 +69,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 .ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 #card.left{right:auto;left:16px}
 #card{position:absolute;right:16px;top:64px;width:300px;max-height:calc(100% - 64px - 116px);display:flex;flex-direction:column;background:var(--paper);border-radius:14px;box-shadow:0 2px 16px #12303f26;z-index:6;overflow:hidden}
+#grab{display:none}
 #chead{padding:14px 16px 10px;position:relative}
 #chead h2{font-size:17px;line-height:1.3;font-weight:600;margin:0;padding-right:34px}
 #chead h2 .ar{font-weight:400;color:var(--soft);margin-inline-start:8px;font-size:19px;line-height:1}
@@ -115,9 +116,10 @@ dialog::backdrop{background:#12303f66}
 dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;margin:16px 0 4px} dialog p{margin:0 0 9px}
 .done{background:var(--ink);color:#fff;border-radius:20px;padding:8px 18px;margin-top:8px}
 @media (max-width:760px) and (min-height:481px){
- #extent path{stroke-width:2;stroke-dasharray:.1 5.4}
  #top{padding:10px 12px}
- #card.left{left:0;right:0} #card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;position:relative;flex:none}
+ #card.left{left:0;right:0} #card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;position:relative;flex:none} #card.trip{max-height:36%}
+ #grab{display:block;position:relative;flex:none;height:18px;width:100%;touch-action:none} #grab::before{content:"";position:absolute;left:50%;top:8px;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:#cbd7da}
+ #chead{padding-top:2px;touch-action:none} #shut{top:-7px} #card.low #cbody,#card.low #chead p,#card.low .back{display:none}
  #bar{grid-template-columns:auto 1fr;gap:4px 12px;padding:9px 16px calc(9px + env(safe-area-inset-bottom)) 14px}
  #track{grid-column:1/-1} #play{width:42px;height:42px} #year b{font-size:22px} #year{display:flex;align-items:baseline;gap:8px}
  .city span{font-size:12px;line-height:16px} .realm{font-size:11.5px;line-height:15px;letter-spacing:.05em}
@@ -125,7 +127,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
 }
 /* fingers need more room than a mouse */
 @media (pointer:coarse){
- .ic{width:42px;height:42px} #shut{width:42px;height:42px;right:4px;top:5px} .row,.more{padding-top:10px;padding-bottom:10px} .back{padding:8px 12px 8px 0;margin:-8px 0 0}
+ .ic{width:42px;height:42px} #shut{width:42px;height:42px;right:4px} .row,.more{padding-top:10px;padding-bottom:10px} .back{padding:8px 12px 8px 0;margin:-8px 0 0}
  .city::before{left:-18px;top:-18px;width:36px;height:36px} #rail,#slide{height:34px} #rail::before,#life{top:15px}
  #slide::-webkit-slider-runnable-track{height:34px} #slide::-webkit-slider-thumb{width:28px;height:28px;border-width:8px;margin-top:3px} #whole{padding:10px 18px;border-radius:22px}
 }
@@ -140,7 +142,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
 </head>
 <body>
 <main id="map">
- <svg id="base" aria-hidden="true"><g id="geo"><path id="land"/><g id="tints" hidden></g><path id="sea" hidden/><path id="lakes"/><path id="rivers"/><g id="extent"></g></g></svg>
+ <svg id="base" aria-hidden="true"><g id="geo"><path id="land"/><g id="extent"></g><g id="tints" hidden></g><path id="sea" hidden/><path id="lakes"/><path id="rivers"/></g></svg>
  <div id="realms" aria-hidden="true"></div>
  <div id="cities"></div>
  <svg id="over" aria-hidden="true"><g id="way"></g><g id="traces"></g><circle id="me" r="8" cx="-50"/></svg>
@@ -149,7 +151,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
  <div id="seek" hidden><input id="q" type="search" placeholder="Scholar, city or path" autocomplete="off" aria-label="Search for a scholar, a city or a path"><div id="hits"></div></div>
  <button id="whole" hidden>Whole map</button>
 </main>
-<aside id="card" hidden aria-label="Details"><div id="chead"></div><div id="cbody"></div></aside>
+<aside id="card" hidden aria-label="Details"><button id="grab" aria-label="Show less" aria-expanded="true"></button><div id="chead"></div><div id="cbody"></div></aside>
 <footer id="bar"><button id="play" aria-label="Play"></button><div id="year"><b></b><small></small></div><div id="track"><p id="line"></p><div id="rail"><i id="life" hidden></i><input id="slide" type="range" min="11" max="748" step="1" aria-label="Year"></div></div></footer>
 <dialog id="about"><h2 tabindex="-1">About this map</h2>
 <p>Each circle is a city with hadith scholars living in that year. A bigger circle means more of them. Move the year, press play, or tap a city, then a name. Move or zoom the map freely, and the Whole map button zooms back out. While a city is open, the red bar runs from its first scholar to its last, and play shows who arrives and leaves. A hollow dot is a move without a stated year.</p>
@@ -157,11 +159,11 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
 <h3>What is stated and what is estimated</h3>
 <p>The book usually gives a home city and a year of passing away, and seldom the years of a journey. A row with a year is stated in the source. A row marked undated is placed by estimate: a scholar counts from the age of about 20, or for 40 years before passing away when no birth year is given, and two homes share that time equally. On a journey the arrows show the direction of travel. Solid lines lead to dated stops, dotted lines to estimated ones.</p>
 <h3>The three paths</h3>
-<p>The search opens with three paths of tasawwuf: the Shadhiliyyah, the Qadiriyyah and the Naqshbandiyyah. Each begins with the shaykh it is named after, and shows some of those who carried it to other lands, up to about 1300 AH. A solid line joins a student to his teacher. A dotted line passes over shaykhs who are not shown. "d." marks the year of passing away.</p>
-<h3>The green dotted line</h3>
-<p>It shows roughly how far Islam had reached in that year: lands under Muslim rule, and coasts where Muslims had settled. Drag the map up to follow it down the coast of East Africa. The crown button hides it together with the colours, and it is hidden while a scholar or a path is open.</p>
+<p>The search opens with three paths of tasawwuf: the Shadhiliyyah, the Qadiriyyah and the Naqshbandiyyah. Each begins with the shaykh it is named after, and shows some of those who carried it to other lands, up to about 1300 AH. The Shadhiliyyah is followed further, through the Darqawi line to Shaykh 'Abd al-Rahman al-Shaghuri in Damascus. A solid line joins a student to his teacher. A dotted line passes over shaykhs who are not shown. "d." marks the year of passing away.</p>
+<h3>The green land</h3>
+<p>The faint green shows roughly how far Islam had reached in that year: lands under Muslim rule, and coasts where Muslims had settled. The large states are drawn over it in other colours. Drag the map up to follow it down the coast of East Africa. The crown button hides it together with the states, and it is hidden while a path is open.</p>
 <div id="ruled" hidden><h3>Who ruled</h3>
-<p>The colours show the large states of that year, and the crown button hides them. The borders are approximate: a whole province takes the colour of the state that held most of it, and small states are left plain. The colour shows who governed, so Iraq under the Buyids and Seljuks has their name, though the Abbasid caliph was still in Baghdad.</p></div>
+<p>The colours show the large states of that year, and the crown button hides them. The borders are approximate: a whole province takes the colour of the state that held most of it, and small states are left in the plain green. The colour shows who governed, so Iraq under the Buyids and Seljuks has their name, though the Abbasid caliph was still in Baghdad.</p></div>
 <h3>Please check before relying on it</h3>
 <p>The Arabic was read and translated with AI, and no scholar has reviewed it yet. Tap any row to see the Arabic sentence with its volume and page.</p>
 <p>Most city positions are from <a href="https://althurayya.github.io/">al-Thurayya</a>, book texts from <a href="https://openiti.org/">OpenITI</a>, coastlines from Natural Earth.</p>
@@ -215,14 +217,14 @@ function home(){const b=full(),s=small.matches,l=s?6:22,r=l+(sel?.k==='path'&&!s
 const least=()=>home().k;
 // the map can be moved as far as the edges of the home view, and a little further once zoomed in, so a city at the edge can clear the card
 // far = the reader is moving the map, and may follow East Africa further south
-const hold=(c,far)=>{const b=box(),H=full().h,h=home(),more=40*(1-h.k/c.k),x0=-h.x/h.k-more,x1=(b.w-h.x)/h.k+more,y0=-h.y/h.k-more/2,y1=Math.max((H-h.y)/h.k,far&&sel?.k!=='path'?SOUTH:-99)+more/2;return{k:c.k,x:Math.min(-x0*c.k,Math.max(b.w-x1*c.k,c.x)),y:Math.min(-y0*c.k,Math.max(b.h-y1*c.k,c.y))}};
+const hold=(c,far)=>{const b=box(),H=full().h+(small.matches&&trip()?b.h*.27:0),h=home(),more=40*(1-h.k/c.k),x0=-h.x/h.k-more,x1=(b.w-h.x)/h.k+more,y0=-h.y/h.k-more/2,y1=Math.max((H-h.y)/h.k,far&&sel?.k!=='path'?SOUTH:-99)+more/2;return{k:c.k,x:Math.min(-x0*c.k,Math.max(b.w-x1*c.k,c.x)),y:Math.min(-y0*c.k,Math.max(b.h-y1*c.k,c.y))}};
 let rows_=0;
 function fit([x0,y0,x1,y1],maxK){const b=box(),s=small.matches;b.h-=Math.max(0,rows_-$('#line').offsetHeight);const side=sel&&!s?336:0,l=s?30:60+(left?side:0),r=s?44:70+(left?0:side),tp=s?64:72,bt=s?34:54,w=Math.max(60,b.w-l-r),h=Math.max(60,b.h-tp-bt);
  const k=Math.max(least(),Math.min(maxK,w/Math.max(1,x1-x0),h/Math.max(1,y1-y0)));return hold({k,x:l+w/2-(x0+x1)/2*k,y:tp+h/2-(y0+y1)/2*k})}
 // opening a city leaves the map where it is; only a scholar's route is framed. own = the view the reader chose by dragging or zooming, null = home
 let own=null,far_=false,left=false,lift=0,rise=0;
 function goal(){const m=small.matches;
- if(!far_)if(trip()){const L=[...new Set(trip().s.map(s=>s[0]))].map(k=>C[k]);return fit([Math.min(...L.map(c=>c.x)),Math.min(...L.map(c=>c.y)),Math.max(...L.map(c=>c.x)),Math.max(...L.map(c=>c.y))],m?26:38)}
+ if(!far_&&trip()){const L=[...new Set(trip().s.map(s=>s[0]))].map(k=>C[k]);return fit([Math.min(...L.map(c=>c.x)),Math.min(...L.map(c=>c.y)),Math.max(...L.map(c=>c.x)),Math.max(...L.map(c=>c.y))],m?26:38)}
  const v=own?hold({...own,k:Math.max(least(),own.k)},1):home();if(m&&sel?.k==='city'){rise=Math.max(rise,v.y+C[sel.id].y*v.k+30-box().h);if(glide||still.matches)lift=rise;v.y-=lift}return v}
 // the card moves to the other side when it would cover the open city
 function side(){const b=box(),c=sel?.k==='city'&&!small.matches&&C[sel.id];if(!sel)left=false;if(c){const g=goal(),x=g.x+c.x*g.k,R=x>b.w-356,L=x<356;if(left?L&&!R:R)left=!left}$('#card').classList.toggle('left',left)}
@@ -249,15 +251,15 @@ function realms(X,Yy,b,used){const key=[Y(),cam.k,cam.x,cam.y,ruled,b.w,b.h,sel?
   if(put){got.push(put[1]);on.add(k);const fresh=o.at!==put[0].id;o.at=put[0].id;if(fresh&&o.e.classList.contains('in')){o.e.style.transition='none';o.e.classList.remove('in');o.e.offsetWidth;o.e.style.transition=''}o.e.style.transform=`translate(${(put[0].x-o.w/2).toFixed(1)}px,${(put[0].y-h/2).toFixed(1)}px)`}}
  for(const k in realm)realm[k].e.classList.toggle('in',on.has(k))}
 
-/* ---------- how far Islam had reached: one dotted line, hidden with the tints and while a route is open ---------- */
+/* ---------- how far Islam had reached: a faint green under the states, hidden with them and while a path is open ---------- */
 const EX=JSON.parse($('#extdata').textContent);let edge_=-1;const edges={};
-function extent(){let i=-1;if(ruled&&!trip())while(i+1<EX.length&&EX[i+1][0]<=Y())i++;if(i===edge_)return;const first=edge_<0&&!Object.keys(edges).length;edges[edge_]?.classList.remove('in');const old=edge_;edge_=i;setTimeout(()=>{if(edge_!==old&&edges[old]){edges[old].remove();delete edges[old]}},900);
+function extent(){let i=-1;if(ruled&&sel?.k!=='path')while(i+1<EX.length&&EX[i+1][0]<=Y())i++;if(i===edge_)return;const first=edge_<0&&!Object.keys(edges).length;edges[edge_]?.classList.remove('in');const old=edge_;edge_=i;setTimeout(()=>{if(edge_!==old&&edges[old]){edges[old].remove();delete edges[old]}},900);
  if(i<0)return;if(!edges[i]){edges[i]=nu('path',{d:EX[i][1]});$('#extent').append(edges[i]);if(!first)getComputedStyle(edges[i]).opacity}edges[i].classList.add('in')}
 
 /* ---------- drawing ---------- */
 // touch areas overlap when the whole world is in view, so a tap goes to the name it lands on, else to the nearest dot
 const tapped=(cx,cy)=>{const m=$('#map').getBoundingClientRect(),x=cx-m.left,y=cy-m.top;let best=null;for(const k in ce){const o=ce[k];if(o.e.hidden||o.e.classList.contains('under'))continue;const c=C[k],dx=x-cam.x-c.x*cam.k,dy=y-cam.y-c.y*cam.k,l=parseFloat(o.s.style.left),u=parseFloat(o.s.style.top),on=o.e.classList.contains('named')&&dx>l-3&&dx<l+o.w+3&&dy>u-3&&dy<u+19,d=on?-1:Math.max(0,Math.hypot(dx,dy)-o.r);if(d<22&&(!best||d<best.d||d===best.d&&o.r>best.r))best={k,d,r:o.r}}return best};
-const openCity=k=>{const w=sel?.k==='path'&&W.get(sel.id);if(!w)return pick_(k);const L=w.s.map((_,i)=>i).filter(i=>w.s[i][0]===k),now=idx(w,t),i=L.find(i=>i>now)??L[0];if(i==null)return;stop();t=w.s[i][1];open=i;travel(w,i);show(w,$('#cbody'));draw();$('#cbody .now')?.scrollIntoView({block:'nearest'})};
+const openCity=k=>{const w=sel?.k==='path'&&W.get(sel.id);if(!w)return pick_(k);const L=w.s.map((_,i)=>i).filter(i=>w.s[i][0]===k),now=idx(w,t),i=L.find(i=>i>now)??L[0];if(i==null)return;stop();lower(false);t=w.s[i][1];open=i;travel(w,i);show(w,$('#cbody'));draw();$('#cbody .now')?.scrollIntoView({block:'nearest'})};
 const pick_=k=>choose(sel?.k==='city'&&sel.id===k?null:{k:'city',id:k});
 const ce={};for(const k in C){const e=el('button','city');e.append(el('i'),el('span','',C[k].en));e.setAttribute('aria-label',C[k].en);e.onclick=v=>openCity(v.detail&&tapped(v.clientX,v.clientY)?.k||k);e.hidden=true;$('#cities').append(e);ce[k]={e,i:e.firstChild,s:e.lastChild,r:0,w:0}}
 // a town with one scholar is a speck; from two up the area follows the number
@@ -278,11 +280,12 @@ function frame(now){raf=0;let more=false;if(!glide&&rise>lift){lift=rise-lift<.4
   if(Math.abs(o.r-want)>.15){o.r+=(want-o.r)*(still.matches||glide===null&&!playing&&o.r===0?1:.2);more=true}else o.r=want;
   if(o.r<.4){if(!o.e.hidden)o.e.hidden=true;continue}
   o.e.hidden=false;const x=X(c.x),y=Yy(c.y);o.e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;o.i.style.width=o.i.style.height=2*o.r+'px';o.e.style.zIndex=Math.round(400-o.r*8);list.push([k,o,x,y,man?0:m[k]?.length||0])}
- // names: only the biggest few, and never one on top of another
+ // names: only the biggest few, and never one on top of another. On a path they also take the side with the fewest lines
  list.sort((a,b)=>(b[0]===sel?.id)-(a[0]===sel?.id)||b[4]-a[4]);
  const zoom=cam.k/goalK(),most=man?99:Math.round((small.matches?4:7)*Math.max(1,zoom)**1.6),hit=(q,u)=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1],used=list.map(([k,o,x,y,c])=>[x-o.r-1,y-o.r-1,x+o.r+1,y+o.r+1,o,!man&&c<2&&k!==sel?.id,c]),cover=[$('#top h1'),$('#top div')].map(e=>{const r=e.getBoundingClientRect(),q=$('#map').getBoundingClientRect();return[r.left-q.left-4,r.top-q.top-4,r.right-q.left+4,r.bottom-q.top+4]}).concat(lay(man,X,Yy));let n=0;
- for(const[k,o,x,y,c]of list){o.w=o.w||o.s.offsetWidth;const h=small.matches?16:18,on=x>4&&x<b.w-4&&y>4&&y<b.h-4;let ok=null;
-  if(on&&n<most)for(const over of o===list[0][1]&&!man?[0,1,2]:[0,1]){for(const[dx,dy]of[[-o.w/2,o.r+2],[o.r+5,-h/2],[-o.r-5-o.w,-h/2],[-o.w/2,-o.r-2-h],[-o.w*.85,o.r+1],[-o.w*.15,o.r+1],[-o.w*.85,-o.r-1-h],[-o.w*.15,-o.r-1-h]]){const q=[x+dx,y+dy,x+dx+o.w,y+dy+h];if(q[0]>2&&q[2]<b.w-2&&q[1]>2&&q[3]<b.h-2&&![...used,...cover].some(u=>u[4]!==o&&!(over&&u[5])&&!(over>1&&(k===sel?.id||u[6]<c/2))&&hit(q,u))){ok=[dx,dy,q];break}}if(ok)break}
+ for(const[k,o,x,y,c]of list){o.w=o.w||o.s.offsetWidth;const h=small.matches?16:18,on=x>4&&x<b.w-4&&y>4&&y<b.h-4;let ok=null,best=1/0;
+  if(on&&n<most)for(const over of o===list[0][1]&&!man?[0,1,2]:[0,1]){for(const[dx,dy]of[[-o.w/2,o.r+2],[o.r+5,-h/2],[-o.r-5-o.w,-h/2],[-o.w/2,-o.r-2-h],[-o.w*.85,o.r+1],[-o.w*.15,o.r+1],[-o.w*.85,-o.r-1-h],[-o.w*.15,-o.r-1-h]]){const q=[x+dx,y+dy,x+dx+o.w,y+dy+h];if(q[0]>2&&q[2]<b.w-2&&q[1]>2&&q[3]<b.h-2&&![...used,...cover].some(u=>u[4]!==o&&!(over&&u[5])&&!(over>1&&(k===sel?.id||u[6]<c/2))&&hit(q,u))){if(!man?.path){ok=[dx,dy,q];break}
+    const f=road.pts.filter(c=>c[0]>q[0]&&c[0]<q[2]&&c[1]>q[1]+2&&c[1]<q[3]-2).length;if(f<best){best=f;ok=[dx,dy,q]}if(!f)break}}if(ok)break}
   if(ok){n++;used.push(ok[2])}o.e.classList.toggle('named',!!ok);const d=ok||[-o.w/2,o.r+2];o.s.style.left=d[0].toFixed(1)+'px';o.s.style.top=d[1].toFixed(1)+'px';o.e.classList.toggle('on',sel?.k==='city'&&sel.id===k);o.e.classList.toggle('one',!man&&(m[k]?.length||0)<2)}
  // the name of a big city may lie over a one-scholar town; that town steps back until there is room
  const words=used.slice(list.length);list.forEach(([,o],i)=>o.e.classList.toggle('under',!man&&words.some(q=>hit(q,used[i]))));
@@ -302,11 +305,11 @@ let road=null,heads=[];
 function lay(p,X,Yy){const g=$('#way');if(road?.p!==p){g.replaceChildren();road=null;heads=[];if(p){road={p,at:'',legs:[],seen:(p.v||[]).map(k=>({c:C[k],e:nu('circle',{class:'seen',r:3.4})}))};
    p.s.forEach((s,i)=>{const o=p.s[from(p,i)];if(!o||o[0]===s[0])return;const id=o[0]+'>'+s[0];let l=road.legs.find(l=>l.id===id);if(!l){l={id,n:[],a:C[o[0]],b:C[s[0]],g:nu('g'),e:nu('path',{class:'leg'}),h:[]};l.g.classList.toggle('guess',!s[3]);l.g.append(l.e);road.legs.push(l)}l.n.push(i)});
    g.append(...road.seen.map(o=>o.e),...road.legs.map(l=>l.g))}}
- if(!road)return heads;const at=[cam.k,cam.x,cam.y]+'';if(at===road.at)return heads;road.at=at;heads=[];const dots=[...new Set(p.s.map(s=>s[0]))].map(k=>[X(C[k].x),Yy(C[k].y)]);
+ if(!road)return heads;const at=[cam.k,cam.x,cam.y]+'';if(at===road.at)return heads;road.at=at;road.pts=[];heads=[];const dots=[...new Set(p.s.map(s=>s[0]))].map(k=>[X(C[k].x),Yy(C[k].y)]);
  for(const o of road.seen){o.e.setAttribute('cx',X(o.c.x).toFixed(1));o.e.setAttribute('cy',Yy(o.c.y).toFixed(1))}
  for(const l of road.legs){const q=bend(l.a,l.b),A=[X(l.a.x),Yy(l.a.y)],B=[X(l.b.x),Yy(l.b.y)],Q=[X(q[0]),Yy(q[1])];l.e.setAttribute('d',`M${A[0].toFixed(1)} ${A[1].toFixed(1)}Q${Q[0].toFixed(1)} ${Q[1].toFixed(1)} ${B[0].toFixed(1)} ${B[1].toFixed(1)}`);
   const N=24,on=e=>{const v=1-e;return[v*v*A[0]+2*v*e*Q[0]+e*e*B[0],v*v*A[1]+2*v*e*Q[1]+e*e*B[1]]},D_=[0];for(let i=1,o=A;i<=N;i++){const c=on(i/N);D_.push(D_[i-1]+Math.hypot(c[0]-o[0],c[1]-o[1]));o=c}
-  const len=D_[N],n=len<30?0:Math.min(4,Math.max(1,Math.round((len-20)/120)));while(l.h.length<n){const e=nu('path',{class:'head',d:'M6 0-4-4.8-2 0-4 4.8Z'});l.h.push(e);l.g.append(e)}while(l.h.length>n)l.h.pop().remove();
+  const len=D_[N];if(p.path)for(let i=1,m=Math.ceil(len/7);i<m;i++)road.pts.push(on(i/m));const n=len<30?0:Math.min(4,Math.max(1,Math.round((len-20)/120)));while(l.h.length<n){const e=nu('path',{class:'head',d:'M6 0-4-4.8-2 0-4 4.8Z'});l.h.push(e);l.g.append(e)}while(l.h.length>n)l.h.pop().remove();
   // a single arrow sits past the middle, so the arrows there and back do not meet; one that would touch a city moves along the line
   const spot=d=>{let k=1;while(D_[k]<d)k++;const u=(k-1+(d-D_[k-1])/(D_[k]-D_[k-1]))/N;return[u,...on(u)]};
   l.h.forEach((e,i)=>{const d=n===1?len*.58:12+(len-24)*(i+.62)/n;let c=null;for(const o of[0,12,-12,24,-24]){if(d+o<9||d+o>len-9)continue;const q=spot(d+o),gap=Math.min(...dots.map(c=>Math.hypot(c[0]-q[1],c[1]-q[2])));if(!c||gap>c[3])c=[...q,gap];if(gap>15)break}
@@ -346,15 +349,18 @@ function flowRows(){const L=lastOf(sel.id,Y()),now=performance.now();return L.ma
 /* ---------- the card ---------- */
 const X_='<svg viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12"/></svg>';
 // play goes on through every change of view; near the end of what was opened it rests, so it does not jump back to the start
-function choose(s,y){const on=playing;stop();hop=null;if(s?.k==='path'&&sel?.k!=='path')kept_=t;if(sel?.k==='path'&&s?.k!=='path')t=kept_;sel=s;open=null;all=false;lift=rise=0;if(y!=null)t=y;else if(trip()){const p=trip();if(p.path||t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}if(s)t=within(t);card();room();draw();aim();if(s?.k==='path'&&y!=null)$('#cbody .now')?.scrollIntoView({block:'nearest'});if(on&&t<limits()[1]-2)play()}
+function choose(s,y){const on=playing;stop();hop=null;if(s?.k==='path'&&sel?.k!=='path')kept_=t;if(sel?.k==='path'&&s?.k!=='path')t=kept_;if(!s&&small.matches&&own&&own.k<=least()*1.02)own=null;sel=s;open=null;all=false;lift=rise=0;if(y!=null)t=y;else if(trip()){const p=trip();if(p.path||t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}if(s)t=within(t);card();room();draw();aim();if(s?.k==='path'&&y!=null)$('#cbody .now')?.scrollIntoView({block:'nearest'});if(on&&t<limits()[1]-2)play()}
 // the paths run past the last year of the map, so closing one brings back the year from before
 let kept_=t;
 let all=false,last='';
+// on a phone the card can be pulled down to its title, and it steps aside by itself when a route plays or the reader moves the map
+let low=false;const lowered=()=>{$('#card').classList.toggle('low',low);$('#grab').setAttribute('aria-expanded',!low);$('#grab').setAttribute('aria-label',low?'Show more':'Show less')};
+function lower(v){const c=$('#card');v=!!(v&&small.matches&&sel);if(v===low)return;const h=c.offsetHeight;low=v;lowered();if(!still.matches)c.animate?.([{transform:`translateY(${c.offsetHeight-h}px)`},{transform:'none'}],{duration:240,easing:'ease-out'});if(!moved)glide={from:cam||goal(),t0:performance.now()};if(!v)$('#cbody .now')?.scrollIntoView({block:'nearest'});kick()}
 const rest=p=>p.path?p.e:`${p.n} passes away${C[p.dc]?' in '+C[p.dc].en:''}. ${p.co?'May Allah be pleased with '+(p.f?'her':'him'):'May Allah have mercy on '+(p.f?'her':'him')}.`;
 // on a phone a route is framed as if its longest caption were already showing, so the map stays still while it plays
 function room(){const l=$('#line'),p=small.matches&&trip();rows_=0;if(!p)return;const was=l.textContent;let h=0;for(const x of [...p.l,rest(p)]){l.textContent=x;h=Math.max(h,l.offsetHeight)}l.textContent=was;rows_=h}
 const yrs=p=>(p.b>0?`${p.ba?'about ':''}${p.b} to `:'Passed away ')+(p.da?'about ':'')+p.d+' AH';
-function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!sel;last='';$('#rule').style.visibility=sel?.k==='path'?'hidden':'';if(!sel)return;h.replaceChildren();b.replaceChildren();b.scrollTop=0;
+function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!sel;box_.classList.toggle('trip',!!trip());low=false;lowered();last='';$('#rule').style.visibility=sel?.k==='path'?'hidden':'';if(!sel)return;h.replaceChildren();b.replaceChildren();b.scrollTop=0;
  const x=el('button');x.id='shut';x.setAttribute('aria-label','Close');x.innerHTML=X_;x.onclick=()=>choose(null);
  if(sel.k==='city'){const c=C[sel.id],h2=el('h2','',c.en);h2.append(el('span','ar',c.ar));h.append(h2,el('p','',''),x)}
  else if(sel.k==='path'){const p=trip();h.append(el('h2','',p.n),el('p','ar full',p.a),el('p','',p.o+'.'),x);p.s.forEach((s,i)=>{const r=el('button','row'),n=el('b','',s[6]||C[s[0]].en);r.dataset.i=i;if(s[6])n.append(el('span','in',C[s[0]].en));r.append(el('small','',s[4]),n);r.onclick=()=>{stop();t=s[1];open=open===i?null:i;if(open===i)travel(p,i);show(p,b);draw()};b.append(r)});b.append(el('p','more','A dotted line passes over shaykhs who are not shown.'))}
@@ -385,7 +391,7 @@ function setT(v){stop();const p=trip(),a=p&&idx(p,t);t=within(v);if(p){const b=i
 /* ---------- play ---------- */
 const icon=()=>{$('#play').innerHTML=playing?'<svg viewBox="0 0 18 18"><rect x="3.5" y="2.5" width="4" height="13" rx="1"/><rect x="10.5" y="2.5" width="4" height="13" rx="1"/></svg>':'<svg viewBox="0 0 18 18"><path d="M5 2.6v12.8a.6.6 0 0 0 .9.5l10.2-6.4a.6.6 0 0 0 0-1L5.900 2.100a.6.6 0 0 0-.9.5z"/></svg>';$('#play').setAttribute('aria-label',playing?'Pause':'Play')};
 let tok=0;function stop(){if(!playing)return;if(hop&&hop.y>t)t=hop.y;playing=0;tok++;icon();say()}
-async function play(){const k=++tok;playing=1;open=null;document.querySelectorAll('.src').forEach(e=>e.remove());icon();const tick=()=>new Promise(r=>requestAnimationFrame(r));
+async function play(){const k=++tok;playing=1;open=null;document.querySelectorAll('.src').forEach(e=>e.remove());icon();if(trip())lower(true);const tick=()=>new Promise(r=>requestAnimationFrame(r));
  if(trip()){const p=trip(),S=p.s,N=S.length-1,Z=S[N][2],over=async(ms,f)=>{const a=performance.now();while(k===tok){const x=Math.min(1,(performance.now()-a)/ms);f(x);draw();if(x===1)break;await tick()}};
   if(t>=Z-1.01){t=S[0][1];hop=null}let i=idx(p,t),first=700;if(i<0){i=Math.max(0,S.findIndex(s=>s[1]>t));t=S[i][1]}say(line(p,i));while(hop&&k===tok)await tick();
   // the years pass while he stays in a city, then the dot sets out for the next one
@@ -420,7 +426,10 @@ $('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#fi
 /* ---------- drag and zoom ---------- */
 {const M=$('#map'),pt=new Map();let start=null,far=0,slack=6;const skip='#seek,#top button,#whole';
  // zoomed all the way out the view goes home, unless there is more of the south to see and the reader is dragging towards it
- const user=zoom=>{moved=true;glide=null;if(cam.k<=least()*1.02){const h=home(),off=sel?.k!=='path'&&SOUTH>(full().h-h.y)/h.k?Math.abs(cam.y-h.y):0;if(zoom||off<.5){aim(true);if(off<30)glide=null;return}}if(!trip())own={...cam};$('#whole').hidden=false;kick()};
+ const user=zoom=>{moved=true;glide=null;
+  // on a phone the card hides part of the map, so it moves freely even at the widest view
+  if(small.matches&&sel){if(trip())lower(true);else own={...cam};$('#whole').textContent=trip()?'Whole route':'Whole map';$('#whole').hidden=false;kick();return}
+  if(cam.k<=least()*1.02){const h=home(),off=sel?.k!=='path'&&SOUTH>(full().h-h.y)/h.k?Math.abs(cam.y-h.y):0;if(zoom||off<.5){aim(true);if(off<30)glide=null;return}}if(!trip())own={...cam};$('#whole').textContent='Whole map';$('#whole').hidden=false;kick()};
  const zoomAt=(x,y,f)=>{const k=Math.min(220,Math.max(least(),cam.k*f)),r=k/cam.k;cam=hold({k,x:x-(x-cam.x)*r,y:y-(y-cam.y)*r},1);user(1)};
  M.addEventListener('wheel',e=>{if(e.target.closest(skip))return;e.preventDefault();const r=M.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.deltaMode?.05:.0016)))},{passive:false});
  M.addEventListener('pointerdown',e=>{if(e.target.closest(skip))return;if(!$('#seek').hidden)shutSeek();pt.set(e.pointerId,[e.clientX,e.clientY]);far=pt.size>1?99:0;slack=e.pointerType==='touch'?11:6;start=e.target});
@@ -431,7 +440,11 @@ $('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#fi
  const up=e=>{if(!pt.delete(e.pointerId))return;M.classList.remove('drag');if(!pt.size&&far<=slack&&e.type==='pointerup'&&!start.closest('button')){const n=$('#map').contains(start)&&!start.closest('#card')&&tapped(e.clientX,e.clientY);if(n&&n.d<0)openCity(n.k);else if(sel)choose(null)}};
  addEventListener('pointerup',up);addEventListener('pointercancel',up);
  M.addEventListener('click',e=>{if(far>slack&&!e.target.closest(skip)){e.stopPropagation();e.preventDefault()}},true)}
-$('#whole').onclick=()=>aim(true);
+$('#whole').onclick=()=>aim(!(small.matches&&trip()));
+{let y0=null,was=false;const c=$('#card');c.addEventListener('pointerdown',e=>{y0=small.matches&&e.target.closest('#grab,#chead')&&!e.target.closest('#shut,.back')?e.clientY:null;was=low});
+ addEventListener('pointermove',e=>{if(y0!=null&&Math.abs(e.clientY-y0)>14)lower(e.clientY>y0)});
+ const off=e=>{if(y0!=null&&e.type==='pointerup'&&Math.abs(e.clientY-y0)<=14)lower(!was);y0=null};addEventListener('pointerup',off);addEventListener('pointercancel',off);
+ $('#grab').onclick=e=>{if(!e.detail)lower(!low)}}
 $('#ask').onclick=()=>{stop();$('#about').showModal();$('#about').scrollTop=0};
 addEventListener('keydown',e=>{if($('#about').open||e.target.id==='q')return;if(e.key==='Escape'&&sel)choose(sel.back?{k:'city',id:sel.back}:null);if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();playing?stop():play()}});
 new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;room();if(moved)cam=hold({...cam,k:Math.max(least(),cam.k)},1);kick()}).observe($('#map'));

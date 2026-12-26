@@ -53,14 +53,24 @@ SH=[
  [Q('nayl','محي الطريقة بالغرب بعد درسها','[One of them called him] the reviver of the path in the Maghrib after it had faded.'),Q('istiqsa','نقل الشيخ الجزولي رضي الله عنه من مدفنه بآفغال إلى مراكش','The moving of Shaykh al-Jazuli, may Allah be pleased with him, from his grave at Afughal to Marrakesh.'),N("The year is in Shajarat al-Nur, vol. 1, p. 381. Al-A'lam, vol. 6, p. 151, counts his followers as a branch of the Shadhiliyyah."),N(OVER)]),
 ('zarruq','Ahmad Zarruq','misratah',899,'d. 899','alex',0,'Ahmad Zarruq of Fez, a scholar of fiqh and tasawwuf, passes away at Misratah.',
  [Q('nayl','توفي بتكرين من عمل طرابلس في صفر عام تسعة وتسعين وثمانمائة','He passed away at Takrin, in the district of Tripoli, in Safar 899.'),Q('istiqsa','وكانت وفاته بمسراته من أعمال طرابلس','He passed away at Misratah, in the district of Tripoli.'),N("Takrin is a village of Misratah (al-A'lam, vol. 1, p. 91)."),N("Shajarat al-Nur, vol. 1, p. 546, gives him a chain to Imam al-Shadhili. It also says, on p. 381, that he took from al-Jazuli."),N(OVER)]),
-('darqawi',"al-'Arabi al-Darqawi",'banu-zarwal',1239,'d. 1239','zarruq',0,"Al-'Arabi al-Darqawi teaches it in the hills north of Fez.",
+('darqawi',"al-'Arabi al-Darqawi",'banu-zarwal',1239,'d. 1239','zarruq',0,"Al-'Arabi al-Darqawi teaches it north of Fez. The Darqawiyyah branch comes from him.",
  [Q('shajara','عن الشيخ أحمد زروق بسنده للإمام الشاذلي','[His chain goes back] to Shaykh Ahmad Zarruq, by his chain to Imam al-Shadhili.'),N("Shajarat al-Nur names nine shaykhs between the two. The place, Banu Zarwal, is in al-A'lam, vol. 4, p. 223."),N(OVER)]),
 ('madani','Muhammad Hasan Zafir al-Madani','tripoli-maghrib',1240,'after 1239','darqawi',1,'Muhammad Hasan Zafir al-Madani spreads it from Madinah, and most of all in Tripoli.',
  [Q('shajara','ثم رجع لشيخه وأقام عنده سنين إلى أن توفي سنة 1239ه','Then he returned to his shaykh and stayed with him for years, until [his shaykh] passed away in 1239.'),Q('shajara','وانتشرت واتسع مجالها بالجزائر وإفريقية وخصوصا في طرابلس','It spread widely in Algeria and Ifriqiyah, and above all in Tripoli.'),N('He is buried at Misratah, as Hilyat al-Bashar, vol. 1, p. 761, says.')]),
 ('yashruti',"'Ali al-Yashruti",'acre',1266,'1266','madani',1,"'Ali al-Yashruti of Bizerte brings it to Akka in Palestine.",
  [Q('hilya','ثم أخذ الطريقة الشاذلية عن أستاذ العصر، وفرد الدهر، الأستاذ الكبير والعالم الشهير، أبي محمد بن حمزة ظافر المدني','Then he took the Shadhili path from the master of the age ... Abu Muhammad ibn Hamzah Zafir al-Madani.'),Q('hilya','فطلع إلى عكا','So he went up to Akka.',note='The book gives 1266 for his coming to Akka and nearby Tarshiha. He passed away in 1316.')]),
+('wakili','Muhammad ibn Qaddur al-Wakili','karkar',1284,'d. 1284','darqawi',0,'Muhammad ibn Qaddur al-Wakili teaches it on Jabal Karkar, in the eastern Rif.',
+ [N("Two shaykhs stand between them, Abu Ya'za al-Mahaji and Muhammad ibn 'Abd al-Qadir al-Basha, and both took it from al-Darqawi. This is the chain Shaykh Ahmad al-'Alawi gives for himself in Irshad al-Raghibin, as Shaykh Nuh Keller quotes it."),N("The year is from the life of al-Buzidi kept by the 'Alawi path. Another account gives 1301."),N(OVER)]),
 ('zafir','Muhammad Zafir al-Madani, his son','istanbul',1291,'about 1291','madani',1,'Muhammad Zafir, son of al-Madani, teaches it in Istanbul.',
  [Q('shajara','أخذ عنه ابنه الشيخ محمد ظافر','His son Shaykh Muhammad Zafir took from him.'),Q('hilya','ومن بعدها لم يأذن له السلطان عبد الحميد بالخروج من الآستانة لكثرة محبته له',"[He came again in 1291,] and after that Sultan 'Abd al-Hamid did not permit him to leave Istanbul, out of his great love for him.",note='The books differ on the year he passed away: 1315, 1321 or about 1325.')]),
+('buzidi','Muhammad al-Buzidi','mustaghanim',1327,'d. 1327','wakili',1,'His student Muhammad al-Buzidi brings it home to Mustaghanim.',
+ [N("Shaykh Ahmad al-'Alawi names Ibn Qaddur as his shaykh in the same chain."),N("He met his shaykh on Jabal Karkar, came home about 1291, and passed away on 10 Shawwal 1327, as his life kept by the 'Alawi path says.")]),
+('alawi',"Ahmad al-'Alawi",'mustaghanim',1353,'d. 1353','buzidi',1,"Shaykh Ahmad al-'Alawi takes it from al-Buzidi, and teaches it in Mustaghanim.",
+ [N("In the same chain he says of al-Buzidi: \"he taught us, and he authorised us.\""),N("Al-A'lam, vol. 1, p. 258, says that he was born and passed away in Mustaghanim, and gives the year.")]),
+('hashimi','Muhammad al-Hashimi','damascus',1381,'d. 1381','alawi',1,"Muhammad al-Hashimi of Tilimsan, authorised by al-'Alawi, teaches it in Damascus.",
+ [N("He came to Sham in 1329 with his shaykh Muhammad ibn Yallis, who also took from al-Buzidi. Al-'Alawi authorised him in 1350, when he passed through Damascus on his way to Hajj. He passed away on 12 Rajab 1381. This is from Tarikh 'Ulama' Dimashq, as quoted on tarajm.com."),N("Others put the meeting in 1348.")]),
+('shaghuri',"'Abd al-Rahman al-Shaghuri",'damascus',1425,'d. 1425','hashimi',1,"Shaykh 'Abd al-Rahman al-Shaghuri, al-Hashimi's student, carries it on in Damascus.",
+ [N("He kept to the lessons of al-Hashimi for nearly thirty years and took the path from him. His written authorisation to guide others came through Muhammad Sa'id al-Kurdi, whom al-Hashimi had authorised."),N("He passed away on 20 Rabi' II 1425 and is buried in Damascus. This is from his life kept by the 'Alawi path, and from Shaykh Nuh Keller, his student.")]),
 ]
 QA=[
 ('birth',"Shaykh 'Abd al-Qadir al-Jilani",'jilan',471,'b. 471',None,1,"Shaykh 'Abd al-Qadir is born in Jilan.",
@@ -128,8 +138,9 @@ NQ=[
 ('khalid2','','damascus',1238,'1238','khalid',1,'He moves to Damascus, and passes away there in 1242.',
  [Q('hilya','ثم ارتحل قدس سره من بغداد إلى الشام بأهله وعياله واستوطن دمشق','Then he moved, may Allah sanctify his secret, from Baghdad to Sham with his family, and made Damascus his home.'),Q('hilya','في عام قدومه دمشق، وذلك عام ألف ومائتين وثمانية وثلاثين','In the year he came to Damascus, 1238.'),N("He passed away on the night of Friday, 14 Dhu al-Qa'dah 1242, as the same entry says.")]),
 ]
-END='The map stops here, about 1300 AH. May Allah have mercy on them all.'
-W=[dict(i='path:shadhili',n='Shadhiliyyah',a='الطريقة الشاذلية',u='shadhili shadhiliyya shadhiliya shadiliya shazili shazuli chadhili chadiliya sufi path tariqa tariqah silsila order tasawwuf',o='From Alexandria to the Maghrib, Yemen, Sham and Istanbul',steps=SH,to=1317),
+REST='May Allah have mercy on them all.'
+END={'path:shadhili':'The map stops here, in 1425 AH. ','path:qadiri':'The map stops here, about 1300 AH. ','path:naqshbandi':'The map stops here, in 1242 AH. '}
+W=[dict(i='path:shadhili',n='Shadhiliyyah',a='الطريقة الشاذلية',u='darqawi darqawiyya alawi alawiyya shadhili shadhiliyya shadhiliya shadiliya shazili shazuli chadhili chadiliya sufi path tariqa tariqah silsila order tasawwuf',o='From Alexandria to the Maghrib, Yemen, Sham and Istanbul',steps=SH,to=1426),
  dict(i='path:qadiri',n='Qadiriyyah',a='الطريقة القادرية',u='qadiri qadiriyya qadiriya kadiri jilani gilani sufi path tariqa tariqah silsila order tasawwuf',o='From Baghdad to Yemen, Egypt, Sham, India and the Sahara',steps=QA,to=1300),
  dict(i='path:naqshbandi',n='Naqshbandiyyah',a='الطريقة النقشبندية',u='naqshbandi naqshbandiyya naqshbandiya naqshibandi nakshbandi naqshband sufi path tariqa tariqah silsila order tasawwuf',o='From Bukhara to Istanbul, India, Makkah and Damascus',steps=NQ,to=1243)]
 out=[];det={}
@@ -139,6 +150,6 @@ for w in W:
     for k,(key,name,city,y,lab,fr,sure,say,src) in enumerate(S):
         z=S[k+1][3] if k+1<len(S) else to; assert z>y,(key,y,z); r=K.index(fr) if fr else -1; assert r<k,key
         s_.append([city,y,z,sure,lab,r,name]); l.append(say)
-    out.append(dict(**w,path=1,s=s_,l=l,e=END if to>1290 else 'The map stops here, in 1242 AH. May Allah have mercy on them all.')); det[w['i']]={k:s[8] for k,s in enumerate(S)}
+    out.append(dict(**w,path=1,s=s_,l=l,e=END[w['i']]+REST)); det[w['i']]={k:s[8] for k,s in enumerate(S)}
 json.dump(dict(w=out,det=det),open('paths.json','w',encoding='utf8',newline='\n'),ensure_ascii=False,indent=1)
 print([(w['n'],len(w['s'])) for w in out],'longest line',max(len(x) for w in out for x in w['l']))
