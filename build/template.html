@@ -114,10 +114,12 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 #seek{position:absolute;right:16px;top:14px;width:min(300px,calc(100% - 32px));background:var(--paper);border-radius:14px;box-shadow:0 2px 16px #12303f2e;z-index:8;padding:4px 8px 6px}
 #seek input{width:100%;border:0;outline:0;font:inherit;font-size:16px;padding:9px 8px;background:none;color:inherit}
 #whole{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:var(--paper);border-radius:18px;padding:6px 14px;font-size:13px;box-shadow:0 1px 6px #12303f2b;z-index:4}
-dialog{border:0;border-radius:16px;padding:22px 24px;max-width:520px;width:calc(100% - 32px);color:var(--ink);max-height:84vh;overflow:auto;background:var(--paper)}
+dialog{border:0;border-radius:16px;padding:0 24px 20px;max-width:520px;width:calc(100% - 32px);color:var(--ink);max-height:84vh;overflow:auto;background:var(--paper)}
 dialog::backdrop{background:#12303f66}
 dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;margin:16px 0 4px} dialog p{margin:0 0 9px} dialog ol{margin:0 0 9px;padding-left:20px}
-.done{background:var(--ink);color:#fff;border-radius:20px;padding:8px 18px;margin-top:8px}
+/* the title and the X stay in view while the text scrolls under them */
+.ahead{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;background:var(--paper);margin:0 -24px 2px;padding:12px 12px 6px 24px} .ahead h2{margin:0}
+.ahead button{width:42px;height:42px;display:grid;place-items:center;border-radius:50%} .ahead svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 @media (max-width:760px) and (min-height:481px){
  #top{padding:10px 12px}
  #card.left{left:0;right:0} #card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;position:relative;flex:none} #card.trip{max-height:36%}
@@ -478,6 +480,8 @@ $('#whole').onclick=()=>aim(!(small.matches&&trip()));
  const off=e=>{if(y0!=null&&e.type==='pointerup'&&Math.abs(e.clientY-y0)<=14)lower(!was);y0=null};addEventListener('pointerup',off);addEventListener('pointercancel',off);
  $('#grab').onclick=e=>{if(!e.detail)lower(!low)}}
 $('#ask').onclick=()=>{stop();$('#about').showModal();$('#about').scrollTop=0};
+// a tap outside the box closes it, but not one that began inside, such as selecting text
+{const a=$('#about'),out=e=>{const r=a.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom};let from=false;a.addEventListener('pointerdown',e=>from=out(e));a.addEventListener('click',e=>{if(from&&e.target===a&&out(e))a.close()})}
 addEventListener('keydown',e=>{if($('#about').open||e.target.id==='q')return;if(e.key==='Escape'&&sel)choose(sel.back?{k:'city',id:sel.back}:null);if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();playing?stop():play()}});
 new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;room();if(moved)cam=hold({...cam,k:Math.max(least(),cam.k)},1);kick()}).observe($('#map'));
 document.fonts?.ready.then(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;room();kick()});
