@@ -1,6 +1,6 @@
-# checks the readers' files against the texts.   check.py [name of one file]
+# checks the readers' files against the texts.   check.py [name of one file] [2 for the second read]
 import json,re,sys,glob,os,collections
-os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path[:0]=['shafii','.']; sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8')
+os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path[:0]=['shafii','.']; SECOND=sys.argv[2:]==['2']; sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8')
 from names import words,year,years,fold,U,T,H
 from cities import CITY
 from extra import EXTRA
@@ -19,7 +19,7 @@ def ys(q):
 def check(files):
     bad=[]; tot=collections.Counter(); keys=collections.Counter(); yr=[]
     for f in files:
-        L=json.load(open(f,encoding='utf8')); src=open(f.replace('/out/','/in/').replace('\\out\\','\\in\\').replace('.json','.txt'),encoding='utf8').read()
+        L=json.load(open(f,encoding='utf8')); src=open('source/shafii/read/in/'+os.path.basename(f)[:-5]+'.txt',encoding='utf8').read()
         want=[int(x) for x in re.findall(r'^=== (\d+)$',src,re.M)]; seen={int(m[1]):m[2] for m in re.finditer(r'^--- \[(\d+)\][^\n]*\n(.*?)(?=^---|^===|\Z)',src,re.M|re.S)}; n=os.path.basename(f)[:-5]
         if [x['p'] for x in L]!=want: bad.append((n,'people differ',sorted(set(want)^{x['p'] for x in L})))
         for x in L:
@@ -49,5 +49,5 @@ def check(files):
                     if miss and (not got or len(miss)<3): yr.append((n,p,'not recorded' if got else 'NOTHING RECORDED',key,e,E[e]['b'],miss))
     return tot,bad,yr,keys
 if __name__=='__main__':
-    F=sorted(glob.glob('source/shafii/read/out/'+(sys.argv[1] if len(sys.argv)>1 else 'b*')+'.json')); t,b,y,k=check(F)
+    F=sorted(glob.glob('source/shafii/read/'+('out2/' if SECOND else 'out/')+(sys.argv[1] if len(sys.argv)>1 else 'b*')+'.json')); t,b,y,k=check(F)
     print(dict(t)); print('BAD',len(b)); [print('  ',x) for x in b[:60]]; print('YEARS TO LOOK AT',len(y)); [print('  ',x) for x in y[:70]]; print('NEW KEYS',dict(k))
