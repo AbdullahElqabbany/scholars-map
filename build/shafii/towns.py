@@ -254,6 +254,20 @@ abnas|أبناس|Abnas|31.05,30.58 ~shibin
 ghabaghib|غباغب|Ghabaghib|36.23,33.18
 ariha-aleppo|أريحا|Ariha|36.61,35.81
 wadi-bani-salim|وادي بني سالم|Wadi Bani Salim|39.20,24.10 ~madinah
+zard|زرد|Zard|57.55,37.00 ~isfarayin
+mihrbandaqshay|مهربندقشاي|Mihrbandaqshay|61.95,37.50 ~marw
+khabr|خبر|Khabr|52.75,29.30 ~shiraz
+qarmisin|قرميسين|Qarmisin|47.06,34.31
+qasr-acre|القصر|al-Qasr|35.05,32.85 ~acre
+mushayriq|المشيرق|al-Mushayriq|44.15,13.95 ~dhu-jiblah
+sayr|سير|Sayr|44.25,13.80 ~janad
+zurafah|الظرافة|al-Zurafah|44.18,13.85 ~janad
+sinjadan|سنجدان|Sinjadan|61.85,37.60 ~marw
+shirz|شيرز|Shirz|61.10,36.50 ~sarakhs
+bayin|الباين|al-Bayin|51.75,32.60 ~isfahan
+hadithat-al-furat|حديثة الفرات|Hadithat al-Furat|42.38,34.14
+dawalib|الدواليب|al-Dawalib|61.80,37.45 ~marw
+region:transoxiana|ما وراء النهر|Transoxiana|66.5,40.0
 region:faris|فارس|Faris|52.8,29.4
 region:azerbaijan|أذربيجان|Adharbayjan|47.0,38.0
 region:rum|الروم|al-Rum|33.0,39.0
@@ -261,5 +275,5 @@ region:india|الهند|al-Hind|76.0,24.0
 region:egypt|مصر|Misr|31.0,30.0'''
 TOWNS={k:(a,e,tuple(map(float,xy.split()[0].split(','))),'~' in xy) for k,a,e,xy in (l.split('|') for l in TOWNS.split('\n'))}
 # places the books name that nobody can point to on a map
-UNKNOWN={'khuj','ash','qaws-karbaghan','bashq','hushrakhwan','dabil','zafar','martan','jubb','alwah'}
-ALIAS={'mayhanah':'mihana','takrit':'tikrit','jur':'firuzabad','shahrastan':'shahristan','ghandajan':'ghundajan'}
+UNKNOWN={'khuj','ash','qaws-karbaghan','bashq','hushrakhwan','dabil','zafar','martan','jubb','alwah','tarum'}
+ALIAS={'mayhanah':'mihana','takrit':'tikrit','jur':'firuzabad','shahrastan':'shahristan','ghandajan':'ghundajan','saragossa':'zaragoza'}
