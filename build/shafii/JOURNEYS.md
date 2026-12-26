@@ -50,3 +50,7 @@ From `C:/Users/AbdullahElqabbany/Tawfiq/scholars-map` run, with your file's name
 `"/c/Program Files/Python315/python" -I build/shafii/journeys.py check j01`
 
 Fix what it finds until it says BAD 0. If a stay really does overlap a dated one (he taught in two cities at once), add `"over": true` to it.
+
+## Files that start with h
+
+These are hadith scholars, and the only book is Tadhkirat al-Huffaz of Imam al-Dhahabi. Everything above holds. Check with `check h01`. Companions are treated with the respect due to them: no quarrels or battles between them, and the Prophet is written "the Prophet, may Allah bless him and give him peace". The book seldom gives an order, so most cities will be left.
