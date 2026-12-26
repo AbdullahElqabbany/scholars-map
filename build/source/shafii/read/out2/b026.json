@@ -1,0 +1,469 @@
+[
+{
+ "p": 459,
+ "name": "Abu Bakr al-Hiri",
+ "ar": "أبو بكر الحيري",
+ "full": "Ahmad ibn al-Hasan ibn Ahmad al-Harashi al-Hiri",
+ "about": "Qadi of Nishapur and transmitter of the Musnad of al-Shafi'i",
+ "born": [
+  {"y":325,"e":631,"q":"مولده سنة خمس وعشرين وثلاثمائة"},
+  {"y":325,"worked":true,"e":2183,"q":"وعاش مائة إلا أربع سنين، وتوفي في شهر رمضان سنة احدى وعشرين وأربعمائة"},
+  {"y":325,"by":"Abu Bakr al-Sam'ani","e":3381,"q":"ولد سنة خمس وعشرين وثلاث مائة"},
+  {"y":325,"e":4205,"q":"ولد سنة خمس وعشرين وثلثمائة"}
+ ],
+ "died": [
+  {"y":421,"month":9,"e":631,"q":"توفي في شهر رمضان سنة إحدى وعشرين وأربعمائة"},
+  {"y":421,"month":9,"e":2183,"q":"وتوفي في شهر رمضان سنة احدى وعشرين وأربعمائة"},
+  {"y":421,"month":9,"by":"Abu Bakr al-Sam'ani","e":3381,"q":"وتوفي في شهر رمضان سنة إحدى وعشرين وأربع مائة"},
+  {"y":421,"e":4205,"q":"ومات سنة إحدى وعشرين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"nishapur","e":2183,"q":"ودفن بالحيرة على"}
+ ],
+ "homes": [
+  {"city":"nishapur","e":204,"q":"تولى قضاء نيسابور مدة"}
+ ],
+ "seen": [
+  {"city":"makkah","e":631,"q":"بنيسابور ومكة وبغداد والكوفة وجرجان"},
+  {"city":"baghdad","e":631,"q":"بنيسابور ومكة وبغداد والكوفة وجرجان"},
+  {"city":"kufah","e":631,"q":"بنيسابور ومكة وبغداد والكوفة وجرجان"},
+  {"city":"jurjan","e":631,"q":"بنيسابور ومكة وبغداد والكوفة وجرجان"}
+ ],
+ "fiqh": [
+  {"name":"Abu al-Walid al-Naysaburi","ar":"أبو الوليد النيسابوري","e":631,"q":"تفقه على الأستاذ أبي الوليد النيسابوري"}
+ ]
+},
+{
+ "p": 460,
+ "name": "Abu Mansur al-Mutakallim",
+ "ar": "أبو منصور المتكلم",
+ "full": "Muhammad ibn al-Husayn ibn Abi Ayyub",
+ "about": "Theologian, student of Ibn Furak, author of Talkhis al-dala'il",
+ "died": [
+  {"y":421,"month":12,"e":704,"q":"توفي في ذي الحجة سنة إحدى وعشرين وأربعمائة"}
+ ]
+},
+{
+ "p": 461,
+ "name": "al-Qadir bi-Allah",
+ "ar": "القادر بالله",
+ "full": "Ahmad ibn Ishaq ibn al-Muqtadir al-'Abbasi",
+ "about": "Abbasid caliph for forty-one years, author of a book on usul",
+ "born": [
+  {"y":336,"month":3,"by":"al-Khatib","e":201,"q":"مولده كان في شهر ربيع الأول سنة ست وثلاثين وثلاث مئة"},
+  {"y":336,"e":6926,"q":"مولده سنة ست وثلاثين وثلاث مائة"}
+ ],
+ "died": [
+  {"y":422,"month":12,"by":"al-Khatib","e":201,"q":"ووفاته في ذي الحجة سنة اثنتين وعشرين وأربع مئة"},
+  {"y":422,"month":12,"day":11,"week":"Mon","night":true,"e":6926,"q":"توفي ليلة الاثنين الحادي عشر من ذي الحجة سنة اثنتين وعشرين وأربع مائة"}
+ ],
+ "diedCity": [
+  {"city":"baghdad","e":6926,"q":"ودفن بدار الخلافة، ثم نقل بعد عشرة أشهر إلى الرصافة"}
+ ],
+ "homes": [
+  {"city":"baghdad","e":6926,"q":"خلافته، وهي: إحدى وأربعون سنة، إلى أن توفي ليلة الاثنين الحادي عشر من ذي الحجة سنة اثنتين وعشرين وأربع مائة ودفن بدار الخلافة"}
+ ],
+ "fiqh": [
+  {"name":"Abu Bishr al-Harawi","ar":"أبو بشر الهروي","e":6926,"q":"تفقه على العلامة أبي بشر أحمد بن محمد الهروي الشافعي"}
+ ],
+ "same": 462
+},
+{
+ "p": 462,
+ "name": "al-Qadir bi-Allah",
+ "ar": "القادر بالله",
+ "full": "Ahmad ibn Ishaq ibn al-Muqtadir al-'Abbasi",
+ "about": "Abbasid caliph, author of a book on usul",
+ "born": [
+  {"y":336,"month":3,"by":"al-Khatib","e":2740,"q":"ولد في شهر ربيع الأول، سنة ست وثلاثين وثلثمائة"}
+ ],
+ "died": [
+  {"y":422,"month":12,"by":"al-Khatib","e":2740,"q":"وتوفي في ذي الحجة، سنة اثنتين وعشرين وأربعمائة"}
+ ],
+ "fiqh": [
+  {"name":"Abu Bishr al-Harawi","ar":"أبو بشر الهروي","e":2740,"q":"درس المذكور على أبي بشر الهروي المعروف بالعالم"}
+ ],
+ "same": 461
+},
+{
+ "p": 463,
+ "name": "Abu al-Hasan al-Nu'aymi",
+ "ar": "أبو الحسن النعيمي",
+ "full": "'Ali ibn Ahmad ibn al-Hasan al-Basri",
+ "about": "Jurist, theologian, poet and hadith master who taught in al-Ahwaz",
+ "died": [
+  {"y":423,"month":11,"day":1,"e":335,"q":"ومات مستهل ذي القعدة ، سنة ثلاث وعشرين وأربع مئة"},
+  {"y":423,"month":11,"day":1,"e":875,"q":"مات في مستهل ذي القعدة سنة ثلاث وعشرين وأربعمائة"},
+  {"y":423,"month":11,"day":1,"by":"Ibn al-Salah","e":2983,"q":"توفي في مستهل ذي القعدة، سنة ثلاث وعشرين وأربعمائة"},
+  {"y":423,"month":11,"day":1,"by":"al-Khatib","e":3399,"q":"توفي في مستهل ذي القعدة سنة ثلاث وعشرين وأربع مائة"},
+  {"y":423,"e":4914,"q":"مات سنة ثلاث وعشرين وأربعمائة"}
+ ],
+ "homes": [
+  {"city":"basrah","byName":true,"e":335,"q":"أبو الحسن البصري ، المعروف ب : النعيمي"},
+  {"city":"baghdad","e":335,"q":"سكن النعيمي بغداد ، وحدث بها عن جماعة كثيرين"}
+ ],
+ "seen": [
+  {"city":"ahwaz","e":98,"q":"درس بالأهواز وكان فقيها عالما بالحديث"}
+ ]
+},
+{
+ "p": 464,
+ "name": "Abu Zur'ah al-Razi",
+ "ar": "أبو زرعة الرازي",
+ "full": "Rawh ibn Muhammad ibn Ahmad al-Razi",
+ "about": "Qadi of Isfahan, grandson of the hadith master Ibn al-Sunni",
+ "died": [
+  {"y":423,"by":"al-Khatib","e":274,"q":"وبلغني أنه مات بالكرج في سنة ثلاث وعشرين أربع مئة"},
+  {"y":423,"e":787,"q":"مات سنة ثلاث وعشرين وأربعمائة"},
+  {"y":423,"by":"al-Khatib","e":2338,"q":"وبلغنا عنه انه مات بالكرج سنة ثلاث وعشرين وأربعمائة"},
+  {"y":423,"by":"al-Khatib","e":3390,"q":"وبلغني أنه مات بالكرج، سنة ثلاث وعشرين وأربع مائة"},
+  {"y":423,"e":4215,"q":"مات بالكرخ سنة ثلاث وعشرين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"karaj","e":274,"q":"وبلغني أنه مات بالكرج"},
+  {"city":"karaj","e":2338,"q":"وبلغنا عنه انه مات بالكرج"},
+  {"city":"karaj","e":3390,"q":"وبلغني أنه مات بالكرج"}
+ ],
+ "homes": [
+  {"city":"rayy","byName":true,"e":274,"q":"القاضي أبو زرعة الرازي"},
+  {"city":"isfahan","e":274,"q":"وولي قضاء أصبهان"}
+ ],
+ "stays": [
+  {"city":"baghdad","from":413,"sure":true,"say":"Abu Zur'ah al-Razi passes through Baghdad on his way to Hajj and teaches hadith there.","en":"he came to us in Baghdad as a pilgrim and narrated hadith there, and we wrote from him in the year 413","e":274,"q":"قدم علينا بغداد حاجا وحدث بها ، فكتبنا عنه في سنة ثلاث عشرة وأربع مئة"},
+  {"city":"karaj","from":421,"sure":true,"say":"Abu Zur'ah al-Razi is in al-Karaj, where al-Khatib writes hadith from him.","en":"and I also met him in al-Karaj in the year [4]21, and I wrote from him there","e":274,"q":"ولقيته أيضا بالكرج في سنة إحدى وعشرين فكتبت عنه هناك"}
+ ]
+},
+{
+ "p": 465,
+ "name": "Abu 'Abd Allah al-Baydawi",
+ "ar": "أبو عبد الله البيضاوي",
+ "full": "Muhammad ibn 'Abd Allah ibn Ahmad al-Baydawi",
+ "about": "Qadi and mufti in Baghdad, teacher of Abu Ishaq al-Shirazi",
+ "died": [
+  {"y":424,"e":85,"q":"ومات سنة أربع وعشرين وأربعمائة"},
+  {"y":424,"month":7,"day":14,"week":"Fri","night":true,"by":"al-Khatib","e":141,"q":"ومات فجأة ليلة الجمعة ، الرابع عشر من رجب ، سنة أربع وعشرين وأربع مئة"},
+  {"y":424,"month":7,"day":14,"week":"Fri","night":true,"e":709,"q":"مات فجأة في ليلة الجمعة رابع عشر رجب سنة أربع وعشرين وأربعمائة"},
+  {"y":424,"month":7,"day":14,"week":"Fri","night":true,"e":2005,"q":"مات فجأة ليلة الجمعة الرابع عشر من رجب سنة أربع وعشرين وأربعمائة"},
+  {"y":424,"month":7,"day":14,"week":"Fri","night":true,"by":"al-Khatib","e":3195,"q":"ومات فجأة ليلة الجمعة الرابع عشر من رجب سنة أربع وعشرين وأربع مائة"},
+  {"y":424,"month":7,"e":6313,"q":"مات فجأة في رجب سنة أربع وعشرين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"baghdad","e":141,"q":"ودفن في مقبرة باب حرب"}
+ ],
+ "homes": [
+  {"city":"bayda","byName":true,"e":141,"q":"أظنه من بيضاء فارس : مدينة بفارس"},
+  {"city":"baghdad","e":85,"q":"سكن بغداد، وتفقه على الداركي"}
+ ],
+ "fiqh": [
+  {"name":"Abu al-Qasim al-Dariki","ar":"أبو القاسم الداركي","e":85,"q":"وتفقه على الداركي"}
+ ],
+ "knew": [
+  {"e":85,"q":"وحضرت مجلسه وعلقت عنه"}
+ ]
+},
+{
+ "p": 466,
+ "name": "al-Barqani",
+ "ar": "البرقاني",
+ "full": "Abu Bakr Ahmad ibn Muhammad al-Khwarizmi",
+ "about": "Hadith master of Baghdad, compiled a Musnad on the two Sahihs",
+ "born": [
+  {"y":336,"e":87,"q":"ولد سنة ست وثلاثين وثلاثمائة"},
+  {"y":336,"e":223,"q":"ولد في آخر سنة ست وثلاثين وثلاث مئة"},
+  {"y":336,"e":647,"q":"ولد في آخر سنة ست وثلاثين وثلاثمائة"},
+  {"y":306,"slip":"the word thirty is missing, he would have lived 119 years","e":2008,"q":"ولد في آخر سنة ست وثلاثمائة"},
+  {"y":336,"by":"al-Shirazi","e":3383,"q":"ولد سنة ست وثلاثين وثلاث مائة"},
+  {"y":336,"e":4208,"q":"ولد سنة ست وثلاثين وثلثمائة"},
+  {"y":336,"e":6302,"q":"ولد سنة ست وثلاثين وثلاثمائة"}
+ ],
+ "died": [
+  {"y":425,"month":7,"day":1,"e":87,"q":"ومات بها في أول يوم من رجب سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":7,"day":1,"e":223,"q":"ومات ببغداد مستهل رجب سنة خمس وعشرين وأربع مئة"},
+  {"y":425,"month":7,"day":1,"e":647,"q":"ومات في أول يوم من رجب سنة خمس وعشرين وأربعمائة ببغداد"},
+  {"y":425,"month":7,"day":1,"e":2008,"q":"ومات بها في أول يوم من رجب سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":7,"day":1,"by":"al-Shirazi","e":3383,"q":"ومات بها في أول يوم من رجب سنة خمس وعشرين وأربع مائة"},
+  {"y":425,"e":4208,"q":"ومات ببغداد سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":7,"e":6302,"q":"وتوفي في رجب سنة خمس وعشرين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"baghdad","e":87,"q":"وسكن بغداد ومات بها"},
+  {"city":"baghdad","e":223,"q":"ومات ببغداد مستهل رجب"},
+  {"city":"baghdad","e":4208,"q":"ومات ببغداد سنة خمس وعشرين وأربعمائة"}
+ ],
+ "homes": [
+  {"city":"khwarazm","byName":true,"e":2008,"q":"الخوارزمي المعروف بالبرقاني، نسبة إلى برقان قرية من قرى خوارزم"},
+  {"city":"baghdad","e":223,"q":"واستوطن بغداد ، وحدث بها"}
+ ],
+ "seen": [
+  {"city":"damascus","e":3383,"q":"وسمع ببلاد شتى ببغداد، ودمشق، ومصر، وهراة، وخوارزم، وجرجان"},
+  {"city":"fustat","e":3383,"q":"وسمع ببلاد شتى ببغداد، ودمشق، ومصر، وهراة، وخوارزم، وجرجان"},
+  {"city":"herat","e":3383,"q":"وسمع ببلاد شتى ببغداد، ودمشق، ومصر، وهراة، وخوارزم، وجرجان"},
+  {"city":"jurjan","e":3383,"q":"وسمع ببلاد شتى ببغداد، ودمشق، ومصر، وهراة، وخوارزم، وجرجان"},
+  {"city":"isfarayin","e":223,"q":"ذكر البرقاني قال : دخلت إسفرايين"}
+ ]
+},
+{
+ "p": 467,
+ "name": "Abu 'Ali al-Bandaniji",
+ "ar": "أبو علي البندنيجي",
+ "full": "al-Hasan ibn 'Ubayd Allah ibn Yahya al-Bandaniji",
+ "about": "Leading student of Abu Hamid al-Isfarayini, author of al-Jami' and al-Dhakhirah",
+ "died": [
+  {"y":425,"month":5,"e":92,"q":"وتوفي بها في جمادى الأولى سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":5,"by":"al-Khatib","e":764,"q":"فمات بها في جمادى الأولى سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":5,"by":"al-Shirazi","e":1973,"q":"وتوفي بها، في جمادى الاولى سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"e":3388,"q":"توفي سنة خمس وعشرين وأربع مائة"},
+  {"y":425,"e":4212,"q":"مات سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":5,"e":6305,"q":"وتوفي به سنة خمس وعشرين وأربعمائة في جمادى الأولى"}
+ ],
+ "diedCity": [
+  {"city":"bandanijin","e":764,"q":"وخرج بأخرة إلى البندنيجين فمات بها"},
+  {"city":"bandanijin","e":6305,"q":"وعاد إلى بلده البندنيجين وتوفي به"}
+ ],
+ "homes": [
+  {"city":"bandanijin","e":3388,"q":"وعاد إلى بلده البندنيجين"},
+  {"city":"baghdad","e":92,"q":"ودرس ببغداد سنين"}
+ ],
+ "fiqh": [
+  {"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":3388,"q":"درس الفقه ببغداد على الشيخ أبي حامد الإسفراييني"}
+ ]
+},
+{
+ "p": 468,
+ "name": "Abu al-'Abbas al-Abiwardi",
+ "ar": "أبو العباس الأبيوردي",
+ "full": "Ahmad ibn Muhammad ibn 'Abd al-Rahman al-Sa'idi",
+ "about": "Qadi in Baghdad, taught and gave fatwa in the Mosque of al-Mansur",
+ "born": [
+  {"y":357,"by":"al-Khatib","e":233,"q":"وكان مولده سنة سبع وخمسين وثلاث مئة"},
+  {"y":357,"e":660,"q":"ولد سنة سبع وخمسين وثلاثمائة"},
+  {"y":357,"worked":true,"e":1877,"q":"سنة خمس وعشرين وأربعمائة، وله ثمان وستون سنة"},
+  {"y":357,"worked":true,"e":3385,"q":"توفي عن ثمان وستين سنة، في جمادى الآخرة سنة خمس وعشرين وأربع مائة"},
+  {"y":357,"worked":true,"e":4210,"q":"مات سنة خمس وعشرين وأربعمائة عن ثمان وستين سنة"}
+ ],
+ "died": [
+  {"y":425,"month":6,"e":93,"q":"وتوفي بها في جمادى الآخرة سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":6,"by":"al-Khatib","e":233,"q":"مات في جمادى الآخرة ، سنة خمس وعشرين وأربع مئة"},
+  {"y":425,"month":6,"e":660,"q":"ومات في جمادى الآخرة سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":6,"e":1877,"q":"توفي في جمادى الآخرة، سنة خمس وعشرين وأربعمائة"},
+  {"y":425,"month":6,"e":3385,"q":"في جمادى الآخرة سنة خمس وعشرين وأربع مائة"},
+  {"y":425,"e":4210,"q":"مات سنة خمس وعشرين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"baghdad","e":93,"q":"ودرس ببغداد، وتوفي بها"},
+  {"city":"baghdad","e":233,"q":"ودفن بمقبرة باب حرب"}
+ ],
+ "homes": [
+  {"city":"abiward","byName":true,"e":233,"q":"القاضي أبو العباس السعيدي ، الأبيوردي"},
+  {"city":"baghdad","e":233,"q":"وسكن بغداد ، وولي القضاء بها بالجانب الشرقي"}
+ ],
+ "seen": [
+  {"city":"rayy","e":660,"q":"كتبه بالري وهمذان عن علي بن القاسم بن شاذان القاضي"},
+  {"city":"hamadhan","e":660,"q":"كتبه بالري وهمذان عن علي بن القاسم بن شاذان القاضي"}
+ ],
+ "fiqh": [
+  {"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":93,"q":"تفقه بأبي حامد الإسفرايني"}
+ ]
+},
+{
+ "p": 469,
+ "name": "Ibn al-Falaki",
+ "ar": "ابن الفلكي",
+ "full": "Abu al-Fadl 'Ali ibn al-Husayn al-Hamadhani",
+ "about": "Hadith master of Hamadhan, author of Muntaha al-kamal on narrators",
+ "died": [
+  {"y":427,"e":2686,"q":"مات بنيسابور، سنة سبع وعشرين وأربعمائة"},
+  {"y":429,"e":4164,"q":"مات بنيسابور سنة تسع وعشرون وأربعمائة"},
+  {"y":427,"month":8,"spelled":true,"e":6311,"q":"مات بنيسابور في شعبان سنة سبع بتقديم السين وقيل سنة ثمان وعشرين وأربعمائة"},
+  {"y":428,"how":"other","e":6311,"q":"وقيل سنة ثمان وعشرين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"nishapur","e":342,"q":"ومات قديما بنيسابور"},
+  {"city":"nishapur","e":2686,"q":"مات بنيسابور، سنة سبع وعشرين وأربعمائة"},
+  {"city":"nishapur","e":4164,"q":"مات قديما بنيسابور"},
+  {"city":"nishapur","e":6311,"q":"مات بنيسابور في شعبان"}
+ ],
+ "homes": [
+  {"city":"hamadhan","e":6311,"q":"سمع عامة مشايخ همدان ومشايخ العراق وخراسان"}
+ ],
+ "seen": [
+  {"city":"region:iraq","e":6311,"q":"رحالا سمع عامة مشايخ همدان ومشايخ العراق وخراسان"}
+ ]
+},
+{
+ "p": 470,
+ "name": "al-Tha'labi",
+ "ar": "الثعلبي",
+ "full": "Abu Ishaq Ahmad ibn Muhammad al-Naysaburi",
+ "about": "Author of the Tafsir and of al-'Ara'is, stories of the Prophets",
+ "died": [
+  {"y":427,"month":1,"e":650,"q":"توفي في المحرم سنة سبع وعشرين وأربعمائة"},
+  {"y":427,"month":1,"e":2103,"q":"وتوفي في المحرم سنة سبع وعشرين وأربعمائة"},
+  {"y":437,"how":"rejects","by":"Ibn Khallikan","e":2103,"q":"وقيل سنة سبع وثلاثين حكاهما ابن خلكان"},
+  {"y":427,"month":1,"by":"al-Dhahabi","e":6301,"q":"وتوفي في المحرم سنة سبع وعشرين وأربعمائة"},
+  {"y":437,"how":"other","by":"Ibn Khallikan","e":6301,"q":"وحكى ابن خلكان قولا آخر أنه توفي سنة سبع وثلاثين"}
+ ],
+ "homes": [
+  {"city":"nishapur","byName":true,"e":650,"q":"أبو إسحاق النيسابوري الثعلبي"}
+ ],
+ "same": 473
+},
+{
+ "p": 471,
+ "name": "Abu 'Ali al-Sinji",
+ "ar": "أبو علي السنجي",
+ "full": "al-Husayn ibn Shu'ayb ibn Muhammad al-Marwazi",
+ "about": "First to join the Iraqi and Khurasani ways in Shafi'i fiqh",
+ "died": [
+  {"y":430,"e":772,"q":"توفي في سنة ثلاثين وأربعمائة"},
+  {"y":427,"by":"al-Rafi'i","e":2408,"q":"توفي سنة سبع وعشرين وأربعمائة، كذا قاله الرافعي"},
+  {"y":430,"how":"other","e":2408,"q":"سنة ثلاثين وقيل: نيفا وثلاثين"},
+  {"y":430,"about":true,"how":"other","by":"Ibn Khallikan","e":2408,"q":"وقيل: نيفا وثلاثين، وجزم به ابن خلكان"},
+  {"y":430,"e":3389,"q":"توفي سنة ثلاثين وأربع مائة"},
+  {"y":430,"e":4213,"q":"مات سنة ثلاثين وأربع مائة"},
+  {"y":430,"about":true,"how":"other","by":"Ibn Khallikan","e":4213,"q":"وقيل نيف وثلاثين. وبه جزم ابن خلكان"},
+  {"y":427,"how":"other","by":"al-Rafi'i","e":4213,"q":"سنة سبع وعشرين. ودفن إلى جانب أستاذه القفال"},
+  {"y":427,"spelled":true,"by":"al-Rafi'i","e":6306,"q":"توفي سنة سبع بتقديم السين وعشرين وأربعمائة كذا قاله الرافعي"},
+  {"y":430,"how":"other","by":"al-Dhahabi","e":6306,"q":"وقيل سنة ثلاثين وبه جزم الذهبي"},
+  {"y":430,"about":true,"how":"other","by":"Ibn Khallikan","e":6306,"q":"وقيل نيف وثلاثين وجزم به ابن خلكان"}
+ ],
+ "homes": [
+  {"city":"sinj","e":772,"q":"من قرية سنج بكسر السين المهملة بعدها نون ساكنة ثم جيم وهي من أكبر قرى مرو"},
+  {"city":"marw","e":772,"q":"وعلى شيخ الخراسانيين أبي بكر القفال بمرو وهو أخص به"}
+ ],
+ "seen": [
+  {"city":"baghdad","e":772,"q":"وقد تفقه على شيخ العراقيين الشيخ أبي حامد ببغداد"},
+  {"city":"nishapur","e":772,"q":"كتب بنيسابور عن السيد أبي الحسن محمد بن الحسين العلوي"}
+ ],
+ "fiqh": [
+  {"name":"al-Qaffal al-Marwazi","ar":"القفال المروزي","e":2408,"q":"وتفقه على القفال، وكان أجل أصحابه"},
+  {"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":3389,"q":"وبالشيخ أبي حامد الإسفراييني ببغداد"}
+ ]
+},
+{
+ "p": 472,
+ "name": "Abu 'Abd Allah al-Muzakki",
+ "ar": "أبو عبد الله المزكي",
+ "about": "Leading hadith transmitter of Nishapur in his time",
+ "died": [
+  {"y":427,"by":"al-Dhahabi","e":2847,"q":"توفي سنة سبع وعشرين وأربعمائة، كما قاله أيضا الذهبي"}
+ ],
+ "homes": [
+  {"city":"nishapur","e":2847,"q":"فكان مسند نيسابور في زمانه"}
+ ],
+ "same": 474
+},
+{
+ "p": 473,
+ "name": "al-Tha'labi",
+ "ar": "الثعلبي",
+ "full": "Abu Ishaq Ahmad ibn Muhammad al-Naysaburi",
+ "about": "Author of the Tafsir and of al-'Ara'is, stories of the Prophets",
+ "died": [
+  {"y":427,"e":4319,"q":"مات سنة سبع وعشرين وأربعمائة"},
+  {"y":437,"how":"other","by":"Ibn Khallikan","e":4319,"q":"وقيل: سنة سبع وثلاثين حكاه ابن خلكان"}
+ ],
+ "homes": [
+  {"city":"nishapur","byName":true,"e":4319,"q":"أبو إسحاق النيسابورى الثعلبى"}
+ ],
+ "same": 470
+},
+{
+ "p": 474,
+ "name": "Abu 'Abd Allah al-Muzakki",
+ "ar": "أبو عبد الله المزكي",
+ "full": "Muhammad ibn Ibrahim ibn Muhammad al-Naysaburi",
+ "about": "Leading hadith transmitter of Nishapur in his time",
+ "died": [
+  {"y":427,"e":4845,"q":"مات سنة سبع وعشرين وأربعمائة"}
+ ],
+ "homes": [
+  {"city":"nishapur","e":4845,"q":"مسند نيسابور في زمنه"}
+ ],
+ "same": 472
+},
+{
+ "p": 475,
+ "name": "Maymun ibn Sahl al-Wasiti",
+ "ar": "ميمون بن سهل الواسطي",
+ "full": "Maymun ibn Sahl ibn 'Ali al-Wasiti",
+ "about": "Student of al-Dariki, mentioned in Yatimat al-dahr",
+ "died": [
+  {"y":428,"e":931,"q":"مات سنة ثمان وعشرين وأربعمائة"},
+  {"y":428,"month":9,"by":"al-Dhahabi","e":3047,"q":"وتوفي في شهر رمضان سنة ثمان وعشرين وأربعمائة"},
+  {"y":428,"by":"al-Dhahabi","e":4178,"q":"مات سنة ثمان وعشرين وأربعمائة كما ذكره الذهبى"}
+ ],
+ "homes": [
+  {"city":"wasit","byName":true,"e":931,"q":"ميمون بن سهل بن علي الواسطي"}
+ ],
+ "fiqh": [
+  {"name":"Abu al-Qasim al-Dariki","ar":"أبو القاسم الداركي","e":365,"q":"من مذكوري تلامذة الإمام أبي القاسم الداركي"}
+ ]
+},
+{
+ "p": 476,
+ "name": "Abu Bakr al-Busti",
+ "ar": "أبو بكر البستي",
+ "full": "Ahmad ibn Muhammad ibn 'Ubayd Allah al-Busti",
+ "about": "Teacher in Nishapur who built a school for scholars at his door",
+ "died": [
+  {"y":429,"e":659,"q":"وتوفي سنة تسع وعشرين وأربعمائة"},
+  {"y":429,"by":"'Abd al-Ghafir","e":4820,"q":"ومات سنة تسع وعشرين وأربعمائة. قاله عبد الغافر"}
+ ],
+ "homes": [
+  {"city":"nishapur","e":659,"q":"من كبار فقهاء أصحاب الشافعي والمدرسين المناظرين بنيسابور"}
+ ]
+},
+{
+ "p": 477,
+ "name": "Zafar ibn Muzaffar al-Halabi",
+ "ar": "ظفر بن مظفر الحلبي",
+ "full": "Zafar ibn Muzaffar ibn 'Abd Allah al-Nasiri",
+ "about": "Shafi'i jurist and hadith narrator",
+ "died": [
+  {"y":429,"e":807,"q":"مات سنة تسع وعشرين وأربعمائة"},
+  {"y":429,"month":10,"e":2184,"q":"ومات في الكهولة في شوال سنة تسع وعشرين وأربعمائة"},
+  {"y":429,"e":3392,"q":"مات في الكهولة، سنة تسع وعشرين وأربع مائة"},
+  {"y":429,"e":4910,"q":"مات سنة تسع وعشرين وأربعمائة كهلا"}
+ ],
+ "homes": [
+  {"city":"aleppo","byName":true,"e":807,"q":"أبو الحسن الحلبي الناصري"}
+ ]
+},
+{
+ "p": 478,
+ "name": "Abu al-Qasim al-Tabari",
+ "ar": "أبو القاسم الطبري",
+ "full": "al-Fadl ibn Muhammad ibn al-Fadl al-Tabari",
+ "died": [
+  {"y":429,"e":6044,"q":"مات ببغداد سنة تسع وعشرين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"baghdad","e":6044,"q":"مات ببغداد سنة تسع وعشرين وأربعمائة"}
+ ]
+},
+{
+ "p": 479,
+ "name": "Ibn Ramin al-Baghdadi",
+ "ar": "ابن رامين البغدادي",
+ "full": "'Abd al-Wahhab ibn Muhammad ibn 'Umar al-Baghdadi",
+ "about": "Jurist and legal theorist of Basrah, teacher of Abu Ishaq al-Shirazi",
+ "died": [
+  {"y":430,"month":9,"by":"Ibn al-Najjar","e":867,"q":"وتوفي في شهر رمضان سنة ثلاثين وأربعمائة"},
+  {"y":430,"month":9,"by":"Ibn al-Najjar","e":2339,"q":"وتوفي في شهر رمضان سنة ثلاثين وأربعمائة"},
+  {"y":430,"by":"Ibn al-Najjar","e":5974,"q":"ومات سنة ثلاثين وأربعمائة"},
+  {"y":430,"month":9,"by":"Ibn al-Najjar","e":6310,"q":"توفي في شهر رمضان سنة ثلاثين وأربعمائة"}
+ ],
+ "homes": [
+  {"city":"baghdad","byName":true,"e":80,"q":"بن محمد بن عمر بن محمد بن رامين البغدادي"},
+  {"city":"basrah","e":80,"q":"وسكن البصرة ودرس بها"}
+ ],
+ "fiqh": [
+  {"name":"Abu al-Qasim al-Dariki","ar":"أبو القاسم الداركي","e":80,"q":"درس على الداركي وعلى أبي الحسن ابن خيران"},
+  {"name":"Abu al-Hasan ibn Khayran","ar":"أبو الحسن ابن خيران","e":80,"q":"درس على الداركي وعلى أبي الحسن ابن خيران"}
+ ],
+ "knew": [
+  {"e":80,"q":"ومنهم شيخنا أبو أحمد عبد الوهاب بن محمد"}
+ ]
+}
+]

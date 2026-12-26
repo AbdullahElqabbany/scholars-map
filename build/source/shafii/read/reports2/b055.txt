@@ -1,0 +1,46 @@
+Second read: b055 and b056
+
+NEW CITY KEYS
+valencia (بلنسية): Spain, on the east coast; the nearest big city is Valencia itself (b055, 1277).
+
+SAME MAN
+1275 = 1277 (al-Shatibi)
+1285 = 1287 (al-Yaman al-Rusafi)
+1299 = 1300 (Ibn Fadlan, first named Wathiq, later Yahya)
+1301 = 1304 (Tarkhan al-Shaghuri; the Mulaqqin entry prints الساعودى)
+1309 = 1311 (Majd al-Din Tahir ibn Jahbal)
+1324 = 1329 (Abu al-Futuh al-'Ijli)
+1327 = 1333 (Abu al-Makarim al-Nawqani)
+
+ENTRIES THAT HOLD TWO MEN
+3823 kathir (under 1327): the second half, from "القاسم ابن الحافظ الكبير", is Baha' al-Din ibn 'Asakir, who is 1328. It gives his birth 527 and his passing on 9 Safar 600 in Damascus. Not recorded, because the entry is not under 1328.
+2054 isnawi and 4387 mulaqqin (under 1290): also the son 'Abd al-Wadud, passed away Jumada II 618.
+2598 isnawi, 4530 mulaqqin, 6469 shuhba (under 1326): also the brother al-'Ala' 'Abd Allah al-Tawusi, passed away about 617. 2598 and 4530 also name the eldest brother Qutb al-Din. 4530 names another Abu al-Fadl al-'Iraqi at its end.
+3076 isnawi (under 1278): its last words give 590 for al-Radi al-Qazwini, who is 1272. Not recorded.
+
+DOUBTFUL POINTS
+1264: Kathir gives three dates (5 Rajab 587, last day of 587, late 586). سلخ is entered as day 30. Suhraward comes from the nisbah only.
+1266: he passed away while besieging Manazkird; the body was carried to Hamah.
+1267: "وولاه فضلان وجبله" looks corrupt (perhaps قضاء ذي جبلة). Taken as Dhu Jiblah, from 567.
+1268: Mulaqqin prints 508; the word for the tens is missing. Marked as a slip.
+1270: "الحيراباذي" is perhaps البحيراباذي, a village of Juwayn. Key juwayn used.
+1271: "المقدسي ثم المقري" is perhaps ثم المصري. Egypt not recorded.
+1272: "الطايران" read as الطابران, the town of Tus. Isnawi gives no plain year of passing, only that he fell ill after his gathering of 12 Muharram 590 and did not live; entered as 590 without month or day.
+1274, 1275, 1283, 1293, 1312, 1315: مصر or الديار المصرية entered as cairo by the rule on dates. For 1283 the school stood beside the Old Mosque, so fustat may be more exact.
+1275: 535 is worked out from the report that he lived 55 years.
+1276: Subki says Aleppo and Mulaqqin says Makkah for his passing, and both cite Ibn al-Najjar.
+1283: Mulaqqin gives no year, only "مات كالذى قبله". Not recorded.
+1284: Kathir prints 571, outside his chapter; marked as a slip. "شيراز" in the same entry stands between Hamah and Jerusalem and may be شيزر. Not recorded.
+1288: Kathir prints 596, the others 592. It is inside his chapter, so not marked.
+1290: Subki gives no plain year of passing, though his account points to the end of 592. Not recorded for him.
+1295: day 24 in Subki and Kathir, day 20 in Isnawi, all of Dhu al-Qa'dah 593.
+1298: day 18 in Subki, day 12 in Kathir. The 592 reading in Damascus was left out because the passage is about a dispute over his certificate.
+1303: Kathir prints "مولده سنة أربع وثمانين، وعزل عنها سنة ثمان وثمانين". Words are missing; 584 is probably the year he was appointed. Marked as a slip. Kathir names his teacher ابن المفضل, Mulaqqin ابن الخل; only the second is recorded.
+1306: Mulaqqin prints 590, Subki 596. Not marked.
+1312: Kathir prints his name as عبد الرحمن; he is known as 'Abd al-Rahim. The first name was left out of "full".
+1319: al-Azaji probably points to the Azaj quarter of Baghdad, but no book says so. No home recorded.
+1320: buried at Masjid al-Qadam, taken as Damascus. Kathir prints مسجد الدقن.
+1321: "قضاء الشام" taken as Damascus, since Kathir has him leave Damascus.
+1322: for his teacher in Baghdad Subki has Abu Talib, the companion of Ibn al-Khall; Isnawi and Mulaqqin have Ibn al-Khall himself. Both recorded.
+1323: Kathir has المروزي, Mulaqqin المروروذى. Both homes recorded, from the nisbah only.
+1325: Subki prints 558, but says he heard from Abu Nasr al-Qushayri (passed away 514). Marked as a slip; the others have 508.

@@ -1,0 +1,21 @@
+New city keys not in the rules: none.
+
+Same man: 1601 = 1604; 1609 = 1610
+
+Entries that hold two men:
+5445 (mulaqqin): Jalal al-Din al-Dishnawi and his son Abu al-Fath Muhammad, passed away 3 Shawwal 722 in Qus. 2312 (isnawi) has "وولده" in its heading, but the text given is only about the father.
+5458 (mulaqqin): Ibn Malik and his son Badr al-Din, passed away Muharram 686. 2940 (isnawi) has "وولده" in its heading, but the text given is only about the father.
+
+Doubtful points:
+1598: mulaqqin prints 667, the other three 677; shuhba spells out 677.
+1599: mulaqqin prints 667, the other two 677.
+1600: the book says only "الديار المصرية", so region:egypt.
+1602: shuhba also passes on Jumada I 671 from al-Yunini and al-Birzali; not recorded, since the year is the same.
+1605: jaen is taken from "الجياني نزيل دمشق"; no book says outright that he was born there.
+1606: "لزم ابن الصلاح" and "استفاد منه" are not recorded as fiqh, since the texts do not say fiqh. In 5457 the year 672 stands after the words about his residence in Egypt; it is read as the year of his passing.
+1609: isnawi gives the 21st of Shawwal, the night of Saturday, from an unnamed writer; only the month is recorded for that entry. "ودفن بالمينافين" is unclear, so no city of passing is recorded.
+1612: Damascus is taken from the Taqawiyyah and the Sumaysatiyyah; the text does not name the city.
+1616: isnawi (2522, 2803) and mulaqqin (5456, 6017) each have him twice. 6017 prints السهروردي for الشهرزوري.
+1617: "صاحب ابن الصلاح" is taken as his student in fiqh.
+1618: he passed away in Aden, but the long stay is given only as Yemen, so the home is region:yemen.
+1619: the year 648, when he began to teach, is not recorded, since no city is named with it.

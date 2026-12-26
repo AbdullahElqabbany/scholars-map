@@ -1,0 +1,49 @@
+Second read, b059 and b060. Both files at BAD 0.
+b059: 41 people, 41 with a death year, 5 with a dated stay.
+b060: 33 people, 33 with a death year, 5 with a dated stay.
+
+NEW CITY KEYS
+None. Every key used is in the rules.
+
+SAME MAN
+1408 = 1409 (Zaki al-Din al-Tahir Ibn al-Zaki)
+1415 = 1426 (Sulayman / Salman ibn Rajab al-Radhani)
+1417 = 1424 (Salah al-Din, father of Ibn al-Salah)
+1423 = 1427 (Musharraf ibn 'Ali al-Khalisi)
+1428 = 1432 (Ibn al-Kharrat)
+1440 = 1441 (Amin al-Din al-Tabrizi)
+1446 = 1449 (Zayn al-Din 'Ali ibn Yusuf Ibn Bundar)
+1459 = 1461 (Rukn al-Din, Ibn Khallikan family; the text of 1459 prints الحسني for الحسين)
+
+ENTRIES THAT HOLD TWO MEN OR MORE
+[4394] mulaqqin (p1436): Fakhr al-Din Ibn 'Asakir, then his brother Zayn al-Umana' al-Hasan (p1474), passed away 627 aged 83. Not recorded under 1436.
+[4415] mulaqqin (p1419): Ibn al-Salah, then a line on his father (p1417), passed away Dhu al-Qa'dah 618 in Aleppo. Not recorded under 1419.
+[5444] mulaqqin (p1456): Kamal al-Din Ibn al-Ustadh, then his father Zayn al-Din 'Abd Allah (born 578, passed away 635) and grandfather 'Abd al-Rahman (p1458, passed away 623).
+[1443] subki (p1443): paragraphs about another man, Shaykh Abu al-'Abbas of Qus (passed away 24 Rajab 672), stand inside the entry of Sharaf al-Din Ibn Yunus. Nothing taken from them.
+[1565] subki (p1446): only the name, then verses. Nothing taken from it.
+
+DOUBTFUL
+1403: "al-Hadithah" [1634], [2092], between Tikrit and Mosul. The text does not say which one, so left out.
+1407: "قدم الشام" recorded as region:sham, no town named.
+1411: al-Tusi may come from his ancestor Nizam al-Mulk, so no home given.
+1413, 1453: al-Misri alone was not taken as a home. 1453 passed away "between India and Yemen", so no city.
+1431: [5508] prints 619, before his birth in 661. Marked as a slip; [1950] has 719.
+1432: [5437] prints birth 591, against 571 in the two entries of 1428.
+1434: birth about 530 [1536] or about 553 [3859]; passing 626 [1536] or 620 [3859], [5355].
+1435: الزبيدي could be Zabid or the tribe, so no home given.
+1436: birth 555 in [1552], 550 in the others. The words "قاله ابن خلكان" in [2645] were taken for both his birth and his passing.
+1438: [3891] says he took fiqh in Baghdad from Yahya ibn Sa'dun al-Qurtubi, who is better known for the readings and hadith. Recorded as printed.
+1440: [4406] prints سيلار as the place of passing, where the others have Shiraz. Not recorded.
+1440, 1441: the Nasiriyyah stands beside the Old Mosque of Misr. Recorded as cairo by the rule on dates, though it is Fustat. The same holds for 1463.
+1443: day of passing 14 [3077] or 24 [3875] Rabi' al-Akhir, both from Ibn Khallikan.
+1444: passing early 622 [2462], [5370], or the last day of 623 [3877].
+1446, 1449: age 67 [3887], [5383] or 72 [2304], so birth 555 or 550.
+1447: [6031] prints birth 458. Marked as a slip; [1621] has 568.
+1450: [2710] has Dhu al-Qa'dah 622, then al-Dhahabi for Dhu al-Hijjah. That second line has no year of its own, 622 is understood.
+1455: printed الدنيارى, read as Ibn al-Dinari. "Abu Talib, ghulam Ibn al-Khall" was read as Abu Talib al-Karkhi.
+1457: [5398] prints birth 505. Marked as a slip; the others have about 550 or 555. Month of passing Rabi' al-Awwal in three books, Rabi' al-Akhir in [2933].
+1466: "حج وجاور وتوفي" does not plainly say he passed away in Makkah, so no city of passing.
+1469: al-Dhahabi in [6784] says he "came to us" in 725, probably Damascus. Town not named, so left out.
+1470: passing 625 aged 87 [6939], or 627 aged 87 [5371]. For the stay of 584 (the chancery), Baghdad is understood and not named in the sentence. A gathering in Kufah appears only inside an accusation, so left out.
+1473: "وكنت ممن حضر عنده" in [6841] seems to be another writer speaking, so only "جدي" was used for "knew".
+1474: birth at the end of Rabi' al-Awwal 544 [1514], [2646], or of Rabi' al-Akhir [3879]. No day number given for سلخ.

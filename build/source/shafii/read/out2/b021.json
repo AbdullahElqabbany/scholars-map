@@ -1,0 +1,230 @@
+[
+ {
+  "p": 371,
+  "name": "al-Bayhaqi",
+  "ar": "البيهقي",
+  "full": "Ahmad ibn al-Husayn ibn 'Ali al-Khusrawjirdi",
+  "about": "Hadith master and jurist, author of al-Sunan al-Kabir and Ma'rifat al-Sunan wa-l-Athar",
+  "born": [
+   {"y":384,"e":206,"q":"سمعته يقول : ولدت سنة أربع وثمانين وثلاث مئة في شعبان","by":"al-Jurjani","month":8},
+   {"y":384,"e":633,"q":"ولد في شعبان سنة أربع وثمانين وثلاثمائة","month":8},
+   {"y":384,"e":1977,"q":"في شعبان سنة أربع وثمانين وثلاثمائة","month":8},
+   {"y":384,"e":4247,"q":"ولد في شعبان سنة أربع وثمانين وثلثمائة","month":8},
+   {"y":384,"e":6319,"q":"مولده في شعبان سنة أربع وثمانين وثلاثمائة","month":8}
+  ],
+  "died": [
+   {"y":458,"e":206,"q":"وتوفي بنيسابور ، ونقل تابوته إلى بيهق سنة ثمان وخمسين وأربع مئة"},
+   {"y":458,"e":633,"q":"توفي البيهقي رضي الله عنه بنيسابور في العاشر من جمادى الأولى سنة ثمان وخمسين وأربعمائة","month":5,"day":10},
+   {"y":458,"e":1977,"q":"توفي بها سنة ثمان وخمسين وأربعمائة","by":"Ibn al-Salah"},
+   {"y":458,"e":4247,"q":"ومات بنيسابور سنة ثمان وخمسين وأربعمائة"},
+   {"y":458,"e":6319,"q":"توفي بنيسابور في جمادى الأولى سنة ثمان وخمسين وأربعمائة","month":5}
+  ],
+  "diedCity": [
+   {"city":"nishapur","e":206,"q":"وتوفي بنيسابور ، ونقل تابوته إلى بيهق"},
+   {"city":"nishapur","e":633,"q":"توفي البيهقي رضي الله عنه بنيسابور"},
+   {"city":"nishapur","e":1977,"q":"ثم قدم نيسابور ثانيا وثالثا: توفي بها"},
+   {"city":"nishapur","e":4247,"q":"ومات بنيسابور سنة ثمان وخمسين وأربعمائة"},
+   {"city":"nishapur","e":6319,"q":"توفي بنيسابور في جمادى الأولى"},
+   {"city":"bayhaq","e":633,"q":"عاد إلى الناحية في آخر عمره وكانت وفاته بها","how":"other","by":"'Abd al-Ghafir"}
+  ],
+  "homes": [
+   {"city":"khusrawjird","e":206,"q":"من أهل خسروجرد : قصبة بناحية بيهق"},
+   {"city":"nishapur","e":206,"q":"وبقي بنيسابور مدة ، ثم عاد إلى خسروجرد"}
+  ],
+  "stays": [
+   {"city":"nishapur","from":441,"sure":true,"say":"al-Bayhaqi comes to Nishapur at the request of its scholars and teaches his books.","en":"The imams of Nishapur asked him to come from his district to Nishapur to transmit the books and spread knowledge. He agreed, and arrived there in the year 441.","e":206,"q":"سأله أئمة نيسابور المصير من ناحيته إلى نيسابور لروايته الكتب ونشر العلم ، فأجاب ، ووردها سنة إحدى وأربعين وأربع مئة"}
+  ],
+  "seen": [
+   {"city":"baghdad","e":633,"q":"وحج فسمع ببغداد من هلال الحفار"},
+   {"city":"region:hijaz","e":206,"q":"ورحل إلى الجبال والعراق والحجاز"}
+  ],
+  "fiqh": [
+   {"name":"Nasir al-'Umari","ar":"ناصر العمري","e":206,"q":"تفقه على ناصر العمري"}
+  ]
+ },
+ {
+  "p": 372,
+  "name": "Abu Bakr al-Qassar al-Isfahani",
+  "ar": "أبو بكر القصار الأصفهاني",
+  "full": "Ahmad ibn Muhammad ibn Ahmad ibn Ja'far",
+  "about": "Jurist and hadith transmitter, righteous and highly regarded",
+  "died": [
+   {"y":399,"e":2735,"q":"وتوفي سنة تسع وتسعين وثلثمائة"},
+   {"y":399,"e":3284,"q":"توفي سنة تسع وتسعين وثلاث مائة"},
+   {"y":399,"e":4816,"q":"مات سنة تسع وتسعين وثلثمائة"},
+   {"y":399,"e":5531,"q":"ومات سنة تسع وتسعين وثلثمائة"}
+  ],
+  "homes": [
+   {"city":"isfahan","byName":true,"e":2735,"q":"أحمد بن محمد بن أحمد الأصفهاني، القصار"}
+  ]
+ },
+ {
+  "p": 373,
+  "name": "Abu Tahir al-Ziyadi",
+  "ar": "أبو طاهر الزيادي",
+  "full": "Muhammad ibn Muhammad ibn Mahmish ibn 'Ali",
+  "about": "Leading jurist, mufti and hadith scholar of Nishapur; wrote on legal documents",
+  "born": [
+   {"y":317,"e":730,"q":"ولد سنة سبع عشرة وثلاثمائة"},
+   {"y":317,"e":2367,"q":"ولد سنة سبع عشرة وثلثمائة","by":"al-Nawawi"},
+   {"y":313,"e":2367,"q":"وأنه ولد سنة ثلاث عشرة وثلثمائة","by":"'Abd al-Ghafir"},
+   {"y":317,"e":3351,"q":"ولد سنة سبع عشرة وثلاث مائة"},
+   {"y":317,"e":4172,"q":"ولد سنة سبع عشرة وثلثمائة"},
+   {"y":313,"e":4172,"q":"وقال عبد الغافر في \"السياق\": ثلاث عشرة","how":"other","by":"'Abd al-Ghafir"},
+   {"y":317,"e":6292,"q":"ولد سنة سبع عشرة"},
+   {"y":313,"e":6292,"q":"وقيل سنة ثلاث عشرة","how":"other"}
+  ],
+  "died": [
+   {"y":410,"e":730,"q":"توفي الأستاذ أبو طاهر في شعبان سنة عشر وأربعمائة","month":8},
+   {"y":400,"e":2367,"q":"وتوفي سنة أربعمائة","by":"al-Nawawi"},
+   {"y":410,"e":2367,"q":"إنه توفي في شعبان من السنة العاشرة بعد الأربعمائة","by":"al-Dhahabi","month":8},
+   {"y":417,"e":2367,"q":"فيكون مات بعد سنة سبع عشرة","about":true,"by":"al-'Abbadi"},
+   {"y":410,"e":3351,"q":"ومات في شعبان سنة عشر وأربع مائة","month":8},
+   {"y":410,"e":4172,"q":"ومات سنة عشر وأربعمائة"},
+   {"y":410,"e":6292,"q":"ومات في شعبان سنة عشر وأربعمائة","month":8}
+  ],
+  "homes": [
+   {"city":"nishapur","e":730,"q":"إنما قيل له الزيادي لأن سكن ميدان زياد بن عبد الرحمن بنيسابور"}
+  ],
+  "fiqh": [
+   {"name":"Abu Sahl al-Su'luki","ar":"أبو سهل الصعلوكي","e":730,"q":"وأخذ الفقه عن أبي الوليد وأبي سهل"},
+   {"name":"Abu al-Walid al-Naysaburi","ar":"أبو الوليد النيسابوري","e":730,"q":"وأخذ الفقه عن أبي الوليد وأبي سهل"}
+  ]
+ },
+ {
+  "p": 374,
+  "name": "Abu Bakr ibn Hamshadh",
+  "ar": "أبو بكر بن حمشاذ",
+  "full": "'Abd al-Rahman ibn 'Abd Allah ibn 'Ali",
+  "died": [
+   {"y":400,"e":834,"q":"توفي يوم الجمعة خامس شهر رمضان المعظم سنة أربعمائة","month":9,"day":5,"week":"Fri"},
+   {"y":400,"e":5916,"q":"توفى سنة أربعمائة"}
+  ]
+ },
+ {
+  "p": 375,
+  "name": "Abu Tammam al-Afarani",
+  "ar": "أبو تمام الآفراني",
+  "full": "'Abd al-Salam ibn Ishaq al-Hamidi",
+  "about": "Jurist, man of letters and poet, from Afaran by Nasaf",
+  "died": [
+   {"y":400,"e":845,"q":"مات في شوال سنة أربعمائة","month":10},
+   {"y":400,"e":5934,"q":"ومات في شوال سنة أربعمائة","month":10}
+  ],
+  "homes": [
+   {"city":"nasaf","byName":true,"e":845,"q":"نسبة إلى قرية بنسف يقال لها آفران"}
+  ]
+ },
+ {
+  "p": 376,
+  "name": "al-Mawardi",
+  "ar": "الماوردي",
+  "full": "Abu al-Hasan 'Ali ibn Muhammad ibn Habib",
+  "about": "Chief judge, author of al-Hawi, al-Ahkam al-Sultaniyyah and Adab al-Dunya wa-l-Din",
+  "born": [
+   {"y":364,"e":346,"q":"لأن مولده سنة أربع وستين وثلاث مئة","by":"Ibn Khayrun"},
+   {"y":364,"e":2836,"q":"وله ست وثمانون سنة","worked":true,"by":"Ibn al-Salah"},
+   {"y":364,"e":3425,"q":"عن ست وثمانين سنة","worked":true,"by":"al-Khatib"},
+   {"y":364,"e":4241,"q":"عن ست وثمانين سنة","worked":true},
+   {"y":364,"e":6329,"q":"بعد موت أبي الطيب بأحد عشر يوما عن ست وثمانين","worked":true}
+  ],
+  "died": [
+   {"y":450,"e":99,"q":"وتوفي ببغداد سنة خمسين وأربعمائة"},
+   {"y":450,"e":346,"q":"توفي ببغداد يوم الثلاثاء سلخ شهر ربيع الأول ، ودفن بباب حرب يوم الأربعاء مستهل شهر ربيع الآخر سنة خمسين وأربع مئة","by":"al-Khatib","month":3,"day":30,"week":"Tue"},
+   {"y":450,"e":893,"q":"مات في يوم الثلاثاء سلخ شهر ربيع الأول سنة خمسين وأربعمائة","by":"al-Khatib","month":3,"day":30,"week":"Tue"},
+   {"y":450,"e":2836,"q":"وذلك يوم الثلاثاء في سلخ شهر ربيع الأول سنة خمسين وأربعمائة","by":"Ibn al-Salah","month":3,"day":30,"week":"Tue"},
+   {"y":450,"e":3425,"q":"في ربيع الأول سنة خمسين وأربع مائة","by":"al-Khatib","month":3},
+   {"y":450,"e":4241,"q":"مات سنة خمسين وأربعمائة بعد أبى الطيب بإحدى عشر يوما"},
+   {"y":450,"e":6329,"q":"توفي في ربيع الأول سنة خمسين وأربعمائة","month":3}
+  ],
+  "diedCity": [
+   {"city":"baghdad","e":99,"q":"وتوفي ببغداد سنة خمسين وأربعمائة"},
+   {"city":"baghdad","e":346,"q":"توفي ببغداد يوم الثلاثاء سلخ شهر ربيع الأول"},
+   {"city":"baghdad","e":2836,"q":"توفي ببغداد، بعد موت القاضي أبي الطيب بأحد عشر يوما"},
+   {"city":"baghdad","e":3425,"q":"توفي ببغداد، بعد موت القاضي أبي الطيب بأحد عشر يوما"}
+  ],
+  "homes": [
+   {"city":"basrah","e":99,"q":"ودرس بالبصرة وبغداد سنين كثيرة"},
+   {"city":"baghdad","e":346,"q":"وسكن بغداد في درب الزعفراني"}
+  ],
+  "fiqh": [
+   {"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":2836,"q":"ثم ارتحل إلى الشيخ أبي حامد الإسفرايني، فأخذ عنه"},
+   {"name":"Abu al-Qasim al-Saymari","ar":"أبو القاسم الصيمري","e":99,"q":"تفقه على أبي القاسم الصيمري بالبصرة"}
+  ]
+ },
+ {
+  "p": 377,
+  "name": "Abu 'Ubayd al-Harawi",
+  "ar": "أبو عبيد الهروي",
+  "full": "Ahmad ibn Muhammad ibn 'Abd al-Rahman",
+  "about": "Language scholar and teacher, author of al-Gharibayn on Qur'an and hadith words",
+  "died": [
+   {"y":401,"e":664,"q":"توفي لست خلون من رجب سنة إحدى وأربعمائة","month":7,"day":6},
+   {"y":401,"e":3334,"q":"وتوفي في رجب سنة إحدى وأربع مائة","by":"Ibn Khallikan","month":7},
+   {"y":401,"e":4863,"q":"مات سنة إحدى وأربعمائة"},
+   {"y":401,"e":6272,"q":"توفي في رجب سنة إحدى وأربعمائة","month":7}
+  ],
+  "homes": [
+   {"city":"herat","byName":true,"e":3334,"q":"أبو عبيد الهروي ثم الفاشاني"}
+  ],
+  "same": 379
+ },
+ {
+  "p": 378,
+  "name": "Abu al-Fath al-Busti",
+  "ar": "أبو الفتح البستي",
+  "full": "'Ali ibn Muhammad al-Busti",
+  "about": "Poet and man of letters, praised al-Shafi'i and the Mukhtasar of al-Muzani",
+  "died": [
+   {"y":401,"e":901,"q":"مات في سنة إحدى وأربعمائة ببخارى"},
+   {"y":401,"e":1998,"q":"توفي ببخارى سنة إحدى وأربعمائة"},
+   {"y":401,"e":4839,"q":"مات ببخارى. سنة إحدى وأربعمائة"}
+  ],
+  "diedCity": [
+   {"city":"bukhara","e":901,"q":"مات في سنة إحدى وأربعمائة ببخارى"},
+   {"city":"bukhara","e":1998,"q":"توفي ببخارى سنة إحدى وأربعمائة"},
+   {"city":"bukhara","e":4839,"q":"مات ببخارى. سنة إحدى وأربعمائة"}
+  ],
+  "homes": [
+   {"city":"bust","e":901,"q":"هو من بست بضم الباء الموحدة"}
+  ],
+  "seen": [
+   {"city":"nishapur","e":901,"q":"ورد نيسابور غير مرة فأفاد"}
+  ]
+ },
+ {
+  "p": 379,
+  "name": "Abu 'Ubayd al-Harawi",
+  "ar": "أبو عبيد الهروي",
+  "full": "Ahmad ibn Muhammad ibn Muhammad",
+  "about": "Language scholar, author of al-Gharibayn on rare words of Qur'an and hadith",
+  "died": [
+   {"y":401,"e":3019,"q":"وتوفي في رجب، سنة إحدى وأربعمائة","by":"Ibn Khallikan","month":7}
+  ],
+  "homes": [
+   {"city":"herat","byName":true,"e":3019,"q":"الهروي وهو صاحب الغريبين"}
+  ],
+  "same": 377
+ },
+ {
+  "p": 380,
+  "name": "Ibn al-Labban al-Faradi",
+  "ar": "ابن اللبان الفرضي",
+  "full": "Muhammad ibn 'Abd Allah ibn al-Hasan al-Basri",
+  "about": "Leading scholar of inheritance law, taught at a school built for him",
+  "died": [
+   {"y":402,"e":144,"q":"وحكى أنه مات في شهر ربيع الأول سنة اثنتين وأربع مئة","by":"al-Khatib","month":3},
+   {"y":402,"e":2806,"q":"مات في شهر ربيع الأول، سنة ثنتين واربعمائة","month":3},
+   {"y":402,"e":3350,"q":"وتوفي في ربيع الأول سنة اثنتين وأربع مائة","by":"al-Khatib","month":3},
+   {"y":402,"e":4170,"q":"مات سنة اثنين وأربعمائة"},
+   {"y":402,"e":6289,"q":"توفي في ربيع الأول سنة اثنتين وأربعمائة","by":"al-Khatib","month":3}
+  ],
+  "diedCity": [
+   {"city":"baghdad","about":true,"by":"al-Khatib","e":144,"q":"سنة اثنتين وأربع مئة ، أحسبه ببغداد"}
+  ],
+  "homes": [
+   {"city":"basrah","byName":true,"e":144,"q":"ابن اللبان البصري"},
+   {"city":"baghdad","e":3350,"q":"وبنيت له مدرسة ببغداد، وكان يدرس بها"}
+  ]
+ }
+]

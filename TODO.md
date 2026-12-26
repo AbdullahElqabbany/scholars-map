@@ -41,6 +41,6 @@ Many scholars lived or taught in a city that their card only lists under "Also t
 - [ ] Check the dates of the rulers from 740 to 851 AH.
 - [ ] Decide on pull request 2 (paths of tasawwuf). It stays unmerged until it is approved, and has to be rebuilt on top of the joint page.
 
-## Only on the original computer
+## What is on GitHub and what is not
 
-`build/source/` is not on GitHub. It holds the texts of the books and both readings (`read/out/`, `read/out2/`), which cannot be rebuilt without reading everything again. Do not delete it.
+Both readings (`build/source/shafii/read/out/` and `out2/`) and the readers' notes are on this branch, and new ones are added with a normal `git add`. The texts of the books and the numbered entries (`build/source/shafii/out/entries3.json`, `people2.json`) are only on the original computer. The readings point to those entry numbers, so do not delete `build/source/`.

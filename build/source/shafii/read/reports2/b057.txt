@@ -1,0 +1,41 @@
+Second read, b057 (1336 to 1367) and b058 (1368 to 1401). Both BAD 0.
+
+NEW CITY KEYS (not in RULES.md)
+nahrawan, النهروان, Iraq, a little south-east of Baghdad (1394, by nisbah only)
+
+SAME MAN
+1339 = 1349 (al-Taqi 'Isa al-A'ma, al-Aminiyyah in Damascus)
+1340 = 1341 = 1342 (Ibn al-Nahhas; the three entries call him Rabi'ah, al-Husayn and al-Hasan)
+1345 = 1351 ('Abd al-Rahman ibn Yahya ibn al-Rabi')
+1350 = 1352 (Sharaf al-Din, grandson of Jamal al-Islam)
+1366 = 1367 (Nur al-Din Arslan Shah of Mosul)
+1381 = 1383 (al-Muqtarah)
+
+ENTRIES THAT HOLD TWO MEN
+1471 (subki, under 1360): starts as Muhammad ibn 'Abd al-Rahman al-Kindi, then runs into the life of Fakhr al-Din al-Razi (1359): born 543 or 544, Maraghah, Khwarazm, lived in Herat, passed away there Monday 1 Shawwal 606. I could not record that under 1359, because 1471 is not one of his entries.
+3856 (kathir, under 1395): Ibn al-Anmati, then al-Malik al-'Adil (1397): born in Ba'labakk 534, or 538, or 540, passed away 17 Jumada II 615 outside Damascus. Not recorded under 1397 for the same reason.
+1922 (isnawi, under 1348): also his son Kamal al-Din Ibrahim, d. 622 between India and Yemen.
+1942 (isnawi, under 1354): also his nephew Muhyi al-Din, judge of Alexandria, d. 762.
+4396 (mulaqqin, under 1387): also his son 'Imad al-Din 'Abd al-Karim (d. 662, aged 85) and grandson Muhyi al-Din (614 to 682).
+5361 (mulaqqin, under 1393): also his son 'Abd al-Karim, judge of Mosul in 630.
+4392 (mulaqqin, under 1368): names the grandson Taj al-Din 'Abd al-Rahim, d. 670.
+
+DOUBTFUL
+1343: the entry only says "his brother, al-Hasan ibn al-Hafiz". I named him Ibn 'Asakir because the next entry in the same book (5772, person 1380) is a nephew of al-Hafiz Abu al-Qasim.
+1344, 5747: prints 702, marked slip (he heard al-Silafi).
+1348: isnawi gives 602, yet says he lost his post after his brother passed away in 605. mulaqqin tells the same story with 612. Years kept as printed, no slip. His birth, about 512, is worked out from "close to ninety".
+1354, 1942: prints "fifty and ninety", read as 695, marked slip. He belongs in the late 600s, far from his neighbours here.
+1355, 5395: prints 603 against 630 in kathir. Marked slip because al-Abarquhi (born 615) narrates from him. That birth year is my own knowledge, not in the entry.
+1361, 5743: prints 606 against 646 in subki. Marked slip because al-Dimyati (born 613) narrates from him. Again my own knowledge. Birthplace differs: Ardabil in subki, Irbil in mulaqqin; both recorded.
+1364: subki says he passed away in Baghdad and that the report of the Khurasan road is a mistake. isnawi, kathir and shuhba have the Khurasan road. I recorded Baghdad only, since a road is not a city.
+1371: 609 (subki), 617 (isnawi, mulaqqin), 609 and 619 (shuhba, who prefers 619 and cites isnawi for it, so his copy of isnawi likely read 619).
+1376: "al-Jazirah" taken as Jazirat Ibn 'Umar.
+1377: heading lost. He is the second of a group in isnawi. Probably 'Abd al-Latif, son of Abu al-Najib al-Suhrawardi, but the text here does not say so. "al-Shah" is a misprint for al-Sham.
+1378, 5503: prints 610, marked slip for 710.
+1381, 4399: "madrasat al-sharif bi-Halab" looks like a misprint of "Ibn Tha'lab" (Cairo). Aleppo not recorded.
+1390, 5519: prints 614, before his birth in 631. Marked slip; 714 is meant.
+1391, 4435: the text is broken: "their grandfather ... 615" must be his birth year, but it reads as a passing. Not recorded.
+1393, 5361: gives his passing only as "like the one before him" (Ibn al-Jamus, 615). Not recorded, as there is no year in the words.
+1394, 5992: names him 'Ali ibn Sa'id ibn 'Abd al-Rahman, with the same life word for word as 5991. Kept with him; could be a second man whose text was lost.
+1395, 3856: birth credited to "Ibn al-Bukhari", surely a misprint for Ibn al-Najjar (as in isnawi). Kept as printed.
+1340, 3844: the name Rabi'ah may have come from the Rabi'ah of 3845 (1372), who is a different man.

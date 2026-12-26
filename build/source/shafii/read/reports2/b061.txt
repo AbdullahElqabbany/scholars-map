@@ -1,0 +1,26 @@
+New city keys: none.
+
+Same man: 1480 = 1481; 1486 = 1489; 1487 = 1493; 1487 = 1494; 1488 = 1490; 1498 = 1502
+
+Entries that hold two men:
+4388 mulaqqin (person 1504): the father Abu al-Qasim Yahya Ibn Fadlan (d. 595), then his son Muhyi al-Din Muhammad (d. 631), who is person 1495. Only the father is recorded under 1504.
+2773 isnawi (person 1482): the heading names his sons Mahmud and 'Abd al-Karim too; their text is not in the part shown.
+2157 isnawi (person 1476): the heading says "and his son"; the text shown is only about the father.
+2551 isnawi (person 1490): the heading says "and his grandson"; the text shown is only about Humam.
+5590 mulaqqin (person 1500): a cross reference to al-Amidi, followed by the heading of the group al-Irbili.
+
+Doubtful points:
+1476: subki gives the 21st, isnawi the 20th of Jumada al-Ula 733.
+1478: kathir gives 628, the three others 629.
+1479: mulaqqin prints birth 507, the word for fifty is missing. kathir gives 2 Muharram 628, the others 629 (12 Muharram in subki and isnawi).
+1481: kathir prints "near ninety", mulaqqin and isnawi (1480) "near seventy"; both worked births are written down as approximate, 538 and 558. ninety looks like a misprint of seventy.
+1482: isnawi leaves out the hundreds (729). His second arrival in Damascus has no year in the entry; 727 is worked out from the move of Jalal al-Din al-Qazwini to Cairo, which entry 2157 puts in 727. Marked not sure.
+1483, 1505, 1506: the entries do not print the name Ibn 'Asakir; it is taken from the lineage (ibn al-Hasan ibn Hibat Allah) and "he heard his uncle the Hafiz".
+1487: isnawi prints his teacher as al-'Imad ibn Yusuf, shuhba (1494) as al-'Imad ibn Yunus. Recorded as Ibn Yunus.
+1488 and 1490: subki and shuhba call him Abu al-'Aza'im, isnawi Abu al-Ghana'im.
+1492: 'Ali ibn 'Ali al-Fariqi in kathir, Abu 'Ali al-Fariqi in mulaqqin.
+1495: shuhba prints "judge of Cairo" (قضاء القاهرة) where the others have chief judge (قضاء القضاة) in Baghdad; looks like a misprint, Cairo not recorded.
+1496: titled Najm al-Din in subki and isnawi, Fakhr al-Din in mulaqqin.
+1500: kathir and shuhba put his coming to Damascus in 582 after Egypt and Hamah; the order looks wrong but the year is printed in both.
+1501: subki gives 631, mulaqqin prints 661.
+1507: born in the town of Jayy, which mulaqqin says is old Isfahan; recorded as isfahan.
