@@ -1,0 +1,486 @@
+[
+{
+ "p": 1875,
+ "name": "Taj al-Din al-Murrakushi",
+ "ar": "تاج الدين المراكشي",
+ "full": "Muhammad ibn Ibrahim ibn Yusuf ibn Hamid",
+ "about": "Jurist and grammarian, taught at al-Masruriyyah in Damascus",
+ "born": [
+  {"y":700,"about":true,"e":1694,"q":"ولد بعد السبعمائة"},
+  {"y":700,"about":true,"e":5652,"q":"ولد بعد السبعمائة، ونشأ بالقاهرة"},
+  {"y":701,"e":6747,"q":"ولد سنة إحدى وقيل ثلاث وسبعمائة"},
+  {"y":703,"how":"other","e":6747,"q":"ولد سنة إحدى وقيل ثلاث وسبعمائة"}
+ ],
+ "died": [
+  {"y":752,"month":6,"day":13,"week":"Sun","e":1694,"q":"توفي فجأة بعد العصر من يوم الأحد ثالث عشر جمادى الآخرة سنة اثنتين وخمسين وسبعمائة"},
+  {"y":752,"month":6,"day":13,"week":"Sun","e":2958,"q":"توفي فجأة يوم الأحد بعد العصر، ثالث عشر جمادى الآخرة، سنة اثنتين وخمسين وسبعمائة"},
+  {"y":752,"month":6,"day":23,"week":"Sun","e":5652,"q":"توفى فجأة بعد العصر يوم الأحد ثالث وعشرين جمادى الآخرة من سنة اثنين وخمسين وسبعمائة"},
+  {"y":751,"month":6,"e":6747,"q":"توفي فجأة في جمادى الآخرة سنة إحدى وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"damascus","e":1694,"q":"وانقطع بدار الحديث الأشرفية على طلب العلم إلى أن توفي فجأة"} ],
+ "homes": [
+  {"city":"munyat-qadus","e":2958,"q":"وببلد يقال لها: منية قادوس، وولد له تاج الدين المذكور بها"},
+  {"city":"cairo","e":1694,"q":"ونشأ بالقاهرة وتفقه بها"},
+  {"city":"damascus","from":737,"e":6747,"q":"سنة سبع وثلاثين فورد دمشق وأقام بها ودرس بالمسرورية"}
+ ],
+ "stays": [
+  {"city":"damascus","from":737,"sure":true,"about":true,"say":"Taj al-Din moves from Cairo to Damascus and settles there.","en":"I think that was at the end of the year [7]37, and he came to Damascus and stayed there","e":6747,"q":"أظن ذلك في أواخر سنة سبع وثلاثين فورد دمشق وأقام بها"},
+  {"city":"damascus","from":751,"to":752,"sure":false,"about":true,"say":"Taj al-Din leaves teaching and devotes himself to study at Dar al-Hadith al-Ashrafiyyah.","en":"a year before his passing he left teaching and withdrew in retreat to Dar al-Hadith al-Ashrafiyyah","e":5652,"q":"قبل موته بسنة ترك التدريس وانقطع معتكفا بدار الحديث الأشرفية"}
+ ],
+ "fiqh": [ {"name":"'Ala' al-Din al-Qunawi","ar":"علاء الدين القونوي","e":5652,"q":"ونشأ بالقاهرة وبها تفقه على القونوي"} ],
+ "knew": [ {"e":1694,"q":"أنشدنا من لفظه لنفسه"} ]
+},
+{
+ "p": 1876,
+ "name": "Fakhr al-Din al-Misri",
+ "ar": "فخر الدين المصري",
+ "full": "Muhammad ibn 'Ali ibn 'Abd al-Karim",
+ "about": "Leading Shafi'i jurist and mufti of Damascus in his time",
+ "born": [
+  {"y":691,"e":1706,"q":"ولد سنة إحدى وتسعين وستمائة"},
+  {"y":692,"e":2957,"q":"ثم ولد له فخر الدين بمصر سنة اثنتين وتسعين وستمائة"},
+  {"y":692,"e":5662,"q":"ولد سنة اثنين وتسعين وستمائة"},
+  {"y":692,"e":6759,"q":"ولد بالقاهرة سنة اثنتين وقيل إحدى وتسعين وستمائة"},
+  {"y":691,"how":"other","e":6759,"q":"ولد بالقاهرة سنة اثنتين وقيل إحدى وتسعين وستمائة"}
+ ],
+ "died": [
+  {"y":751,"e":1706,"q":"توفي القاضي فخر الدين بدمشق سنة إحدى وخمسين وسبعمائة"},
+  {"y":751,"month":11,"day":16,"week":"Sun","e":2957,"q":"صبيحة يوم الأحد، سادس عشر ذي القعدة، سنة إحدى وخمسين وسبعمائة"},
+  {"y":751,"month":11,"day":16,"week":"Sun","e":5662,"q":"مات بدمشق صبيحة يوم الأحد سادس عشر ذى القعدة من سنة إحدى وخمسين وسبعمائة"},
+  {"y":751,"month":11,"e":6759,"q":"توفي في ذي القعدة سنة إحدى وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"damascus","e":1706,"q":"توفي القاضي فخر الدين بدمشق"} ],
+ "homes": [
+  {"city":"cairo","e":6759,"q":"ولد بالقاهرة سنة اثنتين وقيل إحدى وتسعين وستمائة وأخرج إلى دمشق وهو صغير"},
+  {"city":"damascus","e":1706,"q":"نزيل دمشق"}
+ ],
+ "stays": [
+  {"city":"damascus","from":729,"sure":true,"say":"Fakhr al-Din leaves his post as deputy judge and gives himself to teaching.","en":"he was deputy in the judgeship for a time for al-Jalal al-Qazwini and al-Qunawi, then he left that in the year [7]29","e":6759,"q":"وناب في القضاء مدة عن الجلال القزويني والقونوي ثم ترك ذلك في سنة تسع وعشرين"},
+  {"city":"makkah","from":749,"sure":true,"say":"Fakhr al-Din is in Makkah, where al-Isnawi sees him.","en":"I saw him in Makkah, may Allah the Exalted honour it, in the year [7]49","e":2957,"q":"رأيته بمكة شرفها الله تعالى، سنة تسع وأربعين"}
+ ],
+ "seen": [ {"city":"makkah","e":1706,"q":"وحج وجاور غير مرة"} ],
+ "fiqh": [
+  {"name":"Kamal al-Din Ibn al-Zamlakani","ar":"كمال الدين ابن الزملكاني","e":1706,"q":"وتفقه على الشيخ كمال الدين بن الزملكاني والشيخ برهان الدين"},
+  {"name":"Burhan al-Din al-Fazari","ar":"برهان الدين الفزاري","e":6759,"q":"وتفقه على المشايخ برهان الدين الفزاري وكمال الدين ابن قاضي شهبة"},
+  {"name":"Sadr al-Din Ibn al-Wakil","ar":"صدر الدين ابن الوكيل","e":6759,"q":"وتفقه على المشايخ برهان الدين الفزاري وكمال الدين ابن قاضي شهبة وصدر الدين ابن الوكيل"},
+  {"name":"Kamal al-Din Ibn Qadi Shuhbah","ar":"كمال الدين ابن قاضي شهبة","e":6759,"q":"وتفقه على المشايخ برهان الدين الفزاري وكمال الدين ابن قاضي شهبة"}
+ ],
+ "knew": [ {"e":2957,"q":"رأيته بمكة شرفها الله تعالى"} ]
+},
+{
+ "p": 1877,
+ "name": "Nasir al-Din al-Nuwayri",
+ "ar": "ناصر الدين النويري",
+ "full": "Muhammad ibn Ibrahim ibn Makki al-Zubayri",
+ "about": "Judge of al-Mahallah, expert in the madhhab and in al-Rawdah",
+ "died": [
+  {"y":751,"month":2,"e":3015,"q":"ومات بها في صفر، سنة إحدى وخمسين وسبعمائة"},
+  {"y":751,"e":5694,"q":"مات بالمحلة سنة إحدى وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"mahallah","e":5694,"q":"مات بالمحلة سنة إحدى وخمسين وسبعمائة"} ],
+ "homes": [
+  {"city":"cairo","e":3015,"q":"أعاد بالمدرسة الحسامية بالقاهرة"},
+  {"city":"mahallah","e":3015,"q":"ثم تولى قضاء المحلة، ومات بها"}
+ ]
+},
+{
+ "p": 1878,
+ "name": "Ibn Imam al-Mashhad",
+ "ar": "ابن إمام المشهد",
+ "full": "Muhammad ibn 'Ali ibn Sa'id al-Ansari al-Dimashqi",
+ "about": "Jurist and Quran reciter, muhtasib of Damascus, taught at al-Aminiyyah",
+ "born": [ {"y":696,"month":12,"e":6760,"q":"ولد في ذي الحجة سنة ست وتسعين وستمائة"} ],
+ "died": [ {"y":752,"month":9,"e":6760,"q":"توفي في شهر رمضان سنة اثنتين وخمسين وسبعمائة"} ],
+ "diedCity": [ {"city":"damascus","e":6760,"q":"سنة اثنتين وخمسين وسبعمائة ودفن بمقبرة باب الصغير"} ],
+ "homes": [ {"city":"damascus","e":6760,"q":"الأنصاري الدمشقي المعروف بابن إمام المشهد محتسب دمشق"} ],
+ "seen": [ {"city":"cairo","e":6760,"q":"وسمع بدمشق ومصر وغيرهما"} ],
+ "fiqh": [
+  {"name":"Burhan al-Din al-Fazari","ar":"برهان الدين الفزاري","e":6760,"q":"وتفقه على المشايخ برهان الدين الفزاري"},
+  {"name":"Kamal al-Din Ibn al-Zamlakani","ar":"كمال الدين ابن الزملكاني","e":6760,"q":"وتفقه على المشايخ برهان الدين الفزاري وكمال الدين ابن الزملكاني"},
+  {"name":"Kamal al-Din Ibn Qadi Shuhbah","ar":"كمال الدين ابن قاضي شهبة","e":6760,"q":"وتفقه على المشايخ برهان الدين الفزاري وكمال الدين ابن الزملكاني وكمال الدين ابن قاضي شهبة"}
+ ]
+},
+{
+ "p": 1879,
+ "name": "'Adud al-Din al-Iji",
+ "ar": "عضد الدين الإيجي",
+ "full": "'Abd al-Rahman ibn Ahmad ibn 'Abd al-Ghaffar",
+ "about": "Chief judge, author of al-Mawaqif and Sharh Mukhtasar Ibn al-Hajib",
+ "born": [
+  {"y":680,"about":true,"e":1752,"q":"مولده بإيج من نواحي شيراز بعد سنة ثمانين وستمائة"},
+  {"y":708,"about":true,"by":"al-Subki","e":6731,"q":"مولده بإيج بعد سنة ثمان وسبعمائة"}
+ ],
+ "died": [
+  {"y":756,"e":1752,"q":"إلى أن مات سنة ست وخمسين وسبعمائة"},
+  {"y":753,"e":2661,"q":"توفي في سنة ثلاث وخمسين وسبعمائة"},
+  {"y":753,"e":5634,"q":"ثلاث وخمسين وسبعمائة"},
+  {"y":756,"by":"al-Subki","e":6731,"q":"إلى أن مات سنة ست وخمسين وسبعمائة كذا قاله السبكي"},
+  {"y":753,"by":"al-Isnawi","e":6731,"q":"وقال الإسنوي إنه توفي سنة ثلاث وخمسين"}
+ ],
+ "diedCity": [ {"city":"ij","e":6731,"q":"وتوفي مسجونا بقلعة بقرب إيج"} ],
+ "homes": [
+  {"city":"ij","e":1752,"q":"مولده بإيج من نواحي شيراز"},
+  {"city":"sultaniyyah","e":1752,"q":"وكان أكثر إقامته أولا بمدينة سلطانية"}
+ ]
+},
+{
+ "p": 1880,
+ "name": "Jamal al-Din al-Husayn al-Subki",
+ "ar": "جمال الدين الحسين السبكي",
+ "full": "al-Husayn ibn 'Ali ibn 'Abd al-Kafi",
+ "about": "Son of Taqi al-Din al-Subki, deputy judge and teacher in Damascus",
+ "born": [
+  {"y":722,"month":7,"e":1734,"q":"ولد في رجب سنة اثنتين وعشرين وسبعمائة"},
+  {"y":722,"month":7,"e":6727,"q":"ولد في رجب سنة اثنتين وعشرين وسبعمائة بمصر"}
+ ],
+ "died": [
+  {"y":755,"month":9,"day":2,"week":"Sat","e":1734,"q":"توفي يوم السبت ثاني شهر رمضان سنة خمس وخمسين وسبعمائة"},
+  {"y":755,"month":9,"e":6727,"q":"توفي في شهر رمضان سنة خمس وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"damascus","e":1734,"q":"سنة خمس وخمسين وسبعمائة ودفن بقاسيون"} ],
+ "homes": [
+  {"city":"cairo","e":6727,"q":"ولد في رجب سنة اثنتين وعشرين وسبعمائة بمصر"},
+  {"city":"damascus","e":6727,"q":"الأنصاري الخزرجي السبكي المصري ثم الدمشقي"}
+ ],
+ "stays": [
+  {"city":"damascus","from":739,"sure":true,"say":"Jamal al-Din comes to Damascus with his father.","en":"he came to Damascus with his father in the year [7]39","e":6727,"q":"وقدم دمشق مع والده سنة تسع وثلاثين"},
+  {"city":"damascus","from":745,"sure":true,"say":"Jamal al-Din, back in Damascus, serves as deputy judge for his father.","en":"then he returned to al-Sham, gave fatwa, debated, and served as deputy for his father at the beginning of the year [7]45","e":6727,"q":"ثم عاد إلى الشام وأفتى وناظر وناب عن والده في أوائل سنة خمس وأربعين"}
+ ],
+ "fiqh": [
+  {"name":"Taqi al-Din al-Subki","ar":"تقي الدين السبكي","e":6727,"q":"وتفقه على والده وعلى السنكلومي وغيره"},
+  {"name":"Majd al-Din al-Sankaluni","ar":"مجد الدين السنكلوني","e":1734,"q":"وتفقه على الشيخ مجد الدين السنكلوني"},
+  {"name":"Shams al-Din Ibn al-Naqib","ar":"شمس الدين ابن النقيب","e":1734,"q":"وقرأ الفقه على الشيخ شمس الدين ابن النقيب"}
+ ],
+ "knew": [ {"e":1734,"q":"الأخ جمال الدين أبو الطيب القاضي"} ]
+},
+{
+ "p": 1881,
+ "name": "Ibn Shaykh al-'Uwaynah",
+ "ar": "ابن شيخ العوينة",
+ "full": "'Ali ibn al-Husayn ibn al-Qasim al-Mawsili",
+ "about": "Scholar of Mosul, put al-Hawi al-Saghir into verse",
+ "born": [ {"y":681,"month":7,"e":6737,"q":"ولد زين الدين في رجب سنة إحدى وثمانين وستمائة"} ],
+ "died": [ {"y":755,"month":9,"e":6737,"q":"توفي بالموصل في شهر رمضان سنة خمس وخمسين وسبعمائة"} ],
+ "diedCity": [ {"city":"mosul","e":6737,"q":"توفي بالموصل في شهر رمضان"} ],
+ "homes": [ {"city":"mosul","e":6737,"q":"ثم رجع إلى الموصل وصار من علمائها"} ],
+ "seen": [
+  {"city":"baghdad","e":6737,"q":"ورحل إلى بغداد وقرأ على جماعة من شيوخها"},
+  {"city":"damascus","e":6737,"q":"وقدم دمشق وسمع بها من جماعة"}
+ ]
+},
+{
+ "p": 1882,
+ "name": "Shihab al-Din al-Zahiri",
+ "ar": "شهاب الدين الظاهري",
+ "full": "Ahmad ibn 'Abd al-Rahman ibn 'Abd Allah al-Dimashqi",
+ "about": "Jurist and poet, judge of the pilgrim caravan for many years",
+ "born": [
+  {"y":678,"month":10,"e":6718,"q":"مولده في شوال سنة ثمان وسبعين وستمائة وقيل سنة خمس وسبعين"},
+  {"y":675,"how":"other","e":6718,"q":"مولده في شوال سنة ثمان وسبعين وستمائة وقيل سنة خمس وسبعين"}
+ ],
+ "died": [ {"y":755,"month":8,"e":6718,"q":"توفي في شعبان سنة خمس وخمسين وسبعمائة"} ],
+ "diedCity": [ {"city":"damascus","e":6718,"q":"توفي في شعبان سنة خمس وخمسين وسبعمائة ودفن بقاسيون"} ],
+ "homes": [ {"city":"damascus","byName":true,"e":6718,"q":"أحمد بن عبد الرحمن بن عبد الله الدمشقي"} ],
+ "seen": [ {"city":"jerusalem","e":6718,"q":"وزار القدس أكثر من ستين مرة"} ],
+ "fiqh": [ {"name":"Burhan al-Din al-Fazari","ar":"برهان الدين الفزاري","e":6718,"q":"تفقه على الشيخ برهان الدين الفزاري"} ]
+},
+{
+ "p": 1883,
+ "name": "Majd al-Din al-Shirazi",
+ "ar": "مجد الدين الشيرازي",
+ "full": "Isma'il ibn Yahya ibn Isma'il al-Tamimi",
+ "about": "Chief judge of Fars for some seventy-five years",
+ "born": [
+  {"y":662,"worked":true,"e":1727,"q":"توفي في ثاني عشر شهر رجب سنة ست وخمسين وسبعمائة عن أربع وتسعين سنة"},
+  {"y":662,"worked":true,"e":6725,"q":"توفي بشيراز في رجب سنة ست وخمسين وسبعمائة عن أربع وتسعين سنة"}
+ ],
+ "died": [
+  {"y":756,"month":7,"day":12,"e":1727,"q":"توفي في ثاني عشر شهر رجب سنة ست وخمسين وسبعمائة"},
+  {"y":756,"month":7,"e":6725,"q":"توفي بشيراز في رجب سنة ست وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"shiraz","e":6725,"q":"توفي بشيراز في رجب سنة ست وخمسين وسبعمائة"} ],
+ "homes": [ {"city":"shiraz","e":1727,"q":"أبو إبراهيم التميمي الشيرازي البالي"} ],
+ "stays": [
+  {"city":"region:faris","from":677,"sure":false,"about":true,"say":"Majd al-Din is appointed chief judge of Fars at the age of fifteen.","en":"he was appointed chief judge in Fars when he was fifteen years old","e":1727,"q":"وولي قضاء القضاة بفارس وهو ابن خمس عشرة سنة"}
+ ],
+ "fiqh": [ {"name":"Yahya ibn Isma'il, his father","ar":"والده يحيى بن إسماعيل","e":6725,"q":"تفقه على والده"} ]
+},
+{
+ "p": 1884,
+ "name": "Muhyi al-Din al-Isnawi",
+ "ar": "محيي الدين الإسنوي",
+ "full": "Sulayman ibn Ja'far al-Isnawi al-Misri",
+ "about": "Uncle of al-Isnawi, wrote a Tabaqat of the Shafi'i jurists",
+ "born": [
+  {"y":700,"e":1963,"q":"وولد في اوائل سبعمائة"},
+  {"y":700,"e":6728,"q":"ولد في أوائل سنة سبعمائة"}
+ ],
+ "died": [
+  {"y":756,"month":6,"e":1963,"q":"وتوفي في جمادى الآخرة سنة ست وخمسين وسبعمائة"},
+  {"y":756,"month":6,"e":6728,"q":"توفي في جمادى الآخرة سنة ست وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"cairo","e":1963,"q":"ودفن بتربة الصوفية خارج باب النصر"} ],
+ "homes": [ {"city":"cairo","e":1963,"q":"ودرس بالمشهد النفيسي بالقاهرة"} ],
+ "knew": [ {"e":1963,"q":"إلى جانب الوالدة، وكان أخاها لأبيها"} ]
+},
+{
+ "p": 1885,
+ "name": "al-Samin al-Halabi",
+ "ar": "السمين الحلبي",
+ "full": "Ahmad ibn Yusuf ibn Muhammad al-Halabi",
+ "about": "Grammarian, reciter and jurist, author of al-Durr al-Masun",
+ "died": [
+  {"y":756,"month":6,"e":3016,"q":"مات في جمادى الآخرة سنة ست وخمسين وسبعمائة"},
+  {"y":756,"e":5629,"q":"مات سنة ست وخمسين وسبعمائة"},
+  {"y":756,"month":6,"e":6724,"q":"توفي في جمادى الآخرة وقيل في شعبان سنة ست وخمسين وسبعمائة بالقاهرة"}
+ ],
+ "diedCity": [ {"city":"cairo","e":6724,"q":"وقيل في شعبان سنة ست وخمسين وسبعمائة بالقاهرة"} ],
+ "homes": [
+  {"city":"aleppo","e":6724,"q":"شهاب الدين أبو العباس الحلبي ثم المصري"},
+  {"city":"cairo","e":3016,"q":"وناب في الحكم بالقاهرة"}
+ ]
+},
+{
+ "p": 1886,
+ "name": "Taj al-Din al-Subki",
+ "ar": "تاج الدين السبكي",
+ "full": "'Abd al-Wahhab ibn 'Ali ibn 'Abd al-Kafi",
+ "about": "Chief judge of Damascus, author of Tabaqat al-Shafi'iyyah al-Kubra",
+ "born": [
+  {"y":727,"spelled":true,"e":6786,"q":"مولده بالقاهرة سنة سبع بتقديم السين وعشرين وسبعمائة وقيل سنة ثمان"},
+  {"y":728,"how":"other","e":6786,"q":"سنة سبع بتقديم السين وعشرين وسبعمائة وقيل سنة ثمان"}
+ ],
+ "died": [
+  {"y":771,"month":12,"week":"Tue","night":true,"e":6786,"q":"في ذي الحجة سنة إحدى وسبعين وسبعمائة خطب يوم الجمعة فطعن ليلة السبت رابعة ومات ليلة الثلاثاء"}
+ ],
+ "diedCity": [ {"city":"damascus","e":6786,"q":"ومات ليلة الثلاثاء ودفن بتربتهم بالسفح"} ],
+ "homes": [
+  {"city":"cairo","e":6786,"q":"مولده بالقاهرة سنة سبع"},
+  {"city":"damascus","from":739,"e":6786,"q":"ثم قدم دمشق مع والده في جمادى الآخرة سنة تسع وثلاثين"}
+ ],
+ "stays": [
+  {"city":"damascus","from":739,"sure":true,"say":"Taj al-Din comes to Damascus with his father.","en":"then he came to Damascus with his father in Jumada al-Akhirah of the year [7]39","e":6786,"q":"ثم قدم دمشق مع والده في جمادى الآخرة سنة تسع وثلاثين"},
+  {"city":"damascus","from":756,"sure":true,"say":"Taj al-Din becomes chief judge at the request of his father.","en":"then he held the judgeship in his own right, at the request of his father, in the month of Rabi' al-Awwal of the year [7]56","e":6786,"q":"ثم استقل بالقضاء بسؤال والده في شهر ربيع الأول سنة ست وخمسين"}
+ ],
+ "fiqh": [ {"name":"Taqi al-Din al-Subki","ar":"تقي الدين السبكي","e":6786,"q":"واشتغل على والده وعلى غيره"} ]
+},
+{
+ "p": 1887,
+ "name": "Sharaf al-Din al-Husayni",
+ "ar": "شرف الدين الحسيني",
+ "full": "'Ali ibn al-Husayn ibn 'Ali al-Urmawi",
+ "about": "Head of the Ashraf in Egypt, man of letters, taught at al-Mashhad al-Husayni",
+ "born": [
+  {"y":691,"e":1773,"q":"ومولده سنة إحدى وتسعين وستمائة"},
+  {"y":691,"e":6736,"q":"مولده سنة إحدى وتسعين وستمائة"}
+ ],
+ "died": [
+  {"y":757,"month":6,"day":13,"e":1773,"q":"مات السيد شرف الدين في ثالث عشر جمادى الآخرة سنة سبع وخمسين وسبعمائة بالقاهرة"},
+  {"y":757,"month":6,"spelled":true,"e":6736,"q":"توفي بالقاهرة في جمادي الأخرة سنة سبع بتقديم السين وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"cairo","e":1773,"q":"سنة سبع وخمسين وسبعمائة بالقاهرة ودفن بالقرافة"} ],
+ "homes": [ {"city":"cairo","e":6736,"q":"الحسيني الأرموي المصري المعروف بابن قاضي العسكر"} ]
+},
+{
+ "p": 1888,
+ "name": "Sharaf al-Din al-Munawi",
+ "ar": "شرف الدين المناوي",
+ "full": "Ibrahim ibn Ishaq ibn Ibrahim al-Misri",
+ "about": "Deputy judge in Cairo, commented on the inheritance chapter of al-Wasit",
+ "died": [
+  {"y":757,"month":7,"e":2955,"q":"توفي في شهر رجب سنة سبع وخمسين وسبعمائة"},
+  {"y":757,"month":7,"spelled":true,"e":6712,"q":"توفي في رجب وقيل في رمضان سنة سبع بتقديم السين وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"cairo","e":6712,"q":"ودفن بتربتهم بقرب الإمام الشافعي"} ],
+ "homes": [ {"city":"cairo","e":2955,"q":"وناب في القاهرة ومصر"} ],
+ "fiqh": [ {"name":"Diya' al-Din al-Munawi","ar":"ضياء الدين المناوي","e":6712,"q":"أخذ عن عمه الشيخ ضياء الدين وغيره من علماء العصر"} ]
+},
+{
+ "p": 1889,
+ "name": "Ahmad ibn al-Muzaffar al-Nabulusi",
+ "ar": "أحمد بن المظفر النابلسي",
+ "about": "Hadith master, teacher of Taj al-Din al-Subki",
+ "born": [ {"y":675,"month":9,"e":1683,"q":"ولد في رمضان سنة خمس وسبعين وستمائة"} ],
+ "died": [ {"y":758,"month":3,"e":1683,"q":"توفي بدمشق في شهر ربيع الأول سنة ثمان وخمسين وسبعمائة"} ],
+ "diedCity": [ {"city":"damascus","e":1683,"q":"توفي بدمشق في شهر ربيع الأول"} ],
+ "homes": [ {"city":"nabulus","byName":true,"e":1683,"q":"ابن الحسن بن مفرج بن بكار النابلسي"} ],
+ "knew": [ {"e":1683,"q":"شيخنا الحافظ الثقة الفقيه الثبت شهاب الدين"} ]
+},
+{
+ "p": 1890,
+ "name": "Muhibb al-Din al-Qunawi",
+ "ar": "محب الدين القونوي",
+ "full": "Mahmud ibn 'Ali ibn Isma'il ibn Yusuf",
+ "about": "Taught at al-Sharifiyyah in Cairo, commented on Mukhtasar Ibn al-Hajib",
+ "born": [
+  {"y":719,"e":1791,"q":"مولده سنة تسع عشرة وسبعمائة"},
+  {"y":719,"spelled":true,"e":6766,"q":"ولد بمصر سنة تسع بتقديم التاء عشرة وسبعمائة"}
+ ],
+ "died": [
+  {"y":758,"month":4,"day":28,"week":"Wed","e":1791,"q":"توفي في يوم الأربعاء ثامن عشري شهر ربيع الآخر سنة ثمان وخمسين وسبعمائة"},
+  {"y":758,"month":4,"e":6766,"q":"توفي في ربيع الأخر سنة ثمان وخمسين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"cairo","e":1791,"q":"سنة ثمان وخمسين وسبعمائة بالقاهرة ودفن بباب النصر"} ],
+ "homes": [ {"city":"cairo","e":1791,"q":"درس بالمدرسة الشريفية بالقاهرة سنين كثيرة"} ],
+ "same": 1891
+},
+{
+ "p": 1891,
+ "name": "Muhibb al-Din al-Qunawi",
+ "ar": "محب الدين القونوي",
+ "full": "Mahmud ibn 'Ali ibn Isma'il",
+ "about": "Shaykh of al-Najmiyyah outside Cairo, commented on Mukhtasar Ibn al-Hajib",
+ "born": [ {"y":719,"e":2774,"q":"ولد سنة تسعة عشر وسبعمائة"} ],
+ "died": [ {"y":758,"month":4,"day":18,"e":2774,"q":"توفي بها، ثامن عشر شهر ربيع الآخر سنة ثمان وخمسين وسبعمائة"} ],
+ "diedCity": [ {"city":"cairo","e":2774,"q":"إلى أن توفي بها، ثامن عشر شهر ربيع الآخر"} ],
+ "homes": [ {"city":"cairo","e":2774,"q":"وتولى مشيخة الخانقاه النجمية الدويدارية بظاهر القاهرة وسكنها"} ],
+ "knew": [ {"e":2774,"q":"وصارت الخانقاة المذكورة مهوى هوانا، ومجمع مرادنا ومنانا"} ],
+ "same": 1890
+},
+{
+ "p": 1892,
+ "name": "'Ala' al-Din al-'Uthmani",
+ "ar": "علاء الدين العثماني",
+ "full": "'Ali ibn 'Abd al-Rahman ibn al-Husayn al-Safadi",
+ "about": "Preacher, deputy judge and mufti of Safad, author of al-Nafi'",
+ "died": [ {"y":759,"spelled":true,"e":6739,"q":"مات سنة تسع بتقديم التاء وخمسين وسبعمائة عقب وصوله من الحج"} ],
+ "homes": [ {"city":"safad","e":6739,"q":"ناب في الحكم بصفد وخطب بها ودرس"} ]
+},
+{
+ "p": 1893,
+ "name": "Salah al-Din al-'Ala'i",
+ "ar": "صلاح الدين العلائي",
+ "full": "Khalil ibn Kaykaldi ibn 'Abd Allah",
+ "about": "Hadith master and jurist, taught at al-Salahiyyah in Jerusalem",
+ "born": [
+  {"y":694,"e":1739,"q":"ولد سنة أربع وتسعين وستمائة"},
+  {"y":694,"e":2662,"q":"ولد بدمشق سنة أربع وتسعين وستمائة"},
+  {"y":694,"e":5690,"q":"ولد سنة أربع وتسعين وستمائة"},
+  {"y":694,"month":3,"spelled":true,"e":6779,"q":"ولد بدمشق في ربيع الأول سنة أربع وتسعين بتقديم التاء وستمائة"}
+ ],
+ "died": [
+  {"y":761,"month":1,"e":1739,"q":"توفي بالقدس في المحرم سنة إحدى وستين وسبعمائة"},
+  {"y":760,"e":2662,"q":"إلى أن توفي سنة سنتين وسبعمائة"},
+  {"y":761,"e":5690,"q":"ومات في أوائل سنة إحدى وستين وسبعمائة"},
+  {"y":761,"month":1,"e":6779,"q":"توفي بالقدس في المحرم سنة إحدى وستين وسبعمائة"},
+  {"y":760,"how":"rejects","by":"al-Isnawi","e":6779,"q":"وقال الإسنوي توفي سنة ستين وهو وهم"}
+ ],
+ "diedCity": [ {"city":"jerusalem","e":1739,"q":"توفي بالقدس في المحرم سنة إحدى وستين وسبعمائة"} ],
+ "homes": [
+  {"city":"damascus","e":2662,"q":"ولد بدمشق سنة أربع وتسعين وستمائة، واشتغل بها"},
+  {"city":"jerusalem","from":731,"e":6779,"q":"ثم انتقل إلى القدس مدرسا بالصلاحية سنة إحدى وثلاثين"}
+ ],
+ "stays": [
+  {"city":"jerusalem","from":731,"to":761,"sure":true,"say":"Salah al-Din moves to Jerusalem to teach at al-Salahiyyah and stays for life.","en":"then he moved to Jerusalem as teacher at al-Salahiyyah in the year [7]31","e":6779,"q":"ثم انتقل إلى القدس مدرسا بالصلاحية سنة إحدى وثلاثين","q2":"وأقام بالقدس مدة طويلة يدرس ويفتي ويحدث ويصنف إلى آخر عمره"},
+  {"city":"jerusalem","from":749,"sure":true,"say":"Salah al-Din teaches his own work to Ibn al-Mulaqqin in Jerusalem.","en":"I read it with him in noble Jerusalem in the year [7]49","e":5690,"q":"قرأتها عليه بالقدس الشريف سنة تسع وأربعين"}
+ ],
+ "seen": [ {"city":"makkah","e":6779,"q":"وحج مرارا وجاور"} ],
+ "fiqh": [
+  {"name":"Kamal al-Din Ibn al-Zamlakani","ar":"كمال الدين ابن الزملكاني","e":1739,"q":"وتفقه على الشيخين كمال الدين الزملكاني وبرهان الدين بن الفركاح"},
+  {"name":"Burhan al-Din al-Fazari","ar":"برهان الدين الفزاري","e":6779,"q":"وأخذ الفقه عن الشيخين برهان الدين الفزاري ولازمه"}
+ ],
+ "knew": [ {"e":5690,"q":"قرأتها عليه بالقدس الشريف سنة تسع وأربعين"} ]
+},
+{
+ "p": 1894,
+ "name": "Najm al-Din al-Isna'i",
+ "ar": "نجم الدين الإسنائي",
+ "full": "Muhammad ibn Ahmad ibn 'Abd al-Qawi",
+ "about": "Scholar and ascetic of Isna, later settled in worship in Makkah",
+ "born": [ {"y":693,"about":true,"worked":true,"e":1964,"q":"من ذي الحجة سنة ثلاث وستين وسبعمائة عن نحو سبعين سنة"} ],
+ "died": [ {"y":763,"month":12,"day":11,"week":"Fri","night":true,"e":1964,"q":"توفي بمنى ليلة الجمعة لاحدى عشر ليلة خلت من ذي الحجة سنة ثلاث وستين وسبعمائة"} ],
+ "diedCity": [ {"city":"makkah","e":1964,"q":"توفي بمنى ليلة الجمعة"} ],
+ "homes": [
+  {"city":"isna","e":1964,"q":"ثم عاد إلى بلده ودرس فيها، بالمدرسة الأفرمية العزية وبالمدرسة المجدية بجامعها العتيق"},
+  {"city":"makkah","e":1964,"q":"وجاور بمكة شرفها الله تعالى، ولزم العبادة"}
+ ],
+ "seen": [
+  {"city":"qus","e":1964,"q":"قرأ في صباه بقوص على قاضيها نور الدين الأسنائي"},
+  {"city":"cairo","e":1964,"q":"ثم رحل إلى القاهرة. فلازم الاشتغال بها"}
+ ]
+},
+{
+ "p": 1895,
+ "name": "Qutb al-Din al-Razi al-Tahtani",
+ "ar": "قطب الدين الرازي التحتاني",
+ "full": "Muhammad (or Mahmud) ibn Muhammad al-Razi",
+ "about": "Master of logic, commented on al-Hawi al-Saghir and al-Matali'",
+ "died": [
+  {"y":766,"month":11,"e":2101,"q":"وتوفي بها في أواخر ذي القعدة سنة ست وستين وسبعمائة"},
+  {"y":766,"month":11,"e":5670,"q":"وتوفى بها آخر ذى القعدة في سنة ست وستين وسبعمائة"},
+  {"y":766,"month":11,"e":6811,"q":"توفي في ذي القعدة سنة ست وستين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"damascus","e":2101,"q":"انتقل إلى دمشق، وتوفي بها"} ],
+ "homes": [ {"city":"damascus","from":763,"e":6811,"q":"ورد إلى دمشق في سنة ثلاث وستين وسبعمائة"} ],
+ "stays": [
+  {"city":"damascus","from":763,"sure":true,"say":"Qutb al-Din arrives in Damascus, where Taj al-Din al-Subki studies questions with him.","en":"he came to Damascus in the year 763, and we discussed with him","e":6811,"q":"ورد إلى دمشق في سنة ثلاث وستين وسبعمائة وبحثنا معه"}
+ ]
+},
+{
+ "p": 1896,
+ "name": "Shams al-Din al-Isnawi",
+ "ar": "شمس الدين الإسنوي",
+ "full": "Muhammad ibn Ahmad ibn 'Ali ibn 'Umar",
+ "about": "Cousin of Jamal al-Din al-Isnawi, abridged al-Shifa'",
+ "died": [ {"y":763,"e":6794,"q":"توفي بمكة بعد الحج سنة ثلاث وستين وسبعمائة"} ],
+ "diedCity": [ {"city":"makkah","e":6794,"q":"توفي بمكة بعد الحج"} ],
+ "homes": [
+  {"city":"isna","e":6794,"q":"ثم أقام ببلدة إسنا"},
+  {"city":"makkah","e":6794,"q":"ثم صار يجاور بمكة سنة وبالمدينة سنة"},
+  {"city":"madinah","e":6794,"q":"ثم صار يجاور بمكة سنة وبالمدينة سنة"}
+ ]
+},
+{
+ "p": 1897,
+ "name": "Ibn al-Naqqash",
+ "ar": "ابن النقاش",
+ "full": "Muhammad ibn 'Ali ibn 'Abd al-Wahid al-Misri",
+ "about": "Jurist and preacher, commented on al-'Umdah and Alfiyyat Ibn Malik",
+ "born": [ {"y":720,"month":7,"by":"al-Safadi","e":6807,"q":"مولده في رجب سنة عشرين وسبعمائة كما قال الصلاح الصفدي إنه أخبره بذلك"} ],
+ "died": [ {"y":763,"month":3,"e":6807,"q":"توفي في شهر ربيع الأول سنة ثلاث وستين وسبعمائة"} ],
+ "homes": [ {"city":"cairo","e":6807,"q":"وحصل له بمصر رئاسة عظيمة وشاع ذكره في الناس ودرس بعدة مدارس"} ],
+ "seen": [ {"city":"damascus","e":6807,"q":"وورد الشام في أيام السبكي وجلس بالجامع ووعظ"} ]
+},
+{
+ "p": 1898,
+ "name": "Shihab al-Din al-Ba'labakki",
+ "ar": "شهاب الدين البعلبكي",
+ "full": "Ahmad ibn 'Abd al-Rahman, Ibn al-Naqib",
+ "about": "Reciter and grammarian, taught at al-'Adiliyyah al-Sughra in Damascus",
+ "born": [ {"y":694,"how":"other","e":1676,"q":"قيل إنه ولد سنة أربع وتسعين وستمائة"} ],
+ "died": [
+  {"y":764,"month":9,"day":27,"week":"Mon","e":1676,"q":"توفي يوم الاثنين السابع والعشرين من شهر رمضان سنة أربع وستين وسبعمائة"},
+  {"y":764,"month":9,"e":6769,"q":"توفي في شهر رمضان سنة أربع وستين وسبعمائة"}
+ ],
+ "diedCity": [ {"city":"damascus","e":1676,"q":"سنة أربع وستين وسبعمائة بالمدرسة القليجية بدمشق"} ],
+ "homes": [
+  {"city":"balabakk","e":6769,"q":"شهاب الدين أبو العباس البعلبكي ثم الدمشقي"},
+  {"city":"damascus","e":1676,"q":"مدرس العادلية الصغيرة والمدرسة القليجية بدمشق"}
+ ],
+ "seen": [ {"city":"cairo","e":1676,"q":"ودخل القاهرة وقرأ النحو على شيخنا أبي حيان"} ]
+},
+{
+ "p": 1899,
+ "name": "Taqi al-Din Abu Hatim al-Subki",
+ "ar": "تقي الدين أبو حاتم السبكي",
+ "full": "Muhammad ibn Ahmad ibn 'Ali al-Subki",
+ "about": "Son of Baha' al-Din al-Subki, taught at al-Mansuriyyah in Cairo",
+ "born": [ {"y":745,"month":7,"day":23,"e":1689,"q":"ولد بالقاهرة في الثلث الأخير من ليلة ثالث وعشرين من رجب سنة خمس وأربعين وسبعمائة"} ],
+ "died": [ {"y":764,"month":7,"day":18,"week":"Wed","e":1689,"q":"توفي في طاعون القاهرة عند طلوع الشمس من يوم الأربعاء ثامن عشر رجب سنة أربع وستين وسبعمائة"} ],
+ "diedCity": [ {"city":"cairo","e":1689,"q":"توفي في طاعون القاهرة"} ],
+ "homes": [
+  {"city":"damascus","e":1689,"q":"وربي في حجر الشيخ الإمام بدمشق لا يكاد يفارقه"},
+  {"city":"cairo","from":756,"e":1689,"q":"فسفره أمامه إلى القاهرة في ربيع الأول سنة ست وخمسين"}
+ ],
+ "stays": [
+  {"city":"damascus","from":755,"sure":true,"say":"Abu Hatim completes the Quran while living with his grandfather in Damascus.","en":"and he completed [it] in the year 755, and he remained with his grandfather in Damascus","e":1689,"q":"وختم في سنة خمس وخمسين وسبعمائة ولم يزل عند جده بدمشق"},
+  {"city":"cairo","from":756,"sure":true,"say":"Abu Hatim travels to Cairo ahead of his grandfather.","en":"so he sent him ahead of himself to Cairo in Rabi' al-Awwal of the year [7]56","e":1689,"q":"فسفره أمامه إلى القاهرة في ربيع الأول سنة ست وخمسين"},
+  {"city":"cairo","from":763,"to":764,"sure":true,"say":"Abu Hatim spends about nine months in the company of his uncle Taj al-Din.","en":"I kept his company after he had grown up for about nine months, from Sha'ban of the year [7]63 to Rabi' al-Akhir of the year of his passing","e":1689,"q":"لقد خالطته بعد كبرة نحو تسعة أشهر من شعبان سنة ثلاث وستين إلى ربيع الآخر من سنة موته"}
+ ],
+ "fiqh": [
+  {"name":"Baha' al-Din al-Subki","ar":"بهاء الدين السبكي","e":1689,"q":"وحفظ التنبيه وغيره وجد في الاشتغال على والده وغيره"},
+  {"name":"Jamal al-Din al-Isnawi","ar":"جمال الدين الإسنوي","e":1689,"q":"ولازم حلقة الشيخ جمال عبد الرحيم الإسنائي"}
+ ],
+ "knew": [ {"e":1689,"q":"ولد سيدي وأخي شيخ الإسلام بهاء الدين أبي حامد"} ]
+}
+]

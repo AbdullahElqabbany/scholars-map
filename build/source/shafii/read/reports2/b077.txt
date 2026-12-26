@@ -1,0 +1,20 @@
+New city keys: none (mahallah, safad, isna, ij, sultaniyyah, munyat-qadus are all in the rules).
+
+Same man: 1890 = 1891
+
+Entries that hold two men: 1964 isnawi (p 1894): the heading says "نجم الدين الأسنائي ووالده", but the text given has only the son.
+
+Doubtful points:
+- 1875: mulaqqin 5652 prints the day as 23 (ثالث وعشرين) where subki and isnawi have 13. Written as printed.
+- 1879: shuhba 6731 prints the birth as after 708 (بعد سنة ثمان وسبعمائة) inside words he takes from al-Subki, whose own book has after 680 (ثمانين وستمائة). Likely a copying slip in shuhba. Written as printed, by al-Subki, without "slip".
+- 1879: he passed away in the fort of Diraymiyan (دريميان), with Ij at its foot. Recorded under ij.
+- 1881: shuhba says he went through al-Hawi with al-Sayyid Rukn al-Din (شرح الحاوي والمختصر علي السيد ركن الدين). Not recorded as fiqh, since the wording is not plain.
+- 1883: shuhba calls him Fakhr al-Din, subki Majd al-Din. Same man, same facts. Birth 662 and the judgeship of Fars from 677 are worked out from his age.
+- 1886: fiqh from his father rests on "واشتغل على والده".
+- 1889: only his nisbah speaks of a home (nabulus, byName). He passed away in Damascus.
+- 1893: isnawi 2662 prints "سنة سنتين وسبعمائة", which must be ستين. Written as 760; shuhba also quotes al-Isnawi as saying 760.
+- 1894: he passed away in Mina and was carried to al-Mu'alla. Recorded under makkah.
+- 1894 and 1896: both are Muhammad ibn Ahmad from Isna, stayed in Makkah, and passed away there after the Hajj of 763. Grandfather and laqab differ ('Abd al-Qawi, Najm al-Din; 'Ali ibn 'Umar, Shams al-Din), so not marked as the same man.
+- 1897: "ورد الشام ... وجلس بالجامع" is recorded as damascus.
+- 1898: subki has Ahmad ibn 'Abd Allah, shuhba Ahmad ibn 'Abd al-Rahman. Same schools and same month and year of passing, so taken as one man. The birth year 694 is only "قيل".
+- 1899: the stay of 763 to 764 with al-Subki does not name the city. Cairo is taken from the rest of the entry.

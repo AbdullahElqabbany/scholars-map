@@ -1,0 +1,27 @@
+New city keys: none. (baghshur, asadabad and mahdiyyah are not in the lists in the rules, but the program already knows them.)
+
+Same man: none in this file.
+
+Entries that hold two men:
+[3826] kathir under 2186: the names are the grandfather's, but the facts (killed by Sunqur al-Tawil in 592, class 591 to 600) are those of the grandson, 2187. Marked "not" under 2186; it could not be cited under 2187.
+
+Doubtful points:
+2183: his origin is given as Jabal al-Sus in the far Maghrib. Recorded as region:maghrib, because the key sus has no country beside it in the rules.
+2184: isnawi says he is from Tarim, mulaqqin [5314] says Barim, in the same words. Only Tarim recorded. shuhba says al-Subki counts him among those who passed away in the sixth century; no year recorded.
+2186: he passed away in a village between Hamadhan and al-Karaj and was carried to Isfahan, so there is no city for his passing. His leaving Baghdad in 552 is worked out from the same sentence.
+2188: isnawi puts al-Qal'ah one day from Zabid, mulaqqin and shuhba near Zafar. One home recorded, qalah-yemen.
+2189: "nayyif and forty" recorded as 540, about. He passed away "in Diyar Bakr", recorded as region:jazirah.
+2191: the nisbah al-Mihani may belong to his forefather Fadl Allah.
+2193: al-Khuwari may be Khuwar of Rayy or Khuwar of Bayhaq. No home recorded.
+2194: born 545 in subki, 548 in mulaqqin.
+2203: al-Sayyari in subki, al-Sawi in mulaqqin. No home recorded.
+2207: subki calls him one of the people of Khurasan; Hamadhan as a home rests on "his companions and brothers in Hamadhan".
+2210 and 2233: only the nisbah al-Yamani, so no home recorded.
+2212: isnawi's birth year reads "six or seven or five hundred", plainly for 506 or 507.
+2216: subki says he is from Asadabad, isnawi says Astarabad (born there). Both recorded. mulaqqin prints "Abid Abad".
+2218: from Azerbaijan is only al-Subki's guess. "Around 550 or after" is al-Subki's guess for when he lived, so not recorded as a year of passing.
+2221: only his endowments and buildings in Hamah, Misr, al-Fayyum and al-Ruha are named, not where he lived. No place recorded.
+2224: "nayyif and forty" recorded as 540, about.
+2225: Khwarazm as a home rests on his post as vizier of the Khwarazmshah and the madrasa he built there.
+2226: "he came to us" in 516 is said by Abu Hafs al-Samarqandi in al-Qand, taken as Samarqand.
+2231: "wawuliduhu" in mulaqqin is plainly for "mawliduhu", his birth.

@@ -1,0 +1,20 @@
+New city keys:
+faruth-shiraz, فاروث, Iran, near Shiraz (person 1711). al-Isnawi, Ibn Kathir and Ibn al-Mulaqqin all place it in the district of Shiraz. The key faruth in the rules is the village by Wasit.
+
+Same man: 1705 = 1707
+
+Entries that hold two men:
+5627 (person 1712): Najm al-Din al-Qamuli, then Muhammad ibn Idris al-Qamuli (here d. 707 in Qus, this is person 1721, whom al-Isnawi puts in 709), then his brother Zayn al-Din 'Abd Allah (d. 745).
+5512 (person 1724): Badr al-Din ibn Razin, then his son 'Ala' al-Din 'Abd al-Muhsin (d. Sha'ban 733).
+5693 (person 1714): Kamal al-Din al-Nasha'i, then his father 'Izz al-Din (d. Makkah, 2 Dhu al-Hijjah 716).
+
+Doubtful points:
+1707: the text prints "ودفن بقريته بباب النصر"; read as Cairo because of Bab al-Nasr (probably بتربته).
+1714: al-Subki's "من أهل نشا" can be read of the father or of the son; not recorded as a home.
+1716: Ibn al-Mulaqqin's "منتصف ذى القعدة" is recorded without a day.
+1716: the 710 stay (Shaykh of the Shaykhs) does not name Cairo in the quote; it is clear from the lines around it.
+1717: al-Isnawi gives only "فتح الدين، علي"; his family name must come from the entry before it, which is not in this file.
+1718: printed year of passing 708 with birth in 704 and a class of 761 to 780, so a word is missing (slip).
+1719: al-Subki himself is unsure of his madhhab: "أراه كان شافعي المذهب وقيل كان مالكيا".
+1723: al-Subki and Ibn Qadi Shuhbah start his rule of Hamah in 710; al-Isnawi gives him twelve years, which makes 720. Both are recorded.
+1725: his training under al-Nasir al-Tusi is in the rational sciences, so it is not under fiqh.

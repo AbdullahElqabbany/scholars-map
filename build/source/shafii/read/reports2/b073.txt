@@ -1,0 +1,25 @@
+New city keys not in the rules:
+darayya, داريا, Syria, by Damascus (in cities.py)
+mahjam, المهجم, Yemen, by Wadi Surdud, north of Zabid (in cities.py)
+
+Same man: none found.
+
+Entries that hold two men:
+5673 (person 1765, Ibn al-Mulaqqin on Yahya al-Subki): after his passing it goes on to his grandson Abu al-Fath Muhammad ibn 'Abd al-Latif (passed away 744 in Damascus, aged forty), the grandson's son Badr al-Din (born 736, passed away 9 Shawwal 771 in Jerusalem), and Abu al-Baqa' al-Subki, whom Ibn al-Mulaqqin calls his shaykh. Nothing of theirs recorded.
+5632 (person 1787, Najm al-Din al-Uswani): names two brothers at the end, al-Zubayr (settled in Madinah) and Hasan (passed away about fifteen years before Husayn).
+
+Doubtful points:
+1760: shuhba says the palsy lasted more than twenty years (from al-Dhahabi), mulaqqin says two years. Not recorded. The end year 724 of the stay at al-Nuriyyah comes from "thirty years" from 694.
+1761: cairo is by the nisbah al-Misri only. Both isnawi and shuhba say he stayed mostly in الأعمال الخيرية opposite Misr, likely a slip for الجيزية (Giza). Giza not recorded. Buried in al-Qarafah, taken as cairo.
+1763: the prayer for rain in 719 names no city, damascus is taken from his posts.
+1768: isnawi gives age 94 (born 631), and shuhba sets beside it al-Dhahabi's 636, read from his own handwriting.
+1774: shuhba prints قضاء حلب أربع وعشرين with the word سنة missing, read as 724.
+1775: mulaqqin prints 727 (سبع), the other three 729 (shuhba spells it).
+1777: subki titles him 'Imad al-Din, the others (and subki himself further down) 'Izz al-Din. isnawi and mulaqqin only say he passed away soon after coming to Cairo late in 727, marked about. shuhba says Ramadan 727.
+1778: shuhba gives 729 spelled out, isnawi (his student) and mulaqqin 727. Day: isnawi 5 Rajab, mulaqqin 8 Rajab. أشمون الرمان given the key ashmum.
+1779: shuhba gives 728, the other three 729. "Seventy less some months" worked out as 660, marked about.
+1780: the isnawi entry is only "his son" and gives no father's name, so the name is short. Cairo is my reading of the khanqah of Arslan on the river shore, the entry does not name the city.
+1782: born 668 as printed, but he taught fifty years and passed away 728, so 668 may be a slip for 638. Kept as printed, no slip mark.
+1784: the offer of the chief judgeship in 727 names no city, damascus is taken from his posts.
+1787: mulaqqin's year has the units missing (عام وثلاثين), recorded as 730 with slip. shuhba spells 739. shuhba also says he was close to a hundred, which does not fit born 646.
+1791: the five towns he judged in are given as homes in the order the text lists them, which may not be the order in time.

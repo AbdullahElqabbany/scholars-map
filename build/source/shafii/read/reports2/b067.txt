@@ -1,0 +1,26 @@
+New city keys: none.
+
+Same man: 1640 = 1641
+
+Entries that hold two men:
+- [2354] isnawi, under 1627: Ibn Razin, then his son Sadr al-Din 'Abd Allah (passed away Rajab 695 in Damascus). Only the father is recorded.
+- [4429] mulaqqin, under 1627: names both sons at the end, the first as 'Abd al-Barr (695).
+- [4427] mulaqqin, under 1628: a descendant, Muhyi al-Din, qadi of Alexandria (762), whom Ibn al-Mulaqqin saw. Not recorded.
+- [6601] shuhba, under 1635: his brother Shams al-Din (682). Not recorded.
+
+Doubtful points:
+- 1620: isnawi has the night of Wednesday 14 Rajab 676, kathir the night of 24 Rajab 676, shuhba Rajab 677. All three written down.
+- 1621: "ولازم الإمام فخر الدين" may be for kalam, so not put under fiqh.
+- 1622: no book states where he lived. Home region:yemen rests only on "his works are famous in Yemen" (1499).
+- 1623: kathir prints "سبع وبعين", read as 677. mulaqqin [5453] only says "like the one before him", so no year from it.
+- 1624: "استنابه بدمشق تسع وستين" looks like a misprint for nine years (تسع سنين). No stay recorded from it.
+- 1625: the entry does not name his father ("ولده", from the entry before it in isnawi), so he is probably known as Ibn 'Ayn al-Dawlah. That is not in this text. City is fustat because the entry sets Misr against Cairo.
+- 1626: mulaqqin prints "تسعين أو إحدى وخمسمائة", the second ninety is missing. Kept as 501 with a slip.
+- 1627: 621 for Hamah is worked out from his age (18), 658 for Cairo from the Tatars taking Aleppo.
+- 1628: mulaqqin gives his age as 85 (so born 595), the others 55. Probably a slip for 55.
+- 1629: born about 600 is only from "close to eighty".
+- 1630: kathir calls him Shams al-Din Abu Bakr and gives an age of seventy (so born 610); shuhba has 615, or 616. The years 658 and 679 are worked out from 'Ayn Jalut and the end of Sunqur al-Ashqar.
+- 1631: "الشام" in his appointment is taken as Damascus, "الديار المصرية" as Cairo.
+- 1636: Tizmant is only the source of his nisbah, so not a home. Ibn 'Abd al-Salam is left out of fiqh ("استفاد من").
+- 1638: mulaqqin prints "بقريته", surely for "بقونية". Kamal al-Din ibn Yunus is left out of fiqh ("قرأ على" only).
+- 1640, 1641: "past fifty" is not turned into a birth year; shuhba gives 618, which makes him 64.

@@ -1,0 +1,24 @@
+New city keys
+sardaf, الصردف, village near al-Janad, Yemen (2335, from his nisbah only)
+tartus, طرطوس, coast of Syria (2337, from the spelling الطرطوسي in shuhba 6249; mulaqqin 4475 has الطرطوسى too, isnawi 2561 has Tarsus)
+
+Same man: 2334 = 726; 2335 = 2684 = 2771
+(726 is in b036, 2684 in b090, 2771 in b092; none of the men inside b087 is doubled)
+
+Entries that hold two men
+None.
+
+Doubtful points
+2302: isnawi 2246 gives no year in words, only "the year his brother passed away, or the year after". The brother is Ibn al-Khall, whose year in isnawi 2245 is 552. Written as 552 and 553, both about and worked.
+2334: isnawi 2533 prints "أربعوسسعين", which can be 474 or 494. He names Ibn al-Salah as his source, and Ibn al-Salah has 494 (see b036), so 494 with a slip note.
+2292: "نيف وثلاثين وسبعمائة" is written as 730 about.
+2298: isnawi ties the nisbah al-Hamawi to Hamah through his grandfather. Hamah is not recorded as a home. The village near Nishapur has no name in the text, so nishapur is used.
+2301: he took usul al-fiqh and usul al-din from Imam al-Haramayn. Fiqh is not named, though the entry says he was busy with tafaqquh then. Both he and Abu al-Muzaffar al-Sam'ani are under fiqh.
+2305: isnawi 2258 calls Ibn Khallikan the father of Shihab al-Din Muhammad (2304). The dates and names show he is that man's nephew. The entry gives no year for his passing, only Saturday. The return as qadi in 676 is worked out (669 and seven years).
+2307: "الأرشوني" is probably a misprint for الأرسوفي; not recorded as a place. Seen aydhab rests on a book he wrote on his way to the Hijaz through it.
+2315: Damascus is where he was qadi until he passed away, but the text does not say he passed away in it, so no diedCity.
+2317, 2318: the nisbah السنجاني may be to the village Sinjan by Marw or to an ancestor (as with 'Ali ibn al-Hasan ibn Sinjan in b010), so no home is recorded.
+2323: he was lost when the Tatars entered Marw. isnawi 2456 says it was not known if he had passed away. Marw is given as diedCity.
+2328: isnawi and mulaqqin have al-Shashi, shuhba 6205 has al-Shalusi from Shalus near Amul. Both are given as homes by name.
+2331: born in Jumada al-Akhirah or Rajab, so no month is recorded.
+2341: al-Burhan, his teacher, is not named further.

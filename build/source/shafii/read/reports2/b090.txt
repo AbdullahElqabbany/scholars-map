@@ -1,0 +1,28 @@
+New city keys
+sardaf, الصردف, a village by al-Janad, near Taizz, Yemen (2684, from the nisbah only)
+
+Same man: 2584 = 2401; 2609 = 2413
+(2401 and 2413 are in b089. 5212 prints محمد where 3737 has عمارة; father, grandfather, laqab, book and passing are the same.)
+
+Entries that hold two men: none seen
+
+Doubtful points
+2584: printed السرمقانى, read as الشرمقانى. Only Khurasan is named, so region:khurasan.
+2589: "his son, the qadi Abu Muhammad Isma'il". The entry does not say whose son. Only Khurasan is named.
+2593: al-Mansuri may be from a town or from an ancestor. No home.
+2595: Baghdad is under seen: he had a teaching circle there, but no length is given.
+2596: "أى ثمانين سنة" is read as "aged eighty", so born 355, worked out.
+2596, 2597: no hundred printed. 435 and 448 come from al-Khatib narrating from the first, and from the son of the second.
+2598: "al-Juwayni" is not specified. It may be Abu Muhammad, father of Imam al-Haramayn.
+2606: "fifty-odd and five hundred", written as 550 with about.
+2607: "سنة أربع وأربعين ... وقيل سنة أربع" gives the same number twice, so a word is wrong or missing. Only 544 recorded.
+2608: al-Khuwari may be Khuwar of Rayy or Khuwar of Bayhaq. No home.
+2611: printed الجرجانى, but the author explains it as a village of Qumis, so the nisbah is misprinted. No home.
+2612: "Misr" given as fustat, since al-Khatib (d. 463) reports it.
+2615: بورجند given as burjand. It may be a misprint for أوزجند (Uzgen, Farghana), as he went there from Balkh.
+2620: printed الجهلى, read as الجيلى.
+2622: al-Falakiyyah and the Sufi cemetery (مقابر الصوفية) are taken as Damascus; the entry does not name the city.
+2671: passed away "shortly before the plague", over sixty. No year printed, so none recorded. Cairo is taken from the mosque of Ibn al-Baba and al-Salihiyyah; the entry does not name the city.
+2676: al-Maraghi, given as maragha by name only.
+2679: al-Turtushi, printed الطرطوسى. The author says he is a Maliki imam and that counting him a Shafi'i is wrong. No home recorded, as the printed nisbah points to Tarsus.
+2685: "أسعد ابن القاضى الكوفى" may give the nisbah to the father. No home.

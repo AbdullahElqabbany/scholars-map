@@ -1,0 +1,23 @@
+New city keys
+azadhwar, آزاذوار, a village of Juwayn in the district of Nishapur, north-east Iran (2095)
+butan, بتان, a village of Turaythith (Turshiz, now Kashmar) in the district of Nishapur, north-east Iran (2115)
+
+Same man: 2103 = 2105
+
+Entries that hold two men: none.
+Not a person: 2108 [421], the closing note of al-Subki's first class; 2120 [488], a section heading. Both are left empty with "not".
+
+Doubtful points
+2103 = 2105: al-Subki gives two entries, Ibn Abi Surayj (سريج) and Ibn Abi Shurayh (شريح). Same first name, same nisbah al-Razi, both narrate from al-Shafi'i, so I take the second as a slip in the dots.
+2091 [609]: his town is written al-Jur in Faris. I used firuzabad, its later name.
+2092: the books do not name the town where he studied with Ibn 'Abd al-Hakam and al-Muzani, so fustat is not recorded.
+2095: "before 310" in Rayy and Baghdad is written as 310 with about.
+2097: he is called al-Baghdadi [2080] and al-Shirazi [4483], and "of Shirazi origin". I gave baghdad as home and shiraz as a stay in 400. Three books only say he was alive in 400; [4483] alone gives a passing, "I think after 400".
+2100: the entry carries on into cross-references to other men; nothing is taken from them. Same in 2101.
+2102: "judge of al-Thaghr" (قاضي الثغر) names no town. In [3099] the year stands right after words of al-Daraqutni; I did not credit it to him.
+2106 [3096]: Ibn Kathir only thinks he was Egyptian and did not find him in Ibn Yunus. No home recorded.
+2111 [1991]: al-Isnawi puts Balad east of the Euphrates. Check that the key balad fits.
+2114: no year is printed for his journeys. They hang on the passing of al-Muntasir and of Ibn Tulun, so a later step could date them.
+2124: "340 and some" is written as 340 with about. He left for the Hajj in 342, so it is later than that. [519] and [6223] both rest on al-Khwarizmi, author of al-Kafi.
+2126: al-Subki supposes he took fiqh from Abu Ishaq al-Marwazi; [6204] says that is wrong and makes them fellow students. Only 'Abdan is recorded.
+2128: he came to Hamadhan in 325 in [575] and in 335 in [3222]; one of the two is a slip. 335 does not fit the passing about 330 in the same entry [3222].
