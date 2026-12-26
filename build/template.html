@@ -33,6 +33,12 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 #base,#over{position:absolute;inset:0;width:100%;height:100%;display:block}
 #over{pointer-events:none}
 #land{fill:var(--land);stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke}
+#sea{fill:var(--sea);fill-rule:evenodd;stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke}
+#tints{display:block} #tints[hidden],#sea[hidden]{display:none}
+#tints path{fill:transparent;stroke:transparent;stroke-width:.42;stroke-linejoin:round;fill-rule:evenodd;transition:fill .9s,stroke .9s}
+.realm{position:absolute;left:0;top:0;white-space:pre;text-align:center;font-size:13px;line-height:17px;letter-spacing:.07em;color:#6a7467;pointer-events:none;opacity:0;transition:opacity .4s}
+.realm.in{opacity:1}
+#rule[aria-pressed=true]{background:var(--ink);color:#fff}
 #lakes{fill:var(--sea);stroke:var(--coast);stroke-width:1;vector-effect:non-scaling-stroke}
 #rivers{fill:none;stroke:var(--river);stroke-width:1.2;vector-effect:non-scaling-stroke}
 .city{position:absolute;left:0;top:0;display:block;width:0;height:0}
@@ -74,6 +80,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 .row small{color:var(--soft);font-size:12.5px;flex:none;width:84px;font-variant-numeric:tabular-nums}
 .row.now{background:var(--pickbg)} .row.now b{color:var(--pick)}
 .row b{font-weight:450}
+.flow{border-top:1px solid var(--line);margin-top:4px;padding-top:4px} .flow:empty{display:none} .flow .row{font-size:13px;padding-top:5px;padding-bottom:5px} .flow small{width:76px;font-size:12px} .flow span span{color:var(--soft)}
+.trace.guess{fill:var(--land);stroke:var(--dot);stroke-width:1.8}
 .more{color:var(--soft);font-size:13px;padding:7px 8px}
 .src{padding:2px 8px 12px;font-size:13.5px;line-height:1.5}
 .src .ar{font:400 19px/1.85 var(--ar);direction:rtl;text-align:right;margin:4px 0 2px}
@@ -106,7 +114,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
  #card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;position:relative;flex:none}
  #bar{grid-template-columns:auto 1fr;gap:4px 12px;padding:9px 16px calc(9px + env(safe-area-inset-bottom)) 14px}
  #track{grid-column:1/-1} #play{width:42px;height:42px} #year b{font-size:22px} #year{display:flex;align-items:baseline;gap:8px}
- .city span{font-size:12px;line-height:16px}
+ .city span{font-size:12px;line-height:16px} .realm{font-size:11.5px;line-height:15px;letter-spacing:.05em}
  #line{white-space:normal;height:auto;min-height:20px}
 }
 /* fingers need more room than a mouse */
@@ -126,26 +134,30 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
 </head>
 <body>
 <main id="map">
- <svg id="base" aria-hidden="true"><g id="geo"><path id="land"/><path id="lakes"/><path id="rivers"/></g></svg>
+ <svg id="base" aria-hidden="true"><g id="geo"><path id="land"/><g id="tints" hidden></g><path id="sea" hidden/><path id="lakes"/><path id="rivers"/></g></svg>
+ <div id="realms" aria-hidden="true"></div>
  <div id="cities"></div>
  <svg id="over" aria-hidden="true"><g id="way"></g><g id="traces"></g><circle id="me" r="8" cx="-50"/></svg>
  <div id="tag" hidden></div>
- <div id="top"><h1>Scholars map</h1><div><button class="ic" id="find" aria-label="Search"><svg viewBox="0 0 18 18"><circle cx="7.6" cy="7.6" r="5.2"/><path d="M11.6 11.6 16 16"/></svg></button><button class="ic" id="ask" aria-label="About this map"><svg viewBox="0 0 18 18"><path d="M9 8.2v5M9 4.7v.1"/></svg></button></div></div>
+ <div id="top"><h1>Scholars map</h1><div><button class="ic" id="rule" aria-pressed="true" aria-label="Hide who ruled" title="Who ruled" hidden><svg viewBox="0 0 18 18"><path d="M9 2.400 16 6.200 9 10 2 6.200zM2.600 9.300 9 12.800l6.400-3.500M2.600 12.300 9 15.800l6.400-3.500" stroke-linejoin="round"/></svg></button><button class="ic" id="find" aria-label="Search"><svg viewBox="0 0 18 18"><circle cx="7.6" cy="7.6" r="5.2"/><path d="M11.6 11.6 16 16"/></svg></button><button class="ic" id="ask" aria-label="About this map"><svg viewBox="0 0 18 18"><path d="M9 8.2v5M9 4.7v.1"/></svg></button></div></div>
  <div id="seek" hidden><input id="q" type="search" placeholder="Scholar or city" autocomplete="off" aria-label="Search for a scholar or a city"><div id="hits"></div></div>
- <button id="whole" hidden>Back to the whole map</button>
+ <button id="whole" hidden>Re-centre</button>
 </main>
 <aside id="card" hidden aria-label="Details"><div id="chead"></div><div id="cbody"></div></aside>
 <footer id="bar"><button id="play" aria-label="Play"></button><div id="year"><b></b><small></small></div><div id="track"><p id="line"></p><div id="rail"><i id="life" hidden></i><input id="slide" type="range" min="11" max="748" step="1" aria-label="Year"></div></div></footer>
 <dialog id="about"><h2 tabindex="-1">About this map</h2>
-<p>Each circle is a city with hadith scholars living in that year. A bigger circle means more of them. Move the year, press play, or tap a city, then a name.</p>
+<p>Each circle is a city with hadith scholars living in that year. A bigger circle means more of them. Move the year, press play, or tap a city, then a name. Move or zoom the map freely, and Re-centre brings the scholars back into view. While a city is open, the red bar runs from its first scholar to its last, and play shows who arrives and leaves. A hollow dot is a move without a stated year.</p>
 <p>The people come from Tadhkirat al-Huffaz, the book in which Imam al-Dhahabi (d. 748) gathered the great memorisers of hadith. Where it gives no year for someone, the year is from his larger books, Siyar A'lam al-Nubala' and Tarikh al-Islam. LEFT people without a known year or home are not shown. The journeys of five Imams were read from five books: Malik, al-Shafi'i, Ahmad, al-Bukhari and Muslim.</p>
 <h3>What is stated and what is estimated</h3>
 <p>The book usually gives a home city and a year of passing away, and seldom the years of a journey. A row with a year is stated in the source. A row marked undated is placed by estimate: a scholar counts from the age of about 20, or for 40 years before passing away when no birth year is given, and two homes share that time equally. Solid lines lead to dated stops, dotted lines to estimated ones.</p>
+<div id="ruled" hidden><h3>Who ruled</h3>
+<p>The colours show the large states of that year, and the button with the stacked sheets hides them. The borders are approximate: a whole province takes the colour of the state that held most of it, and small states are left plain. The colour shows who governed, so Iraq under the Buyids and Seljuks has their name, though the Abbasid caliph was still in Baghdad.</p></div>
 <h3>Please check before relying on it</h3>
 <p>The Arabic was read and translated with AI, and no scholar has reviewed it yet. Tap any row to see the Arabic sentence with its volume and page.</p>
 <p>Most city positions are from <a href="https://althurayya.github.io/">al-Thurayya</a>, book texts from <a href="https://openiti.org/">OpenITI</a>, coastlines from Natural Earth.</p>
 <form method="dialog"><button class="done">Back to the map</button></form></dialog>
 <script id="data" type="application/json">/*DATA*/</script>
+<script id="ruledata" type="application/json">/*RULE*/</script>
 <script id="geodata" type="application/json">/*GEO*/</script>
 <script>
 "use strict";
@@ -168,9 +180,15 @@ const cache=new Map();
 // a home the book gives only as a region ("Yemen") shows on that person's own route, never as a city
 function here(y){let m=cache.get(y);if(!m){m={};for(const p of P){if(y<p.on)continue;const s=at(p,y);if(s&&!s[0].startsWith('region:'))(m[s[0]]??=[]).push(p)}for(const k in m)m[k].sort((a,b)=>b.w-a.w);cache.set(y,m)}return m}
 
+// first and last year with someone in a city; null for a town nobody is counted in
+let reach_=null;const reach=c=>{if(!reach_){reach_={};for(let y=T0;y<=T1;y++)for(const k in here(y)){const q=reach_[k]??=[y,y];q[1]=y}}return reach_[c]||null};
+
 /* ---------- state ---------- */
 let t=D.open,sel=null,open=null,playing=0,cam=null,moved=false,raf=0,glide=null;
 const Y=()=>Math.floor(t+1e-6);
+// [from, to) of what is open; the whole map when nothing is
+function limits(){if(sel?.k==='person'){const S=byId.get(sel.id).s;return[S[0][1],S[S.length-1][2]]}const q=sel?.k==='city'&&reach(sel.id);return q?[q[0],q[1]+1]:[T0,T1+1]}
+const within=v=>{const[a,z]=limits();return Math.max(a,Math.min(z-(sel?.k==='person'?.02:1),v))};
 
 /* ---------- camera: the view follows the cities of the time, so it is close in the first century and wide later ---------- */
 const box=()=>{const r=$('#map').getBoundingClientRect();return{w:r.width,h:r.height}};
@@ -192,6 +210,26 @@ function goal(){const m=small.matches;
  if(sel?.k==='city'){const c=C[sel.id],w=m?8:15;return fit([c.x-w,c.y-6,c.x+w,c.y+6],m?20:32)}
  return fit(era(t),m?26:40)}
 function aim(){moved=false;$('#whole').hidden=true;glide={from:cam||goal(),t0:performance.now()};kick()}
+
+/* ---------- who ruled: whole provinces in light tints, shown until hidden ---------- */
+const RU=$('#ruledata').textContent.length>9?JSON.parse($('#ruledata').textContent):null;let ruled=false;const showRule=on=>{ruled=on;$('#rule').setAttribute('aria-pressed',on);$('#rule').setAttribute('aria-label',on?'Hide who ruled':'Show who ruled');for(const q of['#tints','#sea'])$(q).toggleAttribute('hidden',!on)};
+const tint={},realm={},pen=document.createElement('canvas').getContext('2d'),dry=new Path2D(G.land);
+if(RU){$('#rule').hidden=$('#ruled').hidden=false;$('#sea').setAttribute('d','M-14 -75H96V12H-14Z'+G.land);
+ for(const u in RU.u){const e=document.createElementNS('http://www.w3.org/2000/svg','path');e.setAttribute('d',RU.u[u].d);$('#tints').append(e);tint[u]={e,p:new Path2D(RU.u[u].d)}}
+ $('#rule').onclick=()=>{showRule(!ruled);kick()};showRule(true)}
+const holder=(u,y)=>{let r='';for(const[f,k]of RU.t[u]){if(f>y)break;r=k}return r};
+function realms(X,Yy,b,used){if(!RU)return;if(!ruled){for(const k in realm)realm[k].e.classList.remove('in');return}
+ const y=Y(),by={};for(const u in tint){const k=holder(u,y);if(k)(by[k]??=[]).push(u);if(tint[u].k!==k){tint[u].k=k;tint[u].e.style.fill=tint[u].e.style.stroke=k?RU.c[k]:'transparent'}}
+ // a name stands inside its own land, clear of every city; one that does not fit waits until the map is zoomed in
+ const edge=sel&&!small.matches?b.w-326:b.w,got=[],inside=(U,mx,my)=>U.some(u=>pen.isPointInPath(tint[u].p,mx,my,'evenodd')),all=Object.keys(tint);
+ const seen=k=>by[k].flatMap(u=>RU.u[u].p.map((p,i)=>({id:u+i,x:X(p[0]),y:Yy(p[1])}))).filter(p=>p.x>20&&p.x<edge-20&&p.y>50&&p.y<b.h-14);
+ const list_=Object.keys(by).map(k=>[k,seen(k)]).filter(([,s])=>s.length).sort((a,c)=>c[1].length-a[1].length).slice(0,small.matches?5:9);const on=new Set();
+ for(const[k,S]of list_){const o=realm[k]??=(()=>{const e=el('span','realm',RU.n[k].replace(/ (of \w+|Caliphs|al-Zubayr)$/,'\n$1'));$('#realms').append(e);return{e,w:0,h:0,at:''}})();if(!o.w){o.w=o.e.offsetWidth;o.h=o.e.offsetHeight}const h=o.h;
+  const cx=S.reduce((a,p)=>a+p.x,0)/S.length,cy=S.reduce((a,p)=>a+p.y,0)/S.length;S.sort((p,q)=>(q.id===o.at)-(p.id===o.at)||Math.hypot(p.x-cx,(p.y-cy)*1.4)-Math.hypot(q.x-cx,(q.y-cy)*1.4));
+  let put=null;for(const loose of[false,true]){if(loose){const my=p=>(p.y-cam.y)/cam.k,n=p=>[-.5,-.25,.25,.5].filter(f=>inside(by[k],(p.x+f*o.w-cam.x)/cam.k,my(p))&&pen.isPointInPath(dry,(p.x+f*o.w-cam.x)/cam.k,my(p))).length;for(const p of S)p.n=n(p);S.sort((p,q)=>q.n-p.n)}for(const p of S){if(loose&&p.n<2)break;const q=[p.x-o.w/2-4,p.y-h/2-2,p.x+o.w/2+4,p.y+h/2+2];if(q[0]<6||q[2]>edge-6||q[1]<6||q[3]>b.h-4||[...used,...got].some(u=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1]))continue;
+    const my=(p.y-cam.y)/cam.k,E=[-.5,-.25,.25,.5].map(f=>(p.x+f*o.w-cam.x)/cam.k);if(loose?E.some(mx=>!inside(by[k],mx,my)&&inside(all.filter(u=>tint[u].k),mx,my)):!E.every(mx=>inside(by[k],mx,my)))continue;if(!E.every(mx=>pen.isPointInPath(dry,mx,my)))continue;put=[p,q];break}if(put)break}
+  if(put){got.push(put[1]);on.add(k);const fresh=o.at!==put[0].id;o.at=put[0].id;if(fresh&&o.e.classList.contains('in')){o.e.style.transition='none';o.e.classList.remove('in');o.e.offsetWidth;o.e.style.transition=''}o.e.style.transform=`translate(${(put[0].x-o.w/2).toFixed(1)}px,${(put[0].y-h/2).toFixed(1)}px)`}}
+ for(const k in realm)realm[k].e.classList.toggle('in',on.has(k))}
 
 /* ---------- drawing ---------- */
 const ce={};for(const k in C){const e=el('button','city');e.append(el('i'),el('span','',C[k].en));e.setAttribute('aria-label',C[k].en);e.onclick=()=>choose(sel?.k==='city'&&sel.id===k?null:{k:'city',id:k});e.hidden=true;$('#cities').append(e);ce[k]={e,i:e.firstChild,s:e.lastChild,r:0,w:0}}
@@ -222,7 +260,7 @@ function frame(now){raf=0;let more=false;const g=goal();
  // the name of a big city may lie over a one-scholar town; that town steps back until there is room
  const words=used.slice(list.length);list.forEach(([,o],i)=>o.e.classList.toggle('under',!!used[i][5]&&words.some(q=>q!==used[i]&&hit(q,used[i]))));
  $('#map').classList.toggle('dim',sel?.k==='city');$('#map').classList.toggle('solo',!!man);
- way(man,X,Yy);if(run(now,X,Yy))more=true;
+ if(RU)realms(X,Yy,b,[...used,...cover,...(man?.v||[]).map(k=>[X(C[k].x)-6,Yy(C[k].y)-6,X(C[k].x)+6,Yy(C[k].y)+6])]);way(man,X,Yy);if(run(now,X,Yy))more=true;
  if(more)kick()}
 const goalK=()=>{const s=sel;if(!s)return fit(era(t),small.matches?26:40).k;return goal().k};
 const bend=(a,b)=>{const dx=b.x-a.x,dy=b.y-a.y;return[(a.x+b.x)/2-dy*.16,(a.y+b.y)/2+dx*.16]};
@@ -235,12 +273,25 @@ function spot(p,y){const i=p.s.findIndex(s=>s[1]<=y&&y<s[2]);if(i<0){const z=p.s
 /* ---------- small dots that glide between cities while the whole map plays ---------- */
 const MOVES=[];for(const p of P)for(let i=1;i<p.s.length;i++)if(p.s[i][0]!==p.s[i-1][0]&&p.s[i][3]&&p.s[i][1]>=p.on&&!(p.s[i][0]+p.s[i-1][0]).includes('region:'))MOVES.push({t:p.s[i][1],p,a:p.s[i-1][0],b:p.s[i][0]});MOVES.sort((a,b)=>a.t-b.t);
 function run(now,X,Yy){const g=$('#traces');for(let i=traces.length-1;i>=0;i--)if(now-traces[i].t0>1500)traces.splice(i,1);
- g.innerHTML=traces.map(m=>{const e=ease(Math.min(1,(now-m.t0)/1100)),a=C[m.a],b=C[m.b],q=bend(a,b),v=1-e;m.x=X(v*v*a.x+2*v*e*q[0]+e*e*b.x);m.y=Yy(v*v*a.y+2*v*e*q[1]+e*e*b.y);return`<circle class="trace" r="4" cx="${m.x.toFixed(1)}" cy="${m.y.toFixed(1)}"/>`}).join('');
+ g.innerHTML=traces.map(m=>{const e=ease(Math.min(1,(now-m.t0)/1100)),a=C[m.a],b=C[m.b],q=bend(a,b),v=1-e;m.x=X(v*v*a.x+2*v*e*q[0]+e*e*b.x);m.y=Yy(v*v*a.y+2*v*e*q[1]+e*e*b.y);return`<circle class="trace${m.sure?'':' guess'}" r="4" cx="${m.x.toFixed(1)}" cy="${m.y.toFixed(1)}"/>`}).join('');
  const tg=traces.find(m=>m.star),e=$('#tag');if(tg){e.hidden=false;e.textContent=tg.p.n;e.style.transform=`translate(${tg.x+9}px,${tg.y-12}px)`}else if(!e.hidden)e.hidden=true;return traces.length>0}
+
+/* ---------- a city's history: who came from elsewhere and who left ---------- */
+const flows=new Map();
+function flow(c){let F=flows.get(c);if(F)return F;F=[];for(const p of P)p.s.forEach((s,i)=>{if(s[0]!==c||s[2]<=p.on)return;const a=p.s[i-1],z=p.s[i+1];
+  if(a&&a[0]!==c&&s[1]>p.on)F.push({t:s[1],p,in:1,a:a[0],b:c,sure:s[3],k:'Arrives',to:' from '+C[a[0]].en+(s[3]?'':', undated')});
+  if(z&&z[0]!==c)F.push({t:z[1],p,a:c,b:z[0],sure:z[3],k:'Leaves',to:' for '+C[z[0]].en+(z[3]?'':', undated')});
+  if(!z)F.push({t:p.d,p,k:'Passes away',to:', '+(p.da?'about ':'')+p.d})});
+ F.sort((a,b)=>a.t-b.t||a.p.w-b.p.w);flows.set(c,F);return F}
+// two lines at most: the last to arrive and the last to go. While playing, each stays long enough to be read
+let shown={},shownAt={};
+function lastOf(c,y){const F=flow(c),pick=f=>{let b=null;for(const e of F){if(e.t>y)break;if(e.t<y-12||!f(e))continue;if(!b||e.t>b.t+4||e.p.w>=b.p.w)b=e}return b};let i=pick(e=>e.in),o=pick(e=>!e.in);if(i&&o&&i.p===o.p){if(i.t>=o.t)o=null;else i=null}return[i,o]}
+function flowRows(){const L=lastOf(sel.id,Y()),now=performance.now();return L.map((e,i)=>{if(playing&&shown[i]?.c===sel.id&&e!==shown[i].e&&now-shownAt[i]<2200)return shown[i].e;if(shown[i]?.e!==e||shown[i]?.c!==sel.id){shown[i]={e,c:sel.id};shownAt[i]=now}return e}).filter((e,i,A)=>{const x=A[1-i];return e&&!(x&&x.p===e.p&&(x.t>e.t||x.t===e.t&&i))})}
 
 /* ---------- the card ---------- */
 const X_='<svg viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12"/></svg>';
-function choose(s,y){stop();sel=s;open=null;all=false;if(y!=null)t=y;else if(s?.k==='person'){const p=byId.get(s.id);if(t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}card();draw();aim()}
+// play goes on through every change of view; near the end of what was opened it rests, so it does not jump back to the start
+function choose(s,y){const on=playing;stop();sel=s;open=null;all=false;if(y!=null)t=y;else if(s?.k==='person'){const p=byId.get(s.id);if(t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}if(s)t=within(t);card();draw();aim();if(on&&t<limits()[1]-2)play()}
 let all=false,last='';
 const yrs=p=>(p.b>0?`${p.ba?'about ':''}${p.b} to `:'Passed away ')+(p.da?'about ':'')+p.d+' AH';
 function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!sel;last='';if(!sel)return;h.replaceChildren();b.replaceChildren();b.scrollTop=0;
@@ -249,9 +300,10 @@ function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!s
  else{const p=byId.get(sel.id);if(sel.back){const k=el('button','back');k.innerHTML='<svg viewBox="0 0 12 12"><path d="M8 1.5 3.5 6 8 10.5"/></svg>';k.append(C[sel.back].en);k.onclick=()=>choose({k:'city',id:sel.back});h.append(k)}
   h.append(el('h2','',p.n),el('p','ar full',p.a+(p.co?p.f?' رضي الله عنها':' رضي الله عنه':'')),el('p','',yrs(p)));if(p.o)h.append(el('p','',p.o));h.append(x);stops(p,b)}
  fill()}
-function fill(){if(sel?.k==='city'){const L=here(Y())[sel.id]||[],b=$('#cbody'),key=sel.id+L.map(p=>p.i)+all;$('#chead p').textContent=L.length?`About ${L.length} ${L.length===1?'scholar':'scholars'} in ${Y()} AH`:`No one placed here in ${Y()} AH`;if(key===last)return;last=key;
-  const few=small.matches?4:7,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
-  if(show.length<L.length){const m=el('button','more',`${L.length-show.length} more`);m.onclick=()=>{all=true;last='';fill()};b.append(m)}}
+function fill(){if(sel?.k==='city'){const L=here(Y())[sel.id]||[],b=$('#cbody'),FL=flowRows(),key=sel.id+L.map(p=>p.i)+all+FL.map(e=>e.p.i+e.k);$('#chead p').textContent=L.length?`About ${L.length} ${L.length===1?'scholar':'scholars'} in ${Y()} AH`:`No one placed here in ${Y()} AH`;if(key===last)return;last=key;
+  const few=small.matches?3:6,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
+  if(show.length<L.length){const m=el('button','more',`${L.length-show.length} more`);m.onclick=()=>{all=true;last='';fill()};b.append(m)}
+  const g=el('div','flow');for(const e of FL){const r=el('button','row'),x=el('span','',e.p.n);x.append(el('span','',e.to));r.append(el('small','',e.k),x);r.onclick=()=>choose({k:'person',id:e.p.i,back:sel.id},Math.min(e.t,e.p.s[e.p.s.length-1][2]-.01));g.append(r)}b.append(g)}
  if(sel?.k==='person'){const p=byId.get(sel.id),i=p.s.findIndex(s=>s[1]<=t&&t<s[2]);document.querySelectorAll('#cbody .row').forEach(r=>{const on=+r.dataset.i===i||r.dataset.i==='end'&&(t>=p.s[p.s.length-1][2]||i>0&&only(p,i));if(on&&!r.classList.contains('now')&&playing)r.scrollIntoView({block:'nearest'});r.classList.toggle('now',on)})}}
 // a last stop that is only the year and place of passing away is told by the last row alone
 const only=(p,i)=>i>0&&i===p.s.length-1&&p.s[i][0]===p.dc&&Math.floor(p.s[i][1])===p.d;
@@ -264,10 +316,10 @@ let det=null;const details=()=>det=det||(D.detail?Promise.resolve(D.detail):fetc
 /* ---------- year, line, slider ---------- */
 const EV=D.ev; // {t, c, i, w, say}
 function draw(){const y=Y();$('#year b').textContent=y+' AH';$('#year small').textContent=Math.floor(y*.970229+621.57)+' CE';$('#slide').value=t;
- const L=$('#life');if(sel?.k==='person'){const p=byId.get(sel.id),f=v=>(v-T0)/(T1-T0)*100;L.hidden=false;L.style.left=f(p.s[0][1])+'%';L.style.width=Math.max(.6,f(p.s[p.s.length-1][2])-f(p.s[0][1]))+'%'}else L.hidden=true;
+ const L=$('#life'),f=v=>(Math.min(T1,v)-T0)/(T1-T0)*100;L.hidden=!sel;if(sel){const[a,z]=limits();L.style.left=f(a)+'%';L.style.width=Math.max(.6,f(z)-f(a))+'%'}
  if(!playing)say();fill();kick()}
-function say(s){const m=here(Y()),n=Object.values(m).reduce((a,v)=>a+v.length,0),k=Object.keys(m).length;$('#line').textContent=s??(sel?.k==='person'?'':n?`About ${n} ${n===1?'scholar':'scholars'} in ${k} ${k===1?'city':'cities'}`:'')}
-function setT(v){stop();t=Math.max(T0,Math.min(T1,v));open=null;document.querySelectorAll('.src').forEach(e=>e.remove());draw()}
+function say(s){const m=here(Y()),n=Object.values(m).reduce((a,v)=>a+v.length,0),k=Object.keys(m).length;$('#line').textContent=s??(sel?'':n?`About ${n} ${n===1?'scholar':'scholars'} in ${k} ${k===1?'city':'cities'}`:'')}
+function setT(v){stop();t=within(v);open=null;document.querySelectorAll('.src').forEach(e=>e.remove());draw()}
 
 /* ---------- play ---------- */
 const icon=()=>{$('#play').innerHTML=playing?'<svg viewBox="0 0 18 18"><rect x="3.5" y="2.5" width="4" height="13" rx="1"/><rect x="10.5" y="2.5" width="4" height="13" rx="1"/></svg>':'<svg viewBox="0 0 18 18"><path d="M5 2.6v12.8a.6.6 0 0 0 .9.5l10.2-6.4a.6.6 0 0 0 0-1L5.900 2.100a.6.6 0 0 0-.9.5z"/></svg>';$('#play').setAttribute('aria-label',playing?'Pause':'Play')};
@@ -276,13 +328,14 @@ async function play(){const k=++tok;playing=1;open=null;document.querySelectorAl
  if(sel?.k==='person'){const p=byId.get(sel.id),Z=p.s[p.s.length-1][2];if(t>=Z-1.01)t=p.s[0][1];
   while(k===tok){let i=p.s.findIndex(s=>s[1]<=t+1e-6&&t<s[2]-1e-6);if(i<0){i=p.s.findIndex(s=>s[1]>t);if(i<0)break;t=p.s[i][1]}const s=p.s[i];say(line(p,i));draw();await sleep(1500);if(k!==tok)return;const a=t,z=s[2],ms=Math.min(1500,350+(z-a)*70),t0=performance.now();while(k===tok){const f=Math.min(1,(performance.now()-t0)/ms);t=a+(z-a)*f-(f===1&&z===Z?.02:0);draw();if(f===1)break;await new Promise(r=>requestAnimationFrame(r))}if(t>=Z-.05)break}
   if(k===tok){say(`${p.n} passes away${C[p.dc]?' in '+C[p.dc].en:''}. ${p.co?'May Allah be pleased with '+(p.f?'her':'him'):'May Allah have mercy on '+(p.f?'her':'him')}.`);playing=0;tok++;icon()}return}
- if(t>=T1-1)t=T0;const city=sel?.k==='city'?sel.id:null;if(city){const A=P.filter(p=>p.s.some(s=>s[0]===city)),lo=Math.min(...A.map(p=>Math.max(p.on,Math.min(...p.s.filter(s=>s[0]===city).map(s=>s[1])))));if(t<lo-3)t=lo-3}
+ const city=sel?.k==='city'?sel.id:null,[lo,hi]=limits(),end=hi-1;if(t>=end-(city?.5:1))t=lo;
  // the line tells one thing at a time: an event waits its turn, and gives way to a bigger one that comes within the same few seconds
  const rate=city?4:5,E=EV.filter(e=>city?e.c===city:!e.c.startsWith('region:'));let was=t-1,t0=performance.now(),from=t,told=-9;say('');
- while(k===tok){t=Math.min(T1,from+(performance.now()-t0)/1000*rate);
+ while(k===tok){t=Math.min(end,from+(performance.now()-t0)/1000*rate);
   const sec=(performance.now()-t0)/1000;if(sec-told>2.6){const e=E.filter(e=>e.t>was&&e.t<=t).sort((a,b)=>b.w-a.w)[0];if(e&&!E.some(x=>x.w>e.w&&x.t>t&&x.t<=t+2.4*rate)){say(e.say);told=sec}else if(sec-told>3.6)say('')}
-  if(!city)for(const m of MOVES)if(m.t>was&&m.t<=t&&traces.length<6)traces.push({...m,t0:performance.now(),star:!traces.some(x=>x.star)&&m.p.w>=D.star});
-  was=t;draw();if(t>=T1)break;await new Promise(r=>requestAnimationFrame(r))}
+  if(!city)for(const m of MOVES)if(m.t>was&&m.t<=t&&traces.length<6)traces.push({...m,sure:1,t0:performance.now(),star:!traces.some(x=>x.star)&&m.p.w>=D.star});
+  if(city)for(const m of flow(city))if(m.b&&m.t>was&&m.t<=t&&traces.length<3)traces.push({...m,t0:performance.now(),star:!traces.some(x=>x.star)});
+  was=t;draw();if(t>=end)break;await new Promise(r=>requestAnimationFrame(r))}
  if(k===tok)stop()}
 const line=(p,i)=>p.l?.[i]||'';
 $('#play').onclick=()=>playing?stop():play();
@@ -293,7 +346,7 @@ $('#slide').oninput=e=>setT(+e.target.value);
 const flat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655\u0640'’`ʿʾ]/g,'').replace(/\b(abd|ubayd|ubaid) ?[au]llah\b/g,'$1god').replace(/\babd ?u[rlsnzdt][ -]?(?=\w{3})/g,'abd ').replace(/ai/g,'ay').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/(^|\s)ال(?=\S{2})/g,'$1').replace(/\b(al|el|as|ash|an|at|ad|ar|az)[- ](?=\w)/g,'').replace(/-/g,' ').replace(/oo|ou|o/g,'u').replace(/ee|e/g,'i').replace(/dh|z/g,'d').replace(/th/g,'t').replace(/q/g,'k').replace(/([a-z])\1/g,'$1').replace(/ah\b/g,'a').replace(/\bbin\b/g,'ibn');
 const ALSO={makkah:'mecca',madinah:'medina',fustat:'egypt misr',cairo:'egypt misr',nishapur:'neyshabur naysabur',jerusalem:'quds bayt al-maqdis',damascus:'dimashq syria sham',cordoba:'qurtubah',seville:'ishbiliyah',granada:'gharnatah',valencia:'balansiyah',murcia:'mursiyah',zaragoza:'saraqustah',shatibah:'xativa',sabtah:'ceuta',tyre:'sur',tripoli:'tarabulus',aleppo:'halab',hims:'homs',caesarea:'caesarea',antioch:'antakiyah',tilimsan:'tlemcen',basrah:'basra',kufah:'kufa',marw:'merv'};
 const rank=(o,q)=>o.e?.includes(q)?2:o.x.startsWith(q)||o.x.includes(' '+q)?1:0;
-let IX=null;function hits(){IX=IX||[...Object.keys(C).filter(k=>!k.startsWith('region:')&&P.some(p=>p.s.some(s=>s[0]===k))).map(k=>({k:'city',id:k,n:C[k].en,x:flat(C[k].en+' '+C[k].ar+' '+k+' '+(ALSO[k]||'')),e:[flat(C[k].en),flat(C[k].ar),...flat(ALSO[k]||'').split(' ')],w:2e4,s:'City'})),...P.map(p=>({k:'person',id:p.i,n:p.n,x:flat(p.n+' '+p.a+' '+(p.u||'')),e:[flat(p.n).replace(/^imam /,''),flat(p.a).replace(/^امام /,'')],w:p.w,s:'d. '+p.d}))];
+let IX=null;function hits(){IX=IX||[...Object.keys(C).filter(k=>!k.startsWith('region:')&&reach(k)).map(k=>({k:'city',id:k,n:C[k].en,x:flat(C[k].en+' '+C[k].ar+' '+k+' '+(ALSO[k]||'')),e:[flat(C[k].en),flat(C[k].ar),...flat(ALSO[k]||'').split(' ')],w:2e4,s:'City'})),...P.map(p=>({k:'person',id:p.i,n:p.n,x:flat(p.n+' '+p.a+' '+(p.u||'')),e:[flat(p.n).replace(/^imam /,''),flat(p.a).replace(/^امام /,'')],w:p.w,s:'d. '+p.d}))];
  const q=flat($('#q').value).trim(),W=q.split(/\s+/),L=q?IX.filter(o=>W.every(w=>o.x.includes(w))).sort((a,b)=>rank(b,q)-rank(a,q)||b.w-a.w).slice(0,6):[];
  $('#hits').replaceChildren(...L.map(o=>{const r=el('button','row');r.append(el('b','',o.n));const s=el('small','',o.s);s.style.marginLeft='auto';s.style.width='auto';r.append(s);r.onclick=()=>{shutSeek();const p=o.k==='person'&&byId.get(o.id);choose({k:o.k,id:o.id},p?Math.max(p.s[0][1],p.on):undefined)};return r}));if(q&&!L.length)$('#hits').append(el('p','more','No one by that name on this map'))}
 const shutSeek=()=>{$('#seek').hidden=true;$('#q').value='';$('#hits').replaceChildren()};
@@ -316,8 +369,8 @@ $('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#fi
 $('#whole').onclick=aim;
 $('#ask').onclick=()=>{stop();$('#about').showModal();$('#about').scrollTop=0};
 addEventListener('keydown',e=>{if($('#about').open||e.target.id==='q')return;if(e.key==='Escape'&&sel)choose(sel.back?{k:'city',id:sel.back}:null);if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();playing?stop():play()}});
-new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;spans();kick()}).observe($('#map'));
-document.fonts?.ready.then(()=>{for(const k in ce)ce[k].w=0;kick()});
+new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;spans();kick()}).observe($('#map'));
+document.fonts?.ready.then(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;kick()});
 icon();draw();
 </script>
 </body>
