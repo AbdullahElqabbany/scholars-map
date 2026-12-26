@@ -39,17 +39,17 @@ The rules are tried in this order, and the first one that settles it decides.
 | 7 | More books. Books that quote the same earlier source count once. | Ibn al-Mu'allim al-'Ukbari: 516 in al-Subki (7:128) and al-Isnawi (2:227), 510 in Ibn al-Mulaqqin (469). |
 | 8 | Still open. The map follows the book whose dates most often match the others, and the card says the date is disputed. | 'Abd Allah ibn Hamid: 389 in al-Subki (3:306), 387 in Ibn al-Mulaqqin (245). The map shows 389, disputed. |
 
-Rule 8 borrows from how the hadith critics judged a narrator's precision, by comparing his reports with those of others. Where two or more other books agree on a year of passing away, each printed book stands alone this often (first count by program, to be redone after the full reading):
+Rule 8 borrows from how the hadith critics judged a narrator's precision, by comparing his reports with those of others. Where two or more other books agree on a year of passing away, each printed book stands alone this often (counted by `rely.py` on the settled readings):
 
 | Book | Dates compared | Stands alone |
 |---|---|---|
-| Ibn al-Salah | 128 | 1.6% |
-| al-Isnawi | 626 | 1.9% |
-| al-Subki | 590 | 2.4% |
-| Ibn Kathir | 506 | 2.6% |
-| Ibn Qadi Shuhbah | 345 | 2.9% |
-| Ibn al-Mulaqqin | 669 | 3.6% |
-| al-Shirazi | 37 | 5.4% |
+| Ibn al-Salah | 152 | 0.7% |
+| al-Subki | 689 | 1.9% |
+| al-Isnawi | 791 | 2.1% |
+| Ibn Qadi Shuhbah | 407 | 2.2% |
+| Ibn Kathir | 608 | 3.6% |
+| Ibn al-Mulaqqin | 864 | 4.3% |
+| al-Shirazi | 51 | 9.8% |
 
 These are the printed copies, so a copyist's or typesetter's slip counts too.
 

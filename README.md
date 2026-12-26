@@ -1,14 +1,12 @@
 # Scholars map
 
-Which cities the scholars of hadith lived in, year by year, from 11 to 742 AH: https://abdullahelqabbany.github.io/scholars-map/
+Which cities the scholars of hadith and the Shafi'i scholars lived in, year by year, from 11 to 840 AH: https://abdullahelqabbany.github.io/scholars-map/
 
-The people are the memorisers of hadith in Tadhkirat al-Huffaz by Imam al-Dhahabi. The entries were read and translated by Claude and have not been checked by a scholar.
+The people are the memorisers of hadith in Tadhkirat al-Huffaz by Imam al-Dhahabi, and the Shafi'i scholars in seven books of tabaqat (`build/shafii/PLAN.md` names them and gives the rules for dates that conflict). The entries were read and translated by Claude and have not been checked by a scholar.
 
 ## What is stated and what is estimated
 
 A dated stop has its year in the source. A home without years is placed by estimate: a scholar counts from the age of about 20, or for 40 years before passing away when no birth year is known, and two homes share that time equally. The page marks these as undated.
-
-The three paths of tasawwuf (Shadhiliyyah, Qadiriyyah, Naqshbandiyyah) have their own sources, shown with each stop. A solid line joins a student to his teacher. A dotted line passes over shaykhs who are not shown.
 
 The faint green land is drawn by hand from general history, and is only a rough picture of how far Islam had reached in a year.
 
@@ -19,9 +17,11 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 | File | What it holds |
 | --- | --- |
 | `build/scholars.json` | one line per person: names, years, homes, dated stays, each with its Arabic quote |
+| `build/journeys.json` | journeys the books give in order without a year, with the quote and how the years were worked out |
+| `build/shafii/` | the same for the Shafi'i scholars: the plan, the readings' rules, `journeys.json`, `hand.json` and the scripts; `NEXT.md` explains the steps |
+| `build/story.py` | the captions that show while the map plays |
 | `build/years.json` | years of passing away found in Siyar A'lam al-Nubala' or Tarikh al-Islam, used in place of the first file |
 | `build/stays.py` | the stops of five Imams (Malik, al-Shafi'i, Ahmad, al-Bukhari, Muslim), turned into `five.json` by `five.py` |
-| `build/paths.py` | the three paths: who took from whom, where and when, with the Arabic quotes; it writes `paths.json` |
 | `build/cities.py`, `build/extra.py` | city names, extra places, spellings to join |
 | `build/rulers/table.py` | who governed each province, by year; `corrections.json` lists what was fixed and the source |
 | `build/rulers/shapes.json` | the province shapes, made once by `shapes.py` from al-Thurayya's places and regions |
@@ -31,12 +31,12 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 
 Then run `bash build/run.sh`. It writes `index.html` and `detail.json`, and stops on a quote it cannot find in the book.
 
-After a change in `paths.py` or `extent.py`, run that file first. `paths.py` looks every quote up in the text of its book, in `build/source/paths/`, which is not in this repository either.
+After a change in `extent.py`, run that file first.
 
-The run needs the text of the entries in `build/source/entries.json`, which is not in this repository. It is Tadhkirat al-Huffaz from OpenITI, cut into its numbered entries.
+The run needs the texts in `build/source/`, cut into their entries, which are not in this repository. They are from OpenITI.
 
 ## Sources
 
-- Arabic texts: OpenITI (Tadhkirat al-Huffaz, Siyar A'lam al-Nubala', Tarikh al-Islam, Tarikh Baghdad, Tarikh Dimashq, and for the paths the books named with each stop)
+- Arabic texts: OpenITI (Tadhkirat al-Huffaz, Siyar A'lam al-Nubala', Tarikh al-Islam, Tarikh Baghdad, Tarikh Dimashq, and the seven books of tabaqat)
 - City positions: al-Thurayya gazetteer, Apache 2.0, with some added by hand in `build/extra.py`
 - Coastlines and rivers: Natural Earth, public domain

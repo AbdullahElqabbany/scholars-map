@@ -1,0 +1,155 @@
+[
+{"p":1831,"name":"Taqi al-Din Abu al-Fath al-Subki","ar":"تقي الدين أبو الفتح السبكي","full":"Muhammad ibn 'Abd al-Latif ibn Yahya al-Subki","about":"Jurist, hadith scholar and poet, teacher at al-Rukniyyah in Damascus",
+ "born":[
+  {"y":705,"month":4,"day":17,"e":1705,"q":"مولده في سابع عشر ربيع الآخر سنة خمس وسبعمائة"},
+  {"y":705,"e":2472,"q":"ولد سنة خمس وسبعمائة"},
+  {"y":704,"worked":true,"e":6985,"q":"سنة أربع وأربعين وسبعمائة عن أربعين سنة"},
+  {"y":704,"e":6756,"q":"ولد سنة أربع وسبعمائة"}],
+ "died":[
+  {"y":744,"month":11,"day":12,"e":1705,"q":"وتوفي في ثاني عشر ذي القعدة سنة أربع وأربعين وسبعمائة"},
+  {"y":744,"month":11,"day":18,"e":2472,"q":"وتوفي بها، ثامن عشر ذي القعدة سنة أربعوأربعين وسبعمائة"},
+  {"y":744,"e":6985,"q":"مات بدمشق سنة أربع وأربعين وسبعمائة"},
+  {"y":744,"month":11,"e":6756,"q":"توفي في ذي القعدة سنة أربع وأربعين وسبعمائة"}],
+ "diedCity":[{"city":"damascus","e":6985,"q":"مات بدمشق سنة أربع وأربعين وسبعمائة"}],
+ "homes":[
+  {"city":"cairo","e":1705,"q":"درس بالقاهرة بالمدرسة السيفية وناب في الحكم"},
+  {"city":"damascus","e":2472,"q":"ثم استوطن دمشق وناب في الحكم بها"}],
+ "fiqh":[
+  {"name":"Taqi al-Din al-Subki","ar":"تقي الدين السبكي","e":6756,"q":"وعلى الشيخ تقي الدين السبكي وعلى الشيخ قطب الدين السنباطي"},
+  {"name":"Qutb al-Din al-Sanbati","ar":"قطب الدين السنباطي","e":6756,"q":"وعلى الشيخ تقي الدين السبكي وعلى الشيخ قطب الدين السنباطي"},
+  {"name":"Sadr al-Din al-Subki (his grandfather)","ar":"صدر الدين السبكي","e":1705,"q":"وتفقه على جده الشيخ صدر الدين يحيى"}],
+ "knew":[
+  {"e":1705,"q":"أنشدني شيخنا تقي الدين أبو الفتح لنفسه بقراءتي عليه"},
+  {"e":6985,"q":"حضرت إقراءه فوجدته بارعا فصيح اللسان"}]},
+{"p":1839,"name":"Zayn al-Din al-Qamuli","ar":"زين الدين القمولي","full":"'Abd Allah al-Qamuli","about":"Qadi of Jerusalem and of Asyut",
+ "died":[
+  {"y":745,"month":9,"day":30,"e":2772,"q":"آخر يوم من شهر رمضان سنة خمس وأربعين وسبعمائة"},
+  {"y":745,"e":6980,"q":"مات بها سنة خمس وأربعين وسبعمائة"}],
+ "diedCity":[{"city":"asyut","e":2772,"q":"وتولى سيوط، وتوفي بها"}],
+ "homes":[
+  {"city":"jerusalem","e":2772,"q":"تولى القدس، مستقلا تارة، ونيابة أخرى"},
+  {"city":"asyut","e":2772,"q":"وتولى سيوط، وتوفي بها"}]},
+{"p":1886,"name":"Taj al-Din al-Subki","ar":"تاج الدين السبكي","full":"'Abd al-Wahhab ibn 'Ali ibn 'Abd al-Kafi","about":"Chief qadi in Damascus, author of the great Tabaqat of the Shafi'is",
+ "born":[
+  {"y":728,"e":6978,"q":"ولد سنة ثمان وعشرين وسبعمائة"},
+  {"y":727,"spelled":true,"e":6786,"q":"مولده بالقاهرة سنة سبع بتقديم السين وعشرين وسبعمائة"},
+  {"y":728,"how":"other","e":6786,"q":"وقيل سنة ثمان"}],
+ "died":[
+  {"y":771,"month":12,"day":7,"week":"Tue","e":6978,"q":"وفى عصر يوم الثلاثاء سابع ذى الحجة من سنة إحدى وسبعين، توفى القاضى تاج الدين"},
+  {"y":771,"month":12,"week":"Tue","night":true,"e":6786,"q":"توفي شهيدا بالطاعون في ذي الحجة سنة إحدى وسبعين وسبعمائة خطب يوم الجمعة فطعن ليلة السبت رابعة ومات ليلة الثلاثاء"}],
+ "diedCity":[{"city":"damascus","e":6978,"q":"توفى القاضى تاج الدين السالف بالشام، ودفن من الغد"}],
+ "homes":[
+  {"city":"cairo","e":6786,"q":"مولده بالقاهرة سنة سبع بتقديم السين وعشرين وسبعمائة"},
+  {"city":"damascus","from":739,"e":6786,"q":"ثم قدم دمشق مع والده في جمادى الآخرة سنة تسع وثلاثين"}],
+ "stays":[
+  {"city":"damascus","from":739,"sure":true,"say":"Taj al-Din al-Subki comes to Damascus with his father and hears hadith there.","en":"Then he came to Damascus with his father in Jumada al-Akhirah of the year [7]39, and he heard [hadith] there from a number of men.","e":6786,"q":"ثم قدم دمشق مع والده في جمادى الآخرة سنة تسع وثلاثين وسمع بها من جماعة"},
+  {"city":"damascus","from":756,"sure":true,"say":"Taj al-Din al-Subki becomes chief qadi in Damascus at his father's request.","en":"Then he held the office of qadi in his own right, at his father's request, in the month of Rabi' al-Awwal of the year [7]56.","e":6786,"q":"ثم استقل بالقضاء بسؤال والده في شهر ربيع الأول سنة ست وخمسين"}],
+ "fiqh":[{"name":"Taqi al-Din al-Subki (his father)","ar":"تقي الدين السبكي","e":6786,"q":"واشتغل على والده وعلى غيره"}]},
+{"p":1919,"name":"Badr al-Din al-Subki","ar":"بدر الدين السبكي","full":"Muhammad ibn Muhammad ibn 'Abd al-Latif al-Subki","about":"Qadi and teacher in Damascus, grandson of Taqi al-Din through his mother",
+ "born":[
+  {"y":736,"e":6984,"q":"وأخبرت أن مولده سنة ست وثلاثين"},
+  {"y":734,"e":6810,"q":"مولده بالقاهرة قيل سنة أربع وقيل سنة خمس وقيل سنة ست وثلاثين وسبعمائة"},
+  {"y":735,"e":6810,"q":"مولده بالقاهرة قيل سنة أربع وقيل سنة خمس وقيل سنة ست وثلاثين وسبعمائة"},
+  {"y":736,"e":6810,"q":"مولده بالقاهرة قيل سنة أربع وقيل سنة خمس وقيل سنة ست وثلاثين وسبعمائة"}],
+ "died":[
+  {"y":771,"month":10,"day":9,"e":6984,"q":"مات تاسع شوال من سنة إحدى وسبعين بالقدس الشريف زائرا له"},
+  {"y":771,"month":10,"e":6810,"q":"توفي بالقدس في شوال سنة إحدى وسبعين وسبعمائة"}],
+ "diedCity":[{"city":"jerusalem","e":6810,"q":"توفي بالقدس في شوال سنة إحدى وسبعين وسبعمائة"}],
+ "homes":[
+  {"city":"cairo","e":6810,"q":"مولده بالقاهرة"},
+  {"city":"damascus","e":6984,"q":"وتقضى العساكر بدمشق وناب بها"}],
+ "stays":[{"city":"damascus","from":766,"sure":true,"say":"Badr al-Din al-Subki is authorised to judge independently in his uncle's jurisdiction in Damascus.","en":"In the year [7]66 it was decreed for him that he judge independently in whatever his maternal uncle, the qadi Taj al-Din, judged.","e":6810,"q":"ورسم له في سنة ست وستين أن يحكم في ما يحكم فيه خاله القاضي تاج الدين مستقلا"}]},
+{"p":1921,"name":"Baha' al-Din al-Subki","ar":"بهاء الدين السبكي","full":"Ahmad ibn 'Ali ibn 'Abd al-Kafi","about":"Teacher and qadi in Cairo, author of a commentary on al-Talkhis",
+ "born":[
+  {"y":719,"e":6977,"q":"ومولده سنة تسع عشرة"},
+  {"y":719,"month":6,"e":6770,"q":"ولد في جمادى الآخرة سنة تسع عشرة وسبعمائة"}],
+ "died":[
+  {"y":773,"about":true,"e":6977,"q":"وفى رجب سنة ثلاثا وسبعين جاء نعى الإمام العلامة بهاء الدين أخوه من مكة"},
+  {"y":773,"month":7,"e":6770,"q":"توفي بمكة مجاورا في شهر رجب سنة ثلاث وسبعين وسبعمائة"}],
+ "diedCity":[{"city":"makkah","e":6770,"q":"توفي بمكة مجاورا في شهر رجب سنة ثلاث وسبعين وسبعمائة"}],
+ "homes":[{"city":"cairo","e":6770,"q":"ثم عاد في صفر من السنة الآتية إلى مصر على وظائفه"}],
+ "stays":[
+  {"city":"cairo","from":739,"sure":false,"say":"Baha' al-Din al-Subki, aged twenty, teaches at al-Mansuriyyah in Cairo.","en":"When his father became qadi of al-Sham, he taught at al-Mansuriyyah, al-Sayfiyyah and al-Hakkariyyah, being twenty years old.","e":6770,"q":"ولما ولي والده قضاء الشام درس بالمنصورية والسيفية والهكارية وله عشرون سنة"},
+  {"city":"damascus","from":763,"to":764,"sure":true,"say":"Baha' al-Din al-Subki serves as chief qadi in Damascus.","en":"Then he became qadi of al-Sham in Sha'ban of the year [7]63.","e":6770,"q":"ثم ولي قضاء الشام في شعبان سنة ثلاث وستين","q2":"ثم عاد في صفر من السنة الآتية إلى مصر على وظائفه"}],
+ "seen":[{"city":"makkah","e":6770,"q":"توفي بمكة مجاورا"}],
+ "fiqh":[{"name":"Taqi al-Din al-Subki (his father)","ar":"تقي الدين السبكي","e":6770,"q":"وتفقه على أبيه وغيره"}]},
+{"p":1933,"name":"Abu al-Baqa' al-Subki","ar":"أبو البقاء السبكي","full":"Baha' al-Din Muhammad ibn 'Abd al-Barr al-Subki","about":"Chief qadi in Cairo and in Damascus, learned in many sciences",
+ "born":[{"y":707,"month":3,"spelled":true,"e":6805,"q":"مولده في ربيع الأول سنة سبع بتقديم السين وسبعمائة"}],
+ "died":[{"y":777,"month":5,"spelled":true,"e":6805,"q":"توفي في جمادى الأولى سنة سبع بتقديم السين وسبعين وسبعمائة"}],
+ "diedCity":[{"city":"damascus","e":6805,"q":"وسبعين وسبعمائة ودفن بتربة السبكيين"}],
+ "homes":[
+  {"city":"cairo","e":6805,"q":"وشغل الناس بمصر ثم قدم مع القاضي السبكي إلى دمشق"},
+  {"city":"damascus","from":739,"e":6983,"q":"ثم انتقل إلى دمشق سنة تسع وثلاثين وسبعمائة"}],
+ "stays":[
+  {"city":"damascus","from":739,"sure":true,"say":"Abu al-Baqa' al-Subki moves to Damascus and serves there as deputy qadi.","en":"Then he moved to Damascus in the year 739 and served there as deputy [qadi].","e":6983,"q":"ثم انتقل إلى دمشق سنة تسع وثلاثين وسبعمائة، وناب بها"},
+  {"city":"cairo","from":765,"to":775,"sure":true,"say":"Abu al-Baqa' al-Subki is called to Cairo, where he later becomes chief qadi.","en":"Then he was called to Misr at the beginning of the year [7]65.","e":6805,"q":"ثم طلب إلى مصر في أول سنة خمس وستين","q2":"ثم ولي قضاء الشام وقدمها في أوائل سنة خمس وسبعين"},
+  {"city":"damascus","from":775,"sure":true,"say":"Abu al-Baqa' al-Subki returns to Damascus as chief qadi and teacher.","en":"Then he became qadi of al-Sham and arrived there early in the year [7]75 as qadi and as teacher at al-Ghazzaliyyah, al-'Adiliyyah and al-Nasiriyyah.","e":6805,"q":"ثم ولي قضاء الشام وقدمها في أوائل سنة خمس وسبعين قاضيا مدرسا بالغزالية والعادلية والناصرية"}],
+ "fiqh":[
+  {"name":"Qutb al-Din al-Sanbati","ar":"قطب الدين السنباطي","e":6805,"q":"وتفقه على قطب الدين السنباطي ومجد الدين الزنكلوني وزين الدين بن الكتناني وغيرهم"},
+  {"name":"Majd al-Din al-Zankaluni","ar":"مجد الدين الزنكلوني","e":6805,"q":"وتفقه على قطب الدين السنباطي ومجد الدين الزنكلوني وزين الدين بن الكتناني وغيرهم"},
+  {"name":"Zayn al-Din Ibn al-Kattani","ar":"زين الدين ابن الكتاني","e":6805,"q":"وتفقه على قطب الدين السنباطي ومجد الدين الزنكلوني وزين الدين بن الكتناني وغيرهم"}],
+ "knew":[{"e":6983,"q":"شيخنا قرأت عليه الفقه والعربية، وسمعت عليه الأصول"}]},
+{"p":2049,"name":"Abu Muhammad al-Haddad","ar":"أبو محمد الحداد","full":"al-Hasan ibn Ahmad al-Haddad al-Basri","about":"Qadi from Basrah, author of a book on Adab al-Qada'",
+ "homes":[{"city":"basrah","e":6274,"q":"الحسن بن أحمد أبو محمد الحداد من أهل البصرة"}]},
+{"p":2052,"name":"Abu Nasr Ibn al-Hannat","ar":"أبو نصر ابن الحناط","full":"Abu Nasr ibn Abi 'Abd Allah al-Shirazi","about":"Jurist, Sufi and poet from whom the jurists of Shiraz took fiqh",
+ "diedCity":[{"city":"fayd","e":71,"q":"مات بفيد في طريق مكة"}],
+ "homes":[{"city":"shiraz","e":71,"q":"وعنه أخذ فقهاء شيراز الفقه"}],
+ "fiqh":[{"name":"Abu 'Abd Allah al-Hannat (his father)","ar":"أبو عبد الله الحناط","e":71,"q":"أخذ الفقه عن أبيه أبي عبد الله الحناط"}]},
+{"p":2145,"name":"Abu Bakr al-Saydalani","ar":"أبو بكر الصيدلاني","full":"Muhammad ibn Dawud ibn Muhammad al-Dawudi al-Marwazi","about":"Commentator on Mukhtasar al-Muzani in the way of al-Qaffal",
+ "homes":[{"city":"marw","byName":true,"e":2530,"q":"أبو بكر، محمد بن داود بن محمد المروزي، المعروف بالصيدلاني"}],
+ "fiqh":[{"name":"al-Qaffal al-Marwazi","ar":"القفال المروزي","e":705,"q":"وهو الصيدلاني تلميذ الإمام أبي بكر القفال المروزي"}]},
+{"p":2152,"name":"Abu 'Ali al-Zujaji","ar":"أبو علي الزجاجي","full":"al-Hasan ibn Muhammad ibn al-'Abbas al-Tabari","about":"Qadi, author of Ziyadat al-Miftah, teacher of Abu al-Tayyib al-Tabari",
+ "died":[
+  {"y":400,"about":true,"e":768,"q":"وأراه توفي في حد الأربعائة إما قبلها وإما بعدها"},
+  {"y":400,"about":true,"how":"other","by":"al-Subki","e":6233,"q":"وأراه توفي في حدود الأربعمائة ولا دليل على ما ادعاه"}],
+ "homes":[{"city":"amul","e":768,"q":"له كتاب زيادة المفتاح وعنه أخذ فقهاء آمل"}],
+ "fiqh":[{"name":"Ibn al-Qass","ar":"ابن القاص","e":768,"q":"وقد كان أجل أو من أجل تلامذة أبي العباس ابن القاص"}]},
+{"p":2169,"name":"Abu Ya'qub al-Abiwardi","ar":"أبو يعقوب الأبيوردي","full":"Yusuf ibn Muhammad al-Abiwardi","about":"Jurist of Khurasan, author of al-Masa'il, teacher of Abu Muhammad al-Juwayni",
+ "died":[
+  {"y":400,"about":true,"e":946,"q":"أحسبه توفي في حدود الأربعمائة إن لم يكن بعدها فقبلها بقليل"},
+  {"y":400,"about":true,"by":"al-Subki","e":6296,"q":"وقال السبكي أحسبه توفي في حدود الأربعمائة"}],
+ "homes":[{"city":"abiward","byName":true,"e":946,"q":"يوسف بن محمد الشيج أبو يعقوب الأبيوردي"}],
+ "fiqh":[{"name":"Abu Tahir al-Ziyadi","ar":"أبو طاهر الزيادي","e":6296,"q":"تخرج بأبي طاهر الزيادي"}]},
+{"p":2171,"name":"Abu Sa'd al-Harawi","ar":"أبو سعد الهروي","full":"Muhammad ibn Ahmad ibn Abi Yusuf al-Harawi","about":"Qadi of Hamadhan, author of al-Ishraf, a commentary on Adab al-Qada'",
+ "died":[
+  {"y":500,"about":true,"e":948,"q":"وهو في حدود الخمسمائة إما قبلها بيسير وهو الأقرب"},
+  {"y":518,"month":8,"how":"other","by":"'Abd al-Ghafir al-Farisi","e":3020,"q":"في شعبان سنة ثمان عشرة وخمسمائة"},
+  {"y":518,"month":8,"how":"other","by":"'Abd al-Ghafir al-Farisi","e":4488,"q":"في شعبان سنة ثمان عشرة وخمسمائة"},
+  {"y":500,"about":true,"by":"al-Subki","e":6397,"q":"وهو في حدود الخمسمائة إما قبلها بيسير وهو الأقرب وإما بعدها بيسير"},
+  {"y":518,"month":8,"how":"rejects","by":"'Abd al-Ghafir al-Farisi","e":6397,"q":"في شعبان سنة ثمان عشرة وخمسمائة"}],
+ "homes":[{"city":"hamadhan","e":3020,"q":"وتولى قضاء همذان"}],
+ "fiqh":[
+  {"name":"Abu 'Asim al-'Abbadi","ar":"أبو عاصم العبادي","e":3020,"q":"أخذ عن أبي عاصم العبادي"},
+  {"name":"Abu Bakr al-Shami","ar":"أبو بكر الشامي","e":6397,"q":"وقد أخذ عن القاضي أبي بكر الشامي"}]},
+{"p":2186,"name":"Sadr al-Din al-Khujandi","ar":"صدر الدين الخجندي","full":"Muhammad ibn 'Abd al-Latif al-Muhallabi al-Khujandi","about":"Leading man of Isfahan, teacher and preacher at al-Nizamiyyah in Baghdad",
+ "died":[
+  {"y":552,"month":10,"day":22,"e":1040,"q":"وأصبح ميتا في الثاني والعشرين من شوال سنة اثنتين وخمسين وخمسمائة"},
+  {"y":552,"month":10,"by":"Ibn al-Sam'ani","e":2249,"q":"وذلك في شوال سنة ثنتين وخمسين وخمسمائة"}],
+ "homes":[{"city":"isfahan","e":1040,"q":"من أهل أصبهان كان رئيسها والمقدم عند السلاطين"}],
+ "seen":[{"city":"baghdad","e":1040,"q":"قدم بغداد وولي تدريس النظامية"}]},
+{"p":2187,"name":"Sadr al-Din Ibn al-Khujandi","ar":"صدر الدين ابن الخجندي","full":"Muhammad ibn 'Abd al-Latif ibn Muhammad al-Khujandi","about":"Head of the Shafi'is in Isfahan, overseer of the Nizamiyyah in Baghdad",
+ "died":[
+  {"y":592,"e":1041,"q":"وذلك في إحدى الجماديين من سنة اثنتين وتسعين وخمسمائة"},
+  {"y":592,"by":"Ibn Batish","e":2251,"q":"وذلك في أحد الجماديين سنة اثنتين وتسعين وخمسمائة"},
+  {"y":592,"e":3826,"q":"في سنة ثنتين وتسعين وخمس مائة"}],
+ "diedCity":[{"city":"isfahan","e":1041,"q":"وأذن له في المقام بأصبهان"}],
+ "homes":[
+  {"city":"isfahan","e":1041,"q":"انتهت إليه رياسة الشافعية بأصبهان بعد موت أبيه"},
+  {"city":"baghdad","from":588,"e":1041,"q":"ورد بغداد في سنة ثمان وثمانين وخمسمائة واستوطنها"}],
+ "stays":[{"city":"baghdad","from":588,"sure":true,"say":"Sadr al-Din Ibn al-Khujandi arrives in Baghdad and settles there.","en":"He came to Baghdad in the year 588 and settled there.","e":1041,"q":"ورد بغداد في سنة ثمان وثمانين وخمسمائة واستوطنها"}],
+ "seen":[{"city":"region:khuzistan","e":1041,"q":"ثم خرج مع الوزير مؤيد الدين بن القصاب متوجها إلى خوزستان"}]},
+{"p":2791,"name":"Abu 'Abd Allah al-Wazzan","ar":"أبو عبد الله الوزان","full":"Muhammad ibn 'Abd al-Karim ibn Ahmad al-Razi","about":"Jurist of Rayy who studied in Isfahan and heard hadith in Baghdad",
+ "died":[
+  {"y":525,"about":true,"by":"Ibn al-Sam'ani","e":6959,"q":"ومات في حدود سنة خمس وعشرين وخمسمائة بالري"},
+  {"y":525,"about":true,"by":"Ibn al-Sam'ani","e":3612,"q":"وتوفي بالري في حدود سنة خمس وعشرين وخمس مائة"},
+  {"y":525,"e":5093,"q":"مات سنة خمس وعشرين وخمسمائة"}],
+ "diedCity":[{"city":"rayy","e":3612,"q":"وتوفي بالري في حدود سنة خمس وعشرين وخمس مائة"}],
+ "homes":[{"city":"rayy","byName":true,"e":3612,"q":"أبو عبد الله بن أبي سعد الرازي الوزان الفقيه الشافعي"}],
+ "seen":[
+  {"city":"isfahan","e":6959,"q":"وتفقه على والده ثم على أبي بكر الخجندي بأصبهان"},
+  {"city":"baghdad","e":6959,"q":"وسمع ببغداد علي ابن النقور"},
+  {"city":"marw","e":3612,"q":"قد علينا مرو"}],
+ "fiqh":[
+  {"name":"Abu Bakr al-Khujandi","ar":"أبو بكر الخجندي","e":6959,"q":"وتفقه على والده ثم على أبي بكر الخجندي بأصبهان"},
+  {"name":"Abu Sa'd al-Wazzan (his father)","ar":"أبو سعد الوزان","e":6959,"q":"وتفقه على والده ثم على أبي بكر الخجندي بأصبهان"}]}
+]

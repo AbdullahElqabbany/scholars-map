@@ -41,6 +41,7 @@ book=lambda e:E[e]['b']
 # ---------- people ----------
 SOFAR=sys.argv[1:]==['sofar']; L={x['p']:x for x in json.load(open(R+('sofar' if SOFAR else 'final')+'.json',encoding='utf8'))}
 JOURNEY=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'journeys.json'),encoding='utf8'))   # stays the books put in order without a year, placed by hand
+HJ=json.load(open('journeys.json',encoding='utf8')) if os.path.exists('journeys.json') else {}   # the same for the hadith list, used where a man is on both and has none here
 LISTS=('born','died','diedCity','homes','stays','seen','fiqh','knew')
 for p,x in L.items():
     x['es']=[e for e in GROUP[p] if e not in x.get('not',[])]
@@ -82,13 +83,33 @@ for h,(p,_,_) in json.load(open('overlap.json',encoding='utf8')).items():
     # his cities in one order. Where the two share none, al-Dhahabi's come first, since he opens with where a man is from, unless they are where he settled
     mine=[dict(c,city=key(c['city']),e=e) for c in y.get('homes',[]) if c.get('q')]; a,b=([h['city'] for h in l] for l in(x['homes'],mine)); x['homes']+=mine
     way=weave(a,b) if set(a)&set(b) or any(SETTLED.search(h['q']) for h in mine) and not any(SETTLED.search(h['q']) for h in x['homes'][:len(a)]) else b+a; x['homes'].sort(key=lambda h:way.index(h['city']))
+    own=[s for q in [p,*(a for a,b in globals().get('up',{}).items() if b==p)] for s in JOURNEY.get(str(q),[])]; end=lambda s:s.get('to') or s['from']
+    firm=[s for s in x['stays'] if s.get('sure') and not s.get('about')]
+    for s in HJ.get(str(h),[]):
+        if any(s['from']<=end(o) and o['from']<=end(s) for o in own) or any(s['from']==o['from'] for o in firm): continue
+        s=dict(s,city=key(s['city']),e=e); cut=min((o['from'] for o in firm if s['from']<o['from']<=end(s)),default=None); x['stays'].append(dict(s,to=cut-1) if cut else s)   # where both lists placed a journey, the second fills the years the first leaves open
     had={(s['city'],s['from']) for s in x['stays']}; x['stays']+=[dict(s,city=key(s['city']),e=e) for s in y.get('stays',[]) if s.get('q') and (key(s['city']),s['from']) not in had]
+HAND=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'hand.json'),encoding='utf8'))   # a few men read by eye: what to leave out, what to add, and why
+for p,h in HAND.items():
+    x=L[int(p)]
+    for k,c,*y in h.get('drop',[]): n=len(x[k]); x[k]=[s for s in x[k] if not(s['city']==c and (not y or s['from']==y[0]))]; assert len(x[k])<n,(p,k,c)
+    x['stays']+=h.get('add',[])
+    for c,y,t in h.get('say',[]):
+        m=[s for s in x['stays'] if s['city']==c and s['from']==y]; assert m,(p,c,y)
+        for s in m: s['say']=t
 DROP=set(json.load(open(R+'drop.json'))) if os.path.exists(R+'drop.json') else {988,1571,2034,2057,2108,2120,2255,2261,2411}   # headings and passing mentions, not entries on a person
 
 # cities founded after the map begins; an estimate never puts anyone there before that year
 FOUNDED=dict(samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495,sijilmasa=140,fez=172,murcia=210)|{'dhu-jiblah':458,'mansurah':616,'sultaniyyah':704,'siryaqus':725,'taizz':550,'hisn-kayfa':17,'karak':536,'salihiyyah-damascus':555,'qalat-bani-hammad':398}
-CAME={710,788,1128,1145,1358,1540,1566,1584,1793,1875,1917,2032}   # read by eye: the first dated line in his undated home says he came to it that year. For others it only finds him there
+CAME0={1681,783,2392,1007,1916,1938,1961,1987,2405,1843}   # the same for the first town the books name: nothing is known of him before that year
+MEANT={109:(350,"The printed copy has 305, which cannot be the year: al-Hakim, born in 321, narrates from him. In Arabic 305 and 350 are written almost alike, so the map takes 350."),
+    790:(555,"The printed copy has 505, which cannot be the year: Ibn al-Sam'ani, born in 506, narrates from him. The word for fifty seems to have dropped out, so the map takes 555.")}   # one printed year, no chapter to go by
+FIRST={656:'bayhaq'}   # read by eye: his father's land, which the books name last
+CAME={221,1627,710,788,1128,1145,1358,1540,1566,1584,1793,1875,1917,2032}   # read by eye: the first dated line in his undated home says he came to it that year. For others it only finds him there
 YOUNG=re.compile('ولد|مولد|نشأ|منشأ|منشؤه|ولادت'); LATE=re.compile('[آا]خر عمره|أواخر عمره|بأخرة|بآخرة')
+def arrived(h):
+    """the words say he came to this town, so it is not where he grew up"""
+    a=WHERE[h['city']][0].replace('ال','',1).split()[0]; return any(re.search(r'(نزيل|نزل|سكن|استوطن|استقر|قدم|ورد|دخل)\S*\s+(إلى\s+|بمدينة\s+|مدينة\s+)?\S*('+re.escape(a)+('|مصر|القاهرة' if h['city'] in('cairo','fustat') else '')+')',c['q']) for c in h['c'])
 box=lambda k:WHERE[k][2]
 INSIDE={'region:sham':lambda x,y:34<x<39 and 30<y<37.3,'region:yemen':lambda x,y:42.3<x<49.5 and 12.5<y<17.6,'region:iraq':lambda x,y:42.5<x<48.3 and 30<y<35.3,'region:hijaz':lambda x,y:35<x<41 and 20<y<29,'region:khurasan':lambda x,y:56<x<69 and 33<y<39,'region:andalus':lambda x,y:x<4 and y>35.95,
  'region:maghrib':lambda x,y:x<11.5 and 29<y<37.3,'region:jazirah':lambda x,y:37.5<x<43.6 and 35.5<y<38.5,'region:egypt':lambda x,y:29<x<34 and 24<y<31.7,'region:faris':lambda x,y:50<x<55 and 27.5<y<31,'region:tabaristan':lambda x,y:50.5<x<54.5 and 35.8<y<37.2,'region:azerbaijan':lambda x,y:44<x<49 and 36.5<y<40,
@@ -114,14 +135,15 @@ for p,x in sorted(L.items()):
     for c in x['born']:
         if c.get('worked'): c['about']=True
     knew={c['e'] for c in x['knew']}
-    D=year(x['died'],book,knew,SPAN)
+    D=year(x['died'],book,knew,SPAN) if not x['died'] or not all(c.get('slip') and c['e'] in SPAN for c in x['died']) else None   # one printed year, and it cannot be right: his chapter says more
+    if D and p in MEANT: D['y']=MEANT[p][0]; D['use']=dict(D['use'],y=D['y'],about=True)
     if D:
         for c in x['born']:
             if not 5<D['y']-c['y']<=130: c['slip']='before or after his lifetime'   # al-Warki is said to have reached 130
     B=year(x['born'],book,knew); RULE.update([f"died {D['rule']}"] if D else []); RULE.update([f"born {B['rule']}"] if B else [])
     for s,k in((D,'died'),(B,'born')):
         if s: s['all']=x[k]
-    if D: d=D['y']; da=bool(D['use'].get('about')); dq=cite(D['use']['e'],D['use']['q'])+(', disputed' if D['rule']==8 else ''); end=[told(D),*others(D)]
+    if D: d=D['y']; da=bool(D['use'].get('about')); dq=cite(D['use']['e'],D['use']['q'])+(', disputed' if D['rule']==8 else ''); end=[dict(told(D),note=MEANT[p][1])] if p in MEANT else [told(D),*others(D)]
     else:   # no book gives the year: the middle of the years its chapter covers, when that is no more than thirty
         S=sorted((SPAN[e][1]-SPAN[e][0],e) for e in x['es'] if e in SPAN)
         if not S or S[0][0]>30: left['no year']+=1; continue
@@ -132,6 +154,7 @@ for p,x in sorted(L.items()):
     C=place(x['diedCity'],book,knew); dc=C['city'] if C and ok(C['city']) and not C['city'].startswith('region:') else None
     # homes: one stop for each city, with every book that names it
     homes=[]
+    if p in FIRST: x['homes'].sort(key=lambda h:h['city']!=FIRST[p])
     for h in x['homes']:
         if not ok(h['city']): continue
         o=next((o for o in homes if o['city']==h['city']),None)
@@ -140,25 +163,29 @@ for p,x in sorted(L.items()):
     towns={h['city'] for h in homes if not h['city'].startswith('region:')}
     homes=[h for h in homes if not(h['city'].startswith('region:') and any(INSIDE.get(h['city'],lambda *a:False)(*box(k)) for k in towns))]   # "Yemen" adds nothing beside Zabid
     for h in homes: h['from']=next((c['from'] for c in h['c'] if c.get('from')),None); h['q']=' '.join(c['q'] for c in h['c'])
+    grew=lambda h:bool(YOUNG.search(h['q'])) or not arrived(h)
     low=b if b is not None else -99
-    stays=[s for s in x['stays'] if low<=s['from']<=d]; onmap=[s for s in stays if not s['city'].startswith('region:') and ok(s['city'])]
+    stays=[s for s in x['stays'] if low<=s['from']<=d]; onmap=[s for s in stays if ok(s['city']) and (not s['city'].startswith('region:') or (s.get('note') or s.get('sure') and not s.get('about') and (s.get('to') or 0)>s['from']) and s['city'] in WHERE and not any(t is not s and t['from']==s['from'] and not t['city'].startswith('region:') for t in stays))]   # a journey may name only the land
     onmap.sort(key=lambda s:s['from'])
     only_end=False
     if not homes and not onmap:
         if dc: homes=[dict(city=dc,c=x['diedCity'] and [c for c in x['diedCity'] if c['city']==dc],q='',**{'from':None})]; only_end=True
         else: left['no place']+=1; continue
-    first=min([s['from'] for s in stays]+[d]); on=b+20 if b is not None else d-40; on=max(T0,min(on,max(first,low),d-1)); start=on if b is None or b<T0 else b; yr={}
-    came=homes[0]['from'] if homes else None
-    if came and first>=came and on<came<d: on=start=came   # the first thing known of him is the year he came, so the map does not show him before it
+    first=min([s['from'] for s in stays]+[d]); on=b+20 if b is not None else d-40; on=max(T0,min(on,max(first,low),d-1)); start=on if b is None or b<T0 or homes and not grew(homes[0]) else b; yr={}
+    for k,h in enumerate(homes):
+        t=[s for s in onmap if s['city']==h['city']]; h['j']=h['from'] or (min(s['from'] for s in t) if any(s.get('note') for s in t) and (k or not grew(h)) or not k and p in CAME0 and t else None)   # where a journey was placed, it says when he came there
+    came=homes[0]['j'] if homes else None
+    if p in CAME0 and came: start=min(first,came); on=max(on,start)
+    elif came and first>=came and on<came<d: on=start=came   # the first thing known of him is the year he came, so the map does not show him before it
     if homes:
         N=len(homes); bd=[None]*(N+1); bd[0]=on; bd[N]=d+1; J=0
-        while J<N-1 and YOUNG.search(homes[J]['q']) and not homes[J+1]['from']: J+=1
+        while J<N-1 and YOUNG.search(homes[J]['q']) and not homes[J+1]['from'] and not(b is not None and (homes[J+1]['j'] or 0)>on and not YOUNG.search(homes[J+1]['q'])): J+=1
         if J:
             if start>=on: start=max(T0,on-20)
             J=min(J,on-start) if on>start else 0
         for k in range(J+1): bd[k]=round(start+(on-start)*k/J) if J else on
         for k in range(J+1,N):
-            f=homes[k]['from']
+            f=homes[k]['j']
             if f and on<f<=d and all(v is None or v<f for v in bd[:k]): bd[k]=f
         if N>1 and bd[N-1] is None and LATE.search(homes[-1]['q']): bd[N-1]=max(on+1,d-5)
         k=J
@@ -176,6 +203,17 @@ for p,x in sorted(L.items()):
         a=max(s['from'],start); z=max(a,min(s.get('to') or a,d))
         for y in range(a,z+1): yr[y]=('s',k)
     of=lambda r:(homes if r[0]=='h' else onmap)[r[1]]['city'] if r[0]!='d' else dc
+    # once the books date him in one of his homes, an estimate does not send him back to a city he had already left
+    been=[]; at=None; mine={h['city'] for h in homes}
+    for y in range(start,d+1):
+        if y not in yr: continue
+        c=of(yr[y])
+        if yr[y][0]=='h' and at and c!=at[0]:
+            if c in at[2] and homes[yr[y][1]]['j'] not in range(at[1]+1,y+1): yr[y]=at[3]; c=at[0]
+            else: at=None
+        elif yr[y][0]=='s' and c in mine and (at is None or c!=at[0]) and onmap[yr[y][1]].get('sure'): at=(c,y,set(been)-{c},yr[y])
+        elif yr[y][0]=='s' and c in mine and at and c!=at[0]: at=None
+        if c not in been: been.append(c)
     if dc and (d not in yr or of(yr[d])!=dc): yr[d]=('d',0)
     if not homes:
         last=None
@@ -215,9 +253,14 @@ for p,x in sorted(L.items()):
         if not src and C: src=[C['use']]   # a stop that is only the place of passing away
         at=cite(src[0]['e'],src[0]['q']) if src else ''
         S.append([c,a,z+1,int(sure),lab,at]); DD[k]=items
-        say=next((onmap[v[1]]['say'] for v in ev if v[0]=='s' and v==r),'')
+        say=next((onmap[v[1]]['say'] for v in ev if v[0]=='s' and v==r),''); again=r[0]=='s' and any(r in q[3] for q in runs[:k])
+        if again: say=f'{n} is back in {en(c)}.'
         LN.append(say or (f'{n} passes away in {en(c)}.' if r[0]=='d' else f'{n} in {en(c)}.' if k==0 or r[0]!='h' else f'Then {en(c)}, by estimate.' if not sure else f'{n} moves to {en(c)}.'))
-        if r[0]=='s' and sure and say: EV.append(dict(t=a,c=c,i=p,say=say))
+        if r[0]=='s' and sure and say and not again: EV.append(dict(t=a,c=c,i=p,say=say))
+        if r[0]=='s':   # something the books date while he was already in the city
+            for v in ev:
+                o=onmap[v[1]] if v[0]=='s' and v!=r else None
+                if o and o.get('sure') and not o.get('about') and o.get('say') and a<o['from']<=z: EV.append(dict(t=o['from'],c=c,i=p,say=o['say']))
     if C and ok(C['city']):
         # the words for the place, unless a quote already shown has them
         shown=[q['ar'] for it in end for q in it.get('q',[])]; mine=[c for c in C['all'] if c['city']==C['city']]

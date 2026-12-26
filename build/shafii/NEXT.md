@@ -21,7 +21,6 @@ One page at the live address: all scholars by default, a filter at the top left 
 - `overlap.json`: the 136 scholars on both lists, read by eye. Their record is settled with the Shafi'i books, with Tadhkirat al-Huffaz as one more book. The five Imams keep the journeys read by hand. Scholars only on the hadith list have the same cities and years as on the live page (checked).
 - `together.py` gives a Shafi'i scholar the number 10000 + his own; one on both lists keeps his hadith number.
 - The paths of tasawwuf stay out until pull request 2 is approved. The green land from that pull request is on this page.
-- Pull request 3 holds only the two page files, made from `main`. The scripts come with the finished version.
 - To ask a scholar: rule 4 (earliest named source) gives al-Za'farani 249, on al-Sam'ani's word, against 260 in five books and in al-Dhahabi. The live page has 260.
 
 ## Captions
@@ -30,8 +29,12 @@ One page at the live address: all scholars by default, a filter at the top left 
 
 ## Undated journeys
 
-Imam al-Haramayn's four years in Makkah stood only in "Also travelled to" at the bottom. The readers did record it under `seen`, which the card shows as a footnote and the timeline leaves out. His journey is placed by hand in `journeys.json`, which `make.py` adds to the stays.
+A city without a year used to sit only in "Also travelled to". Readers went back to the books and put those cities in order. `journeys.json` holds 228 Shafi'i scholars and `../journeys.json` 194 hadith scholars. Each stay has the quote, `about` true, `sure` false, and a `note` saying what its years are worked out from. Where a man has a journey on both lists, each fills the years the other leaves open, and a dated year always wins.
 
-902 scholars have a city only under `seen`. About 280 of them lived, taught, judged or stayed beside the Sanctuary there (279 by a search for those verbs, before the second reading is in). About 855,000 characters, so roughly ten readers.
+`hand.json` holds the few men corrected by eye after comparing the best-known scholars with outside biographies: what to leave out, what to add, and why. `MEANT` in `make.py` has the two men whose only printed year cannot be right.
 
-After the second reading is compared, give those people to readers with one question: in what order did he live in these cities, for how long, and what dated event stands before or after? Short visits stay under `seen`. Same form as `journeys.json`: the exact quote, `about` true, `sure` false, and a `note` saying what the year is worked out from. If the text gives no order, leave the city under `seen`. The 347 on the hadith list with extra cities come after that.
+An estimate no longer sends a man back to a city he had left, once the books date him in a later home. Four men who did go back are in `hand.json`.
+
+## State of the readings
+
+Both readings of all 98 parts are settled (`read/final.json`, 537 people had at least one difference). Never run `cut.py`, `join.py` or `batch.py` again. `compare.py settle` is safe to run.

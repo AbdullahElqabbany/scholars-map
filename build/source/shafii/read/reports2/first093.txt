@@ -1,0 +1,26 @@
+New city keys (not in the rules, the checker already knows both):
+baluz, بالوز, village three farsakhs from Nasa, Turkmenistan, near Ashgabat (103)
+jeddah, جدة, Saudi Arabia, port of Makkah (267)
+
+Same man: none
+
+Entries that still hold two men:
+6476 (119, shuhba): three men. Muhammad ibn 'Abd al-Karim d. 598; from "والظاهر انه سقط عليه اسم والده" his father Muhammad, about 525; from "ووالده القاضي أبو سعد عبد الكريم" the older Abu Sa'd, b. 391, d. 468 or 469. Only 598 recorded.
+2277 (97, isnawi): heading "وولده" and a last sentence naming the son, Abu 'Abd Allah al-Husayn. Nothing recorded from it.
+
+Doubtful points:
+3: isnawi 1818 prints 266 citing al-Nawawi; shuhba 6145 cites the same al-Nawawi for 260. Recorded as printed, no slip.
+11: subki 409 and kathir 6963 say he passed away on Monday and was buried on Tuesday, 21 Shawwal. Day left out there; isnawi 1823 gives Monday the 20th.
+11: shuhba 6148 prints 207 (سبعة ومائتين), marked slip for 270.
+32: no home recorded. Only the place of passing, Baghdad, is stated.
+48: home Giza is by name only. mulaqqin 4020 gives no year, only "14 years before al-Rabi' al-Muradi"; not recorded.
+97: kathir 3197 prints 330, outside its chapter 301 to 325, marked slip. The same entry has him qadi for Ahmad ibn Tulun for eight years from 284; recorded as 284 to 292.
+105: arrival in Nishapur is 300 in isnawi 2526 and 303 in shuhba 6174. Both authors only think it possible that al-Hakim's Ahmad ibn Yusuf is this man.
+166: two mulaqqin entries (4726, 6972) are the same man. 4726 prints his age as 76, which gives 262; isnawi's 96 gives 242. kathir 3214 prints 328, inside its chapter, so no slip.
+167: both books print al-Husayn ibn Ahmad; "full" follows them. Month and day in 1832 are Ibn Khallikan's (12 Jumada al-Akhirah, "or 14").
+174: mulaqqin 4171 prints 450, marked slip for 405. The day is 3 Safar in subki, 8 Safar in isnawi and kathir. The years in the heading of salah 6953 are the editor's; not recorded.
+200: "ابن نيف وخمسين سنة" is too loose for a birth year; not recorded. Home Nishapur is by name only.
+266: the 387 gathering does not name the city; Nishapur taken from "mufti of Nishapur" in the same entry.
+267: place of passing is al-Jar in shirazi 102 and the coast of Jeddah in the others; both recorded.
+283: isnawi 2419 and kathir 3288 read as if he spread the school in Baghdad; shirazi 47, their source, says he returned to Qasr Ibn Hubayrah. The arrival in Baghdad is "after" the burning of 314, so marked about and not sure.
+316: shirazi 72 prints Abu al-Husayn, the others Abu al-Hasan.

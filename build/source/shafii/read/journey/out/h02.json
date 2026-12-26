@@ -1,0 +1,141 @@
+[
+ {"p": 250, "stays": [], "leave": {"makkah": "one night at Zamzam, no year"}},
+ {"p": 259, "stays": [], "leave": {"damascus": "a visit, no year or order"}},
+ {"p": 260, "stays": [], "leave": {"makkah": "a visit, no year or order"}},
+ {"p": 261, "stays": [], "leave": {"baghdad": "a visit about the forts, no year", "makkah": "Hajj every other year, no year given"}},
+ {"p": 283, "stays": [], "leave": {"makkah": "many Hajj journeys, no clear year", "madinah": "studied there, but no year or order"}},
+ {"p": 287, "stays": [], "leave": {"damascus": "judge there, but no year and no order"}},
+ {"p": 298, "stays": [], "leave": {"baghdad": "taught there, but no year and no order"}},
+ {"p": 318, "stays": [
+   {"city": "makkah", "from": 205, "to": 205, "e": 318,
+    "q": "مات منصرفا عن الحج",
+    "q2": "مات سنة ست ومائتين",
+    "say": "Wahb ibn Jarir performs his last Hajj. He passes away on the way back.",
+    "en": "He passed away on his way back from the Hajj.",
+    "note": "The book says he passed away in 206, returning from the Hajj. The Hajj falls in the last month of the year, so the map takes the season of 205."}
+  ], "leave": {}},
+ {"p": 338, "stays": [
+   {"city": "makkah", "from": 158, "to": 158, "e": 338,
+    "q": "وانما أخذ عنه بمكة لما حج",
+    "q2": "للقاء معاوية بن صالح",
+    "say": "Zayd ibn al-Hubab hears from Mu'awiyah ibn Salih in Makkah, at the Hajj.",
+    "en": "He only took from him in Makkah, when he performed the Hajj.",
+    "note": "This entry gives no year. The same book says that Mu'awiyah ibn Salih performed the Hajj late in his life and passed away after a Hajj in 158."}
+  ], "leave": {"fustat": "only listed among the places where he heard"}},
+ {"p": 359, "stays": [
+   {"city": "makkah", "from": 145, "to": 155, "e": 359,
+    "q": "وجاورت عشر سنين وكتبت عن سبعة عشر من التابعين",
+    "q2": "ولدت سنة ست وعشرين ومائة وطلبت الحديث ولي سبع عشرة سنة",
+    "say": "Makki ibn Ibrahim lives beside the Sanctuary in Makkah for ten years.",
+    "en": "I lived beside the Sanctuary for ten years, and I wrote from seventeen of the Tabi'in.",
+    "note": "The book gives the ten years, not the dates. He began to seek hadith in 143, and his teacher Ibn Jurayj of Makkah passed away in 150, so the map starts the stay between them."}
+  ], "leave": {}},
+ {"p": 364, "stays": [], "leave": {"mosul": "judge there, but no year and no order", "hims": "judge there, but no year and no order"}},
+ {"p": 366, "stays": [
+   {"city": "baghdad", "from": 191, "to": 193, "e": 366,
+    "q": "قلد الرشيد الأنصاري قضاء الجانب الشرقى فلما استخلف الأمين عزله",
+    "say": "Muhammad ibn 'Abd Allah al-Ansari serves as judge of the East Side of Baghdad.",
+    "en": "Al-Rashid appointed al-Ansari judge of the East Side [of Baghdad], and when al-Amin became caliph he relieved him of it.",
+    "note": "The book gives the two caliphs, not the years. By the general histories al-Amin became caliph in 193. How long the post lasted before that is an estimate."}
+  ], "leave": {}},
+ {"p": 384, "stays": [], "leave": {"kirman": "judge there, but no year and no order"}},
+ {"p": 393, "stays": [
+   {"city": "baghdad", "from": 213, "to": 214, "e": 393,
+    "q": "حضرت مجلسه ببغداد فحزر بأربعين الفا بنى له شبه منبر بجنب قصر المأمون",
+    "q2": "فأمر بحمله اليه",
+    "say": "Sulayman ibn Harb teaches in Baghdad beside the palace of al-Ma'mun, before a great crowd.",
+    "en": "I attended his gathering in Baghdad, and it was estimated at forty thousand. Something like a pulpit was built for him beside the palace of al-Ma'mun.",
+    "note": "The book gives no year. Abu Hatim, who is speaking, began to write hadith in 209, and by the general histories al-Ma'mun left Baghdad for the last time in 215."}
+  ], "leave": {}},
+ {"p": 397, "stays": [
+   {"city": "baghdad", "from": 219, "to": 220, "e": 397,
+    "q": "قدم بغداد وأملى بها وتزاحموا عليه",
+    "q2": "وجه المعتصم من يحزر مجلس شيخنا عاصم في رحبة النخل",
+    "say": "'Asim ibn 'Ali dictates hadith in Baghdad, and the people crowd to hear him.",
+    "en": "He came to Baghdad and dictated hadith there, and they crowded around him.",
+    "note": "The book gives no year. Al-Mu'tasim had the gathering counted. By the general histories he became caliph in 218, and 'Asim passed away in 221."}
+  ], "leave": {}},
+ {"p": 399, "stays": [
+   {"city": "makkah", "from": 158, "to": 158, "e": 399,
+    "q": "في أولاهن رأى بمكة معاوية بن صالح",
+    "q2": "حججت ستين حجة",
+    "say": "Sa'dawayh performs the first of his sixty Hajj, and sees Mu'awiyah ibn Salih in Makkah.",
+    "en": "In the first of them he saw Mu'awiyah ibn Salih in Makkah.",
+    "note": "This entry gives no year. The same book says that Mu'awiyah ibn Salih performed the Hajj late in his life and passed away after a Hajj in 158."}
+  ], "leave": {}},
+ {"p": 413, "stays": [], "leave": {"makkah": "one journey with Muhammad ibn al-Hasan, before 189, no closer year"}},
+ {"p": 414, "stays": [], "leave": {"fustat": "only listed among the places where he heard"}},
+ {"p": 424, "stays": [], "leave": {"basrah": "wrote there from Rawh, who passed away in 205, but no order against Egypt", "baghdad": "only passed through on the way to Samarra"}},
+ {"p": 425, "stays": [], "leave": {"makkah": "met Hammad ibn Zayd at a Hajj before 179, no closer year"}},
+ {"p": 460, "stays": [
+   {"city": "isfahan", "from": 230, "to": 232, "e": 460,
+    "q": "قدم سهل أصبهان ثم خرج إلى الري ورجع إلى العراق ومات بعسكر مكرم",
+    "say": "Sahl ibn 'Uthman al-'Askari comes to Isfahan.",
+    "en": "Sahl came to Isfahan, then left for al-Rayy, and returned to Iraq and passed away in 'Askar Mukram.",
+    "note": "This book gives the order, not the years. Another record, citing Abu Nu'aym's History of Isfahan, has him arrive in 230 and leave in 232."},
+   {"city": "rayy", "from": 233, "to": 233, "e": 460,
+    "q": "قدم سهل أصبهان ثم خرج إلى الري",
+    "say": "Sahl ibn 'Uthman al-'Askari goes on from Isfahan to al-Rayy.",
+    "en": "Sahl came to Isfahan, then left for al-Rayy.",
+    "note": "The book gives the order, not the year. He left Isfahan in 232 and passed away in 235, so al-Rayy falls between."},
+   {"city": "askar-mukram", "from": 234, "to": 235, "e": 460,
+    "q": "ورجع إلى العراق ومات بعسكر مكرم",
+    "say": "Sahl ibn 'Uthman al-'Askari returns to 'Askar Mukram for his last days.",
+    "en": "He returned to Iraq and passed away in 'Askar Mukram.",
+    "note": "The book gives the order and the year he passed away, 235. The year of the return is an estimate."}
+  ], "leave": {}},
+ {"p": 466, "stays": [
+   {"city": "hulwan-misr", "from": 224, "to": 225, "e": 466,
+    "q": "كتب المعتصم ليحمل اليه اصبغ في المحنة فهرب واختفى بحلوان",
+    "say": "Asbagh ibn al-Faraj goes into hiding at Hulwan when al-Mu'tasim sends for him.",
+    "en": "Al-Mu'tasim wrote for Asbagh to be brought to him in the trial, so he fled and hid in Hulwan.",
+    "note": "The book gives no year. By the general histories al-Mu'tasim ruled from 218. The book tells this just before Asbagh's passing in 225, so the map puts it in his last years."}
+  ], "leave": {}},
+ {"p": 470, "stays": [], "leave": {"baghdad": "a visit, no year or order"}},
+ {"p": 481, "stays": [], "leave": {"fustat": "only listed among the places where he heard"}},
+ {"p": 484, "stays": [
+   {"city": "mosul", "from": 230, "to": 230, "e": 484,
+    "q": "حدث أبو معمر بالموصل بنحو الفي حديث من حفظه",
+    "q2": "فلما رجع إلى بغداد كتب إليهم",
+    "say": "Abu Ma'mar al-Hudhali teaches some two thousand hadith from memory in Mosul.",
+    "en": "Abu Ma'mar narrated about two thousand hadith in Mosul from his memory.",
+    "note": "The book says he then went back to Baghdad, and gives no year. Abu Ya'la of Mosul, who is speaking, was born in 210, and Abu Ma'mar passed away in 236."}
+  ], "leave": {}},
+ {"p": 494, "stays": [], "leave": {"fustat": "only listed among the places where he heard; the later post in Egypt was never taken up", "kufah": "only listed among the places where he heard", "basrah": "only listed among the places where he heard"}},
+ {"p": 502, "stays": [], "leave": {"isfahan": "went there several times, no year or order"}},
+ {"p": 503, "stays": [], "leave": {"baghdad": "a visit, no year or order"}},
+ {"p": 510, "stays": [], "leave": {"baghdad": "repeated trading journeys, no year"}},
+ {"p": 512, "stays": [
+   {"city": "damascus", "from": 182, "to": 182, "e": 512,
+    "q": "أتيت بدمشق يحيى بن حمزة",
+    "say": "As a young man, Abu Kurayb goes to Yahya ibn Hamzah, the judge of Damascus.",
+    "en": "In Damascus I came to Yahya ibn Hamzah.",
+    "note": "The book gives no year. Abu Kurayb was born in 161 and Yahya ibn Hamzah passed away in 183, so the map takes a year shortly before that."}
+  ], "leave": {}},
+ {"p": 518, "stays": [
+   {"city": "samarra", "from": 256, "to": 256, "e": 518,
+    "q": "كتبت عنه بسامرا مع أبي",
+    "say": "Al-'Abbas ibn Yazid al-Bahrani teaches hadith in Samarra to Ibn Abi Hatim and his father.",
+    "en": "I wrote from him in Samarra, together with my father.",
+    "note": "The book gives no year here. Ibn Abi Hatim, who is speaking, says elsewhere in it that his father took him travelling in 255, and al-'Abbas passed away in 258."}
+  ], "leave": {"baghdad": "taught there, but no year and no order", "isfahan": "taught there, but no year and no order"}},
+ {"p": 535, "stays": [], "leave": {"baghdad": "taught there, but no year and no order"}},
+ {"p": 537, "stays": [], "leave": {"hulwan": "judge there, but no year and no order"}},
+ {"p": 549, "stays": [], "leave": {"makkah": "only listed among the places where he heard", "madinah": "only listed among the places where he heard", "fustat": "only listed among the places where he heard", "rayy": "only listed among the places where he heard"}},
+ {"p": 552, "stays": [], "leave": {"makkah": "only listed among the places where he heard", "madinah": "only listed among the places where he heard", "fustat": "only listed among the places where he heard"}},
+ {"p": 554, "stays": [
+   {"city": "makkah", "from": 209, "to": 209, "e": 554,
+    "q": "وحج فأخذ عن عبد الملك بن الماجشون واسد السنة واصبغ بن الفرج وطبقتهم ورجع إلى الأندلس بعلم جم",
+    "say": "'Abd al-Malik ibn Habib travels from al-Andalus for the Hajj and studies on the journey.",
+    "en": "He performed the Hajj and took from 'Abd al-Malik ibn al-Majishun, Asad al-Sunnah, Asbagh ibn al-Faraj and their generation, and he returned to al-Andalus with abundant knowledge.",
+    "note": "The book gives the order, not the year. Asad al-Sunnah, one of the teachers he met, passed away at the start of 212, so the map puts the Hajj before that."}
+  ], "leave": {}},
+ {"p": 555, "stays": [], "leave": {"basrah": "a list of teachers and cities, no order", "makkah": "a list of teachers and cities, no order", "nishapur": "a list of teachers and cities, no order"}},
+ {"p": 565, "stays": [
+   {"city": "makkah", "from": 197, "to": 197, "e": 565,
+    "q": "حج ورأى سفيان ولم يمكنه ان يسمع منه",
+    "say": "Ahmad ibn al-Azhar performs the Hajj and sees Sufyan ibn 'Uyaynah.",
+    "en": "He performed the Hajj and saw Sufyan, but was not able to hear from him.",
+    "note": "The book gives no year. Sufyan ibn 'Uyaynah of Makkah passed away in 198, so the map takes the last Hajj season before that."}
+  ], "leave": {}}
+]

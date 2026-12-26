@@ -1,0 +1,25 @@
+New city keys: none (firuzabad, فيروزاباد, is in the rules; the checker lists it as new).
+
+Same man: none
+
+Entries that hold two men:
+- 2000 (person 397): opens with both brothers, al-Muwaffaq Hibat Allah and al-Mu'ayyad 'Umar (person 593); only al-Muwaffaq's part recorded here.
+- 6111 (person 397): also gives al-Muwaffaq's two sons, Abu Sahl Muhammad (d. 456) and Abu 'Umar (d. 452). Not recorded.
+- 6962 (person 593): its last words turn to the two sons of al-Muwaffaq.
+- 6948 (person 615): the second half is about Abu al-Ma'ali ibn Shahfur, imam of Balkh. Not recorded.
+
+Doubtful points:
+- 381, entries 3462 and 6931: the same Ibn Kathir text twice (class 470 to 480 and class 441 to 450). Both recorded. The printed birth years 370 and 373 look like سبعين for تسعين, since the same entry later quotes him saying 390. Kept as printed, no slip marked.
+- 381, entry 2478: day of passing printed حادي عشر; subki and kathir have the 21st.
+- 381, entry 6337: a year for al-Tanbih is printed 402; not a stay, not recorded.
+- 394: الكشي may be Kashsh by Jurjan or Kish by Samarqand, so not recorded as a home. The bracketed "نحو 320" in the heading of 6954 is the editor's, not recorded.
+- 397: "من أتباع أبي إسحاق الإسفرائيني والزيادي" (4201, 6111) not taken as fiqh teachers.
+- 403: the year of passing, 529, stands in an earlier sentence (q2). He was carried to Maragha for burial, so no city of passing. Baghdad as home and for the pledge of 512 is inferred from the Nizamiyyah teacher being present; the text does not name the city.
+- 434: 93 years in 3373 and 4895 gives 321, against 322 in salah and subki.
+- 464, entries 4215 and 6971: print بالكرخ where the other books have بالكرج. Only al-Karaj recorded as city of passing.
+- 493: Misr given as fustat for the home (born 499) and cairo for the passing (582); subki says resident of Cairo.
+- 494: Ibn Lal taken as fiqh teacher from "أخذ عن" beside mufti; hadith may be meant.
+- 593: no city in his entries.
+- 615, entry 5849: "وزير نظام الملك بطوس" looks like a misreading of "ارتبطه نظام الملك بطوس"; not used.
+- 621, entries 3463 and 6990: the same Ibn Kathir text twice.
+- 627: Baghdad inferred from جامع القصر; the text does not name the city.

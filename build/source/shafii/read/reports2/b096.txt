@@ -1,0 +1,23 @@
+New city keys: none (the checker lists yazd and qalyub as new; both are in the rules).
+
+Same man: none
+
+Entries that hold two men:
+- 2480 (person 898): opens with both sons of Fakhr al-Islam al-Shashi, 'Abd Allah (person 895) and Ahmad; only Ahmad's part recorded here.
+- 2327 and 4303 (person 927): give the year 531 for Shurayh's father 'Abd al-Karim. It is the year of his son 'Abd al-Karim ibn Shurayh (person 929) in the other books. Not recorded under 927.
+
+Doubtful points:
+- 654, entry 3490: Ibn Kathir calls him a companion of Abu Hamid al-Isfarayini and the father of Mansur; salah and subki say his father Mansur was the companion. No fiqh teacher recorded.
+- 680, entry 1886: says Shaykh al-Islam visited him "بنيسابور"; the other books speak of Herat. Recorded as seen, from isnawi only.
+- 842: day of passing is 8 Rajab in subki, 6 Rajab in isnawi and kathir. The bracketed years in the heading of 6957 are the editor's, not recorded.
+- 853: subki adds that al-Dhahabi calls him a Hanafi in one place. Homes are region:sham and baghdad from his posts; the nisbah al-Harawi was not used.
+- 893: the stay in Makkah from 478 is worked out from "more than fifty years" before 528.
+- 895: the entry gives only "'Abd Allah"; his father's name comes from entry 2480 under person 898. No home stated.
+- 927: no year of birth or passing in any book.
+- 929, entry 5120: names him 'Abd al-Karim ibn Ahmad; subki says two generations were dropped in Ibn Batish's book. The year in Marw is "twenty and some", put as 520, approximate.
+- 1043: the year he went to Alexandria is worked out from his father's passing in 546, and isnawi passes it on from some historians.
+- 1044: Yazd by nisbah only.
+- 1085: no city in his entries; the nisbah al-Shashi is shared with his brother and may be the family's, so not used. Passing in 550 is long after his teacher Abu Ishaq (d. 476), but both books print it. Entry 5059 only points elsewhere.
+- 1086: Misr given as fustat. Entry 1360 also passes on that he learned fiqh without a teacher; 6432 names Sultan al-Maqdisi.
+- 1089, entry 2380: his own name is missing at the start (printed Ibrahim ibn Muhammad); the heading has al-Fadl.
+- 1328: Misr given as cairo; the entry has no year for the visit.

@@ -1,0 +1,1051 @@
+[
+ {
+  "p": 1104,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 561,
+    "to": 562,
+    "q": "وببغداد هبة الله الدقاق وابن البطي",
+    "say": "Abu al-Mawahib ibn Sasra journeys to Baghdad and hears hadith there.",
+    "en": "[He heard] in Baghdad from Hibat Allah al-Daqqaq and Ibn al-Batti.",
+    "note": "The book gives the road of this journey, not the years. Hibat Allah al-Daqqaq passed away in 562.",
+    "q2": "وصحب الحافظ بن عساكر وتخرج به وأكثر عنه وعنى بهذا الشأن",
+    "e": 1104
+   },
+   {
+    "city": "hamadhan",
+    "from": 563,
+    "to": 563,
+    "q": "وبهمذان الحافظ أبا العلاء العطار",
+    "say": "Abu al-Mawahib ibn Sasra hears from Abu al-'Ala' al-'Attar in Hamadhan.",
+    "en": "And in Hamadhan from al-Hafiz Abu al-'Ala' al-'Attar.",
+    "note": "The book names Hamadhan after Baghdad on the same journey. Abu al-'Ala' passed away in 569.",
+    "e": 1104
+   },
+   {
+    "city": "isfahan",
+    "from": 564,
+    "to": 564,
+    "q": "وبأصبهان محمد بن أحمد بن ماشاذة",
+    "say": "Abu al-Mawahib ibn Sasra goes on to Isfahan.",
+    "en": "And in Isfahan from Muhammad ibn Ahmad ibn Mashadhah.",
+    "note": "The book names Isfahan between Hamadhan and Tabriz on the same journey. The year is an estimate.",
+    "e": 1104
+   },
+   {
+    "city": "tabriz",
+    "from": 565,
+    "to": 565,
+    "q": "وبتبريز محمد بن اسعد حفده",
+    "say": "Abu al-Mawahib ibn Sasra hears hadith in Tabriz.",
+    "en": "And in Tabriz from Muhammad ibn As'ad Hafadah.",
+    "note": "Tabriz is the last city the book names on this journey. Muhammad ibn As'ad passed away in 571.",
+    "e": 1104
+   },
+   {
+    "city": "baghdad",
+    "from": 580,
+    "to": 581,
+    "q": "ارتحل ثنا مرة إلى بغداد بابنه سالم فأسمعه من بن شاتيل وطبقته",
+    "say": "Abu al-Mawahib ibn Sasra takes his son Salim to Baghdad to hear hadith.",
+    "en": "He journeyed a second time to Baghdad with his son Salim, and had him hear from Ibn Shatil and his generation.",
+    "note": "Salim was born about 577 and Ibn Shatil passed away in 581, so the journey falls between the two.",
+    "e": 1104
+   }
+  ],
+  "leave": {
+   "hamah": "one teacher on the road to Baghdad, passing stop",
+   "aleppo": "one teacher on the road to Baghdad, passing stop",
+   "mosul": "two teachers on the road to Baghdad, passing stop"
+  }
+ },
+ {
+  "p": 1106,
+  "stays": [],
+  "leave": {
+   "mosul": "only listed among cities where he heard, not ordered against his move to Baghdad",
+   "wasit": "only listed",
+   "basrah": "only listed",
+   "isfahan": "only listed, may be before or after Baghdad",
+   "makkah": "only 'the two Sanctuaries' in a list",
+   "madinah": "only 'the two Sanctuaries' in a list"
+  }
+ },
+ {
+  "p": 1107,
+  "stays": [],
+  "leave": {
+   "aleppo": "heard there from one teacher, no order; may be on the way to Baghdad or on his mission to Sham",
+   "harran": "only listed",
+   "mosul": "only listed",
+   "makkah": "only 'the two Sanctuaries' in a list",
+   "madinah": "only 'the two Sanctuaries' in a list"
+  }
+ },
+ {
+  "p": 1108,
+  "stays": [
+   {
+    "city": "cordoba",
+    "from": 530,
+    "to": 532,
+    "q": "وبقرطبة من أبي جعفر بن عبد العزيز وابن عمه أبي بكر وأبي القاسم بن بقى وابن مغيث وابن أبي الخصال وطائفة سواهم",
+    "say": "Ibn Khayr studies hadith in Cordoba with Ibn Baqi, Ibn Mughith and others.",
+    "en": "And in Cordoba from Abu Ja'far ibn 'Abd al-'Aziz, his cousin Abu Bakr, Abu al-Qasim ibn Baqi, Ibn Mughith, Ibn Abi al-Khisal and a group besides them.",
+    "note": "The book gives no year. Ibn Mughith passed away in 532, when Ibn Khayr was thirty.",
+    "e": 1108
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1110,
+  "stays": [],
+  "leave": {
+   "madinah": "a student met him there once, no year"
+  }
+ },
+ {
+  "p": 1111,
+  "stays": [
+   {
+    "city": "cordoba",
+    "from": 531,
+    "to": 533,
+    "q": "ولقي بقرطبة أبا القاسم بن بقى وأبا الحسن بن مغيث وابن مكي والحافظ أبا جعفر البطروجى",
+    "say": "Ibn 'Ubayd Allah al-Hajri studies in Cordoba with Ibn Baqi and Ibn Mughith.",
+    "en": "In Cordoba he met Abu al-Qasim ibn Baqi, Abu al-Hasan ibn Mughith, Ibn Makki and al-Hafiz Abu Ja'far al-Bitruji.",
+    "note": "Ibn Mughith passed away in 532, and Ibn 'Ubayd Allah was reading in Seville in 534. The map places Cordoba just before Seville.",
+    "e": 1111
+   },
+   {
+    "city": "marrakesh",
+    "from": 585,
+    "to": 586,
+    "q": "استدعى إلى مراكش وسمع منه السلطان",
+    "say": "Ibn 'Ubayd Allah al-Hajri is called to Marrakesh, and the sultan hears hadith from him.",
+    "en": "He was called to Marrakesh, and the sultan heard from him.",
+    "note": "The book tells this after his name had spread from Sabtah, and gives no year. The map takes a middle year of his time there.",
+    "q2": "واستقر في سبتة يقرىء فيها ويحدث حتى بعد صيته وعلا ذكره",
+    "e": 1111
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1112,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 558,
+    "to": 560,
+    "q": "سمع أبا المكارم بن هلال بدمشق",
+    "say": "'Abd al-Ghani al-Maqdisi begins his studies in Damascus.",
+    "en": "He heard from Abu al-Makarim ibn Hilal in Damascus.",
+    "note": "The book gives no year. It names Damascus first, before his journey to Baghdad.",
+    "q2": "واصطحبا مدة في أول اشتغالهما ورحلتهما",
+    "e": 1112
+   },
+   {
+    "city": "baghdad",
+    "from": 561,
+    "to": 563,
+    "q": "وهبة الله بن هلال وابن البطي وطبقتهما ببغداد",
+    "say": "'Abd al-Ghani al-Maqdisi hears hadith in Baghdad.",
+    "en": "And from Hibat Allah ibn Hilal, Ibn al-Batti and their generation in Baghdad.",
+    "note": "The book gives no year for the journey. Hibat Allah ibn Hilal passed away in 562 and Ibn al-Batti in 564.",
+    "e": 1112
+   },
+   {
+    "city": "damascus",
+    "from": 564,
+    "to": 570,
+    "q": "المقدسي الجماعيلى ثم الدمشقي الصالحي الحنبلي",
+    "say": "'Abd al-Ghani al-Maqdisi is home in Damascus between his journeys.",
+    "en": "Al-Maqdisi, of Jamma'il, then of Damascus, al-Salihi, al-Hanbali.",
+    "note": "The book does not date this return. Damascus was his home, so the map brings him back to it.",
+    "e": 1112
+   },
+   {
+    "city": "alexandria",
+    "from": 571,
+    "to": 573,
+    "q": "وأبا طاهر السلفي بالثغر وأقام عليه ثلاثة اعوام",
+    "say": "'Abd al-Ghani al-Maqdisi stays three years in Alexandria with al-Silafi.",
+    "en": "And [he heard from] Abu Tahir al-Silafi in the port [Alexandria], and he stayed with him three years.",
+    "note": "The book gives the three years, not the dates. Al-Silafi passed away in 576.",
+    "e": 1112
+   },
+   {
+    "city": "mosul",
+    "from": 576,
+    "to": 576,
+    "q": "وأبا الفضل الطوسي بالموصل",
+    "say": "'Abd al-Ghani al-Maqdisi hears hadith in Mosul.",
+    "en": "And from Abu al-Fadl al-Tusi in Mosul.",
+    "note": "The book names Mosul after Alexandria. Abu al-Fadl passed away in 578.",
+    "e": 1112
+   },
+   {
+    "city": "isfahan",
+    "from": 577,
+    "to": 579,
+    "q": "فأقام بأصبهان مدة وحصل بها الكتب الجيدة",
+    "say": "'Abd al-Ghani al-Maqdisi stays in Isfahan and gathers fine books.",
+    "en": "He stayed in Isfahan for a time and obtained good books there.",
+    "note": "The book says 'for a time' and gives no year. His teacher there, Abu Musa al-Madini, passed away in 581.",
+    "q2": "قال الحافظ الضياء ثم سافر الحافظ إلى أصبهان",
+    "e": 1112
+   },
+   {
+    "city": "damascus",
+    "from": 580,
+    "to": 593,
+    "q": "كان الحافظ يقرأ الحديث بدمشق ويجتمع الخلق عليه",
+    "say": "'Abd al-Ghani al-Maqdisi reads hadith in Damascus, and people gather around him.",
+    "en": "Al-Hafiz used to read hadith in Damascus, and the people would gather around him.",
+    "note": "The book gives no years. The map keeps him in Damascus until he leaves for Baalbek.",
+    "e": 1112
+   },
+   {
+    "city": "balabakk",
+    "from": 594,
+    "to": 594,
+    "q": "ومضى إلى بعلبك فأقام بها مدة وتوجه إلى مصر",
+    "say": "'Abd al-Ghani al-Maqdisi leaves Damascus and stays in Baalbek for a time.",
+    "en": "He went to Baalbek and stayed there for a time, and [then] set out for Egypt.",
+    "note": "The book gives the order Baalbek, Nablus, Egypt. The years are counted back from al-Afdal taking Egypt, which other books put in 595.",
+    "e": 1112
+   },
+   {
+    "city": "nabulus",
+    "from": 595,
+    "to": 595,
+    "q": "وتوجه إلى مصر فبقي بنابلس مدة",
+    "say": "'Abd al-Ghani al-Maqdisi stays in Nablus for a time on his way to Egypt.",
+    "en": "He set out for Egypt and remained in Nablus for a time.",
+    "note": "The book goes on to say that al-Afdal took Egypt and met him with honour. Other books put that in 595.",
+    "q2": "وجاء الملك الأفضل وأخذ مصر ثم رد إلى دمشق فصادف الحافظ وأكرمه",
+    "e": 1112
+   }
+  ],
+  "leave": {
+   "hamadhan": "one teacher, passing stop on the road to Isfahan"
+  }
+ },
+ {
+  "p": 1117,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 558,
+    "to": 560,
+    "q": "وعلي بن عبد الصمد بن مردويه وأقرانهم بأصبهان",
+    "say": "'Abd al-Qadir al-Ruhawi studies hadith with many teachers in Isfahan.",
+    "en": "And 'Ali ibn 'Abd al-Samad ibn Mardawayh and their peers in Isfahan.",
+    "note": "The book gives no year. Mas'ud ibn al-Hasan, the first teacher it names there, passed away in 562.",
+    "q2": "فسمع من مسعود بن الحسن الثقفى والحسن بن العباس الرستمى",
+    "e": 1117
+   },
+   {
+    "city": "herat",
+    "from": 561,
+    "to": 561,
+    "q": "ولحق بهراة عبد الجليل بن أبي سعيد خاتمة أصحاب بيبى الهرثمية",
+    "say": "'Abd al-Qadir al-Ruhawi reaches Herat in time to hear from 'Abd al-Jalil.",
+    "en": "In Herat he reached 'Abd al-Jalil ibn Abi Sa'id, the last of the students of Bibi al-Harthamiyyah.",
+    "note": "The book gives no year. 'Abd al-Jalil passed away in 562.",
+    "e": 1117
+   },
+   {
+    "city": "sijistan",
+    "from": 562,
+    "to": 562,
+    "q": "وبسجستان من أبي عروبة عبد الهادي بن محمد بن عبد الله الزاهد",
+    "say": "'Abd al-Qadir al-Ruhawi hears hadith in Sijistan.",
+    "en": "And in Sijistan from Abu 'Arubah 'Abd al-Hadi ibn Muhammad ibn 'Abd Allah the ascetic.",
+    "note": "The book gives no year. Elsewhere it says that Abu 'Arubah, to whom he journeyed, passed away in 562.",
+    "e": 1117
+   },
+   {
+    "city": "damascus",
+    "from": 568,
+    "to": 570,
+    "q": "وبدمشق من أبي القاسم الحافظ ومحمد بن بركة الصلحى",
+    "say": "'Abd al-Qadir al-Ruhawi hears from Ibn 'Asakir in Damascus.",
+    "en": "And in Damascus from Abu al-Qasim al-Hafiz [Ibn 'Asakir] and Muhammad ibn Barakah al-Silhi.",
+    "note": "The book names Damascus after the cities of the east. Ibn 'Asakir passed away in 571.",
+    "e": 1117
+   }
+  ],
+  "leave": {
+   "hamadhan": "listed, before 569, no closer order",
+   "marw": "listed with one teacher, no order",
+   "nishapur": "listed, no order",
+   "baghdad": "listed, may be before or after Khurasan",
+   "wasit": "only listed",
+   "fustat": "only listed",
+   "alexandria": "heard al-Silafi before 576, no closer order"
+  }
+ },
+ {
+  "p": 1118,
+  "stays": [],
+  "leave": {
+   "alexandria": "heard there before 576, no closer order"
+  }
+ },
+ {
+  "p": 1119,
+  "stays": [],
+  "leave": {
+   "fustat": "only in a list with Alexandria and the two Sanctuaries",
+   "makkah": "only 'the two Sanctuaries' in a list",
+   "madinah": "met al-Qasim ibn 'Asakir there, no year"
+  }
+ },
+ {
+  "p": 1120,
+  "stays": [
+   {
+    "city": "kish-island",
+    "from": 557,
+    "to": 557,
+    "q": "وركب البحر إلى جزيرة كيش فسمع بأصبهان وهمذان وبغداد",
+    "say": "Rabi'ah ibn al-Hasan sails from Yemen to the island of Kish.",
+    "en": "He took to the sea to the island of Kish, and heard in Isfahan, Hamadhan and Baghdad.",
+    "note": "The book gives the order, Yemen, Kish, Isfahan, and no years. The map counts back from his teachers in Isfahan.",
+    "q2": "وتفقه باليمن",
+    "e": 1120
+   },
+   {
+    "city": "isfahan",
+    "from": 558,
+    "to": 564,
+    "q": "وأتقن الفقه بأصبهان",
+    "say": "Rabi'ah ibn al-Hasan masters fiqh and hears hadith in Isfahan.",
+    "en": "He mastered fiqh in Isfahan.",
+    "note": "The book gives no years. Ma'mar ibn al-Fakhir, one of his teachers there, passed away in 564.",
+    "e": 1120
+   },
+   {
+    "city": "baghdad",
+    "from": 565,
+    "to": 567,
+    "q": "وأخذ ببغداد عن بن الخشاب وشهدة",
+    "say": "Rabi'ah ibn al-Hasan studies in Baghdad with Ibn al-Khashshab and Shuhdah.",
+    "en": "He took in Baghdad from Ibn al-Khashshab and Shuhdah.",
+    "note": "The book names Baghdad after Isfahan. Other books put the passing of Ibn al-Khashshab in 567.",
+    "e": 1120
+   },
+   {
+    "city": "alexandria",
+    "from": 568,
+    "to": 570,
+    "q": "وبالثغر عن أبي طاهر السلفي وبدمشق ومصر والحرمين",
+    "say": "Rabi'ah ibn al-Hasan hears from al-Silafi in Alexandria.",
+    "en": "And in the port [Alexandria] from Abu Tahir al-Silafi, and in Damascus, Egypt and the two Sanctuaries.",
+    "note": "The book names Alexandria after Baghdad and gives no year. Al-Silafi passed away in 576.",
+    "e": 1120
+   },
+   {
+    "city": "fustat",
+    "from": 604,
+    "to": 609,
+    "q": "وبدمشق ومصر والحرمين وكتب الكثير",
+    "say": "Rabi'ah ibn al-Hasan teaches in Egypt, and al-Mundhiri writes from him.",
+    "en": "And in Damascus, Egypt and the two Sanctuaries, and he wrote a great deal.",
+    "note": "The book gives no year. Al-Mundhiri of Cairo, who was born in 581, wrote from him, so the map puts this late in his life.",
+    "q2": "قال المنذري كتبت عنه قطعة صالحة وكانت أصوله أكثرها باليمن",
+    "e": 1120
+   }
+  ],
+  "leave": {
+   "hamadhan": "only listed beside Isfahan",
+   "damascus": "only listed",
+   "makkah": "only 'the two Sanctuaries' in a list",
+   "madinah": "only 'the two Sanctuaries' in a list"
+  }
+ },
+ {
+  "p": 1121,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 571,
+    "to": 572,
+    "q": "وقد سمع بمكة من علي بن حميد الطرابلسي",
+    "say": "Al-Tujibi makes the Hajj and hears hadith in Makkah.",
+    "en": "He had heard in Makkah from 'Ali ibn Humayd al-Tarabulusi.",
+    "note": "The book says he made the Hajj and was away a long time. He was back in Sabtah in 574, so the map counts back from there.",
+    "q2": "ورحل وحج وأطال الغيبة فأكثر عن السلفي والناس",
+    "e": 1121
+   },
+   {
+    "city": "bijayah",
+    "from": 573,
+    "to": 573,
+    "q": "وببجاية من الحافظ عبد الحق وأخذوا عنه بسبتة في حياة شيوخه سنة أربع وسبعين",
+    "say": "Al-Tujibi hears from al-Hafiz 'Abd al-Haqq in Bijayah.",
+    "en": "And in Bijayah from al-Hafiz 'Abd al-Haqq, and they took from him in Sabtah in the lifetime of his teachers, in the year [5]74.",
+    "note": "The book names Bijayah between Makkah and Sabtah, where he was in 574. The year is an estimate.",
+    "e": 1121
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1122,
+  "stays": [
+   {
+    "city": "granada",
+    "from": 578,
+    "to": 578,
+    "q": "ورحل إلى غرناطة وإشبيلية وسبتة ومرسية وولي خطابة مالقة",
+    "say": "Ibn al-Qurtubi sets out from Malaga to study, first to Granada.",
+    "en": "He journeyed to Granada, Seville, Sabtah and Murcia, and was made preacher of Malaga.",
+    "note": "He began teaching in Malaga at about twenty, near 576, and then made this journey. The book gives the order of the cities, not the years.",
+    "q2": "تصدر للإقراء بمالقة وله نحو من عشرين سنة",
+    "e": 1122
+   },
+   {
+    "city": "seville",
+    "from": 579,
+    "to": 580,
+    "q": "ورحل إلى غرناطة وإشبيلية وسبتة ومرسية وولي خطابة مالقة",
+    "say": "Ibn al-Qurtubi hears hadith in Seville.",
+    "en": "He journeyed to Granada, Seville, Sabtah and Murcia, and was made preacher of Malaga.",
+    "note": "The book gives the order of the cities, not the years. His teacher Abu Bakr ibn al-Jadd of Seville passed away in 586.",
+    "e": 1122
+   },
+   {
+    "city": "sabtah",
+    "from": 581,
+    "to": 581,
+    "q": "ورحل إلى غرناطة وإشبيلية وسبتة ومرسية وولي خطابة مالقة",
+    "say": "Ibn al-Qurtubi goes on to Sabtah.",
+    "en": "He journeyed to Granada, Seville, Sabtah and Murcia, and was made preacher of Malaga.",
+    "note": "The book names Sabtah between Seville and Murcia. The year is an estimate.",
+    "e": 1122
+   },
+   {
+    "city": "murcia",
+    "from": 582,
+    "to": 583,
+    "q": "ورحل إلى غرناطة وإشبيلية وسبتة ومرسية وولي خطابة مالقة",
+    "say": "Ibn al-Qurtubi hears from Ibn Hubaysh in Murcia, then returns to Malaga.",
+    "en": "He journeyed to Granada, Seville, Sabtah and Murcia, and was made preacher of Malaga.",
+    "note": "Murcia is the last city the book names on this journey. His teacher Ibn Hubaysh passed away in 584.",
+    "e": 1122
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1123,
+  "stays": [
+   {
+    "city": "valencia",
+    "from": 563,
+    "to": 564,
+    "q": "وبادر إلى بلنسية فسمع بعض حروف ورش من بن هذيل",
+    "say": "Ibn Hawt Allah hurries to Valencia to recite to Ibn Hudhayl.",
+    "en": "He hurried to Valencia and heard some of the readings of Warsh from Ibn Hudhayl.",
+    "note": "The book gives no year. Ibn Hudhayl passed away in 564, when Ibn Hawt Allah was fifteen.",
+    "e": 1123
+   },
+   {
+    "city": "marrakesh",
+    "from": 588,
+    "to": 592,
+    "q": "واستأدبه المنصور صاحب المغرب لبنيه فأقرأهم بمراكش ونال وجاهة متصلة",
+    "say": "Ibn Hawt Allah teaches the sons of al-Mansur in Marrakesh.",
+    "en": "Al-Mansur, the ruler of the Maghrib, made him tutor to his sons, so he taught them in Marrakesh and gained lasting standing.",
+    "note": "The book puts this between his teaching in Cordoba and his years as judge. Other books give the rule of al-Mansur as 580 to 595.",
+    "q2": "أقرأ بقرطبة القرآن والنحو",
+    "e": 1123
+   },
+   {
+    "city": "seville",
+    "from": 593,
+    "to": 595,
+    "q": "وولي قضاء إشبيلية وقرطبة ومرسية وكان حميد السيرة",
+    "say": "Ibn Hawt Allah is made judge of Seville.",
+    "en": "He was made judge of Seville, Cordoba and Murcia, and his conduct was praiseworthy.",
+    "note": "The book gives this order after Marrakesh, and no years.",
+    "e": 1123
+   },
+   {
+    "city": "cordoba",
+    "from": 596,
+    "to": 598,
+    "q": "وولي قضاء إشبيلية وقرطبة ومرسية وكان حميد السيرة",
+    "say": "Ibn Hawt Allah is judge in Cordoba, and after it in Murcia.",
+    "en": "He was made judge of Seville, Cordoba and Murcia, and his conduct was praiseworthy.",
+    "note": "The book names Cordoba between Seville and Murcia, and gives no years.",
+    "e": 1123
+   }
+  ],
+  "leave": {
+   "malaga": "heard al-Suhayli there before 581, no closer order",
+   "sabtah": "heard there before 591, no closer order"
+  }
+ },
+ {
+  "p": 1124,
+  "stays": [],
+  "leave": {
+   "baghdad": "heard several teachers there, no order",
+   "damascus": "heard and taught there and came as an envoy, no order or year",
+   "aleppo": "only 'he narrated in Mosul, Damascus and Aleppo'"
+  }
+ },
+ {
+  "p": 1126,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 593,
+    "to": 594,
+    "q": "وبأصبهان من أبي الفضائل عبد الرحيم بن محمد بن الكاغذى ومسعود الجمال وأبي المكارم اللبان",
+    "say": "Al-'Izz ibn al-Hafiz hears hadith in Isfahan.",
+    "en": "And in Isfahan from Abu al-Fada'il 'Abd al-Rahim ibn Muhammad ibn al-Kaghidi, Mas'ud al-Jammal and Abu al-Makarim al-Labban.",
+    "note": "The book gives no year. Abu al-Makarim passed away in 597, and other books put Mas'ud al-Jammal in 595.",
+    "e": 1126
+   },
+   {
+    "city": "fustat",
+    "from": 596,
+    "to": 597,
+    "q": "وبمصر من أبي القاسم البوصيري وعدة",
+    "say": "Al-'Izz ibn al-Hafiz hears from al-Busiri in Egypt.",
+    "en": "And in Egypt from Abu al-Qasim al-Busiri and a number of others.",
+    "note": "The book names Egypt after Isfahan. Other books put the passing of al-Busiri in 598.",
+    "e": 1126
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1128,
+  "stays": [],
+  "leave": {
+   "madinah": "narrated one hadith there, no year; may be the Hajj of 601 or a later one"
+  }
+ },
+ {
+  "p": 1129,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 594,
+    "to": 595,
+    "q": "وأبي القاسم البوصيري وطبقته بمصر",
+    "say": "Al-Diya' al-Maqdisi hears from al-Busiri in Egypt.",
+    "en": "And Abu al-Qasim al-Busiri and his generation in Egypt.",
+    "note": "The book names Egypt before Baghdad and gives no year. Other books put the passing of al-Busiri in 598.",
+    "e": 1129
+   },
+   {
+    "city": "baghdad",
+    "from": 596,
+    "to": 597,
+    "q": "والمبارك بن المعطوش وابن الجوزي وطبقتهما ببغداد",
+    "say": "Al-Diya' al-Maqdisi hears from Ibn al-Jawzi in Baghdad.",
+    "en": "And al-Mubarak ibn al-Ma'tush, Ibn al-Jawzi and their generation in Baghdad.",
+    "note": "The book gives no year. Ibn al-Jawzi passed away in 597.",
+    "e": 1129
+   },
+   {
+    "city": "isfahan",
+    "from": 598,
+    "to": 600,
+    "q": "وأبي جعفر الصيدلاني وطبقته بأصبهان",
+    "say": "Al-Diya' al-Maqdisi makes his first journey to Isfahan.",
+    "en": "And Abu Ja'far al-Saydalani and his generation in Isfahan.",
+    "note": "Abu Ja'far passed away in 603. The book says he went to Isfahan twice, and the second journey has no year.",
+    "q2": "ورحل مرتين إلى أصبهان وسمع بها ما لا يوصف كثرة",
+    "e": 1129
+   }
+  ],
+  "leave": {
+   "hamadhan": "one teacher, no order",
+   "nishapur": "listed, before 617, no closer order",
+   "herat": "listed, no closer order",
+   "marw": "listed, no closer order"
+  }
+ },
+ {
+  "p": 1131,
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 598,
+    "to": 600,
+    "q": "وبمصر من أبي عبد الله الأرتاحى وابنة سعد الخير ثم ارتحل ثانيا إلى العراق",
+    "say": "Abu Musa ibn 'Abd al-Ghani hears hadith in Egypt, where his father now lives.",
+    "en": "And in Egypt from Abu 'Abd Allah al-Artahi and the daughter of Sa'd al-Khayr, then he journeyed a second time to Iraq.",
+    "note": "The daughter of Sa'd al-Khayr passed away in 600. In the same year he was with his father there in his last illness.",
+    "e": 1131
+   },
+   {
+    "city": "isfahan",
+    "from": 603,
+    "to": 604,
+    "q": "ما قاسى أبو موسى من الشدائد الجوع والعرى في رحلته بنيسابور وأصبهان",
+    "say": "Abu Musa ibn 'Abd al-Ghani endures hunger on his journey to Isfahan.",
+    "en": "The hardships that Abu Musa bore, the hunger and lack of clothing, on his journey in Nishapur and Isfahan.",
+    "note": "The book gives no year. The map places Isfahan on his second journey, between Iraq and Nishapur.",
+    "e": 1131
+   },
+   {
+    "city": "nishapur",
+    "from": 605,
+    "to": 606,
+    "q": "ومن منصور الفراوي والمؤيد الطوسي بنيسابور",
+    "say": "Abu Musa ibn 'Abd al-Ghani hears from Mansur al-Furawi in Nishapur.",
+    "en": "And from Mansur al-Furawi and al-Mu'ayyad al-Tusi in Nishapur.",
+    "note": "This is his second journey, after Egypt. Other books put the passing of Mansur al-Furawi in 608.",
+    "q2": "ثم ارتحل ثانيا إلى العراق فسمع من أبي الفتح المندائى وذويه",
+    "e": 1131
+   }
+  ],
+  "leave": {
+   "mosul": "only listed",
+   "irbil": "only listed",
+   "makkah": "only 'the two Sanctuaries' in a list",
+   "madinah": "only 'the two Sanctuaries' in a list"
+  }
+ },
+ {
+  "p": 1132,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 588,
+    "to": 590,
+    "q": "وسمع ببغداد من يحيى بن يوش وذاكر بن كامل وأبي منصور بن عبد السلام وأبي الفرج بن كليب",
+    "say": "Ibn Khalil journeys to Baghdad to hear hadith.",
+    "en": "He heard in Baghdad from Yahya ibn Yush, Dhakir ibn Kamil, Abu Mansur ibn 'Abd al-Salam and Abu al-Faraj ibn Kulayb.",
+    "note": "He turned to hadith at about thirty, near 585, and Dhakir ibn Kamil passed away in 591.",
+    "q2": "وصار بن ثلاثين سنة ثم حبب اليه طلب الحديث",
+    "e": 1132
+   },
+   {
+    "city": "isfahan",
+    "from": 591,
+    "to": 593,
+    "q": "وبأصبهان من خليل بن بدر ومسعود الجمال ومحمد بن إسماعيل الطرسوسي وأبي الفضائل عبد الرحيم الكاغذى وطبقتهم",
+    "say": "Ibn Khalil studies hadith in Isfahan with many teachers.",
+    "en": "And in Isfahan from Khalil ibn Badr, Mas'ud al-Jammal, Muhammad ibn Isma'il al-Tarsusi, Abu al-Fada'il 'Abd al-Rahim al-Kaghidi and their generation.",
+    "note": "The book names Isfahan after Baghdad. Other books put the passing of Mas'ud al-Jammal in 595.",
+    "e": 1132
+   },
+   {
+    "city": "fustat",
+    "from": 595,
+    "to": 596,
+    "q": "وبمصر أبا القاسم البوصيري وطبقته",
+    "say": "Ibn Khalil hears from al-Busiri in Egypt.",
+    "en": "And in Egypt from Abu al-Qasim al-Busiri and his generation.",
+    "note": "The book names Egypt after Isfahan. Other books put the passing of al-Busiri in 598.",
+    "e": 1132
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1133,
+  "stays": [
+   {
+    "city": "isfahan",
+    "from": 604,
+    "to": 605,
+    "q": "وعفيفة الفارقانية وزاهر بن أحمد وأبي الفخر اسعد بن روح ومحمود بن أحمد المضرى وطبقتهم بأصبهان",
+    "say": "Ibn Nuqtah hears hadith in Isfahan.",
+    "en": "And 'Afifah al-Fariqaniyyah, Zahir ibn Ahmad, Abu al-Fakhr As'ad ibn Rawh, Mahmud ibn Ahmad al-Mudari and their generation in Isfahan.",
+    "note": "The book puts his studies in Baghdad in 600 first. Other books put the passing of 'Afifah in 606.",
+    "q2": "ثم سمع سنة ستمائة من عبد الوهاب بن سكينة وابن طبرزد",
+    "e": 1133
+   },
+   {
+    "city": "nishapur",
+    "from": 606,
+    "to": 607,
+    "q": "ومنصور الفراوي والمؤيد الطوسي بنيسابور",
+    "say": "Ibn Nuqtah hears from Mansur al-Furawi in Nishapur.",
+    "en": "And Mansur al-Furawi and al-Mu'ayyad al-Tusi in Nishapur.",
+    "note": "The book names Nishapur after Isfahan. Other books put the passing of Mansur al-Furawi in 608.",
+    "e": 1133
+   },
+   {
+    "city": "harran",
+    "from": 609,
+    "to": 610,
+    "q": "وعبد القادر الرهاوي بحران",
+    "say": "Ibn Nuqtah hears from 'Abd al-Qadir al-Ruhawi in Harran.",
+    "en": "And 'Abd al-Qadir al-Ruhawi in Harran.",
+    "note": "The book names Harran after Nishapur. Al-Ruhawi passed away in 612.",
+    "e": 1133
+   },
+   {
+    "city": "damascus",
+    "from": 611,
+    "to": 612,
+    "q": "والتاج الكندي وطبقته بدمشق",
+    "say": "Ibn Nuqtah hears from al-Taj al-Kindi in Damascus.",
+    "en": "And al-Taj al-Kindi and his generation in Damascus.",
+    "note": "The book names Damascus after Harran. Al-Kindi passed away in 613.",
+    "e": 1133
+   }
+  ],
+  "leave": {
+   "aleppo": "one teacher, before 616, no closer order",
+   "cairo": "one teacher, before 621, no closer order",
+   "alexandria": "one teacher, no order"
+  }
+ },
+ {
+  "p": 1135,
+  "stays": [
+   {
+    "city": "seville",
+    "from": 585,
+    "to": 586,
+    "q": "سمع ببلنسية ومرسية وإشبيلية وغرناطة وشاطبة ومالقة وسبتة ودانية",
+    "say": "Abu al-Rabi' al-Kala'i journeys to Seville to hear hadith.",
+    "en": "He heard in Valencia, Murcia, Seville, Granada, Shatibah, Malaga, Sabtah and Denia.",
+    "note": "The book gives no year. Abu Bakr ibn al-Jadd and Ibn Zarqun, his teachers from Seville, both passed away in 586.",
+    "q2": "وارتحل فسمع أبا القاسم بن حبيش وأبا بكر بن الجد وأبا عبد الله بن زرقون",
+    "e": 1135
+   },
+   {
+    "city": "sabtah",
+    "from": 588,
+    "to": 589,
+    "q": "سمع ببلنسية ومرسية وإشبيلية وغرناطة وشاطبة ومالقة وسبتة ودانية",
+    "say": "Abu al-Rabi' al-Kala'i hears hadith in Sabtah.",
+    "en": "He heard in Valencia, Murcia, Seville, Granada, Shatibah, Malaga, Sabtah and Denia.",
+    "note": "The book gives no year. Abu Muhammad ibn 'Ubayd Allah, his teacher from Sabtah, passed away in 591.",
+    "q2": "وأبا عبد الله بن الفخار وأبا محمد بن عبيد الله",
+    "e": 1135
+   }
+  ],
+  "leave": {
+   "granada": "only listed",
+   "shatibah": "only listed",
+   "malaga": "only listed",
+   "denia": "only listed"
+  }
+ },
+ {
+  "p": 1136,
+  "stays": [
+   {
+    "city": "sabtah",
+    "from": 586,
+    "to": 589,
+    "q": "الأندلسي الداني الأصل السبتى",
+    "say": "Ibn Dihyah is known as a scholar of Sabtah.",
+    "en": "The Andalusian, of Denia by origin, [then] of Sabtah.",
+    "note": "The book gives no years for Sabtah. The map places it before his years as judge in Denia.",
+    "e": 1136
+   },
+   {
+    "city": "denia",
+    "from": 590,
+    "to": 593,
+    "q": "ولي قضاء دانية",
+    "say": "Ibn Dihyah is judge in Denia.",
+    "en": "He was made judge of Denia.",
+    "note": "The book puts this before Tilimsan and Tunis, and he was in Tunis in 595. The length is an estimate.",
+    "e": 1136
+   },
+   {
+    "city": "tilimsan",
+    "from": 594,
+    "to": 594,
+    "q": "وحمل بتلمسان عن قاضيها بن أبي حيون وحدث بتونس في سنة خمس وتسعين",
+    "say": "Ibn Dihyah hears hadith from the judge of Tilimsan.",
+    "en": "In Tilimsan he took from its judge, Ibn Abi Hayyun, and he narrated in Tunis in the year [5]95.",
+    "note": "The book names Tilimsan between Denia and Tunis, where he was in 595.",
+    "e": 1136
+   },
+   {
+    "city": "cairo",
+    "from": 596,
+    "to": 598,
+    "q": "وسمع بمصر من البوصيري وطبقته",
+    "say": "Ibn Dihyah hears from al-Busiri in Egypt.",
+    "en": "And he heard in Egypt from al-Busiri and his generation.",
+    "note": "He was in Tunis in 595, and other books put the passing of al-Busiri in 598.",
+    "e": 1136
+   },
+   {
+    "city": "makkah",
+    "from": 599,
+    "to": 599,
+    "q": "وحج وكتب بالمشرق وبأصبهان وبالعراق ونيسابور",
+    "say": "Ibn Dihyah makes the Hajj.",
+    "en": "He made the Hajj, and wrote [hadith] in the East, in Isfahan, Iraq and Nishapur.",
+    "note": "The book puts the Hajj after Tunis and before Isfahan. The year is an estimate.",
+    "e": 1136
+   },
+   {
+    "city": "isfahan",
+    "from": 600,
+    "to": 602,
+    "q": "وحج وكتب بالمشرق وبأصبهان وبالعراق ونيسابور",
+    "say": "Ibn Dihyah hears the Mu'jam of al-Tabarani in Isfahan.",
+    "en": "He made the Hajj, and wrote [hadith] in the East, in Isfahan, Iraq and Nishapur.",
+    "note": "The book gives no year. His teacher Abu Ja'far al-Saydalani of Isfahan passed away in 603.",
+    "q2": "وسمع معجم الطبراني كله من الصيدلاني",
+    "e": 1136
+   },
+   {
+    "city": "wasit",
+    "from": 603,
+    "to": 603,
+    "q": "وسمع مسند الإمام أحمد بواسط من المندائى",
+    "say": "Ibn Dihyah hears the Musnad of Imam Ahmad in Wasit.",
+    "en": "He heard the Musnad of Imam Ahmad in Wasit from al-Manda'i.",
+    "note": "The book names Iraq after Isfahan. Other books put the passing of al-Manda'i in 605.",
+    "e": 1136
+   },
+   {
+    "city": "irbil",
+    "from": 604,
+    "to": 604,
+    "q": "قدم إربل فصنف لملكها كتاب المولد",
+    "say": "Ibn Dihyah comes to Irbil and writes the Book of the Mawlid.",
+    "en": "He came to Irbil and wrote the book of the Mawlid for its king.",
+    "note": "The words are those of Ibn Khallikan, and this book gives no year. The year 604 is the one other books report from him.",
+    "e": 1136
+   },
+   {
+    "city": "nishapur",
+    "from": 605,
+    "to": 606,
+    "q": "وحج وكتب بالمشرق وبأصبهان وبالعراق ونيسابور",
+    "say": "Ibn Dihyah hears hadith in Nishapur.",
+    "en": "He made the Hajj, and wrote [hadith] in the East, in Isfahan, Iraq and Nishapur.",
+    "note": "The book names Nishapur after Iraq. His teacher there, Abu al-Fath al-Furawi, passed away in 608 according to other books.",
+    "q2": "قلت أدرك أبا جعفر الصيدلاني وأبا الفتح الفراوي",
+    "e": 1136
+   },
+   {
+    "city": "cairo",
+    "from": 607,
+    "to": 633,
+    "q": "وعاد إلى مصر قال الأبار أدب الكامل فنال دنيا عريضة وصنف ودرس",
+    "say": "Ibn Dihyah returns to Egypt, tutors al-Kamil, writes and teaches.",
+    "en": "He returned to Egypt. Al-Abbar said: He tutored al-Kamil and gained great means, and he wrote and taught.",
+    "note": "The book gives the return after his journeys in the East, and no year.",
+    "e": 1136
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1137,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 603,
+    "to": 604,
+    "q": "صحبنا مدة بالقاهرة عن شيخنا بن المفضل وسمعت منه وسمع منى",
+    "say": "Al-Birzali studies in Cairo with Ibn al-Mufaddal, beside al-Mundhiri.",
+    "en": "[Al-Mundhiri said:] He kept our company for a time in Cairo, [learning] from our shaykh Ibn al-Mufaddal. I heard from him and he heard from me.",
+    "note": "He came for the Hajj in 602 and then began to study hadith. Ibn al-Mufaddal passed away in 611.",
+    "q2": "فألهم سماع العلم وكتابته فسمع من الحافظ بن المفضل وجماعة",
+    "e": 1137
+   },
+   {
+    "city": "damascus",
+    "from": 605,
+    "to": 605,
+    "q": "وبدمشق من الكندي وطبقته",
+    "say": "Al-Birzali hears hadith in Damascus on his way east.",
+    "en": "And in Damascus from al-Kindi and his generation.",
+    "note": "The book names Damascus before Isfahan. The year is an estimate.",
+    "e": 1137
+   },
+   {
+    "city": "isfahan",
+    "from": 606,
+    "to": 606,
+    "q": "وبأصبهان من عين الشمس بنت الثقفى والموجودين",
+    "say": "Al-Birzali hears hadith in Isfahan.",
+    "en": "And in Isfahan from 'Ayn al-Shams bint al-Thaqafi and those who were there.",
+    "note": "The book names Isfahan after Damascus. 'Ayn al-Shams passed away in 610.",
+    "e": 1137
+   },
+   {
+    "city": "nishapur",
+    "from": 607,
+    "to": 608,
+    "q": "وبنيسابور من منصور والمؤيد وزينب",
+    "say": "Al-Birzali hears hadith in Nishapur.",
+    "en": "And in Nishapur from Mansur, al-Mu'ayyad and Zaynab.",
+    "note": "The book names Nishapur after Isfahan. Other books put the passing of Mansur al-Furawi in 608.",
+    "e": 1137
+   },
+   {
+    "city": "herat",
+    "from": 609,
+    "to": 609,
+    "q": "وبهراة من أبي روح عبد المعز البزاز",
+    "say": "Al-Birzali hears hadith in Herat.",
+    "en": "And in Herat from Abu Rawh 'Abd al-Mu'izz al-Bazzaz.",
+    "note": "The book names Herat after Nishapur. The year is an estimate.",
+    "e": 1137
+   },
+   {
+    "city": "baghdad",
+    "from": 610,
+    "to": 610,
+    "q": "وبمرو وهمذان وبغداد وحران وإربل والموصل",
+    "say": "Al-Birzali passes through Baghdad on his way back from the east.",
+    "en": "And in Marw, Hamadhan, Baghdad, Harran, Irbil and Mosul.",
+    "note": "The book names Baghdad after Herat, among the cities on the road back. The year is an estimate.",
+    "e": 1137
+   },
+   {
+    "city": "damascus",
+    "from": 611,
+    "to": 635,
+    "q": "سكن دمشق واعقب بها وأم بمسجد فلوس مدة",
+    "say": "Al-Birzali settles in Damascus and leads the prayer in the mosque of Fulus.",
+    "en": "He settled in Damascus, left children there, and led the prayer in the mosque of Fulus for a time.",
+    "note": "The book puts this after his journeys and gives no year.",
+    "e": 1137
+   }
+  ],
+  "leave": {
+   "marw": "only listed on the road back",
+   "hamadhan": "only listed on the road back",
+   "harran": "only listed on the road back",
+   "irbil": "only listed on the road back",
+   "mosul": "only listed on the road back"
+  }
+ },
+ {
+  "p": 1138,
+  "stays": [],
+  "leave": {
+   "makkah": "Hajj with no year",
+   "cairo": "al-Mundhiri met him there on his way home, no year"
+  }
+ },
+ {
+  "p": 1140,
+  "stays": [],
+  "leave": {
+   "isfahan": "listed, before 610, not ordered against Egypt and Damascus",
+   "nishapur": "listed, no order",
+   "herat": "listed, no order",
+   "damascus": "listed, before 613, no order",
+   "cairo": "listed, before 611, no order"
+  }
+ },
+ {
+  "p": 1141,
+  "stays": [
+   {
+    "city": "mosul",
+    "from": 595,
+    "to": 604,
+    "q": "وتفقه على والده بشهرزور ثم اشتغل بالموصل مدة",
+    "say": "Ibn al-Salah studies in Mosul and becomes assistant to al-'Imad ibn Yunus.",
+    "en": "He studied fiqh with his father in Shahrazur, then studied in Mosul for a time.",
+    "note": "The book puts Mosul before Baghdad and says he studied there for a time, while still a youth. The years are an estimate.",
+    "q2": "ثم صار معيدا عند العلامة العماد بن يونس",
+    "e": 1141
+   },
+   {
+    "city": "baghdad",
+    "from": 605,
+    "to": 605,
+    "q": "وارتحل إلى بغداد فسمع من أبي أحمد بن سكينة وعمر بن طبرزد",
+    "say": "Ibn al-Salah journeys to Baghdad to hear hadith.",
+    "en": "He journeyed to Baghdad and heard from Abu Ahmad ibn Sukaynah and 'Umar ibn Tabarzad.",
+    "note": "The book gives the road, not the years. Other books put the passing of both teachers in 607.",
+    "e": 1141
+   },
+   {
+    "city": "hamadhan",
+    "from": 606,
+    "to": 606,
+    "q": "وبهمذان من أبي الفضل بن المعز",
+    "say": "Ibn al-Salah hears hadith in Hamadhan.",
+    "en": "And in Hamadhan from Abu al-Fadl ibn al-Mu'azzim.",
+    "note": "The book names Hamadhan after Baghdad. Abu al-Fadl passed away in 609.",
+    "e": 1141
+   },
+   {
+    "city": "nishapur",
+    "from": 607,
+    "to": 608,
+    "q": "وبنيسابور من منصور والمؤيد وزينب وطبقتهم",
+    "say": "Ibn al-Salah hears from the leading teachers of Nishapur.",
+    "en": "And in Nishapur from Mansur, al-Mu'ayyad, Zaynab and their generation.",
+    "note": "The book names Nishapur after Hamadhan. Other books put the passing of Mansur al-Furawi in 608.",
+    "e": 1141
+   },
+   {
+    "city": "marw",
+    "from": 609,
+    "to": 609,
+    "q": "وبمرو أبي المظفر بن السمعاني وجماعة",
+    "say": "Ibn al-Salah hears from Abu al-Muzaffar ibn al-Sam'ani in Marw.",
+    "en": "And in Marw from Abu al-Muzaffar ibn al-Sam'ani and a group.",
+    "note": "The book names Marw after Nishapur. The year is an estimate.",
+    "e": 1141
+   },
+   {
+    "city": "harran",
+    "from": 611,
+    "to": 611,
+    "q": "وبحران من الحافظ عبد القادر",
+    "say": "Ibn al-Salah hears from al-Hafiz 'Abd al-Qadir al-Ruhawi in Harran.",
+    "en": "And in Harran from al-Hafiz 'Abd al-Qadir.",
+    "note": "The book gives no year. 'Abd al-Qadir al-Ruhawi passed away in 612.",
+    "e": 1141
+   },
+   {
+    "city": "damascus",
+    "from": 612,
+    "to": 612,
+    "q": "وبدمشق من القاضى جمال الدين عبد الصمد بن الحرستاني والشيخ موفق الدين المقدسي والشيخ فخر الدين بن عساكر",
+    "say": "Ibn al-Salah hears from the scholars of Damascus.",
+    "en": "And in Damascus from the judge Jamal al-Din 'Abd al-Samad ibn al-Harastani, Shaykh Muwaffaq al-Din al-Maqdisi and Shaykh Fakhr al-Din ibn 'Asakir.",
+    "note": "The book gives no year. Other books put the passing of Ibn al-Harastani in 614.",
+    "e": 1141
+   },
+   {
+    "city": "jerusalem",
+    "from": 613,
+    "to": 615,
+    "q": "ودرس بالمدرسة الصلاحية ببيت المقدس فلما هدم المعظم سور البلد قدم دمشق",
+    "say": "Ibn al-Salah teaches at al-Salahiyyah in Jerusalem.",
+    "en": "He taught at the Salahiyyah school in Jerusalem, and when al-Mu'azzam pulled down the wall of the town he came to Damascus.",
+    "note": "The book puts Jerusalem before the wall came down. Other books give 616 for that.",
+    "e": 1141
+   },
+   {
+    "city": "damascus",
+    "from": 616,
+    "to": 643,
+    "q": "فلما هدم المعظم سور البلد قدم دمشق ودرس بالرواحية",
+    "say": "Ibn al-Salah comes to Damascus and teaches there for the rest of his life.",
+    "en": "When al-Mu'azzam pulled down the wall of the town he came to Damascus and taught at al-Rawahiyyah.",
+    "note": "The book gives the event and not its year. Other books put it in 616.",
+    "e": 1141
+   }
+  ],
+  "leave": {
+   "aleppo": "one teacher, before 623, no closer order"
+  }
+ }
+]

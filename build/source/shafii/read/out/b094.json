@@ -1,0 +1,162 @@
+[
+{
+ "p": 174,
+ "name": "al-Hakim al-Naysaburi",
+ "ar": "الحاكم النيسابوري",
+ "full": "Muhammad ibn 'Abd Allah ibn Muhammad al-Dabbi",
+ "about": "Hadith master of Nishapur; author of al-Mustadrak and the History of Nishapur",
+ "born": [
+  {"y":321,"month":3,"day":3,"e":711,"q":"ولد صبيحة الثالث من شهر ربيع الأول سنة إحدى وعشرين وثلاثمائة"},
+  {"y":321,"e":2170,"q":"ولد سنة إحدى وعشرين وثلثمائة"},
+  {"y":321,"month":3,"day":3,"week":"Mon","e":6925,"q":"كان مولده سنة إحدى وعشرين وثلاث مائة، في يوم الاثنين ثالث ربيع الأول منها"},
+  {"y":321,"e":4171,"q":"كان مولده سنة إحدى وعشرين وثلثمائة"},
+  {"y":321,"month":3,"e":6290,"q":"ولد في ربيع الأول سنة إحدى وعشرين وثلاثمائة"}
+ ],
+ "died": [
+  {"y":405,"month":2,"day":3,"week":"Wed","how":"prefers","by":"Abu Musa al-Madini","e":711,"q":"وذلك في ثالث صفر سنة خمس وأربعمائة يوم الأربعاء"},
+  {"y":403,"how":"rejects","e":711,"q":"قلت كذا صح وثبتت وفاته سنة خمس وأربعمائة ووهم من قال سنة ثلاث وأربعمائة"},
+  {"y":405,"month":2,"day":8,"by":"'Abd al-Ghafir al-Farisi","e":2170,"q":"مضى إلى رحمة الله تعالى ولم يخلف بعده مثله، في ثامن صفر سنة خمس وأربعمائة"},
+  {"y":405,"month":2,"day":8,"how":"prefers","e":6925,"q":"في ثامن صفر سنة خمس وأربع مائة"},
+  {"y":403,"how":"rejects","e":6925,"q":"وتوفي في سنة ثلاث وأربع مائة، كذا قال: سنة ثلاث، وقد وهم، وإنما توفي سنة خمس وأربع مائة"},
+  {"y":450,"month":2,"slip":"fifty printed for five; he was born in 321","e":4171,"q":"والحاكم مات في صفر سنة خمسين وأربعمائة"},
+  {"y":403,"how":"other","e":4171,"q":"وقيل سنة ثلاث"},
+  {"y":405,"month":2,"e":6290,"q":"توفي فجأة بعد خروجه من الحمام في صفر سنة خمس وأربعمائة"}
+ ],
+ "homes": [ {"city":"nishapur","e":711,"q":"ورحل من نيسابور إلى العراق سنة إحدى وأربعين"} ],
+ "stays": [
+  {"city":"region:iraq","from":341,"sure":true,"say":"Al-Hakim travels from Nishapur to Iraq.","en":"He travelled from Nishapur to Iraq in the year [3]41, some months after the passing of Isma'il al-Saffar","e":711,"q":"ورحل من نيسابور إلى العراق سنة إحدى وأربعين بعد موت إسماعيل الصفار بأشهر"},
+  {"city":"nasa","from":359,"sure":true,"say":"Al-Hakim is appointed qadi of Nasa.","en":"He was given the judgeship in Nasa in the year [3]59","e":6953,"q":"قلد القضاء بنسا سنة تسع وخمسين"},
+  {"city":"region:iraq","from":368,"sure":true,"say":"Al-Hakim makes his second journey to Iraq and the Hijaz.","en":"He made two journeys to Iraq and the Hijaz, and the second journey was in the year [3]68","e":6925,"q":"له رحلتان إلى العراق والحجاز، والرحلة الثانية سنة ثمان وستين"},
+  {"city":"region:hijaz","from":368,"sure":true,"say":"Al-Hakim makes his second journey to Iraq and the Hijaz.","en":"He made two journeys to Iraq and the Hijaz, and the second journey was in the year [3]68","e":6925,"q":"له رحلتان إلى العراق والحجاز، والرحلة الثانية سنة ثمان وستين"}
+ ],
+ "fiqh": [
+  {"name":"Abu 'Ali ibn Abi Hurayrah","ar":"أبو علي بن أبي هريرة","e":711,"q":"وتفقه على أبي علي بن أبي هريرة وأبي سهل الصعلوكي وأبي الوليد النيسابوري"},
+  {"name":"Abu Sahl al-Su'luki","ar":"أبو سهل الصعلوكي","e":711,"q":"وتفقه على أبي علي بن أبي هريرة وأبي سهل الصعلوكي وأبي الوليد النيسابوري"},
+  {"name":"Abu al-Walid al-Naysaburi","ar":"أبو الوليد النيسابوري","e":711,"q":"وتفقه على أبي علي بن أبي هريرة وأبي سهل الصعلوكي وأبي الوليد النيسابوري"}
+ ]
+},
+{
+ "p": 200,
+ "name": "Abu Bakr al-Sibghi",
+ "ar": "أبو بكر الصبغي",
+ "full": "Muhammad ibn 'Abd Allah al-Sibghi al-Naysaburi",
+ "about": "Jurist and hadith scholar of Nishapur; compiled a work on Sahih Muslim",
+ "died": [
+  {"y":344,"month":12,"e":150,"q":"وتوفي في ذي الحجة سنة أربع وأربعين وثلاث مئة"},
+  {"y":344,"month":12,"e":532,"q":"توفى فى ذى الحجة سنة أربع وأربعين وثلاثمائة"},
+  {"y":344,"month":12,"e":3236,"q":"ومات كهلا في ذي الحجة سنة أربع وأربعين وثلاث مائة"},
+  {"y":344,"e":4101,"q":"ومات كهلا سنة أربع وأربعين وثلثمائة"}
+ ],
+ "homes": [ {"city":"nishapur","byName":true,"e":150,"q":"أبو بكر الصبغي النيسابوري"} ],
+ "seen": [
+  {"city":"rayy","e":150,"q":"وأكثر بالري عن ابن أبي حاتم"},
+  {"city":"baghdad","e":150,"q":"وسمع ببغداد : القاضي أبا عبد الله ابن المحاملي"}
+ ]
+},
+{
+ "p": 266,
+ "name": "Abu al-Tayyib al-Su'luki",
+ "ar": "أبو الطيب الصعلوكي",
+ "full": "Sahl ibn Muhammad ibn Sulayman al-Su'luki al-'Ijli",
+ "about": "Mufti of Nishapur, as his father was; known as Shams al-Islam",
+ "died": [
+  {"y":404,"month":7,"e":800,"q":"مات الأستاذ أبو الطيب في شهر رجب سنة أربع وأربعمائة بنيسابور"},
+  {"y":404,"by":"al-Hakim","e":2528,"q":"توفي رحمه الله سنة أربع وأربعمائة، كذا ذكره المتقدمون كالحاكم، والمتأخرون كالذهبي"},
+  {"y":387,"month":1,"how":"rejects","by":"Ibn Khallikan","e":2528,"q":"أنه توفي في المحرم، سنة سبع وثمانين وثلثمائة، وكأنه اشتبه عليه تأريخ الإملاء المتقدم ذكره بتأريخ الموت"},
+  {"y":404,"month":7,"e":3342,"q":"توفي في رجب سنة أربع وأربع مائة"},
+  {"y":404,"e":4161,"q":"مات سنة أربع وأربعمائة"},
+  {"y":387,"how":"rejects","by":"Ibn Khallikan","e":4161,"q":"ووقع في تاريخ ابن خلكان أنه توفى سنة سبع وثمانين وثلثمائة فاحذره"},
+  {"y":404,"e":6280,"q":"توفي سنة أربع وأربعمائة"}
+ ],
+ "diedCity": [ {"city":"nishapur","e":800,"q":"مات الأستاذ أبو الطيب في شهر رجب سنة أربع وأربعمائة بنيسابور"} ],
+ "homes": [ {"city":"nishapur","e":6955,"q":"مفتي نيسابور وابن مفتيها"} ],
+ "stays": [
+  {"city":"nishapur","from":369,"sure":true,"say":"Students gather around Abu al-Tayyib al-Su'luki five days after his father passed away.","en":"The people gathered around him on the fifth day after the passing of the master Abu Sahl in the year 369, and a number of jurists in Nishapur completed their training under him","e":800,"q":"واجتمع إليه الخلق اليوم الخامس من وفاة الأستاذ أبي سهل سنة تسع وستين وثلاثمائة وقد تخرج به جماعة من الفقهاء بنيسابور"},
+  {"city":"nishapur","from":387,"sure":true,"say":"More than five hundred inkwells are set out at a gathering of Abu al-Tayyib al-Su'luki.","en":"More than five hundred inkwells were set out in his gathering on the evening of Friday, the twenty-third of Muharram, in the year 387","e":6955,"q":"وضع في مجلسه أكثر من خمس مئة محبرة عشية الجمعة الثالث والعشرين من المحرم سنة سبع وثمانين وثلاث مئة"}
+ ],
+ "fiqh": [ {"name":"Abu Sahl al-Su'luki","ar":"أبو سهل الصعلوكي","e":67,"q":"تفقه على أبيه أبي سهل"} ]
+},
+{
+ "p": 267,
+ "name": "Sulaym al-Razi",
+ "ar": "سليم الرازي",
+ "full": "Abu al-Fath Sulaym ibn Ayyub al-Razi",
+ "about": "Jurist who first spread the school in Tyre; author of al-Mujarrad",
+ "died": [
+  {"y":447,"e":102,"q":"غريقا سنة سبع وأربعين وأربعمائة"},
+  {"y":447,"month":2,"by":"al-Nawawi","e":2320,"q":"بعد عوده سلخ صفر. سنة سبع وأربعين وأربعمائة، قال النووي"},
+  {"y":447,"month":2,"by":"Ghayth al-Armanazi","e":3417,"q":"غرق سليم الفقيه في بحر القلزم، عند ساحل جدة بعد الحج، في صفر سنة سبع وأربعين وأربع مائة"},
+  {"y":447,"month":2,"e":4236,"q":"بعد الحج في صفر سنة سبع وأربعين وأربعمائة"},
+  {"y":447,"month":2,"spelled":true,"e":6325,"q":"بعد الحج في صفر سنة سبع بتقديم السين وأربعين وأربعمائة"}
+ ],
+ "diedCity": [
+  {"city":"jar","e":102,"q":"مات بالجار"},
+  {"city":"jeddah","e":3417,"q":"غرق سليم الفقيه في بحر القلزم، عند ساحل جدة بعد الحج"}
+ ],
+ "homes": [
+  {"city":"rayy","e":3417,"q":"أنه كان في صغره بالري، وله نحو عشر سنين"},
+  {"city":"baghdad","e":797,"q":"ثم سافر إلى بغداد فتفقه بها على الشيخ أبي حامد حتى برع في المذهب"},
+  {"city":"tyre","e":797,"q":"ثم سافر إلى الشام وأقام بثغر صور مرابطا محتسبا ينشر العلم"}
+ ],
+ "fiqh": [ {"name":"Abu Hamid al-Isfarayini","ar":"أبو حامد الإسفراييني","e":102,"q":"تفقه على الشيخ أبي حامد الإسفرايني"} ]
+},
+{
+ "p": 283,
+ "name": "Abu Bakr al-Sibi",
+ "ar": "أبو بكر السيبي",
+ "full": "Ahmad ibn Muhammad ibn 'Ali al-Sibi",
+ "about": "Spread the Shafi'i school in his town, Qasr Ibn Hubayrah",
+ "born": [
+  {"y":296,"e":47,"q":"ولد بقصر ابن هبيرة سنة ست وتسعين ومائتين"},
+  {"y":296,"worked":true,"e":479,"q":"وتوفى فى رجب سنة اثنتين وسبعين وثلاثمائة وله ست وسبعون سنة"},
+  {"y":296,"by":"al-Shirazi","e":2419,"q":"ولد بقصر ابن هبيرة، سنة ست وتسعين ومائتين"},
+  {"y":296,"by":"al-Shirazi","e":3288,"q":"ولد بقصر أبي هبيرة، سنة ست وتسعين ومائتين"},
+  {"y":296,"by":"al-Shirazi","e":4821,"q":"ولد سنة ست وتسعين ومائتين بقصر ابن هبيرة"}
+ ],
+ "died": [
+  {"y":372,"month":7,"day":1,"e":47,"q":"ومات في أول يوم من رجب سنة اثنتين وسبعين وثلاثمائة"},
+  {"y":372,"month":7,"e":479,"q":"وتوفى فى رجب سنة اثنتين وسبعين وثلاثمائة"},
+  {"y":372,"month":7,"day":1,"by":"al-Shirazi","e":2419,"q":"ومات في أول يوم من رجب سنة اثنتين وسبعين وثلثمائة"},
+  {"y":372,"month":7,"day":1,"by":"al-Shirazi","e":3288,"q":"ومات في أول يوم من رجب سنة اثنتين وسبعين وثلاث مائة"},
+  {"y":372,"month":7,"day":1,"by":"al-Shirazi","e":4821,"q":"ومات في أول يوم من رجب سنة اثنتين وسبعين وثلثمائة"}
+ ],
+ "homes": [ {"city":"qasr-ibn-hubayrah","e":479,"q":"ونشر الفقه ببلده قصر ابن هبيرة"} ],
+ "stays": [
+  {"city":"baghdad","from":314,"sure":false,"about":true,"say":"Abu Bakr al-Sibi enters Baghdad after his town, Qasr Ibn Hubayrah, is burnt.","en":"He entered Baghdad after the Qarmati burnt Qasr Ibn Hubayrah in the year 314","e":47,"q":"ودخل بغداد بعد أن أحرق القرمطي قصر ابن هبيرة في سنة أربع عشرة وثلاثمائة"}
+ ],
+ "fiqh": [ {"name":"Abu Ishaq al-Marwazi","ar":"أبو إسحاق المروزي","e":479,"q":"تفقه على أبى إسحاق المروزى"} ]
+},
+{
+ "p": 316,
+ "name": "Abu al-Hasan al-Ardabili",
+ "ar": "أبو الحسن الأردبيلي",
+ "full": "Ya'qub ibn Musa al-Ardabili",
+ "about": "Jurist who taught and narrated hadith in Baghdad",
+ "died": [
+  {"y":381,"e":72,"q":"توفي سنة إحدى وثمانين وثلاثمائة"},
+  {"y":381,"month":4,"e":628,"q":"توفى فى شهر ربيع الآخر سنة إحدى وثمانين وثلاثمائة"},
+  {"y":381,"by":"al-Shirazi","e":1872,"q":"وتوفي سنة أحدى وثمانين وثلثمائة، قاله الشيخ في طبقاته"},
+  {"y":381,"e":4155,"q":"ومات سنة إحدى وثمانين وثلثمائة"}
+ ],
+ "homes": [ {"city":"baghdad","e":628,"q":"سكن بغداد وحدث بها عن المشايخ"} ]
+},
+{
+ "p": 329,
+ "name": "Abu Bishr al-Harawi",
+ "ar": "أبو بشر الهروي",
+ "full": "Ahmad ibn Muhammad ibn Ja'far al-Harawi",
+ "about": "Known as al-'Alim; teacher of the caliph al-Qadir; muhtasib of Baghdad",
+ "born": [
+  {"y":328,"by":"al-Tiflisi","e":2628,"q":"ولد بهراة سنة ثمان وعشرين وثلثمائة"},
+  {"y":328,"by":"al-Khatib","e":4822,"q":"وولد سنة ثمان وعشرين"}
+ ],
+ "died": [
+  {"y":385,"month":3,"by":"al-Tiflisi","e":2628,"q":"وتوفي في شهر ربيع الأول، سنة خمس وثمانين وثلثمائة"},
+  {"y":385,"by":"al-Khatib","e":4822,"q":"ومات سنة خمس وثمانين وثلثمائة"}
+ ],
+ "homes": [
+  {"city":"herat","e":2628,"q":"ولد بهراة سنة ثمان وعشرين وثلثمائة"},
+  {"city":"baghdad","e":74,"q":"سكن بغداد ودرس عليه القادر بالله أمير المؤمنين رضي الله عنه"}
+ ]
+}
+]

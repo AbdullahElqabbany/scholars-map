@@ -39,7 +39,11 @@ idx['tale'],bad=tell(idx,KINDS,arabic)
 if bad: print('CAPTIONS TO FIX',*bad,sep='\n  ')
 if __name__=='__main__':
     ids=[p['i'] for p in P]; assert len(set(ids))==len(ids); assert all(str(e['i']).isdigit() and e['i'] in set(ids) for e in EV[:50])
-    dump=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')); esc=lambda s:s.replace('</','<\\/')
+    def honour(t):   # one form of the salutation everywhere
+        t=re.sub(r"(Prophet|Messenger of Allah),? (?:may Allah bless him and (?:give|grant) him peace|peace be upon him),?",r"\1 ﷺ",t)
+        t=re.sub(r"the Prophet's(?! ﷺ)(?! Mosque)(?! descendants)","the Prophet's ﷺ",t)
+        return re.sub(r"(the Prophet|Messenger of Allah)(?=[.\"])",r"\1 ﷺ",t)
+    dump=lambda o:honour(json.dumps(o,ensure_ascii=False,separators=(',',':'))); esc=lambda s:s.replace('</','<\\/')
     t=read('template.html').replace('/*DATA*/',esc(dump(idx))).replace('/*GEO*/',esc(read('geo.json'))).replace('/*RULE*/',esc(read('shafii/rulers.json'))).replace('/*EXT*/',esc(read('rulers/extent.json')))
     def swap(a,b):
         global t

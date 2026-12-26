@@ -1889,6 +1889,18 @@
    "say": "Nizam al-Mulk leaves his father for Ghaznah and serves in the office of the sultan.",
    "en": "Then he left his father for Ghaznah and served in the office of the sultan, and he rose in standing, in travel and at home.",
    "note": "No book gives the years. Ghaznah came after his studies in Tus and well before he became vizier, so the map puts it in his twenties."
+  },
+  {
+   "city": "isfahan",
+   "from": 465,
+   "to": 484,
+   "about": true,
+   "sure": false,
+   "e": 766,
+   "q": "توجه السلطان من أصبهان إلى بغداد",
+   "say": "Nizam al-Mulk serves as vizier of Malikshah, whose court is in Isfahan.",
+   "en": "The sultan set out from Isfahan for Baghdad.",
+   "note": "The books give no years for the court. In 485 al-Subki has the sultan set out from Isfahan. Other histories have Malikshah become sultan in 465, so the map counts from there."
   }
  ],
  "675": [
@@ -2282,7 +2294,7 @@
   {
    "city": "fustat",
    "from": 539,
-   "to": 596,
+   "to": 595,
    "about": true,
    "sure": false,
    "e": 198,
@@ -6353,14 +6365,38 @@
   {
    "city": "makkah",
    "from": 763,
-   "to": 765,
+   "to": 783,
    "about": true,
    "sure": false,
    "e": 6889,
    "q": "وقدم مكة وسمع بها ولقي جماعة من الفضلاء وأخذ عنهم وأخذوا عنه",
    "say": "Majd al-Din al-Firuzabadi comes to Makkah, where he learns and teaches.",
    "en": "He came to Makkah, heard [hadith] there and met a number of learned men. He learned from them and they learned from him.",
-   "note": "The book places Makkah after Egypt and gives no years. Later he travelled as far as India and came to Yemen after 790."
+   "note": "The book places Makkah after Egypt and gives no years. It says he lived beside the two Sanctuaries, so the map keeps him in Makkah until India."
+  },
+  {
+   "city": "region:india",
+   "from": 784,
+   "to": 790,
+   "about": true,
+   "sure": false,
+   "e": 6889,
+   "q": "واتفق أنه قدم اليمن بعد التسعين من الهند",
+   "say": "Majd al-Din al-Firuzabadi is in India.",
+   "en": "It happened that he came to Yemen from India after the year ninety.",
+   "note": "The book says he came to Yemen from India after 790. How long he was in India is an estimate."
+  },
+  {
+   "city": "region:yemen",
+   "from": 791,
+   "to": 816,
+   "about": true,
+   "sure": false,
+   "e": 6889,
+   "q": "قدم اليمن بعد التسعين من الهند عقب وفاة القاضي جمال الدين الريمي",
+   "say": "Majd al-Din al-Firuzabadi comes to Yemen, where al-Ashraf Isma'il appoints him qadi.",
+   "en": "He came to Yemen after the year ninety, from India, following the passing of the qadi Jamal al-Din al-Raymi.",
+   "note": "The book says after 790. He held the post until he passed away, and often stayed in Makkah in those years."
   }
  ],
  "2013": [

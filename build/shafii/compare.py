@@ -1,5 +1,6 @@
 # puts the two separate reads side by side.   compare.py          -> source/shafii/read/agree.json and read/diff/dNN.txt, one file per judge
 #                                             compare.py wait 93  -> the same, leaving out the people of in/b093.txt onwards, who are still being read. Lines already judged are never given out again
+#                                             compare.py only 93  -> just those people, in new files after the ones already with the judges
 #                                             compare.py sofar    -> read/sofar.json, a page to look at before the judges are done
 #                                             compare.py settle   -> source/shafii/read/final.json, once the judges' answers are in read/verdict/dNN.json
 import json,re,sys,os,glob,collections
@@ -107,7 +108,8 @@ if __name__=='__main__':
         json.dump(AG,open(R+'agree.json','w',encoding='utf8'),ensure_ascii=False); os.makedirs(R+'diff',exist_ok=True); os.makedirs(R+'verdict',exist_ok=True)
         SRC=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(R+'in/b*.txt'))); T={int(m[1]):(m[2],m[3].strip()) for m in re.finditer(r'^--- \[(\d+)\] ([^\n]*)\n(.*?)(?=^---|^===|\Z)',SRC,re.M|re.S)}
         DONE={k for g in glob.glob(R+'verdict/d*.json') for k in json.load(open(g,encoding='utf8'))}; LAST=[int(re.search(r'd(\d+)',g)[1]) for g in glob.glob(R+'verdict/d*.json')]
-        WAIT={int(v) for g in glob.glob(R+'in/b*.txt') if sys.argv[1:2]==['wait'] and int(os.path.basename(g)[1:4])>=int(sys.argv[2]) for v in re.findall(r'^=== (\d+)',open(g,encoding='utf8').read(),re.M)}
+        HOW=sys.argv[1] if len(sys.argv)>2 else ''; LATE={int(v) for g in glob.glob(R+'in/b*.txt') if HOW and int(os.path.basename(g)[1:4])>=int(sys.argv[2]) for v in re.findall(r'^=== (\d+)',open(g,encoding='utf8').read(),re.M)}
+        if HOW=='only': LAST+=[int(os.path.basename(g)[1:-4]) for g in glob.glob(R+'diff/d*.txt')]
         cur='';w=0;f=max(LAST,default=0);first=f;ITEMS={}
         for g in glob.glob(R+'diff/d*.txt'):
             if int(os.path.basename(g)[1:-4])>f: os.remove(g)   # an earlier run's files, never judged
@@ -116,7 +118,7 @@ if __name__=='__main__':
             if cur: f+=1; open(R+f'diff/d{f:02d}.txt','w',encoding='utf8').write(cur); cur='';w=0
         for p,d in NO.items():
             for j,(x,k,c) in enumerate(d): ITEMS[f'{p}.{j+1}']=(x,k,c)
-            if p in WAIT or all(f'{p}.{j+1}' in DONE for j in range(len(d))): continue
+            if HOW and (p in LATE)==(HOW=='wait') or all(f'{p}.{j+1}' in DONE for j in range(len(d))): continue
             es=set(c['e'] for x,k,c in d) if all(k!='order' for x,k,c in d) else set(P[p])
             if any(k in('not',) for x,k,c in d): es=set(P[p])
             def part(e):   # the opening, and 45 words on each side of every quote in question; the whole entry where the question is who it is about

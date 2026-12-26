@@ -1,0 +1,49 @@
+NEW CITY KEYS
+None. The checker prints firuzabad, yazd and qalyub as new, but all three are already in the rules.
+
+SAME MAN
+Same man: none
+
+ENTRIES THAT STILL HOLD TWO MEN
+2000 (isnawi, under 397): opens with both sons, al-Muwaffaq Hibat Allah and al-Mu'ayyad 'Umar, then speaks of al-Muwaffaq only.
+6962 (isnawi, under 593): ends with a loose line about the two sons of al-Muwaffaq.
+6111 (mulaqqin, under 397): also gives the death years of his two sons, Abu Sahl Muhammad (456) and Abu 'Umar (452). Not recorded.
+6948 (isnawi, under 615): ends with a note on Abu al-Ma'ali ibn Shahfur, imam of Balkh, born near Isfarayin. Not recorded.
+2480 (isnawi, under 898): first line names both sons, 'Abd Allah and Ahmad. The rest is Ahmad.
+
+DOUBTFUL POINTS, b095
+381: 6931 repeats the text of 3462 word for word, under the chapter 441 to 450. Birth and death years are recorded under both numbers, but it is one book.
+381: Kathir prints his birth as 370, or 373, and later quotes him saying 390. The other books have 393. 390 is recorded as "other". The name of the man who heard it is cut out of the text.
+381: day of death differs: 21 Jumada al-Akhirah (739), 11 Jumada al-Akhirah (2478), 21 Jumada al-Ula (3462).
+381: 415 for entering Baghdad in most books, 418 in his own words in Kathir. Both are stays.
+381: the teacher in Basrah is printed al-Kharazi (192, 2478, 3462) and al-Jazari (6337). Al-Baydawi is Abu al-Faraj in 192 and Abu 'Abd Allah elsewhere.
+394: 760 and 3338 call him "al-Kashshi, then al-Shirazi". It is not clear which town is meant, Kish near Samarqand or a village near Jurjan, so only Shiraz is a home.
+394: the city of the year 353 is taken from al-Hakim saying "he came to us". Nishapur is not in that sentence.
+394, 494, 842: years in square brackets after the name (about 320, 433, 446 to 516) look like the editor's. Not used.
+397: "of the followers of Abu Ishaq al-Isfarayini and al-Ziyadi" (4201, 6111) is not recorded as fiqh.
+403: the text never names Baghdad as his city. It is taken from his office as caliph.
+403: year of death (529) and day (16 Dhu al-Qa'dah) stand in two places, so the day is quoted in q2.
+403: he was carried to Maragha and buried there, so there is no diedCity.
+434: age 93 in 414 gives 321 (3373, 4895). The stated year is 322.
+464: Ibn al-Mulaqqin prints al-Karkh for al-Karaj (4215, 6971). He quotes al-Khatib, whom the others quote with al-Karaj. Only Karaj is recorded.
+494: Ibn Lal is recorded as fiqh teacher from "akhadha 'an". The word fiqh itself is not used of him.
+593: no place at all in the three entries, only the nisbah of his father.
+621: 6990 repeats the start of 3463, under the chapter 441 to 450.
+627: 4970 calls him Abu al-Qasim, the others Abu al-Fadl. Baghdad is taken from Jami' al-Qasr.
+
+DOUBTFUL POINTS, b096
+654: 3490 calls him Abu 'Umar, a companion of Abu Hamid and the father of Abu al-Qasim Mansur. 182 and 732 say he is the son of Mansur, and that Mansur was the companion of Abu Hamid. No fiqh teacher recorded.
+680: 1886 places him in Nishapur when Shaykh al-Islam visited him. The other books speak only of Herat. Recorded under seen.
+842: 8 Rajab in 1349, 6 Rajab in 2191 and 3576.
+853: Subki adds that al-Dhahabi's history calls him a Hanafi.
+893: the stay in Makkah from 478 is worked out from "more than fifty years" before 528. 3621 says he went back and forth to Baghdad.
+895: his entry has no nisbah and no father's name. Both come from the entries under 898.
+927: no year of death in any book. 531, given in 2327 and 4303 for his father, is the year of his son 'Abd al-Karim (929) according to Subki.
+929: 5120 leaves Shurayh out of the lineage. Subki (1267) says this is a mistake in Ibn Batish's book. Kept as the same man.
+929: the year in Marw is "twenty-odd", recorded as about 520.
+1043: Alexandria in 546 is worked out from the year his father passed away.
+1044: the reading of the name Muthawir ibn Fazkuh is uncertain. Yazd is by nisbah only.
+1085: Shash is by nisbah only. He took fiqh from Abu Ishaq (d. 476) and passed away in 550, a long gap, but both books say 550.
+1086: 1360 says he took fiqh without a teacher, 6432 names Sultan al-Maqdisi and gives both reports.
+1327: born 513 or 514. 514 also follows from his age in 6470.
+1328: Egypt is recorded as cairo, no year given.

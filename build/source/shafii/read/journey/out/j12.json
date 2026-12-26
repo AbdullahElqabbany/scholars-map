@@ -1,0 +1,577 @@
+[
+ {
+  "p": 1235,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 524,
+    "to": 524,
+    "e": 1060,
+    "q": "وهبة الله بن الحصين وفاطمة الجوزدانية وأبي العز بن كادش وخلق كثير ببلده وببغداد وهمذان",
+    "say": "Abu Musa al-Madini travels to Baghdad to hear hadith from Ibn al-Husayn.",
+    "en": "And [he heard] Hibat Allah ibn al-Husayn, Fatimah al-Jawzdaniyyah, Abu al-'Izz ibn Kadish and many others, in his own city, in Baghdad and in Hamadhan.",
+    "note": "No book gives the year. Ibn al-Husayn, a teacher of Baghdad, passed away in 525, when Abu Musa was twenty-four, so the map puts the visit just before."
+   }
+  ],
+  "leave": {
+   "hamadhan": "only heard there, no order"
+  }
+ },
+ {
+  "p": 1236,
+  "stays": [
+   {
+    "city": "jazirat-ibn-umar",
+    "from": 505,
+    "to": 525,
+    "e": 3796,
+    "q": "تفقه على الأستاذ أبي القاسم البزري بالجزيرة، وببغداد على عبد الله بن أبي بكر الشاشي",
+    "say": "Abu Shuja' ibn Munajjih studies in Jazirat Ibn 'Umar, the first city the books name.",
+    "en": "He studied fiqh with the master Abu al-Qasim al-Bazri in al-Jazirah, and in Baghdad with 'Abd Allah ibn Abi Bakr al-Shashi.",
+    "note": "No book names his birthplace, so the map begins in the first city where he studied. The order is from the books, the years are estimates."
+   },
+   {
+    "city": "baghdad",
+    "from": 526,
+    "to": 530,
+    "e": 3796,
+    "q": "وببغداد على عبد الله بن أبي بكر الشاشي، وسمع من قاضي المرستان",
+    "say": "Abu Shuja' ibn Munajjih studies fiqh in Baghdad with 'Abd Allah al-Shashi.",
+    "en": "And in Baghdad [he studied fiqh] with 'Abd Allah ibn Abi Bakr al-Shashi, and he heard [hadith] from Qadi al-Maristan.",
+    "note": "The books give the order, not the years. 'Abd Allah al-Shashi passed away in 528."
+   },
+   {
+    "city": "damascus",
+    "from": 531,
+    "to": 531,
+    "e": 2516,
+    "q": "وقدم دمشق، وتولى قضاء بعلبك، ثم عاد إلى بغداد",
+    "say": "Abu Shuja' ibn Munajjih comes to Damascus.",
+    "en": "He came to Damascus and was appointed judge of Baalbek. Then he returned to Baghdad.",
+    "note": "The books put Damascus between his study in Baghdad and his post in Baalbek. They give no years."
+   },
+   {
+    "city": "balabakk",
+    "from": 532,
+    "to": 536,
+    "e": 3796,
+    "q": "ثم قدم دمشق، وتولى قضاء بعلبك، ثم عاد إلى بغداد",
+    "say": "Abu Shuja' ibn Munajjih is judge in Baalbek.",
+    "en": "Then he came to Damascus and was appointed judge of Baalbek. Then he returned to Baghdad.",
+    "note": "The books give the order and no length. The map gives the post five years."
+   },
+   {
+    "city": "baghdad",
+    "from": 537,
+    "to": 581,
+    "e": 2516,
+    "q": "ثم عاد إلى بغداد، وتوفي بها في ثامن عشر شهر ربيع الأول سنة إحدى وثمانين وخمسمائة",
+    "say": "Abu Shuja' ibn Munajjih returns to Baghdad and stays for the rest of his life.",
+    "en": "Then he returned to Baghdad, and he passed away there on the eighteenth of Rabi' al-Awwal in the year 581.",
+    "note": "The books do not date the return. The map counts it from his post in Baalbek."
+   }
+  ],
+  "leave": {
+   "wasit": "short visit to preach, no order"
+  }
+ },
+ {
+  "p": 1244,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 564,
+    "to": 570,
+    "e": 1095,
+    "q": "قدم بغداد عند بلوغه واستوطنها وتفقه بها على مذهب الشافعي",
+    "say": "Abu Bakr al-Hazimi comes to Baghdad as a youth and studies fiqh there.",
+    "en": "He came to Baghdad when he reached maturity and made it his home, and he studied fiqh there in the school of al-Shafi'i.",
+    "note": "Ibn al-Dubaythi, who heard from him, says he came on reaching maturity. He was born in 548 or 549, so the map puts it about 564."
+   },
+   {
+    "city": "isfahan",
+    "from": 571,
+    "to": 573,
+    "e": 184,
+    "q": "وبلغني أنه تردد إلى أصبهان بسببه",
+    "q2": "روى عن أبي موسى الحافظ",
+    "say": "Abu Bakr al-Hazimi goes to Isfahan to trace the hadith of al-Muhadhdhab.",
+    "en": "It has reached me that he went back and forth to Isfahan on account of it.",
+    "note": "Ibn al-Salah speaks of repeated visits and gives no year. His teacher there, Abu Musa al-Madini, passed away in 581. The map shows the visits as one stay."
+   },
+   {
+    "city": "baghdad",
+    "from": 574,
+    "to": 584,
+    "e": 2174,
+    "q": "واستوطن الجانب الغربي من بغداد بعد توغله في الرحلة",
+    "say": "Abu Bakr al-Hazimi settles in Baghdad after his long travels.",
+    "en": "He made the west side of Baghdad his home after going far in his travels.",
+    "note": "The books put this after his travels and give no year. He passed away in Baghdad in 584."
+   }
+  ],
+  "leave": {
+   "mosul": "only heard there, no order",
+   "wasit": "heard and dictated hadith there, no order",
+   "basrah": "only heard there, no order",
+   "bukhara": "only heard there, no order",
+   "harran": "only heard there, no order",
+   "kufah": "only heard there, no order"
+  }
+ },
+ {
+  "p": 1245,
+  "stays": [],
+  "leave": {
+   "baghdad": "only listed, no order",
+   "isfahan": "only listed, no order",
+   "region:khurasan": "only listed, no order",
+   "kufah": "only listed, no order",
+   "mosul": "only listed, no order",
+   "alexandria": "only listed, no order"
+  }
+ },
+ {
+  "p": 1246,
+  "stays": [
+   {
+    "city": "wasit",
+    "from": 514,
+    "to": 516,
+    "e": 2615,
+    "q": "ثم توجه إلى واسط فأخذ عن الفارقي الآتي ذكره، وبرع عليه، ثم رحل إلى بغداد",
+    "say": "Ibn Abi 'Asrun studies fiqh in Wasit with Abu 'Ali al-Fariqi.",
+    "en": "Then he set out for Wasit and learned from al-Fariqi, who will be mentioned, and excelled under him. Then he travelled to Baghdad.",
+    "note": "Al-Isnawi puts Wasit after his first study in Mosul and before Baghdad. The map counts back from his return to Mosul in 523."
+   },
+   {
+    "city": "baghdad",
+    "from": 517,
+    "to": 522,
+    "e": 2615,
+    "q": "ثم رحل إلى بغداد فعلق عن أسعد الميهني، وقرأ الأصول على ابن برهان",
+    "say": "Ibn Abi 'Asrun studies in Baghdad with As'ad al-Mihani and Ibn Barhan.",
+    "en": "Then he travelled to Baghdad and wrote down lessons from As'ad al-Mihani, and he read usul with Ibn Barhan.",
+    "note": "As'ad came back to teach in Baghdad in 517 and Ibn Barhan passed away in 518. He was teaching in Mosul again by 523."
+   },
+   {
+    "city": "sinjar",
+    "from": 540,
+    "to": 544,
+    "e": 1218,
+    "q": "ثم أقام بسنجار مدة ودخل حلب في سنة خمس وأربعين",
+    "say": "Ibn Abi 'Asrun lives in Sinjar for a time.",
+    "en": "Then he stayed in Sinjar for a time, and he entered Aleppo in the year [5]45.",
+    "note": "The books put Sinjar after Mosul, where he taught in 523, and before Aleppo in 545. The length is not given, so the map counts back from Aleppo."
+   },
+   {
+    "city": "damascus",
+    "from": 550,
+    "to": 553,
+    "e": 1218,
+    "q": "فلما انتقل إلى دمشق سنة تسع وأربعين استصحبه معه ودرس بالغزالية وولى نظر الأوقاف ثم ارتحل إلى حلب",
+    "say": "Ibn Abi 'Asrun teaches at al-Ghazzaliyyah in Damascus.",
+    "en": "When [Nur al-Din] moved to Damascus in the year [5]49 he took him along with him, and he taught at al-Ghazzaliyyah and was put in charge of the endowments. Then he left for Aleppo.",
+    "note": "He came in 549. The books do not say when he left for Aleppo, so the length is an estimate."
+   },
+   {
+    "city": "aleppo",
+    "from": 554,
+    "to": 558,
+    "e": 1218,
+    "q": "ثم ارتحل إلى حلب ثم ولى قضاء سنجار وحران وديار ربيعة",
+    "say": "Ibn Abi 'Asrun goes back to Aleppo.",
+    "en": "Then he left for Aleppo. Then he was appointed judge of Sinjar, Harran and Diyar Rabi'ah.",
+    "note": "The books put this between Damascus in 549 and his return there in 570. The map divides the years between the cities."
+   },
+   {
+    "city": "sinjar",
+    "from": 559,
+    "to": 564,
+    "e": 1218,
+    "q": "ثم ولى قضاء سنجار وحران وديار ربيعة وتفقه عليه هناك خلائق",
+    "say": "Ibn Abi 'Asrun is judge of Sinjar and its region, and many study with him.",
+    "en": "Then he was appointed judge of Sinjar, Harran and Diyar Rabi'ah, and a great many people studied fiqh with him there.",
+    "note": "The books name the posts together, before his return to Damascus in 570. The map divides the years."
+   },
+   {
+    "city": "harran",
+    "from": 565,
+    "to": 569,
+    "e": 1218,
+    "q": "ثم ولى قضاء سنجار وحران وديار ربيعة وتفقه عليه هناك خلائق ثم عاد إلى دمشق في سنة سبعين",
+    "say": "Ibn Abi 'Asrun is judge of Harran.",
+    "en": "Then he was appointed judge of Sinjar, Harran and Diyar Rabi'ah, and a great many people studied fiqh with him there. Then he returned to Damascus in the year [5]70.",
+    "note": "The books name the posts together, before his return to Damascus in 570. The map divides the years."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1250,
+  "stays": [
+   {
+    "city": "jazirat-ibn-umar",
+    "from": 545,
+    "to": 549,
+    "e": 1339,
+    "q": "تفقه بالجزيرة على الإمام أبي القاسم بن البزري ثم انتقل لحلب",
+    "say": "Diya' al-Din 'Isa al-Hakkari studies fiqh in Jazirat Ibn 'Umar with Ibn al-Bazri.",
+    "en": "He studied fiqh in al-Jazirah with Imam Abu al-Qasim ibn al-Bazri. Then he moved to Aleppo.",
+    "note": "The books put this first and give no year. Ibn al-Bazri passed away in 560, and he went to Egypt in 564."
+   },
+   {
+    "city": "fustat",
+    "from": 564,
+    "to": 584,
+    "e": 1339,
+    "q": "وصار إمامه في الصلوات وتوجه معه إلى مصر",
+    "say": "Diya' al-Din 'Isa al-Hakkari goes to Egypt with Asad al-Din Shirkuh as his imam.",
+    "en": "He became his imam in the prayers and set out with him to Egypt.",
+    "note": "Shirkuh became vizier in Egypt in 564. The books name no other home for him before the siege of Acre in 585, so the map keeps him in Egypt until then."
+   }
+  ],
+  "leave": {
+   "caesarea": "only narrated there, no order"
+  }
+ },
+ {
+  "p": 1253,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 540,
+    "to": 541,
+    "e": 3777,
+    "q": "وسمع بدمشق من أبي المظفر الفلكي وأبي الحسن علي بن سليمان المرادي",
+    "say": "Ibn Rawahah al-Hamawi hears hadith in Damascus.",
+    "en": "He heard hadith in Damascus from Abu al-Muzaffar al-Falaki and Abu al-Hasan 'Ali ibn Sulayman al-Muradi.",
+    "note": "No year is given. His teacher al-Muradi came to Damascus after 540 and soon left it to teach in Hamah, so the map puts it there."
+   },
+   {
+    "city": "alexandria",
+    "from": 573,
+    "to": 575,
+    "e": 3777,
+    "q": "فخرج ومعه ابنه عز الدين عبد الله، فدخل إسكندرية، وأسمعه من السلفي الكبير",
+    "say": "Ibn Rawahah al-Hamawi comes to Alexandria with his son to hear al-Silafi.",
+    "en": "So he left, and with him was his son 'Izz al-Din 'Abd Allah, and he entered Alexandria and had him hear [hadith] from the great al-Silafi.",
+    "note": "Ibn Kathir puts this after the Franks had held him captive for a time, and gives no year. Al-Silafi passed away in 576, so the map counts back from there."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1260,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 559,
+    "to": 566,
+    "e": 1194,
+    "q": "وجاور بمكة لماوقعت فتنة ابن مهدي باليمن",
+    "q2": "تفقه بأبيه وخلفه في حلقته",
+    "say": "Tahir ibn Yahya al-'Imrani lives beside the Sanctuary in Makkah during the turmoil in Yemen.",
+    "en": "He lived beside the Sanctuary in Makkah when the turmoil of Ibn Mahdi took place in Yemen.",
+    "note": "Al-Subki puts this after he took over his father's circle and before his post in 567. His father passed away in 558."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1284,
+  "stays": [],
+  "leave": {
+   "hamah": "only narrated there, no order",
+   "jerusalem": "only narrated there, no order",
+   "alexandria": "only narrated there, no order"
+  }
+ },
+ {
+  "p": 1288,
+  "stays": [
+   {
+    "city": "nishapur",
+    "from": 546,
+    "to": 548,
+    "e": 1103,
+    "q": "درس الفقه بنيسابور على محمد بن يحيى ثم قدم بغداد واستوطنها",
+    "say": "Fakhr al-Din al-Nuqani studies fiqh in Nishapur with Muhammad ibn Yahya.",
+    "en": "He studied fiqh in Nishapur with Muhammad ibn Yahya. Then he came to Baghdad and made it his home.",
+    "note": "Al-Subki gives the order, not the years. Muhammad ibn Yahya passed away about 549, so the map counts back from there."
+   },
+   {
+    "city": "baghdad",
+    "from": 549,
+    "to": 591,
+    "e": 1103,
+    "q": "ثم قدم بغداد واستوطنها ودرس بالمدرسة القيصرية بها مدة",
+    "say": "Fakhr al-Din al-Nuqani settles in Baghdad and teaches there.",
+    "en": "Then he came to Baghdad and made it his home, and he taught at the Qaysariyyah madrasah there for a time.",
+    "note": "No book gives the year he came. It follows his study in Nishapur, so the map moves him when his teacher there had passed away."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1290,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 537,
+    "to": 547,
+    "e": 2054,
+    "q": "تفقه بالنظامية على ابن الرزاز وعلى غيره، وأعاد في شبيبته لأبي النجيب السهروردي، ثم سار إلى دمشق",
+    "say": "Al-Mujir al-Baghdadi studies at the Nizamiyyah in Baghdad and becomes a teaching assistant there.",
+    "en": "He studied fiqh at the Nizamiyyah [of Baghdad] with Ibn al-Razzaz and others, and in his youth he was teaching assistant to Abu al-Najib al-Suhrawardi. Then he went to Damascus.",
+    "note": "No year is given. Ibn al-Razzaz passed away in 539, and Abu al-Najib taught at the Nizamiyyah from 545 to 547."
+   },
+   {
+    "city": "damascus",
+    "from": 548,
+    "to": 552,
+    "e": 1365,
+    "q": "ثم سافر إلى الشام وأقام بدمشق مدة يدرس في عدة مواضع ثم عاد إلى بغداد",
+    "say": "Al-Mujir al-Baghdadi teaches in Damascus.",
+    "en": "Then he travelled to Sham and stayed in Damascus for a time, teaching in several places. Then he returned to Baghdad.",
+    "note": "Al-Subki puts this after his work under Abu al-Najib, who taught at the Nizamiyyah until 547. The length is an estimate."
+   },
+   {
+    "city": "baghdad",
+    "from": 553,
+    "to": 573,
+    "e": 1365,
+    "q": "ثم عاد إلى بغداد وخرج إلى بلاد فارس ونزل شيراز فأقام بها مدة يدرس بها سنين",
+    "say": "Al-Mujir al-Baghdadi returns to Baghdad before he leaves for Shiraz.",
+    "en": "Then he returned to Baghdad, and he went out to the land of Fars and settled in Shiraz, and stayed there for a time, teaching there for years.",
+    "note": "Al-Subki puts Baghdad between Damascus and Shiraz and gives no years. He left Shiraz for Wasit in 587."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1292,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 574,
+    "to": 576,
+    "e": 3819,
+    "q": "تفقه ببغداد على أبي القاسم يحيى بن فضلان، وسمع من ذاكر بن كامل",
+    "say": "Abu 'Amr al-Qalanisi studies fiqh in Baghdad with Yahya ibn Fadlan.",
+    "en": "He studied fiqh in Baghdad with Abu al-Qasim Yahya ibn Fadlan, and heard hadith from Dhakir ibn Kamil.",
+    "note": "No year is given. Ibn Kathir names Baghdad first, then Isfahan, whose teacher passed away in 581, so the map counts back from there."
+   },
+   {
+    "city": "isfahan",
+    "from": 577,
+    "to": 579,
+    "e": 3819,
+    "q": "ورحل إلى أصبهان، فسمع من أبي موسى المديني، وطائفة، وبدمشق من العلامة أبي سعد بن أبي عصرون وجماعة",
+    "say": "Abu 'Amr al-Qalanisi travels to Isfahan and hears hadith from Abu Musa al-Madini.",
+    "en": "He travelled to Isfahan and heard hadith from Abu Musa al-Madini and a number of others, and in Damascus from the great scholar Abu Sa'd ibn Abi 'Asrun and a group.",
+    "note": "No year is given. Abu Musa al-Madini passed away in 581, so the map puts it just before."
+   },
+   {
+    "city": "damascus",
+    "from": 580,
+    "to": 582,
+    "e": 3819,
+    "q": "وبدمشق من العلامة أبي سعد بن أبي عصرون وجماعة",
+    "say": "Abu 'Amr al-Qalanisi hears hadith in Damascus from Ibn Abi 'Asrun.",
+    "en": "And in Damascus [he heard] from the great scholar Abu Sa'd ibn Abi 'Asrun and a group.",
+    "note": "Ibn Kathir names Damascus after Isfahan. Ibn Abi 'Asrun lived in Damascus from 570 and passed away in 585."
+   }
+  ],
+  "leave": {
+   "cairo": "only narrated there, no order"
+  }
+ },
+ {
+  "p": 1298,
+  "stays": [
+   {
+    "city": "nishapur",
+    "from": 533,
+    "to": 536,
+    "e": 1383,
+    "q": "وبنيسابور علي محمد بن يحيى",
+    "say": "Mansur al-Tabari studies fiqh in Nishapur with Muhammad ibn Yahya.",
+    "en": "And in Nishapur [he studied fiqh] with Muhammad ibn Yahya.",
+    "note": "The books put Nishapur after Marw and give no year. He also heard Zahir ibn Tahir, a teacher of Nishapur who passed away in 533."
+   },
+   {
+    "city": "baghdad",
+    "from": 537,
+    "to": 539,
+    "e": 3836,
+    "q": "حدث ببغداد ثم سكن الموصل يحدث ويدرس ثم انتقل إلى دمشق",
+    "say": "Mansur al-Tabari teaches hadith in Baghdad.",
+    "en": "He taught hadith in Baghdad. Then he lived in Mosul, narrating and teaching, and then he moved to Damascus.",
+    "note": "Ibn al-Najjar gives the order, Baghdad, Mosul, Damascus, and no years. The map puts Baghdad after his study in Nishapur."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1302,
+  "stays": [
+   {
+    "city": "alexandria",
+    "from": 574,
+    "to": 574,
+    "e": 3820,
+    "q": "وسمع الحديث من أبي طاهر السلفي، وأبي طاهر بن عوف، وعبد الله بن بري بثغر الإسكندرية",
+    "say": "Al-Malik al-'Aziz 'Uthman hears hadith from al-Silafi in Alexandria as a child.",
+    "en": "He heard hadith from Abu Tahir al-Silafi, Abu Tahir ibn 'Awf and 'Abd Allah ibn Barri in the port of Alexandria.",
+    "note": "No year is given. He was born in 567 and al-Silafi passed away in 576, so it falls near the end of those years."
+   },
+   {
+    "city": "damascus",
+    "from": 592,
+    "to": 592,
+    "e": 3820,
+    "q": "وقدم دمشق، فأخذها وخطب بها، وبنى بها المدرسة العزيزية الشافعية",
+    "say": "Al-Malik al-'Aziz 'Uthman comes to Damascus and builds the 'Aziziyyah madrasah.",
+    "en": "He came to Damascus and took it, and the Friday sermon was given in his name there, and he built there the 'Aziziyyah madrasah for the Shafi'is.",
+    "note": "Ibn Kathir gives no year. He ruled after his father, who passed away in 589, until 595, so the map takes the middle."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1308,
+  "stays": [],
+  "leave": {
+   "damascus": "only narrated there, no order"
+  }
+ },
+ {
+  "p": 1312,
+  "stays": [
+   {
+    "city": "alexandria",
+    "from": 547,
+    "to": 556,
+    "e": 3817,
+    "q": "وأقام بالإسكندرية مدة وتعلم هذه الصناعة التي فاق فيها على أقرانه",
+    "q2": "وانتقل إلى ديوان الإنشاء في الدولة الفاطمية، بإشارة الملك العادل",
+    "say": "Al-Qadi al-Fadil lives in Alexandria for a time and learns the art of letters.",
+    "en": "He stayed in Alexandria for a time and learned this craft, in which he surpassed his peers.",
+    "note": "Al-Isnawi has him going there after his father passed away in 546. He left for the chancery in Cairo at the word of al-'Adil ibn al-Salih, who became vizier in 556."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1317,
+  "stays": [],
+  "leave": {
+   "baghdad": "deputy judge there before teaching in Mosul, but no year, and several judges had the name al-Shahrazuri"
+  }
+ },
+ {
+  "p": 1344,
+  "stays": [
+   {
+    "city": "alexandria",
+    "from": 562,
+    "to": 563,
+    "e": 1508,
+    "q": "ورحل فسمع من السلفي بالإسكندرية ومن الحافظ أبي القاسم وجماعة بدمشق",
+    "say": "Jami' ibn Baqi leaves al-Andalus and hears hadith from al-Silafi in Alexandria.",
+    "en": "He travelled and heard hadith from al-Silafi in Alexandria, and from the hadith master Abu al-Qasim and a group in Damascus.",
+    "note": "No year is given. Al-Subki names Alexandria before Damascus, where his teacher Ibn 'Asakir passed away in 571."
+   },
+   {
+    "city": "damascus",
+    "from": 564,
+    "to": 565,
+    "e": 1508,
+    "q": "ومن الحافظ أبي القاسم وجماعة بدمشق",
+    "say": "Jami' ibn Baqi hears hadith in Damascus from Ibn 'Asakir.",
+    "en": "And from the hadith master Abu al-Qasim [Ibn 'Asakir] and a group in Damascus.",
+    "note": "No year is given. Ibn 'Asakir passed away in 571. The map puts this before his post as judge of Ikhmim."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1352,
+  "stays": [],
+  "leave": {
+   "baghdad": "only narrated there, no order",
+   "cairo": "only narrated there, no order"
+  }
+ },
+ {
+  "p": 1364,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 545,
+    "to": 545,
+    "e": 6505,
+    "q": "ثم ارتحل إلى بغداد فتفقه بالنظامية على مدرسها أبي النجيب السهروردي",
+    "say": "Yahya ibn al-Rabi' studies fiqh at the Nizamiyyah in Baghdad with Abu al-Najib.",
+    "en": "Then he travelled to Baghdad and studied fiqh at the Nizamiyyah with its teacher, Abu al-Najib al-Suhrawardi.",
+    "note": "The books put Baghdad before Nishapur. Abu al-Najib began to teach at the Nizamiyyah in 545."
+   },
+   {
+    "city": "nishapur",
+    "from": 546,
+    "to": 548,
+    "e": 1669,
+    "q": "ثم رحل إلى نيسابور فتفقه على الإمام محمد بن يحيى صاحب الغزالي ومكث عنده أكثر من سنتين",
+    "say": "Yahya ibn al-Rabi' studies in Nishapur with Muhammad ibn Yahya for over two years.",
+    "en": "Then he travelled to Nishapur and studied fiqh with Imam Muhammad ibn Yahya, the student of al-Ghazali, and he stayed with him for more than two years.",
+    "note": "The books give the order and the length. Abu al-Najib began teaching in Baghdad in 545 and Muhammad ibn Yahya passed away about 549, so the years are close."
+   },
+   {
+    "city": "ghazna",
+    "from": 599,
+    "to": 602,
+    "e": 1669,
+    "q": "وبغزنة لما توجه إليها رسولا من الديوان العزيز",
+    "q2": "فإنه عاد من عند السلطان المذكور إلى بغداد في سنة ثلاث وستمائة",
+    "say": "Yahya ibn al-Rabi' is in Ghaznah as the caliph's envoy.",
+    "en": "And in Ghaznah, when he went there as envoy from the caliph's court.",
+    "note": "He was sent out in 598. Al-Subki says he came back to Baghdad in 603, so the map keeps him there until then."
+   }
+  ],
+  "leave": {
+   "herat": "narrated there on the way to or from Ghaznah, which of the two is not said"
+  }
+ },
+ {
+  "p": 1365,
+  "stays": [],
+  "leave": {
+   "makkah": "stayed there many times, no order given"
+  }
+ },
+ {
+  "p": 1373,
+  "stays": [],
+  "leave": {
+   "wasit": "only narrated there, no order"
+  }
+ },
+ {
+  "p": 1381,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 596,
+    "to": 596,
+    "e": 1652,
+    "q": "وتوجه إلى مكة ، فأشيعت وفاته وأخذت المدرسة فعاد ولم يتفق عوده إليها",
+    "q2": "وحدث بمكة ومصر",
+    "say": "Al-Muqtarah goes from Alexandria to Makkah and teaches hadith there.",
+    "en": "He set out for Makkah, and word spread that he had passed away, and the madrasah was given to another. So he came back, but it did not come about that he returned to it.",
+    "note": "Al-Subki puts Makkah after his teaching in Alexandria and before his years in Cairo. The year is an estimate."
+   }
+  ],
+  "leave": {}
+ }
+]

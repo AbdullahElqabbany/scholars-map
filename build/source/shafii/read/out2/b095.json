@@ -97,7 +97,7 @@
  "stays":[
   {"city":"baghdad","from":413,"sure":true,"say":"Abu Zur'ah comes to Baghdad on his way to Hajj and teaches hadith.","en":"He came to us in Baghdad as a pilgrim and taught hadith there, and we wrote from him in the year 413","e":274,"q":"قدم علينا بغداد حاجا وحدث بها ، فكتبنا عنه في سنة ثلاث عشرة وأربع مئة"},
   {"city":"karaj","from":421,"sure":true,"say":"Al-Khatib meets Abu Zur'ah in al-Karaj and writes hadith from him.","en":"I also met him in al-Karaj in the year [4]21 and wrote from him there","e":274,"q":"ولقيته أيضا بالكرج في سنة إحدى وعشرين فكتبت عنه هناك"}]},
-{"p":493,"name":"Ibn Barri","ar":"ابن بري","full":"'Abd Allah ibn Barri ibn 'Abd al-Jabbar al-Maqdisi","about":"Master of Arabic grammar and language, author of notes on al-Sihah",
+{"p":493,"name":"Ibn Barri","ar":"ابن بري","full":"'Abd Allah ibn Barri ibn 'Abd al-Jabbar","about":"Master of Arabic grammar and language, author of notes on al-Sihah",
  "born":[
   {"y":499,"by":"Ibn Barri","month":7,"day":5,"e":288,"q":"أن مولدي كان في رجب لخمس ليال مضت منه سنة تسع وتسعين وأربع مئة"},
   {"y":499,"month":7,"e":1201,"q":"ولد في رجب سنة تسع وتسعين وأربعمائة"},
@@ -116,7 +116,7 @@
  "homes":[
   {"city":"fustat","e":2050,"q":"المصري المولد والدار والوفاة"},
   {"city":"cairo","e":1201,"q":"نزيل القاهرة"}]},
-{"p":494,"name":"Ibn 'Abdan","ar":"ابن عبدان","full":"'Abd Allah ibn 'Abdan ibn Muhammad ibn 'Abdan","about":"Scholar and mufti of Hamadhan, author of Shara'it al-Ahkam",
+{"p":494,"name":"Ibn 'Abdan","ar":"ابن عبدان","full":"'Abd Allah ibn 'Abdan ibn Muhammad al-Hamadhani","about":"Scholar and mufti of Hamadhan, author of Shara'it al-Ahkam",
  "died":[
   {"y":433,"month":2,"e":6956,"q":"مات ابن عبدان في صفر سنة ثلاث وثلاثين وأربع مئة"},
   {"y":433,"month":2,"e":814,"q":"مات ابن عبدان في صفر سنة ثلاث وثلاثين وأربعمائة"},

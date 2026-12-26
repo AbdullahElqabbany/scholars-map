@@ -11,3 +11,8 @@ build/source/shafii/read/*
 !build/source/shafii/read/SECOND.md
 build/source/shafii/read/out/pilot.json
 __pycache__/
+!build/source/shafii/read/verdict/
+!build/source/shafii/read/doubles.json
+!build/source/shafii/read/journey/
+build/source/shafii/read/journey/*
+!build/source/shafii/read/journey/out/

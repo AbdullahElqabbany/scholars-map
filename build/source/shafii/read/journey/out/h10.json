@@ -1,0 +1,757 @@
+[
+ {
+  "p": 1142,
+  "stays": [
+   {
+    "city": "manbij",
+    "from": 613,
+    "to": 616,
+    "q": "ولي مشيخة دار الحديث بمنبج ثم تركها وسكن حلب فولى مشيخة دار الحديث الشدادية",
+    "say": "Al-Sarifini heads the house of hadith in Manbij.",
+    "en": "He was made shaykh of the house of hadith in Manbij, then he left it and lived in Aleppo, and was made shaykh of the Shaddadiyyah house of hadith.",
+    "note": "The book puts Manbij just before Aleppo and gives no years. The length is an estimate.",
+    "e": 1142
+   }
+  ],
+  "leave": {
+   "isfahan": "only listed with Khurasan, Sham and the Jazirah"
+  }
+ },
+ {
+  "p": 1144,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 605,
+    "to": 606,
+    "q": "وبدمشق من عمر بن طبرزد ومحمد بن الرتف والتاج الكندي وطبقتهم",
+    "say": "Al-Mundhiri hears hadith in Damascus from Ibn Tabarzad and al-Kindi.",
+    "en": "And in Damascus from 'Umar ibn Tabarzad, Muhammad ibn al-Ratif, al-Taj al-Kindi and their generation.",
+    "note": "The book gives no year. Other books put the passing of Ibn Tabarzad in 607, when al-Mundhiri was twenty-six.",
+    "e": 1144
+   }
+  ],
+  "leave": {
+   "madinah": "one teacher, no order",
+   "harran": "only listed",
+   "alexandria": "only listed",
+   "ruha": "only listed",
+   "jerusalem": "only listed"
+  }
+ },
+ {
+  "p": 1145,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 585,
+    "to": 598,
+    "q": "وكان والده مرخما ببعلبك ثم بدمشق فمات ونشأ الفقيه يتيما بالكشك مع والدته",
+    "say": "Al-Yunini grows up an orphan with his mother and studies in Damascus.",
+    "en": "His father was a marble worker in Baalbek, then in Damascus, and he passed away. The faqih grew up an orphan in al-Kushk with his mother.",
+    "note": "The book gives no years. It says he read to Barakat ibn Ibrahim in Damascus, whose passing other books put in 598.",
+    "q2": "قرأت على بركات بن إبراهيم بدمشق",
+    "e": 1145
+   },
+   {
+    "city": "damascus",
+    "from": 655,
+    "to": 655,
+    "q": "وقدم في أواخر عمره دمشق فخرج الملك الناصر يوسف إلى زيارته بزاوية الفرنثى وتأدب معه",
+    "say": "Al-Yunini comes to Damascus late in life, and the ruler goes out to visit him.",
+    "en": "Late in his life he came to Damascus, and al-Malik al-Nasir Yusuf went out to visit him at the zawiyah of al-Faranthi and showed him great respect.",
+    "note": "The book says 'late in his life' and gives no year. Other books give the rule of al-Nasir Yusuf in Damascus as 648 to 658.",
+    "e": 1145
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1146,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 611,
+    "to": 612,
+    "q": "وبدمشق الكندي بن الحرستاني وعدة",
+    "say": "Rashid al-Din al-'Attar hears hadith in Damascus.",
+    "en": "And in Damascus al-Kindi, Ibn al-Harastani and a number of others.",
+    "note": "The book gives no year. Al-Kindi passed away in 613, when Rashid al-Din was twenty-nine.",
+    "e": 1146
+   }
+  ],
+  "leave": {
+   "makkah": "only listed",
+   "madinah": "only listed",
+   "alexandria": "only listed"
+  }
+ },
+ {
+  "p": 1147,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 580,
+    "to": 581,
+    "q": "وسمع بمكة قديما من جده لأمه أبي حفص الميانشى",
+    "say": "Sadr al-Din al-Bakri hears hadith in Makkah as a child from his grandfather.",
+    "en": "He heard in Makkah long ago from his mother's father, Abu Hafs al-Mayanishi.",
+    "note": "The book gives no year. Abu Hafs passed away in 581, when Sadr al-Din was seven.",
+    "e": 1147
+   },
+   {
+    "city": "isfahan",
+    "from": 608,
+    "to": 609,
+    "q": "وبأصبهان من أبي الفتوح محمد بن الجنيد وعين الشمس الثقفية وحفصة بنت حمكا",
+    "say": "Sadr al-Din al-Bakri hears hadith in Isfahan.",
+    "en": "And in Isfahan from Abu al-Futuh Muhammad ibn al-Junayd, 'Ayn al-Shams al-Thaqafiyyah and Hafsah bint Hamka.",
+    "note": "The book names Isfahan after his studies in Damascus and gives no year. 'Ayn al-Shams passed away in 610.",
+    "e": 1147
+   },
+   {
+    "city": "baghdad",
+    "from": 610,
+    "to": 610,
+    "q": "وببغداد من عبد العزيز بن الأخضر",
+    "say": "Sadr al-Din al-Bakri hears from Ibn al-Akhdar in Baghdad.",
+    "en": "And in Baghdad from 'Abd al-'Aziz ibn al-Akhdar.",
+    "note": "The book names Baghdad after Isfahan. Ibn al-Akhdar passed away in 611.",
+    "e": 1147
+   }
+  ],
+  "leave": {
+   "nishapur": "listed, before 615, no closer order",
+   "herat": "listed, no closer order",
+   "marw": "listed, no closer order",
+   "mosul": "only listed",
+   "hamadhan": "only listed",
+   "irbil": "only listed"
+  }
+ },
+ {
+  "p": 1148,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 622,
+    "to": 623,
+    "q": "وببغداد من الفتح بن عبد السلام وعلي بن نورندان وأبي علي الجواليقي",
+    "say": "Sayf al-Din ibn al-Majd journeys to Baghdad to hear hadith.",
+    "en": "And in Baghdad from al-Fath ibn 'Abd al-Salam, 'Ali ibn Burandaz and Abu 'Ali al-Jawaliqi.",
+    "note": "The book gives no year. He was born in 605, and other books put the passing of Ibn Burandaz in 623 and al-Fath in 624.",
+    "e": 1148
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1149,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 595,
+    "to": 607,
+    "q": "مولده سنة خمس وثمانين وخمس مائة بنابلس ونشأ بدمشق فسمع من أبي محمد القاسم بن عساكر ومحمد بن الخصيب",
+    "say": "Khalid ibn Yusuf grows up in Damascus and hears hadith there.",
+    "en": "He was born in the year 585 in Nablus and grew up in Damascus, where he heard from Abu Muhammad al-Qasim ibn 'Asakir and Muhammad ibn al-Khasib.",
+    "note": "The book says he grew up in Damascus and gives no year for the move. He was hearing hadith there in 599.",
+    "e": 1149
+   },
+   {
+    "city": "baghdad",
+    "from": 608,
+    "to": 610,
+    "q": "وببغداد من أبي محمد بن الأخضر والحسين بن سنيف وعبد العزيز بن منينا وطبقتهم",
+    "say": "Khalid ibn Yusuf journeys to Baghdad to hear hadith.",
+    "en": "And in Baghdad from Abu Muhammad ibn al-Akhdar, al-Husayn ibn Shunayf, 'Abd al-'Aziz ibn Manina and their generation.",
+    "note": "The book gives no year. Al-Husayn ibn Shunayf passed away in 610 and Ibn al-Akhdar in 611.",
+    "e": 1149
+   },
+   {
+    "city": "damascus",
+    "from": 611,
+    "to": 663,
+    "q": "زين الدين أبو البقاء النابلسي ثم الدمشقي",
+    "say": "Khalid ibn Yusuf returns to Damascus, where he teaches hadith.",
+    "en": "Zayn al-Din Abu al-Baqa', of Nablus, then of Damascus.",
+    "note": "The book does not date this return. Damascus was his home, so the map brings him back to it.",
+    "q2": "ولي مشيخة الحديث بأماكن",
+    "e": 1149
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1150,
+  "stays": [
+   {
+    "city": "granada",
+    "from": 613,
+    "to": 620,
+    "q": "الأندلسي الغرناطي أحد من عنى بهذا الشأن كتب عن خلق بالأندلس في سنة نيف وعشر",
+    "say": "Ibn Musdi writes hadith from many teachers in al-Andalus.",
+    "en": "The Andalusian, of Granada, one of those who gave their care to this field. He wrote from many people in al-Andalus in the year [six hundred and] ten and some.",
+    "note": "The book says he began in the years after 610 and journeyed after 620.",
+    "e": 1150
+   },
+   {
+    "city": "cairo",
+    "from": 621,
+    "to": 622,
+    "q": "وبمصر الفخر الفارسي وبالثغر محمد بن عباد",
+    "say": "Ibn Musdi journeys east and hears hadith in Egypt.",
+    "en": "And in Egypt al-Fakhr al-Farisi, and in the port [Alexandria] Muhammad ibn 'Abbad.",
+    "note": "The book says he set out after 620. Other books put the passing of al-Fakhr al-Farisi in 622.",
+    "q2": "وارتحل بعد العشرين",
+    "e": 1150
+   },
+   {
+    "city": "aleppo",
+    "from": 623,
+    "to": 623,
+    "q": "ولحق بحلب أبا محمد بن علوان الأستاذ",
+    "say": "Ibn Musdi reaches Aleppo in time to hear from Ibn 'Alwan.",
+    "en": "In Aleppo he reached Abu Muhammad ibn 'Alwan al-Ustadh.",
+    "note": "The book gives no year. Other books put the passing of Ibn 'Alwan in 623.",
+    "q2": "وارتحل بعد العشرين",
+    "e": 1150
+   },
+   {
+    "city": "damascus",
+    "from": 624,
+    "to": 625,
+    "q": "وبدمشق أبا القاسم بن صصرى",
+    "say": "Ibn Musdi hears hadith in Damascus.",
+    "en": "And in Damascus Abu al-Qasim ibn Sasra.",
+    "note": "The book names Damascus after Aleppo. Other books put the passing of Abu al-Qasim ibn Sasra in 626.",
+    "e": 1150
+   },
+   {
+    "city": "makkah",
+    "from": 626,
+    "to": 643,
+    "q": "فولوه خطابة الحرم فكان ينشىء الخطب في الحال",
+    "say": "Ibn Musdi lives in Makkah and becomes preacher of the Sanctuary.",
+    "en": "They made him preacher of the Sanctuary, and he would compose the sermons on the spot.",
+    "note": "The book gives no year for his move to Makkah. It names no other home after his journeys, so the map takes him there from Damascus.",
+    "e": 1150
+   }
+  ],
+  "leave": {
+   "alexandria": "one teacher, no order",
+   "tunis": "only listed, out or return not said",
+   "tilimsan": "only listed, out or return not said"
+  }
+ },
+ {
+  "p": 1151,
+  "stays": [
+   {
+    "city": "hisn-al-qasr",
+    "from": 625,
+    "to": 627,
+    "q": "انتقل إلى حصن القصر ثم إلى طنجة وأقرأ بجامعها وأم وخطب به",
+    "say": "Abu Bakr ibn Sayyid al-Nas moves from Seville to Hisn al-Qasr.",
+    "en": "He moved to Hisn al-Qasr, then to Tangier, where he taught in its great mosque, led the prayer and gave the sermon.",
+    "note": "The book gives the order Hisn al-Qasr, Tangier, Bijayah, Tunis, and no years. The length is an estimate.",
+    "e": 1151
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1152,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 607,
+    "to": 608,
+    "q": "وبدمشق من أبي اليمن الكندي وطبقته",
+    "say": "Al-Ras'ani studies in Damascus as a young man.",
+    "en": "And in Damascus from Abu al-Yumn al-Kindi and his generation.",
+    "note": "The book gives no year. He also heard there from al-Khidr ibn Kamil, whose passing other books put in 608.",
+    "q2": "وسمع بدمشق وغيرها من الكندي والخضر بن كامل وأبي القاسم بن الحرستاني",
+    "e": 1152
+   },
+   {
+    "city": "baghdad",
+    "from": 611,
+    "to": 612,
+    "q": "وسمع ببغداد من عبد العزيز بن منينا وطبقته",
+    "say": "Al-Ras'ani hears hadith in Baghdad.",
+    "en": "He heard in Baghdad from 'Abd al-'Aziz ibn Manina and his generation.",
+    "note": "The book gives no year. Ibn Manina passed away in 612, when al-Ras'ani was twenty-three.",
+    "e": 1152
+   }
+  ],
+  "leave": {
+   "aleppo": "one teacher, before 616, no closer order"
+  }
+ },
+ {
+  "p": 1153,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 619,
+    "to": 620,
+    "q": "ومن عبد القوي بن الحباب ونحوك بمصر",
+    "say": "'Umar ibn al-Hajib hears hadith in Egypt.",
+    "en": "And from 'Abd al-Qawi ibn al-Hubab and the like of him in Egypt.",
+    "note": "The book has him begin hearing hadith around 616. Other books put the passing of 'Abd al-Qawi in 621.",
+    "e": 1153
+   },
+   {
+    "city": "baghdad",
+    "from": 622,
+    "to": 623,
+    "q": "رأيت بن الحاجب حين قدم بغداد صام أول يوم قدمها لما قيل له الفتح باق",
+    "say": "'Umar ibn al-Hajib comes to Baghdad and studies there for months without rest.",
+    "en": "I saw Ibn al-Hajib when he came to Baghdad. He fasted the first day he arrived, when he was told that al-Fath was still living.",
+    "note": "The book says he stayed some months and gives no year. Other books put the passing of al-Fath in 624.",
+    "q2": "أقام ببغداد أشهر",
+    "e": 1153
+   }
+  ],
+  "leave": {
+   "alexandria": "only listed",
+   "irbil": "only listed",
+   "mosul": "only listed",
+   "aleppo": "only listed",
+   "makkah": "only 'the two Sanctuaries' in a list",
+   "madinah": "only 'the two Sanctuaries' in a list"
+  }
+ },
+ {
+  "p": 1154,
+  "stays": [
+   {
+    "city": "istabbah",
+    "from": 605,
+    "to": 605,
+    "q": "وسمع بحضن اصطبة من إبراهيم بن علي الخولاني وحج وتوسع في الرحلة",
+    "say": "Abu Musa al-Ru'ayni hears hadith in the fortress of Istabbah.",
+    "en": "He heard in the fortress of Istabbah from Ibrahim ibn 'Ali al-Khawlani, then made the Hajj and travelled widely.",
+    "note": "The book names Istabbah after Malaga and before the Hajj. The year is an estimate.",
+    "e": 1154
+   },
+   {
+    "city": "makkah",
+    "from": 607,
+    "to": 608,
+    "q": "أخذ بمكة عن يونس العصار وأقام بتلك البلاد نيفا وعشرين سنة ثم قدم",
+    "say": "Abu Musa al-Ru'ayni makes the Hajj and hears hadith in Makkah.",
+    "en": "He took in Makkah from Yunus al-'Assar, and stayed in those lands twenty-some years, then came [home].",
+    "note": "He came home at the end of 631 after more than twenty years. Other books put the passing of Yunus in 608.",
+    "e": 1154
+   },
+   {
+    "city": "damascus",
+    "from": 609,
+    "to": 630,
+    "q": "وسمع بدمشق من أبي محمد بن البن وطبقته فأكثر",
+    "say": "Abu Musa al-Ru'ayni stays in the east for twenty-some years and studies in Damascus.",
+    "en": "He heard in Damascus from Abu Muhammad ibn al-Bunn and his generation, and he heard a great deal.",
+    "note": "The book says he stayed in the lands of the east for twenty-some years. Damascus is where it says he heard most, so the map keeps him there.",
+    "q2": "وأقام بتلك البلاد نيفا وعشرين سنة ثم قدم",
+    "e": 1154
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1155,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 626,
+    "to": 627,
+    "q": "وببغداد من عمر بن كرم ومحمد بن أحمد القطيعي وطبقتهما",
+    "say": "Ibn al-Jawhari journeys to Baghdad to hear hadith.",
+    "en": "And in Baghdad from 'Umar ibn Karam, Muhammad ibn Ahmad al-Qati'i and their generation.",
+    "note": "The book gives no year. 'Umar ibn Karam passed away in 629.",
+    "e": 1155
+   },
+   {
+    "city": "alexandria",
+    "from": 634,
+    "to": 635,
+    "q": "وبالثغر بن الصفراوي وطبقته وجلب معه الشيخ أبا الفضل جعفر بن علي الهمداني",
+    "say": "Ibn al-Jawhari studies in Alexandria and brings Shaykh Ja'far al-Hamdani back with him.",
+    "en": "And in the port [Alexandria] Ibn al-Safrawi and his generation, and he brought back with him Shaykh Abu al-Fadl Ja'far ibn 'Ali al-Hamdani.",
+    "note": "The book gives no year. Ibn al-Safrawi passed away in 636, and Ja'far in the same year in Damascus.",
+    "e": 1155
+   }
+  ],
+  "leave": {
+   "aleppo": "heard much from Ibn Khalil there, no year or order"
+  }
+ },
+ {
+  "p": 1156,
+  "stays": [],
+  "leave": {
+   "seville": "was there when a visiting preacher spoke, no year"
+  }
+ },
+ {
+  "p": 1157,
+  "stays": [
+   {
+    "city": "alexandria",
+    "from": 627,
+    "to": 628,
+    "q": "وسمع بالإسكندرية من عيسى بن عبد العزيز المقرئ",
+    "say": "Abu Shamah hears from 'Isa ibn 'Abd al-'Aziz in Alexandria.",
+    "en": "He heard in Alexandria from 'Isa ibn 'Abd al-'Aziz, the teacher of recitation.",
+    "note": "The book gives no year. 'Isa ibn 'Abd al-'Aziz passed away in 629, when Abu Shamah was thirty.",
+    "e": 1157
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1158,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 626,
+    "to": 627,
+    "q": "وببغداد من عبد السلام الزهري وعمر بن كرم وابن القطيعي وطبقتهم",
+    "say": "Sharaf al-Din al-Nabulusi journeys to Baghdad to hear hadith.",
+    "en": "And in Baghdad from 'Abd al-Salam al-Zuhri, 'Umar ibn Karam, Ibn al-Qati'i and their generation.",
+    "note": "The book gives no year. 'Umar ibn Karam passed away in 629, when Sharaf al-Din was twenty-six.",
+    "e": 1158
+   }
+  ],
+  "leave": {
+   "aleppo": "only listed",
+   "cairo": "only listed"
+  }
+ },
+ {
+  "p": 1160,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 631,
+    "to": 631,
+    "q": "وبدمشق من مكرم وبحماة من بن رواحة",
+    "say": "Ibn al-'Imadiyyah hears hadith in Damascus on his journey.",
+    "en": "And in Damascus from Mukram, and in Hamah from Ibn Rawahah.",
+    "note": "The book gives no year. Other books put the passing of Mukram in 635.",
+    "e": 1160
+   },
+   {
+    "city": "harran",
+    "from": 632,
+    "to": 633,
+    "q": "وبحران من حمد بن صديق",
+    "say": "Ibn al-'Imadiyyah hears hadith in Harran.",
+    "en": "And in Harran from Hamd ibn Siddiq.",
+    "note": "The book gives no year. Hamd ibn Siddiq passed away in 634, when Ibn al-'Imadiyyah was twenty-seven.",
+    "e": 1160
+   }
+  ],
+  "leave": {
+   "cairo": "one teacher, no order",
+   "hamah": "one teacher, passing stop",
+   "aleppo": "one teacher, before 643, no closer order",
+   "makkah": "one teacher, no order",
+   "jeddah": "heard one teacher there, no year"
+  }
+ },
+ {
+  "p": 1162,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 650,
+    "to": 650,
+    "q": "فسكن في الرواحية يتناول خبز المدرسة فحفظ التنبيه في أربعة أشهر ونصف وقرأ ربع المهذب حفظا في باقي السنة",
+    "say": "Al-Nawawi stays on in Damascus, memorising his books at al-Rawahiyyah.",
+    "en": "He lived in al-Rawahiyyah and ate the bread of the school. He memorised al-Tanbih in four and a half months and read a quarter of al-Muhadhdhab by heart in the rest of the year.",
+    "note": "The book has him come to Damascus in 649 and study there until the Hajj.",
+    "e": 1162
+   },
+   {
+    "city": "madinah",
+    "from": 651,
+    "to": 651,
+    "q": "ثم حج مع أبيه وأقام بالمدينة النبوية شهرا ونصفا ومرض أكثر الطريق",
+    "say": "Al-Nawawi makes the Hajj with his father and stays in Madinah six weeks.",
+    "en": "Then he made the Hajj with his father and stayed in the Prophet's city for a month and a half, and he was ill for most of the way.",
+    "note": "The book puts the Hajj after 649 and gives no year. Other books give 651.",
+    "e": 1162
+   },
+   {
+    "city": "damascus",
+    "from": 652,
+    "to": 662,
+    "q": "وقدم دمشق سنة تسع وأربعين فسكن في الرواحية يتناول خبز المدرسة",
+    "say": "Al-Nawawi is back in Damascus, studying day and night and then writing.",
+    "en": "He came to Damascus in the year [6]49, lived in al-Rawahiyyah and ate the bread of the school.",
+    "note": "The book gives no year for the return. It tells of his lessons and his books in Damascus after the Hajj.",
+    "q2": "ولازم الاشتغال والتصنيف ونشر العلم والعبادة",
+    "e": 1162
+   }
+  ],
+  "leave": {
+   "makkah": "same Hajj as Madinah, told in that stay; the map holds one city a year"
+  }
+ },
+ {
+  "p": 1165,
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 636,
+    "to": 638,
+    "q": "وتحول إلى مصر مع والده فسمع من علي بن مختار العامري",
+    "say": "Taqi al-Din al-Is'ardi moves to Egypt with his father and begins to hear hadith.",
+    "en": "He moved to Egypt with his father and heard from 'Ali ibn Mukhtar al-'Amiri.",
+    "note": "The book gives no year for the move. He was hearing in Alexandria before 641, so the map places it a few years earlier.",
+    "e": 1165
+   },
+   {
+    "city": "alexandria",
+    "from": 639,
+    "to": 640,
+    "q": "وحمزة الغزال والسبط بالإسكندرية",
+    "say": "Taqi al-Din al-Is'ardi hears hadith in Alexandria.",
+    "en": "And Hamzah al-Ghazzal and al-Sibt in Alexandria.",
+    "note": "The book gives no year. Hamzah al-Ghazzal passed away in 641 in Alexandria.",
+    "e": 1165
+   },
+   {
+    "city": "cairo",
+    "from": 641,
+    "to": 645,
+    "q": "الإمام المحدث الحافظ مفيد القاهرة تقي الدين أبو القاسم عبيد بن محمد",
+    "say": "Taqi al-Din al-Is'ardi is back in Cairo, his home.",
+    "en": "The imam, the hadith scholar, al-Hafiz, the teacher of Cairo, Taqi al-Din Abu al-Qasim 'Ubayd ibn Muhammad.",
+    "note": "The book does not date this return. Cairo was his home, so the map brings him back to it.",
+    "e": 1165
+   },
+   {
+    "city": "damascus",
+    "from": 646,
+    "to": 647,
+    "q": "والرشيد بن مسلمة وطائفة بدمشق",
+    "say": "Taqi al-Din al-Is'ardi hears hadith in Damascus.",
+    "en": "And al-Rashid ibn Maslamah and a group in Damascus.",
+    "note": "The book names Damascus after Alexandria. Other books put the passing of al-Rashid ibn Maslamah in 650.",
+    "e": 1165
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1166,
+  "stays": [
+   {
+    "city": "alexandria",
+    "from": 636,
+    "to": 637,
+    "q": "ثم طلب الحديث فارتحل إلى الإسكندرية فسمع بها من علي بن زيد النسارسي وظافر بن شحم ومنصور بن الدباغ وعدة",
+    "say": "Al-Dimyati takes up hadith and journeys first to Alexandria.",
+    "en": "Then he sought hadith and journeyed to Alexandria, where he heard from 'Ali ibn Zayd al-Tasarisi, Zafir ibn Shahm, Mansur ibn al-Dabbagh and a number of others.",
+    "note": "The book gives no year. Elsewhere it says his oldest teacher, a man of Alexandria, passed away in 637.",
+    "e": 1166
+   },
+   {
+    "city": "cairo",
+    "from": 638,
+    "to": 643,
+    "q": "وبمصر من بن المقير وعلي بن مختار ويوسف بن المجتلي وطبقتهم",
+    "say": "Al-Dimyati goes on to Cairo and studies hadith there.",
+    "en": "And in Egypt from Ibn al-Muqayyar, 'Ali ibn Mukhtar, Yusuf ibn al-Mujtali and their generation.",
+    "note": "The book names Egypt after Alexandria. Ibn al-Muqayyar passed away in 643.",
+    "e": 1166
+   },
+   {
+    "city": "hamah",
+    "from": 644,
+    "to": 644,
+    "q": "وسمع بحماة من صفية القرشية",
+    "say": "Al-Dimyati hears hadith from Safiyyah al-Qurashiyyah in Hamah.",
+    "en": "And he heard in Hamah from Safiyyah al-Qurashiyyah.",
+    "note": "The book gives no year. Other books put the passing of Safiyyah in 646.",
+    "e": 1166
+   },
+   {
+    "city": "aleppo",
+    "from": 645,
+    "to": 646,
+    "q": "وبحلب من أبي القاسم بن رواحة وطائفة وحمل عن بن خليل حمل دابة كتبا وأجزاءا",
+    "say": "Al-Dimyati studies in Aleppo and carries off a mount's load of books from Ibn Khalil.",
+    "en": "And in Aleppo from Abu al-Qasim ibn Rawahah and a group, and he took from Ibn Khalil the load of a riding animal in books and booklets.",
+    "note": "The book gives no year. Other books put the passing of Ibn Rawahah in 646, and Ibn Khalil passed away in 648.",
+    "e": 1166
+   },
+   {
+    "city": "baghdad",
+    "from": 647,
+    "to": 648,
+    "q": "وببغداد من أبي نصر بن العليق وإبراهيم بن الخير وخلق",
+    "say": "Al-Dimyati hears hadith in Baghdad from many teachers.",
+    "en": "And in Baghdad from Abu Nasr ibn al-'Ulayyiq, Ibrahim ibn al-Khayyir and many others.",
+    "note": "The book gives no year. Ibrahim ibn al-Khayyir passed away in 648.",
+    "e": 1166
+   },
+   {
+    "city": "damascus",
+    "from": 649,
+    "to": 656,
+    "q": "وسكن دمشق فأكثر بها عن بن مسلمة وغيره",
+    "say": "Al-Dimyati settles in Damascus and hears a great deal there.",
+    "en": "He settled in Damascus and heard a great deal there from Ibn Maslamah and others.",
+    "note": "The book gives no year. Other books put the passing of Ibn Maslamah in 650, so he was in Damascus by then.",
+    "e": 1166
+   }
+  ],
+  "leave": {
+   "mardin": "one teacher, on the road, out or return not said",
+   "harran": "one teacher, on the road, out or return not said"
+  }
+ },
+ {
+  "p": 1167,
+  "stays": [],
+  "leave": {
+   "damascus": "cities given in one list, no order",
+   "makkah": "only 'the two Sanctuaries' in a list",
+   "madinah": "only 'the two Sanctuaries' in a list",
+   "mardin": "only listed",
+   "harran": "only listed",
+   "alexandria": "only listed",
+   "hims": "only listed"
+  }
+ },
+ {
+  "p": 1168,
+  "stays": [],
+  "leave": {
+   "damascus": "heard two teachers there before 663, no closer order"
+  }
+ },
+ {
+  "p": 1170,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 656,
+    "to": 656,
+    "q": "وأسرته الفرنج ثم نجاه الله وحج وسمع بمصر",
+    "say": "Ibn Farh is freed from captivity and makes the Hajj.",
+    "en": "The Franks took him captive, then Allah saved him, and he made the Hajj and heard in Egypt.",
+    "note": "The book gives the order and no years. The map counts back from his teacher in Egypt, Ibn 'Abd al-Salam.",
+    "e": 1170
+   },
+   {
+    "city": "cairo",
+    "from": 657,
+    "to": 659,
+    "q": "وسمع بمصر من شيخ الشيوخ عبد العزيز الأنصاري والإمام عز الدين بن عبد السلام وطبقتهما",
+    "say": "Ibn Farh studies in Egypt with 'Izz al-Din ibn 'Abd al-Salam.",
+    "en": "He heard in Egypt from the shaykh of shaykhs 'Abd al-'Aziz al-Ansari, Imam 'Izz al-Din ibn 'Abd al-Salam and their generation.",
+    "note": "The book puts Egypt after the Hajj. Other books put the passing of Ibn 'Abd al-Salam in 660.",
+    "e": 1170
+   },
+   {
+    "city": "damascus",
+    "from": 660,
+    "to": 671,
+    "q": "وبدمشق من بن عبد الدائم والكرماني وفراس العسقلاني وابن أبي اليسر وخلق سواهم",
+    "say": "Ibn Farh comes to Damascus and settles there.",
+    "en": "And in Damascus from Ibn 'Abd al-Da'im, al-Kirmani, Firas al-'Asqalani, Ibn Abi al-Yusr and many besides them.",
+    "note": "The book names Damascus after Egypt. Firas al-'Asqalani passed away in 663.",
+    "e": 1170
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 1172,
+  "stays": [],
+  "leave": {
+   "cairo": "heard two teachers there, no year or order"
+  }
+ },
+ {
+  "p": 1174,
+  "stays": [
+   {
+    "city": "alexandria",
+    "from": 672,
+    "to": 673,
+    "q": "وبالثغر من عثمان بن عوف وابن الفرات",
+    "say": "Mas'ud al-Harithi hears hadith in Alexandria.",
+    "en": "And in the port [Alexandria] from 'Uthman ibn 'Awf and Ibn al-Furat.",
+    "note": "The book gives no year. 'Uthman ibn 'Awf passed away in 674, when Mas'ud was twenty-two.",
+    "e": 1174
+   },
+   {
+    "city": "damascus",
+    "from": 675,
+    "to": 676,
+    "q": "وبدمشق من أحمد بن أبي الخير وأبي زكريا بن الصيرفي طبقتهما",
+    "say": "Mas'ud al-Harithi hears hadith in Damascus.",
+    "en": "And in Damascus from Ahmad ibn Abi al-Khayr, Abu Zakariyya ibn al-Sayrafi and their generation.",
+    "note": "The book names Damascus after Alexandria. Other books put the passing of both teachers in 678.",
+    "e": 1174
+   }
+  ],
+  "leave": {
+   "makkah": "made the Hajj more than once, no year"
+  }
+ },
+ {
+  "p": 1175,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 668,
+    "to": 704,
+    "q": "حدث بدمشق ومصر والثغر",
+    "say": "Ibn Taymiyyah grows up in Damascus, studies and teaches there.",
+    "en": "He narrated hadith in Damascus, Egypt and the port [Alexandria].",
+    "note": "The book has him come with his family in 667. It does not say that he went back to Harran, so the map keeps him in Damascus.",
+    "q2": "وقدم مع أهله سنة سبع فسمع من بن عبد الدائم",
+    "e": 1175
+   },
+   {
+    "city": "cairo",
+    "from": 705,
+    "to": 708,
+    "q": "حدث بدمشق ومصر والثغر",
+    "say": "Ibn Taymiyyah goes to Egypt and teaches in Cairo.",
+    "en": "He narrated hadith in Damascus, Egypt and the port [Alexandria].",
+    "note": "The book names Egypt and gives no years. Other books have him go there in 705 and return in 712.",
+    "e": 1175
+   },
+   {
+    "city": "alexandria",
+    "from": 709,
+    "to": 709,
+    "q": "حدث بدمشق ومصر والثغر",
+    "say": "Ibn Taymiyyah spends some months in Alexandria and narrates hadith there.",
+    "en": "He narrated hadith in Damascus, Egypt and the port [Alexandria].",
+    "note": "The book names Alexandria and gives no year. Other books put these months in 709.",
+    "e": 1175
+   },
+   {
+    "city": "cairo",
+    "from": 710,
+    "to": 711,
+    "q": "حدث بدمشق ومصر والثغر",
+    "say": "Ibn Taymiyyah is back in Cairo before returning to Damascus.",
+    "en": "He narrated hadith in Damascus, Egypt and the port [Alexandria].",
+    "note": "The book gives no years. Other books have him return to Damascus in 712.",
+    "e": 1175
+   }
+  ],
+  "leave": {}
+ }
+]

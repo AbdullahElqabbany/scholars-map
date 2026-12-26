@@ -5,7 +5,7 @@ AGE=['shirazi','salah','dhahabi','subki','isnawi','kathir','mulaqqin','shuhba'] 
 # earlier writers the seven quote, with the year each passed away: a report from someone nearer the scholar's own time counts for more
 SOURCE={'al-Hakim':405,'al-Khatib':463,"Ibn al-Sam'ani":562,"al-Sam'ani":562,"'Abd al-Ghafir":529,'Ibn Yunus':347,'al-Daraqutni':385,'Shiruyah':509,"Ibn 'Asakir":571,'Ibn al-Najjar':643,'al-Mundhiri':656,'Abu Shamah':665,'Ibn Khallikan':681,'al-Birzali':739,'al-Dhahabi':748,'Ibn al-Dubaythi':637,'Ibn Batish':655,"al-Rafi'i":623,'al-Nawawi':676,'Ibn al-Jawzi':597,'al-Silafi':576}
 # how rarely a book stands alone against two or more that agree with each other, best first (measured by rely.py)
-RANK=['salah','dhahabi','isnawi','subki','kathir','shuhba','mulaqqin','shirazi']
+RANK=['salah','dhahabi','subki','isnawi','shuhba','kathir','mulaqqin','shirazi']
 def and_(L): L=list(dict.fromkeys(L)); return L[0] if len(L)==1 else ', '.join(L[:-1])+' and '+L[-1]
 DAYS=['Sat','Sun','Mon','Tue','Wed','Thu','Fri']
 def fits(y,c):
@@ -42,7 +42,7 @@ def year(claims,book,knew=(),cls={}):
         c=max(pref,key=lambda c:AGE.index(c['b'])); return out(c['y'],2,f"{who([c])} knew of both and says {c['y']} is the right one.")
     if rej and any(c['y'] not in rej for c in L):
         w=[c for c in L if c.get('how')=='rejects']; L=[c for c in L if c['y'] not in rej]
-        if len({c['y'] for c in L})==1: return out(L[0]['y'],2,f"{who(w)} knew of the other and says it is a mistake.")
+        if len({c['y'] for c in L})==1: return out(L[0]['y'],2,f"{who(w)} knew of the other and {'says' if len({c['b'] for c in w})==1 else 'say'} it is a mistake.")
     # 3. an author who knew him
     k=[c for c in L if c['e'] in knew and not c.get('how') and not c.get('about')]
     if k and len({c['y'] for c in k})==1: return out(k[0]['y'],3,f"{who(k)} knew him.")

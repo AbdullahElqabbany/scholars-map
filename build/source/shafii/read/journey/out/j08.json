@@ -1,0 +1,432 @@
+[
+ {
+  "p": 692,
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 462,
+    "to": 467,
+    "e": 928,
+    "q": "فحملوني إلى مكة في وسط السنة وبقيت بها مجاورا وصحبت في تلك المدة سعدا الزنجاني",
+    "q2": "عاد إلى خراسان ودخل مرو في سنة ثمان وستين وأربعمائة",
+    "say": "Abu al-Muzaffar al-Sam'ani lives beside the Sanctuary in Makkah and keeps company with Sa'd al-Zanjani.",
+    "en": "They carried me to Makkah in the middle of the year, and I stayed there beside the Sanctuary, and in that time I kept company with Sa'd al-Zanjani.",
+    "note": "Al-Subki has him in Baghdad in 461, then in Makkah until his Hajj, and back in Marw in 468. He does not say how many of those years were in Makkah."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 695,
+  "stays": [
+   {
+    "city": "marw-rudh",
+    "from": 452,
+    "to": 455,
+    "e": 792,
+    "q": "ثم خرج إلى القاضي الحسين بمروالروذ وأقام عنده وتخرج به",
+    "say": "Sa'd al-Astarabadhi goes to al-Qadi Husayn in Marw al-Rudh and completes his training with him.",
+    "en": "Then he went out to the judge al-Husayn in Marw al-Rudh, stayed with him and completed his training under him.",
+    "note": "The books put this after his studies in Nishapur with Nasir al-'Umari, who passed away in 444, and before he joined Imam al-Haramayn, whom the map brings back to Nishapur in 456."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 696,
+  "stays": [
+   {
+    "city": "marw-rudh",
+    "from": 450,
+    "to": 453,
+    "e": 798,
+    "q": "تفقه على القاضي الحسين بمرو الروذ وأقام عنده حتى حصل طريقته",
+    "say": "Abu al-Fath al-Arghiyani studies in Marw al-Rudh with al-Qadi Husayn until he masters his method.",
+    "en": "He studied fiqh with the judge al-Husayn in Marw al-Rudh, and stayed with him until he had mastered his method.",
+    "note": "The books give the order of his three cities of study and no years. Al-Qadi Husayn passed away in 462."
+   },
+   {
+    "city": "tus",
+    "from": 454,
+    "to": 456,
+    "e": 798,
+    "q": "ودخل طوس وقرأ التفسير والأصول على شهفور الإسفرايني ثم دخل نيسابور وقرأ الكلام على إمام الحرمين",
+    "say": "Abu al-Fath al-Arghiyani studies tafsir and usul in Tus with Shahfur al-Isfarayini.",
+    "en": "He entered Tus and studied tafsir and the foundations with Shahfur al-Isfarayini, then he entered Nishapur and studied kalam with Imam al-Haramayn.",
+    "note": "The books put Tus after Marw al-Rudh and before Nishapur, and give no years."
+   },
+   {
+    "city": "nishapur",
+    "from": 457,
+    "to": 459,
+    "e": 798,
+    "q": "ثم دخل نيسابور وقرأ الكلام على إمام الحرمين وعاد إلى ناحيته وولي القضاء بها",
+    "say": "Abu al-Fath al-Arghiyani studies kalam in Nishapur with Imam al-Haramayn.",
+    "en": "Then he entered Nishapur and studied kalam with Imam al-Haramayn, and he returned to his own region and was made its judge.",
+    "note": "Imam al-Haramayn came back to Nishapur after 455, so the map places these studies just after that. The length is an estimate."
+   },
+   {
+    "city": "arghiyan",
+    "from": 460,
+    "to": 472,
+    "e": 3512,
+    "q": "وولي القضاء بناحية أرغيان، وهي قرية كبيرة من أعمال نيسابور، ثم تعبد وترك القضاء",
+    "say": "Abu al-Fath al-Arghiyani returns home and becomes the judge of Arghiyan.",
+    "en": "He was made judge of the district of Arghiyan, which is a large village among the dependencies of Nishapur. Then he gave himself to worship and left the judgeship.",
+    "note": "The books put this after his studies in Nishapur. They do not say when he became judge or how long he remained one."
+   }
+  ],
+  "leave": {
+   "bushanj": "only heard hadith there, no order",
+   "herat": "only heard hadith there, no order"
+  }
+ },
+ {
+  "p": 712,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 423,
+    "to": 429,
+    "e": 2880,
+    "q": "وقدم بغداد، وتفقه على القاضي أبي الطيب الطبري، وروى عن خلائق كثيرة في أقاليم متعددة، واشتهر بالعراق، ثم قدم نيسابور",
+    "say": "Abu Turab al-Maraghi studies fiqh in Baghdad with Abu al-Tayyib al-Tabari and becomes known in Iraq.",
+    "en": "He came to Baghdad and studied fiqh with the judge Abu al-Tayyib al-Tabari. He narrated from a great many people in many lands and became known in Iraq, then he came to Nishapur.",
+    "note": "The books put Baghdad before Nishapur and give no years. Two of his teachers there passed away in about 425 and 430, Abu 'Ali ibn Shadhan and Abu al-Qasim ibn Bishran. Those dates are not in the books quoted here."
+   }
+  ],
+  "leave": {
+   "isfahan": "only heard hadith there, no order"
+  }
+ },
+ {
+  "p": 714,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 424,
+    "to": 427,
+    "e": 3049,
+    "q": "تفقه بواسط، ثم قدم بغداد، فتفقه على القاضي أبي الطيب",
+    "say": "Ibn al-Sawadi al-Wasiti comes to Baghdad and studies fiqh with Abu al-Tayyib al-Tabari.",
+    "en": "He studied fiqh in Wasit, then he came to Baghdad and studied fiqh with the judge Abu al-Tayyib.",
+    "note": "The books put Baghdad after Wasit and before Nishapur. He heard there from Abu 'Ali ibn Shadhan, who passed away in about 425, a date not in the books quoted here. He may have stayed longer."
+   },
+   {
+    "city": "fustat",
+    "from": 430,
+    "to": 430,
+    "e": 916,
+    "q": "سمع الحديث بواسط والبصرة وبغداد ومصر فمن شيوخه أبو علي بن شاذان وأبو عبد الله محمد بن الفضل بن نظيف الفراء",
+    "say": "Ibn al-Sawadi al-Wasiti hears hadith in Egypt from Ibn Nazif al-Farra'.",
+    "en": "He heard hadith in Wasit, Basrah, Baghdad and Egypt. Among his teachers were Abu 'Ali ibn Shadhan and Abu 'Abd Allah Muhammad ibn al-Fadl ibn Nazif al-Farra'.",
+    "note": "No book gives the year. Ibn Nazif, his teacher in Egypt, passed away in 431, when Ibn al-Sawadi was about twenty-six. That date is not in the books quoted here."
+   }
+  ],
+  "leave": {
+   "basrah": "only heard hadith there, no order"
+  }
+ },
+ {
+  "p": 715,
+  "stays": [
+   {
+    "city": "tyre",
+    "from": 460,
+    "to": 460,
+    "e": 926,
+    "q": "وبعسقلان أحمد بن الحسين الشماع وبصور أبا بكر الخطيب وعبد الرحمن بن علي الكاملي",
+    "say": "Makki al-Rumayli hears hadith in Tyre from al-Khatib al-Baghdadi.",
+    "en": "and in 'Asqalan from Ahmad ibn al-Husayn al-Shamma', and in Tyre from Abu Bakr al-Khatib and 'Abd al-Rahman ibn 'Ali al-Kamili",
+    "note": "The year of this visit is not given. Al-Khatib lived in Tyre from 457 until 462, so the map places it within those years."
+   }
+  ],
+  "leave": {
+   "fustat": "only heard hadith there, no order given",
+   "damascus": "only heard hadith there, no order given",
+   "asqalan": "only heard hadith there, no order given",
+   "tripoli-sham": "only heard hadith there, no order given",
+   "basrah": "only heard hadith there, no order given",
+   "kufah": "only heard hadith there, no order given",
+   "wasit": "only heard hadith there, no order given",
+   "tikrit": "only heard hadith there, no order given",
+   "mosul": "only heard hadith there, no order given",
+   "amid": "only heard hadith there, no order given",
+   "mayyafariqin": "only heard hadith there, no order given",
+   "baghdad": "only heard there before 465, no nearer year and no order"
+  }
+ },
+ {
+  "p": 727,
+  "stays": [],
+  "leave": {
+   "region:hijaz": "a region, on his second Hajj after 480",
+   "rayy": "only heard hadith there on the road, no order",
+   "hamadhan": "only heard hadith there on the road, no order"
+  }
+ },
+ {
+  "p": 729,
+  "stays": [
+   {
+    "city": "amul",
+    "from": 455,
+    "to": 457,
+    "e": 802,
+    "q": "تفقه بآمل طبرستان على القاضي أبي ليلى بندار بن محمد البصري وعاد إلى بلده وانتفع الناس به",
+    "say": "Sha'ban al-Shirwani studies fiqh in Amul with Abu Layla Bundar, then returns home.",
+    "en": "He studied fiqh in Amul of Tabaristan with the judge Abu Layla Bundar ibn Muhammad al-Basri, and he returned to his town and people benefited from him.",
+    "note": "The book puts his studies before his teaching at home and gives no years. The map places them at the start of his grown life, by estimate."
+   }
+  ],
+  "leave": {
+   "nishapur": "only heard hadith there, no order"
+  }
+ },
+ {
+  "p": 738,
+  "stays": [
+   {
+    "city": "marw",
+    "from": 447,
+    "to": 449,
+    "e": 2190,
+    "q": "تفقه أولا بمرو على الفوراني ثم بمرو الروذ على القاضي الحسين، ثم ببخارى على أبي سهل الأبيوردي",
+    "say": "Mufti al-Haramayn al-Kharaqi begins his studies of fiqh in Marw with al-Furani.",
+    "en": "He studied fiqh first in Marw with al-Furani, then in Marw al-Rudh with the judge al-Husayn, then in Bukhara with Abu Sahl al-Abiwardi.",
+    "note": "The books give the order of all his cities and no years. Al-Furani passed away in 461 and al-Qadi Husayn in 462, so these studies were before that."
+   },
+   {
+    "city": "marw-rudh",
+    "from": 450,
+    "to": 452,
+    "e": 839,
+    "q": "ثم على القاضي الحسين بمروالروذ ثم على أبي سهل أحمد بن علي الأبيوردي ببخارى",
+    "say": "Mufti al-Haramayn al-Kharaqi goes on to Marw al-Rudh to study with al-Qadi Husayn.",
+    "en": "then with the judge al-Husayn in Marw al-Rudh, then with Abu Sahl Ahmad ibn 'Ali al-Abiwardi in Bukhara",
+    "note": "The books put Marw al-Rudh second, after Marw. The length is an estimate."
+   },
+   {
+    "city": "bukhara",
+    "from": 453,
+    "to": 455,
+    "e": 839,
+    "q": "ثم على أبي سهل أحمد بن علي الأبيوردي ببخارى ثم بعد ذلك صحب أبا إسحاق الشيرازي ببغداد",
+    "say": "Mufti al-Haramayn al-Kharaqi studies in Bukhara with Abu Sahl al-Abiwardi.",
+    "en": "then with Abu Sahl Ahmad ibn 'Ali al-Abiwardi in Bukhara, then after that he kept company with Abu Ishaq al-Shirazi in Baghdad",
+    "note": "The books put Bukhara third, before Baghdad. The length is an estimate."
+   },
+   {
+    "city": "baghdad",
+    "from": 456,
+    "to": 458,
+    "e": 839,
+    "q": "ثم بعد ذلك صحب أبا إسحاق الشيرازي ببغداد وحج ورجع إلى قريته منقطعا على العلم والعبادة",
+    "say": "Mufti al-Haramayn al-Kharaqi keeps company with Abu Ishaq al-Shirazi in Baghdad.",
+    "en": "Then after that he kept company with Abu Ishaq al-Shirazi in Baghdad, performed Hajj and returned to his village, devoted to knowledge and worship.",
+    "note": "The books put Baghdad fourth, before his Hajj. Abu Ishaq passed away in 476. The length is an estimate."
+   },
+   {
+    "city": "makkah",
+    "from": 459,
+    "to": 459,
+    "e": 2190,
+    "q": "ثم حج وجاور بمكة سنة ثم رجع إلى وطنه",
+    "say": "Mufti al-Haramayn al-Kharaqi performs Hajj and lives beside the Sanctuary in Makkah for a year.",
+    "en": "Then he performed Hajj and lived beside the Sanctuary in Makkah for a year, then he returned to his home.",
+    "note": "Al-Isnawi gives the length, one year, and the order, after Baghdad and before his return home. The year itself is an estimate."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 741,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 535,
+    "to": 538,
+    "e": 3805,
+    "q": "ثم رحل إلى بغداد، فتفقه بها على أبي بكر محمد بن الحسين الأرموي تلميذ الشيخ أبي إسحاق الشيرازي",
+    "q2": "وأقام بالعراق مدة حتى برع في المذهب",
+    "say": "Abu Ishaq al-'Iraqi travels to Baghdad and studies until he excels in the school.",
+    "en": "Then he travelled to Baghdad and studied fiqh there with Abu Bakr Muhammad ibn al-Husayn al-Urmawi, the student of Shaykh Abu Ishaq al-Shirazi.",
+    "note": "The books say he stayed for a time, after first studying in Egypt. His teacher al-Urmawi passed away in 537, and he studied with Ibn al-Khall after him."
+   },
+   {
+    "city": "fustat",
+    "from": 539,
+    "to": 595,
+    "e": 198,
+    "q": "فلما رجع إلى مصر لقب ب : العراقي ، واشتغل بالتدريس والفتوى وإفادة العلم",
+    "q2": "وتولى الإمامة والخطابة بجامع مصر ، ولم يزل خطيبا به إلى توفي",
+    "say": "Abu Ishaq al-'Iraqi returns to Egypt, teaches, and gives the khutbah at the Old Mosque.",
+    "en": "When he returned to Egypt he was called al-'Iraqi, and he gave himself to teaching, fatwa and spreading knowledge.",
+    "note": "The year of the return is an estimate. Ibn al-Salah says he remained khatib of the mosque of Misr until he passed away in 596."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 743,
+  "stays": [],
+  "leave": {
+   "herat": "taught at its Nizamiyyah, but no order and no length"
+  }
+ },
+ {
+  "p": 751,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 447,
+    "to": 449,
+    "e": 3529,
+    "q": "قدم بغداد وسمع القاضي أبا الطيب الطبري، وأبا الحسن الماوردي وغيرهما",
+    "say": "Abu al-Faraj al-Basri comes to Baghdad and hears from Abu al-Tayyib al-Tabari and al-Mawardi.",
+    "en": "He came to Baghdad and heard from the judge Abu al-Tayyib al-Tabari, Abu al-Hasan al-Mawardi and others.",
+    "note": "No book gives the year. Abu al-Tayyib and al-Mawardi both passed away in 450, so the map counts back from there."
+   }
+  ],
+  "leave": {
+   "kufah": "only heard hadith there, no order",
+   "wasit": "only heard hadith there, no order"
+  }
+ },
+ {
+  "p": 758,
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 453,
+    "to": 453,
+    "e": 3507,
+    "q": "ومن أبي القاسم الجبائي، وأبي بكر الخطيب بدمشق، وخرج له الخطيب خمسة أجزاء مشهورة مروية",
+    "say": "Ja'far al-Sarraj hears hadith in Damascus from al-Khatib al-Baghdadi.",
+    "en": "and from Abu al-Qasim al-Jubba'i and Abu Bakr al-Khatib in Damascus, and al-Khatib selected for him five well known parts, which are narrated",
+    "note": "The year of this visit is not given. Al-Khatib lived in Damascus from 451 until about 457, so the map places it within those years."
+   }
+  ],
+  "leave": {
+   "makkah": "only heard hadith there on a visit, no year and no order"
+  }
+ },
+ {
+  "p": 759,
+  "stays": [
+   {
+    "city": "tus",
+    "from": 503,
+    "to": 505,
+    "e": 1002,
+    "q": "وتفقه بطوس على حجة الإسلام أبي حامد الغزالي وبمرو على الإمام أبي بكر محمد بن منصور بن السمعاني",
+    "say": "Hafada al-'Attari studies fiqh in Tus with al-Ghazali.",
+    "en": "He studied fiqh in Tus with the Proof of Islam Abu Hamid al-Ghazali, and in Marw with the Imam Abu Bakr Muhammad ibn Mansur ibn al-Sam'ani.",
+    "note": "No book gives the year. Al-Ghazali spent his last years in Tus and passed away in 505, when Hafada was about nineteen."
+   },
+   {
+    "city": "marw",
+    "from": 506,
+    "to": 508,
+    "e": 1002,
+    "q": "وبمرو على الإمام أبي بكر محمد بن منصور بن السمعاني وبمر الروذ علي الحسين بن مسعود الفراء البغوي",
+    "say": "Hafada al-'Attari studies in Marw with Abu Bakr al-Sam'ani.",
+    "en": "and in Marw with the Imam Abu Bakr Muhammad ibn Mansur ibn al-Sam'ani, and in Marw al-Rudh with al-Husayn ibn Mas'ud al-Farra' al-Baghawi",
+    "note": "Abu Bakr al-Sam'ani passed away in 510, so the map counts back from there. Ibn Kathir puts Marw before Marw al-Rudh."
+   },
+   {
+    "city": "marw-rudh",
+    "from": 509,
+    "to": 512,
+    "e": 3760,
+    "q": "ثم انتقل إلى مرو الروذ فلازم محيي السنة وغيرهما، ثم رحل إلى بخارى واشتغل بها",
+    "say": "Hafada al-'Attari moves to Marw al-Rudh and stays close to al-Baghawi.",
+    "en": "Then he moved to Marw al-Rudh and stayed close to the Reviver of the Sunnah [al-Baghawi] and others, then he travelled to Bukhara and studied there.",
+    "note": "Ibn Kathir gives the order and no years. Al-Baghawi passed away in 516."
+   },
+   {
+    "city": "bukhara",
+    "from": 513,
+    "to": 514,
+    "e": 3760,
+    "q": "ثم رحل إلى بخارى واشتغل بها على بعض مشايخ الحنفية",
+    "say": "Hafada al-'Attari studies in Bukhara with some of the Hanafi shaykhs.",
+    "en": "Then he travelled to Bukhara and studied there with some of the shaykhs of the Hanafis.",
+    "note": "Ibn Kathir puts Bukhara after Marw al-Rudh and gives no years. The length is an estimate."
+   },
+   {
+    "city": "marw",
+    "from": 540,
+    "to": 545,
+    "e": 1002,
+    "q": "وكان قد أقام مدة بمرو يعظ ثم خرج منها إلى نيسابور فلما وقعت حادثة الغز بها",
+    "say": "Hafada al-'Attari lives in Marw for a time and preaches there.",
+    "en": "He had stayed for a time in Marw, preaching, then he left it for Nishapur, and when the event of the Ghuzz took place there",
+    "note": "Al-Subki puts this stay before he moved to Nishapur, where he was in 548. He gives no length, so the years are an estimate."
+   },
+   {
+    "city": "nishapur",
+    "from": 546,
+    "to": 548,
+    "e": 1002,
+    "q": "ثم خرج منها إلى نيسابور فلما وقعت حادثة الغز بها في سنة ثمان وأربعين وخمسمائة سافر إلى العراق",
+    "say": "Hafada al-'Attari leaves Marw for Nishapur.",
+    "en": "Then he left it for Nishapur, and when the event of the Ghuzz took place there in the year five hundred and forty-eight, he travelled to Iraq.",
+    "note": "Al-Subki dates his leaving Nishapur to 548. The year he came is an estimate."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 764,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 456,
+    "to": 458,
+    "e": 282,
+    "q": "وأقام ببغداد مدة يسمع الحديث ويطلب العلم ، ثم عاد إلى خراسان ، ولازم المحافظة على وظائف العبادات",
+    "say": "Tahir al-Mayhani stays in Baghdad for a time, hearing hadith and seeking knowledge.",
+    "en": "He stayed in Baghdad for a time, hearing hadith and seeking knowledge, then he returned to Khurasan and kept constantly to his acts of worship.",
+    "note": "The books put this before his life in Nishapur and give no years. Two whom he heard in Baghdad passed away in about 458 and 465, al-Hasan ibn Ghalib and Abu al-Ghana'im. Those dates are not in the books quoted here."
+   }
+  ],
+  "leave": {
+   "tus": "only heard hadith there, no order",
+   "isfarayin": "only heard hadith there, no order"
+  }
+ },
+ {
+  "p": 771,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 463,
+    "to": 463,
+    "e": 3545,
+    "q": "سمع في رحلته ببغداد من الخطيب البغدادي، وأبي الحسين ابن المهتدي بالله والصريفيني",
+    "say": "'Abd al-Wahid al-Walashjirdi comes to Baghdad on his journey and hears from al-Khatib al-Baghdadi.",
+    "en": "On his journey he heard in Baghdad from al-Khatib al-Baghdadi, Abu al-Husayn ibn al-Muhtadi bi-Allah and al-Sarifini.",
+    "note": "The year of the journey is not given. Al-Khatib came back to Baghdad in 462 and passed away there in 463, so the map places the visit then."
+   }
+  ],
+  "leave": {}
+ },
+ {
+  "p": 777,
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 608,
+    "to": 610,
+    "e": 3949,
+    "q": "ورحل إلى بغداد، فسمع بها من الحسين بن يوسف، وأبي محمد بن الأخضر، وابن مينا وطبقتهم، وأقام في النظامية",
+    "q2": "ثم رجع الزين خالد إلى دمشق فاستوطنها",
+    "say": "Al-Zayn Khalid al-Nabulusi travels to Baghdad and lives at al-Nizamiyyah while he studies.",
+    "en": "He travelled to Baghdad and heard there from al-Husayn ibn Yusuf, Abu Muhammad ibn al-Akhdar, Ibn Mina and others of their generation, and he stayed at the Nizamiyyah.",
+    "note": "The books put Baghdad between his studies in Damascus and his return there. His teacher Ibn al-Akhdar passed away in 611, a date not in the books quoted here."
+   }
+  ],
+  "leave": {}
+ }
+]

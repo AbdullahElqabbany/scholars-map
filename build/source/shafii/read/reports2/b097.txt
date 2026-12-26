@@ -1,0 +1,21 @@
+New city keys: region:transoxiana (ما وراء النهر), Central Asia beyond the Oxus, nearest big cities Bukhara and Samarqand (1359).
+
+Same man: none.
+
+Entries that hold two men: none.
+
+Doubtful points:
+- 1495, entry 6529 (shuhba) says "ثم ولي قضاء القاهرة". The other books say chief qadi (قضاء القضاة) in Baghdad, so this looks like a copying slip. Cairo not recorded.
+- 1495, home and stays in Baghdad: no book says in words that he passed away there, so no diedCity.
+- 1395, entry 3856 (kathir) prints "قال ابن البخاري" where isnawi has "ابن النجار" for the same passage. I wrote Ibn al-Najjar for both.
+- 1395, "وقدم مع الركب" after the Hajj of 601 does not name the city. Not recorded.
+- 1395 and 1360, Cairo rests only on المصري (byName).
+- 1549, Cairo rests on "التدريس بمدرسة أبيه", the Fadiliyyah of al-Qadi al-Fadil. The entry does not name the school or the city.
+- 1397, Damascus rests on the nisbah "ثم الدمشقي" and Cairo on "ويشتو بمصر". Governing Aleppo, Karak and Harran is not recorded, since the text does not say he lived there.
+- 1566, entry 6541 says الشام for the move of 591; isnawi and kathir name Damascus.
+- 1567, entry 6542 sets 655 (al-Dhahabi) beside 654 (Ibn Kathir). I left "how" out of both.
+- 1714, entry 1677 (subki) has 758; shuhba says that is a mistake and prefers 757.
+- 1721, 709 in isnawi, 707 in mulaqqin.
+- 1724, entry 4009 (kathir) sits in the class 691 to 700 but gives 710, as do the other three books. Not marked as a slip. Day 18 in subki, Sunday 22 in kathir.
+- 1739, isnawi prints "في الشهر الأخير من ذي القعدة", shuhba "في العشر الأخير"; shuhba also passes on Dhu al-Hijjah. mulaqqin prints "في ثان، ذى الحجة", read as day 2, perhaps ثامن.
+- 1804, Subk al-'Abid is recorded under the key subk.
