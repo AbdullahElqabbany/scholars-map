@@ -21,3 +21,7 @@ One page at the live address: all scholars by default, a filter at the top left 
 - The paths of tasawwuf stay out until he decides on pull request 2. The green land from that pull request is on this page.
 - Pull request 3 holds only the two page files, made from `main`. The scripts come with the finished version.
 - To raise with him: rule 4 (earliest named source) gives al-Za'farani 249, on al-Sam'ani's word, against 260 in five books and in al-Dhahabi. The live page has 260.
+
+## Captions
+
+`build/story.py` holds one set for each kind. The build prints CAPTIONS TO FIX when a year, a city or an Arabic line no longer fits, so read that after the second reading is settled. `CAME` in `make.py` lists the scholars whose undated home starts in the year they came to it. Check it again after the second reading, since `homes[].from` may cover them by then.
