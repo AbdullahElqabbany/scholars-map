@@ -1,0 +1,38 @@
+{
+ "641": [
+  {
+   "city": "baghdad",
+   "from": 450,
+   "about": true,
+   "sure": false,
+   "e": 859,
+   "q": "وخرج إلى بغداد يطوف مع المعسكر ويلتقي بالأكابر من العلماء ويدارسهم ويناظرهم",
+   "say": "Imam al-Haramayn is in Baghdad, studying and debating with its leading scholars.",
+   "en": "He went out to Baghdad, going about with the camp, meeting the leading scholars, studying with them and debating them.",
+   "note": "No book gives the year or how long he stayed. He was in Baghdad before Makkah."
+  },
+  {
+   "city": "makkah",
+   "from": 451,
+   "to": 455,
+   "about": true,
+   "sure": false,
+   "e": 6355,
+   "q": "وجاور بمكة أربع سنين يدرس ويفتي ويجمع طرق المذهب",
+   "say": "Imam al-Haramayn lives in Makkah for four years, teaching and giving fatwa.",
+   "en": "He lived beside the Sanctuary in Makkah for four years, teaching, giving fatwa and gathering the transmissions of the school.",
+   "note": "The books give the order and the four years, not the dates. Al-Subki says he came home after the reign of Alp Arslan began, and dates that to 455, so the map counts back from there."
+  },
+  {
+   "city": "nishapur",
+   "from": 456,
+   "about": true,
+   "sure": false,
+   "e": 859,
+   "q": "ثم عاد إلى نيسابور بعد ولاية السلطان ألب أرسلان",
+   "say": "Imam al-Haramayn returns to Nishapur, where the Nizamiyyah is built for him.",
+   "en": "Then he returned to Nishapur after Sultan Alp Arslan came to rule.",
+   "note": "The books give the order and the four years, not the dates. Al-Subki says he came home after the reign of Alp Arslan began, and dates that to 455, so the map counts back from there."
+  }
+ ]
+}

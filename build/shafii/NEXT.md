@@ -25,3 +25,11 @@ One page at the live address: all scholars by default, a filter at the top left 
 ## Captions
 
 `build/story.py` holds one set for each kind. The build prints CAPTIONS TO FIX when a year, a city or an Arabic line no longer fits, so read that after the second reading is settled. `CAME` in `make.py` lists the scholars whose undated home starts in the year they came to it. Check it again after the second reading, since `homes[].from` may cover them by then.
+
+## Undated journeys
+
+He opened Imam al-Haramayn's card and asked whether we had every detail: the four years in Makkah stood only in "Also travelled to" at the bottom. The readers did record it under `seen`, which the card shows as a footnote and the timeline leaves out. His journey is placed by hand in `journeys.json`, which `make.py` adds to the stays.
+
+902 scholars have a city only under `seen`. About 280 of them lived, taught, judged or stayed beside the Sanctuary there (279 by a search for those verbs, before the second reading is in). About 855,000 characters, so roughly ten readers.
+
+After the second reading is compared, give those people to readers with one question: in what order did he live in these cities, for how long, and what dated event stands before or after? Short visits stay under `seen`. Same form as `journeys.json`: the exact quote, `about` true, `sure` false, and a `note` saying what the year is worked out from. If the text gives no order, leave the city under `seen`. The 347 on the hadith list with extra cities come after that.

@@ -40,10 +40,12 @@ book=lambda e:E[e]['b']
 
 # ---------- people ----------
 SOFAR=sys.argv[1:]==['sofar']; L={x['p']:x for x in json.load(open(R+('sofar' if SOFAR else 'final')+'.json',encoding='utf8'))}
+JOURNEY=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'journeys.json'),encoding='utf8'))   # stays the books put in order without a year, placed by hand
 LISTS=('born','died','diedCity','homes','stays','seen','fiqh','knew')
 for p,x in L.items():
     x['es']=[e for e in GROUP[p] if e not in x.get('not',[])]
     for k in LISTS: x.setdefault(k,[])
+    x['stays']+=JOURNEY.get(str(p),[])
     for k in('diedCity','homes','stays','seen'):
         for c in x[k]: c['city']=key(c['city'])
 J=json.load(open(R+'doubles.json')) if os.path.exists(R+'doubles.json') else {}
@@ -205,7 +207,7 @@ for p,x in sorted(L.items()):
                 C_=homes[v[1]]['c']; items+=[dict(q=quote(c)) for c in C_[:3]]; src+=C_
                 if len(C_)>3: items.append(dict(note='Also '+cites(C_[3:])))
             elif v[0]=='s':
-                s=onmap[v[1]]; items.append(dict(say=s['say'],en=s['en'],q=quote(s),**({} if s.get('sure') else dict(note='The year is worked out, the book does not state it with the place.')))); src.append(s)
+                s=onmap[v[1]]; items.append(dict(say=s['say'],en=s['en'],q=quote(s),**({} if s.get('sure') else dict(note=s.get('note') or 'The year is worked out, the book does not state it with the place.')))); src.append(s)
         for s in stays:
             if s not in onmap and a<=s['from']<=z: items.append(dict(say=s['say'],en=s['en'],q=quote(s)))
         if any(v[0]=='h' for v in ev) and not sure and len(runs)>1: items.append(dict(note='The books give no years here, so the map estimates them.'))

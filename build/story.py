@@ -84,6 +84,7 @@ STORY={
  ('436',10267,'Sulaym al-Razi is the first to spread this knowledge in Tyre, on the coast of al-Sham.','وهو أول من نشر هذا العلم بصور'),
  ('441',1014,'Al-Bayhaqi comes to Nishapur at the request of its imams.'),
  ('*d',(10376,10544),'Al-Mawardi and Abu al-Tayyib al-Tabari pass away in Baghdad in the same year.'+T),
+ ('453',10641,'Imam al-Haramayn lives in Makkah for four years, teaching and giving fatwa.','وجاور بمكة أربع سنين يدرس ويفتي'),
  ('*466',10381,'People travel to Abu Ishaq al-Shirazi at the Nizamiyyah in Baghdad from every city.','رحل إليه الناس من الأمصار'),
  ('473',10656,'Nizam al-Mulk builds schools. It is said that he has one in every city of Iraq and Khurasan.','ويقال إن له في كل مدينة بالعراق وخراسان مدرسة'),
  ('d',10641,'Imam al-Haramayn, who taught in Nishapur for close to thirty years, passes away there.'+M,'وبقي على ذلك قريبا من ثلاثين سنة'),
