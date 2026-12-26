@@ -40,6 +40,8 @@ LATE=re.compile('[آا]خر عمره|أواخر عمره|بأخرة|بآخرة')
 def place(k):
     if k in XY or k in EXTRA: return True
     miss[k]=miss.get(k,0)+1; return False
+# cities founded after the map begins, with the year usually given; an estimate never puts anyone there before it
+FOUNDED=dict(basrah=14,kufah=17,fustat=21,qayrawan=50,wasit=83,ramlah=96,hashimiyyah=132,sijilmasa=140,baghdad=145,fez=172,murcia=210,samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495)
 BOOK=dict(siyar="Siyar A'lam al-Nubala'",ti='Tarikh al-Islam',tb='Tarikh Baghdad',tadh='Tadhkirat al-Huffaz')
 YEARS={y['i']:y for y in json.load(open('years.json',encoding='utf8'))}   # the year found in another book
 P=[];DET={};EV=[];left=[]
@@ -101,6 +103,14 @@ for _ in (0,):
             last=None
             for y in range(min(yr),d+1): last=yr.setdefault(y,last)
             start=min(yr); on=max(on,start)
+        early=set()   # estimated years in a city that was not there yet: he stays where he was, or is not shown yet
+        for y in range(start,d+1):
+            c=cityof(yr[y])
+            if y>=FOUNDED.get(c,-999): continue
+            assert yr[y][0]=='h',(i,n,c,y); early.add(c)
+            if y-1 in yr: yr[y]=yr[y-1]
+            else: del yr[y]
+        if early: start=min(yr); on=max(on,start)
         runs=[]
         for y in range(start,d+1):
             r=yr[y]
@@ -121,7 +131,9 @@ for _ in (0,):
             for s in stays:
                 if s not in onmap and a<=s['from']<=z: items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q'))))
             if any(x[0]=='h' for x in ev) and not sure and (len(runs)>1): items.append(dict(note='The book gives no years here, so the map estimates them.'))
-            D.append(items); en=(EXTRA.get(c) or CITY.get(c))[1]
+            en=(EXTRA.get(c) or CITY.get(c))[1]
+            if c in early and a==FOUNDED[c]: items.append(dict(note=f'{en} was founded about {a} AH, so the map does not show anyone there earlier.'))
+            D.append(items)
             say=next((onmap[x[1]].get('say') for x in ev if x[0]=='s' and x==r),'')
             L.append(say or (f'{n} passes away in {en}.' if r[0]=='d' else f'{n} in {en}.' if k==0 or r[0]!='h' else f'Then {en}, by estimate.' if not sure else f'{n} moves to {en}.'))
             if r[0]=='s' and sure and say: EV.append(dict(t=a,c=c,i=i,say=say))
@@ -167,6 +179,8 @@ for d_ in DET.values():
             for k in ('say','en'):
                 if x.get(k): x[k]=up(x[k]) if k=='say' else x[k]
 P.sort(key=lambda p:p['i']); EV.sort(key=lambda e:(e['t'],-e['w']))
+for p in P:
+    for s in p['s']: assert s[1]>=FOUNDED.get(s[0],-999),(p['n'],s)
 used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}
 C={}
 for k in sorted(used):
