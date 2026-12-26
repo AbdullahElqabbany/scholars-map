@@ -5,7 +5,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path[:0]=['shafi
 from cities import CITY
 from extra import EXTRA,ALIAS as A0
 from towns import TOWNS,UNKNOWN,ALIAS
-from settle import year,place,weave,NAMES,AGE,and_
+from settle import year,place,weave,NAMES,RANK,and_
 O='source/shafii/out/'; R='source/shafii/read/'
 XY=json.load(open('coords.json',encoding='utf8')); E=json.load(open(O+'entries3.json',encoding='utf8')); GROUP=json.load(open(O+'people2.json'))['people']; SPAN={int(k):v for k,v in json.load(open(O+'classes.json')).items()}
 WHERE={**{k:(v[0],v[1],XY[k]) for k,v in CITY.items() if k in XY},**{k:v[:3] for k,v in TOWNS.items()},**{k:v[:3] for k,v in EXTRA.items()}}
@@ -34,7 +34,7 @@ quote=lambda c:[dict(ar=x,at=cite(c['e'],x)) for x in (c['q'],c.get('q2')) if x]
 def cites(L):
     """all the pages, each book named once: Ibn Kathir 533, 534"""
     r={}
-    for c in sorted(L,key=lambda c:AGE.index(E[c['e']]['b'])): n,_,at=cite(c['e'],c['q']).rpartition(' '); r.setdefault(n,{})[at]=1
+    for c in sorted(L,key=lambda c:RANK.index(E[c['e']]['b'])): n,_,at=cite(c['e'],c['q']).rpartition(' '); r.setdefault(n,{})[at]=1
     return ', '.join(n+' '+', '.join(v) for n,v in r.items())
 book=lambda e:E[e]['b']
 
@@ -114,36 +114,56 @@ box=lambda k:WHERE[k][2]
 INSIDE={'region:sham':lambda x,y:34<x<39 and 30<y<37.3,'region:yemen':lambda x,y:42.3<x<49.5 and 12.5<y<17.6,'region:iraq':lambda x,y:42.5<x<48.3 and 30<y<35.3,'region:hijaz':lambda x,y:35<x<41 and 20<y<29,'region:khurasan':lambda x,y:56<x<69 and 33<y<39,'region:andalus':lambda x,y:x<4 and y>35.95,
  'region:maghrib':lambda x,y:x<11.5 and 29<y<37.3,'region:jazirah':lambda x,y:37.5<x<43.6 and 35.5<y<38.5,'region:egypt':lambda x,y:29<x<34 and 24<y<31.7,'region:faris':lambda x,y:50<x<55 and 27.5<y<31,'region:tabaristan':lambda x,y:50.5<x<54.5 and 35.8<y<37.2,'region:azerbaijan':lambda x,y:44<x<49 and 36.5<y<40,
  'region:india':lambda x,y:x>68 and y<33,'region:sind':lambda x,y:65<x<71 and 23<y<29,'region:rum':lambda x,y:27<x<41 and 36.5<y<41.5,'region:khuzistan':lambda x,y:47.5<x<50.5 and 30<y<32.8,'region:sughd':lambda x,y:64<x<69 and 38.5<y<40.6}
+# how often each printed book gives a year of passing away that stands alone against two or more others that agree with each other: the count behind RANK
+def count():
+    n=collections.Counter(); one=collections.Counter()
+    for x in L.values():
+        Y=collections.defaultdict(set)
+        for c in x['died']:
+            if not c.get('about') and c.get('how') not in('other','rejects'): Y[book(c['e'])].add(c['y'])
+        Y={b:y.pop() for b,y in Y.items() if len(y)==1}
+        for b,y in Y.items():
+            o={v for k,v in Y.items() if k!=b}
+            if len(Y)>2 and len(o)==1: n[b]+=1; one[b]+=y not in o
+    return {b:(n[b],one[b]) for b in RANK}
+COUNT=count(); assert sorted(RANK,key=lambda b:COUNT[b][1]/COUNT[b][0])==RANK,COUNT
 T0=11; PEOPLE=[];DET={};EV=[]; left=collections.Counter(); miss=collections.Counter(); RULE=collections.Counter(); odd=[]
 def ok(k):
     if k in WHERE: return True
     if k not in UNKNOWN: miss[k]+=1
     return False
-def others(s,what=''):
-    """the other years, each with its own words, then the rule that chose"""
+SAME={'al-Taflisi':'al-Tiflisi','Abu Ishaq al-Shirazi':'al-Shirazi',"'Abd al-Ghafir al-Farisi":"'Abd al-Ghafir",'al-Silafi himself':'al-Silafi','Hamzah al-Sahmi':'al-Sahmi',"'Abd al-Rahim ibn al-Sam'ani":"'Abd al-Rahim Ibn al-Sam'ani"}   # one name for one source
+def words(c):
+    """a quote with its page, and whose word it is when the author passes it on from someone else"""
+    q=quote(c); by=c.get('by'); by=SAME.get(by,by)
+    if by and by!='another writer' and by!=NAMES[book(c['e'])]: q[-1]['at']+=', from '+by
+    return q
+def others(s):
+    """the other years, highest book first, each book in its own words, then why the map has the year it has"""
     r=[];Y=collections.OrderedDict()
-    for c in s['others']: Y.setdefault(c['y'],[]).append(c)
-    for y,C in Y.items(): r.append(dict(say=f"Another date: {'about ' if all(c.get('about') for c in C) else ''}{y} AH",q=quote(C[0]),note='Also '+cites(C[1:]) if len(C)>1 else ''))
-    if s['why']: r.append(dict(note=s['why']))
+    for c in s['others']:
+        if not any(book(o['e'])==book(c['e']) for o in Y.get(c['y'],[])): Y.setdefault(c['y'],[]).append(c)
+    for y,C in Y.items():
+        for k,c in enumerate(C): r.append(dict(q=words(c),**({} if k else dict(say=f"Another date: {'about ' if all(c.get('about') for c in C) else ''}{y} AH"))))
+    if s['why']: r.append(dict(note=s['why'],how=1))
     return r
 def told(s):
     """the words the year is taken from, and where the other books that agree have it"""
-    same=[c for c in s['all'] if c['y']==s['y'] and c['e']!=s['use']['e']]; return dict(q=quote(s['use']),**({'note':'Also '+cites(same)} if same else {}))
+    same=[c for c in s['all'] if c['y']==s['y'] and c['e']!=s['use']['e']]; return dict(q=words(s['use']),**({'note':'Also '+cites(same)} if same else {}))
 for p,x in sorted(L.items()):
     if p in DROP or not x['es']: left['not a person']+=1; continue
     n=x['name']; him='her' if x.get('woman') else 'him'
     for c in x['born']:
         if c.get('worked'): c['about']=True
-    knew={c['e'] for c in x['knew']}
-    D=year(x['died'],book,knew,SPAN) if not x['died'] or not all(c.get('slip') and c['e'] in SPAN for c in x['died']) else None   # one printed year, and it cannot be right: his chapter says more
+    D=year(x['died'],book,SPAN) if not x['died'] or not all(c.get('slip') and c['e'] in SPAN for c in x['died']) else None   # one printed year, and it cannot be right: his chapter says more
     if D and p in MEANT: D['y']=MEANT[p][0]; D['use']=dict(D['use'],y=D['y'],about=True)
     if D:
         for c in x['born']:
             if not 5<D['y']-c['y']<=130: c['slip']='before or after his lifetime'   # al-Warki is said to have reached 130
-    B=year(x['born'],book,knew); RULE.update([f"died {D['rule']}"] if D else []); RULE.update([f"born {B['rule']}"] if B else [])
+    B=year(x['born'],book); RULE.update([f"died {D['rule']}"] if D else []); RULE.update([f"born {B['rule']}"] if B else [])
     for s,k in((D,'died'),(B,'born')):
         if s: s['all']=x[k]
-    if D: d=D['y']; da=bool(D['use'].get('about')); dq=cite(D['use']['e'],D['use']['q'])+(', disputed' if D['rule']==8 else ''); end=[dict(told(D),note=MEANT[p][1])] if p in MEANT else [told(D),*others(D)]
+    if D: d=D['y']; da=bool(D['use'].get('about')); dq=cite(D['use']['e'],D['use']['q'])+(', other dates' if D['others'] else ''); end=[dict(told(D),note=MEANT[p][1])] if p in MEANT else [told(D),*others(D)]
     else:   # no book gives the year: the middle of the years its chapter covers, when that is no more than thirty
         S=sorted((SPAN[e][1]-SPAN[e][0],e) for e in x['es'] if e in SPAN)
         if not S or S[0][0]>30: left['no year']+=1; continue
@@ -151,7 +171,7 @@ for p,x in sorted(L.items()):
         end=[dict(q=[dict(ar=head,at=cite(e))],note=(f"The printed copy has {x['died'][0]['y']}, which cannot be the year." if x['died'] else 'No book gives the year.')+f' {NAMES[E[e]["b"]]} has {him} in the chapter of those who passed away from {a} to {z}, so the map takes the middle.')]
     b=B['y'] if B else None; ba=bool(B and B['use'].get('about'))
     if b is not None and not 5<d-b<=130: odd.append((p,n,'born',b,'passed away',d)); b=B=None
-    C=place(x['diedCity'],book,knew); dc=C['city'] if C and ok(C['city']) and not C['city'].startswith('region:') else None
+    C=place(x['diedCity'],book); dc=C['city'] if C and ok(C['city']) and not C['city'].startswith('region:') else None
     # homes: one stop for each city, with every book that names it
     homes=[]
     if p in FIRST: x['homes'].sort(key=lambda h:h['city']!=FIRST[p])
@@ -270,10 +290,10 @@ for p,x in sorted(L.items()):
             else: end.insert(1,dict(q=quote(own or C['use'])))
         for c in C['others']:
             if ok(c['city']): end.append(dict(say=f"Another place: {en(c['city'])}",q=quote(c)))
-        if C['others'] and C['why']: end.append(dict(note=C['why']))
+        if C['others'] and C['why']: end.append(dict(note=C['why'],how=1))
     w=len({book(e) for e in x['es']})*2500+min(20000,sum(len(E[e]['raw']) for e in x['es']))
     q=dict(i=p,n=n,a=x['ar'],o=(x.get('about','').rstrip('.')+'.') if x.get('about') else '',u=x.get('full',''),b=b,d=d,w=w,s=S,on=on,l=LN,dq=dq)
-    if B: q['bq']=cite(B['use']['e'],B['use']['q'])+(', disputed' if B['rule']==8 else ''); DD['born']=[told(B),*others(B)]
+    if B: q['bq']=cite(B['use']['e'],B['use']['q'])+(', other dates' if B['others'] else ''); DD['born']=[told(B),*others(B)]
     if ba and B: q['ba']=1
     if da: q['da']=1
     if x.get('woman'): q['f']=1
@@ -292,6 +312,6 @@ EV.sort(key=lambda e:(e['t'],-e['w'])); used={s[0] for p in PEOPLE for s in p['s
 C={k:dict(lon=round(box(k)[0],3),lat=round(box(k)[1],3),en=en(k),ar=WHERE[k][0]) for k in sorted(used)}
 end=max(p['d'] for p in PEOPLE); star=sorted(W.values())[-len(W)//8]
 idx={'p':PEOPLE,'w':[],'c':C,'ev':EV,'open':450,'star':star,'to':end,'left':left['no year']+left['no place'],'from':T0}
-idx['both']=BOTH; json.dump(idx,open('source/shafii/index.json','w',encoding='utf8'),ensure_ascii=False); json.dump(DET,open('source/shafii/detail.json','w',encoding='utf8'),ensure_ascii=False)   # for together.py
+idx['both']=BOTH; idx['count']=COUNT; json.dump(idx,open('source/shafii/index.json','w',encoding='utf8'),ensure_ascii=False); json.dump(DET,open('source/shafii/detail.json','w',encoding='utf8'),ensure_ascii=False)   # for together.py
 print(len(PEOPLE),'people',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in PEOPLE for s in p['s']),'moves',sum(len(p['s'])>1 for p in PEOPLE),'| left out',dict(left),'| to',end)
 print('rules',dict(sorted(RULE.items()))); print('towns without a place',dict(miss)); print('odd ages',odd)

@@ -94,7 +94,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 .more{color:var(--soft);font-size:13px;padding:7px 8px}
 .src{padding:2px 8px 12px;font-size:13.5px;line-height:1.5}
 .src .ar{font:400 19px/1.85 var(--ar);direction:rtl;text-align:right;margin:4px 0 2px}
-.src p{margin:4px 0} .src .bk,.src .nt{color:var(--soft);font-size:12.5px}
+.src p{margin:4px 0} a{color:var(--dot)} .src .bk,.src .nt{color:var(--soft);font-size:12.5px}
 .ar{font-family:var(--ar)}
 #bar{position:relative;z-index:7;background:var(--paper);display:grid;grid-template-columns:auto auto 1fr;gap:0 16px;align-items:center;padding:12px 22px calc(12px + env(safe-area-inset-bottom)) 16px;box-shadow:0 -1px 10px #12303f14}
 #play{width:46px;height:46px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
@@ -385,7 +385,7 @@ function stops(p,b){if(p.bq){const r=el('button','row');r.dataset.i='born';r.app
  p.s.forEach((s,i)=>{if(only(p,i))return;const r=el('button','row');r.dataset.i=i;r.append(el('small','',s[4]||'undated'),cited(C[s[0]].en,s[5]));r.onclick=()=>{stop();t=s[1];open=open===i?null:i;if(open===i)travel(p,i);show(p,b);draw()};b.append(r)});
  const e=el('button','row');e.dataset.i='end';e.append(el('small','',(p.da?'about ':'')+p.d),cited('Passes away'+(p.dc?' in '+C[p.dc].en:''),p.dq));e.onclick=()=>{stop();const n=p.s.length-1,z=p.s[n];if(z[1]<=p.d&&p.d<z[2])t=p.d;open=open==='end'?null:'end';if(open&&only(p,n))travel(p,n);show(p,b);draw()};b.append(e);
  if(p.v?.length){const v=el(p.vq?'button':'p','more','Also travelled to '+p.v.map(k=>C[k].en).join(', '));if(p.vq){v.dataset.i='seen';v.append(el('span','in',p.vq));v.onclick=()=>{stop();open=open==='seen'?null:'seen';show(p,b)}}b.append(v)}}
-function show(p,b){b.querySelectorAll('.src').forEach(e=>e.remove());if(open==null)return;const r=b.querySelector(`[data-i="${open}"]`),d=el('div','src');details().then(all=>{for(const x of all[p.i]?.[open]||[]){if(x.say)d.append(el('p','',x.say));for(const q of x.q||[])d.append(el('p','ar',q.ar));if(x.en)d.append(el('p','','"'+x.en+'"'));for(const q of x.q||[])d.append(el('p','bk',q.at));if(x.note)d.append(el('p','nt',x.note))}if(!d.firstChild)d.append(el('p','nt','The source text could not be loaded.'));const R=r.getBoundingClientRect(),B=b.getBoundingClientRect(),E=d.getBoundingClientRect();if(E.bottom>B.bottom)b.scrollTop+=Math.min(E.bottom-B.bottom+6,R.top-B.top-2)});r.after(d)}
+function show(p,b){b.querySelectorAll('.src').forEach(e=>e.remove());if(open==null)return;const r=b.querySelector(`[data-i="${open}"]`),d=el('div','src');details().then(all=>{for(const x of all[p.i]?.[open]||[]){if(x.say)d.append(el('p','',x.say));for(const q of x.q||[])d.append(el('p','ar',q.ar));if(x.en)d.append(el('p','','"'+x.en+'"'));for(const q of x.q||[])d.append(el('p','bk',q.at));if(x.note){const n=el('p','nt',x.note);if(x.how){const a=el('a','','How the dates are chosen');a.href='dates.html';a.target='_blank';n.append(' ',a)}d.append(n)}}if(!d.firstChild)d.append(el('p','nt','The source text could not be loaded.'));const R=r.getBoundingClientRect(),B=b.getBoundingClientRect(),E=d.getBoundingClientRect();if(E.bottom>B.bottom)b.scrollTop+=Math.min(E.bottom-B.bottom+6,R.top-B.top-2)});r.after(d)}
 let det=null;const details=()=>det=det||(D.detail?Promise.resolve(D.detail):fetch('detail.json').then(r=>r.json()).catch(()=>({})));
 
 /* ---------- year, line, slider ---------- */
@@ -482,6 +482,8 @@ addEventListener('keydown',e=>{if($('#about').open||e.target.id==='q')return;if(
 new ResizeObserver(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;room();if(moved)cam=hold({...cam,k:Math.max(least(),cam.k)},1);kick()}).observe($('#map'));
 document.fonts?.ready.then(()=>{for(const k in ce)ce[k].w=0;for(const k in realm)realm[k].w=0;room();kick()});
 icon();draw();
+// a link from the page on dates opens a scholar: index.html#10003
+{const go=()=>{const p=byId.get(+location.hash.slice(1));if(p)choose({k:'person',id:p.i})};addEventListener('hashchange',go);go()}
 </script>
 </body>
 </html>

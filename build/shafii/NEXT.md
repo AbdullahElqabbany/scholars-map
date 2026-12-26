@@ -9,7 +9,7 @@ What is left, in order: `TODO.md` at the top of the repository.
 4. `doubles.py` lists likely doubles in `read/doubles.txt` (from the readers and by program). Answers go to `read/doubles.json` as `{"a-b":"same"}` or `"different"`. Joining two people is the union of their claims, since every claim carries its entry number.
 5. Entries that hold two men (named in `reports.md`: 279, 288, 3490, 3931, 3823, 3856, 1471, 3121, 4735 and others): cut them and append the second man at the end of `entries3.json`, so the numbers stay valid. Do not run `join.py` again after the reading has begun: it would renumber the people. Then read only the people touched, twice, as an extra file.
 6. Towns: add key, Arabic, English and position to a table for this map (`extra.py` has the pattern; positions first from `coords.json`, al-Thurayya). One spelling per town in `alias.json` (mayhanah = mihana, takrit = tikrit, jur = firuzabad, shahrastan = shahristan).
-7. `run.sh` builds the whole page. With `sofar` it uses the readings as they stand, without it the settled `read/final.json`. `rulers.py` carries the table of rulers on to 851 AH. `about.html` is the text behind the "i" button. Then `rely.py` again on the full reading, and its table in PLAN.md.
+7. `run.sh` builds the whole page. With `sofar` it uses the readings as they stand, without it the settled `read/final.json`. `rulers.py` carries the table of rulers on to 851 AH. `about.html` is the text behind the "i" button.
 
 Cost, measured 26 December: one reader takes two files and about 200,000 tokens, in 6 to 9 minutes.
 
@@ -21,7 +21,6 @@ One page at the live address: all scholars by default, a filter at the top left 
 - `overlap.json`: the 136 scholars on both lists, read by eye. Their record is settled with the Shafi'i books, with Tadhkirat al-Huffaz as one more book. The five Imams keep the journeys read by hand. Scholars only on the hadith list have the same cities and years as on the live page (checked).
 - `together.py` gives a Shafi'i scholar the number 10000 + his own; one on both lists keeps his hadith number.
 - The paths of tasawwuf stay out until pull request 2 is approved. The green land from that pull request is on this page.
-- Open question: rule 5 (earliest named source) gives al-Za'farani 249, on Ibn al-Sam'ani's word, against 260 in six books, al-Dhahabi among them. The page shows 249 and lists 260 beside it.
 
 ## Captions
 

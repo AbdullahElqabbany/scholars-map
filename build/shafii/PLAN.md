@@ -18,57 +18,48 @@ Everyone with his own entry in at least one of the seven books, from the compani
 
 ## Citations
 
-Each birth, city, year and passing away on a scholar's card has the book, page and entry number beside it, such as "al-Subki 6:191". A tap opens the Arabic sentence. If other books give something else, their dates are listed under it with their own citations, along with the rule that made the choice.
+Each birth, city, year and passing away on a scholar's card has the book, page and entry number beside it, such as "al-Subki 6:191". A tap opens the Arabic sentence. If other books give something else, their dates are listed under it in their own words, along with the reason for the choice.
 
 A year or city that no book states is marked as an estimate, and the card says how it was worked out.
 
 ## When the books differ
 
-1,342 scholars have a year of passing away in two or more books. For 1,035 of them every book agrees. For 213, one of the books passes on a second date beside its own. For 94 the books plainly differ.
+Decided on 26 December 2026: the books are ranked, and the map shows the date from the highest one that gives it. A tap on the row shows the other dates, each book in its own words. This replaced a first draft of eight rules tried in turn.
 
-The rules are tried in this order, and the first one that settles it decides.
+| | Book | Compared | Stands alone |
+|---|---|---|---|
+| 1 | al-Dhahabi, Tadhkirat al-Huffaz | 108 | 0 |
+| 2 | Ibn al-Salah | 152 | 1 |
+| 3 | al-Subki | 694 | 13 |
+| 4 | al-Isnawi | 795 | 17 |
+| 5 | Ibn Qadi Shuhbah | 408 | 9 |
+| 6 | Ibn Kathir | 616 | 23 |
+| 7 | Ibn al-Mulaqqin | 879 | 37 |
+| 8 | al-Shirazi | 51 | 5 |
 
-| | Rule | Example |
-|---|---|---|
-| 1 | A year that cannot be right in the printed copy is set aside: it falls outside the chapter the same book puts him in, or before his birth. | Abu Zur'ah, qadi of Damascus: 302 in al-Subki (3:196), Ibn al-Mulaqqin (39) and Ibn Qadi Shuhbah (1:101). The printed Ibn Kathir (232) has 330, inside his chapter for 301 to 325. |
-| 2 | An author who knew of both dates and says which is right. If several do, the latest. | Ibn al-Haddad: al-Shirazi (114) gives 345. Al-Isnawi (1:192) quotes him and says the right year is 344. |
-| 3 | An author who knew the scholar himself. | Burhan al-Din Ibn al-Firkah: al-Subki (9:312) had an ijazah from him and gives 729. Ibn Qadi Shuhbah (2:240) has 728. |
-| 4 | The more exact date: a number whose letters are spelled out, then one with its day and month, then a plain year, then "about". | Sahl al-Arghiyani: al-Isnawi (1:44) and Ibn Qadi Shuhbah (1:264) give 499 and spell out the letters. The printed al-Subki (4:391) has 490. |
-| 5 | The date traced to the earliest named source, such as al-Hakim, al-Khatib or Ibn al-Sam'ani. | Muhammad ibn Yahya, al-Ghazali's student: Ibn al-Sam'ani, who lived in his time, gives Shawwal 549. Al-Subki (7:25) has Ramadan 548. |
-| 6 | The calendar. If a book names the day of the week, it should fall on that date. | It supports al-Isnawi on Ibn al-Haddad: 26 Muharram was a Tuesday in 344, as the books say, and a Saturday in 345. |
-| 7 | More books. Books that quote the same earlier source count once. | Ibn al-Mu'allim al-'Ukbari: 516 in al-Subki (7:128) and al-Isnawi (2:227), 510 in Ibn al-Mulaqqin (469). |
-| 8 | Still open. The map follows the book whose dates most often match the others, and the card says the date is disputed. | 'Abd Allah ibn Hamid: 389 in al-Subki (3:306), 387 in Ibn al-Mulaqqin (245). The map shows 389, disputed. |
+The order borrows from how the hadith critics judged a narrator's precision, by comparing his reports with those of others. Where two or more other books agree on a year of passing away, the last column is how often the printed copy has another year. Slips by copyists and typesetters count too. `make.py` counts it on every run and stops if the order no longer fits. To change the order, edit `RANK` in `settle.py` and take out that check.
 
-Rule 8 borrows from how the hadith critics judged a narrator's precision, by comparing his reports with those of others. Where two or more other books agree on a year of passing away, each printed book stands alone this often (counted by `rely.py` on the settled readings):
+Al-Dhahabi's book joins the seven for the 136 scholars who are also on the hadith list.
 
-| Book | Dates compared | Stands alone |
-|---|---|---|
-| Ibn al-Salah | 152 | 0.7% |
-| al-Subki | 689 | 1.9% |
-| al-Isnawi | 791 | 2.1% |
-| Ibn Qadi Shuhbah | 407 | 2.2% |
-| Ibn Kathir | 608 | 3.6% |
-| Ibn al-Mulaqqin | 864 | 4.3% |
-| al-Shirazi | 51 | 9.8% |
+What the order needs beside it:
 
-These are the printed copies, so a copyist's or typesetter's slip counts too.
+- A misprint is passed over: a year outside the chapter the same book puts him in, or before his birth. Abu Zur'ah, qadi of Damascus, has 330 in the printed Ibn Kathir (232), inside the chapter for 301 to 325.
+- An exact year comes before an approximate one, even from a lower book.
+- An author's own statement comes before one he only passes on. If he gives two years, the one he prefers. If he prefers neither, the one the next book has.
+- A year an author calls mistaken is not brought back by a lower book. Al-Subki saw a record of Ibn al-Qalyubi from 691, so 689 is out.
+
+A lower book does not overrule a higher one, even where its author weighed both dates. That is so for four men (al-Baghawi, Ibn Abi al-Sayf, Ibrahim al-Muradi and Kamal al-Din al-Nasha'i). The card shows what the lower book says.
 
 The same order is used for a year of birth and for the city of passing away. Two cities of residence are kept together, since a man could live in both.
 
+`dates.html` tells the reader all this and lists every date the books differ on. `dates.py` writes it.
+
 One man or two: entries are joined when name, father, grandfather and dates fit. When the authors disagree about it (al-Subki takes Ishaq al-Isfarayini and Ishaq al-Istarabadhi to be one man, others two), the map keeps two and says so on the card.
-
-## To discuss
-
-1. Rule 2 before rule 3: a later author who weighed the reports comes before one who knew the man but gives a single date without comment.
-2. Rule 5 before rule 7: one early source comes before several later books.
-3. Rule 8: the book that most often matches the others, or simply the latest author, or the earliest.
-
-Changing the order means running one script again. The reading does not have to be repeated, because it records what every book says and decides nothing.
 
 ## Steps
 
 1. Read every entry and record each date and city with its exact Arabic words. A program checks each quote against the book, letter by letter.
 2. Read everything a second time, separately, and compare.
-3. Apply the rules.
+3. Apply the ranking.
 4. Build the page at its own address with the same map and controls.
 5. Check it on a computer and a phone, then open a pull request.
