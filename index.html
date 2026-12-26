@@ -63,6 +63,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--pick);outline-o
 #top div{display:flex;gap:8px}
 .ic{pointer-events:auto;width:38px;height:38px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 1px 5px #12303f22}
 .ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#card.left{right:auto;left:16px}
 #card{position:absolute;right:16px;top:64px;width:300px;max-height:calc(100% - 64px - 116px);display:flex;flex-direction:column;background:var(--paper);border-radius:14px;box-shadow:0 2px 16px #12303f26;z-index:6;overflow:hidden}
 #chead{padding:14px 16px 10px;position:relative}
 #chead h2{font-size:17px;line-height:1.3;font-weight:600;margin:0;padding-right:34px}
@@ -111,7 +112,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
 .done{background:var(--ink);color:#fff;border-radius:20px;padding:8px 18px;margin-top:8px}
 @media (max-width:760px) and (min-height:481px){
  #top{padding:10px 12px}
- #card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;position:relative;flex:none}
+ #card.left{left:0;right:0} #card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;position:relative;flex:none}
  #bar{grid-template-columns:auto 1fr;gap:4px 12px;padding:9px 16px calc(9px + env(safe-area-inset-bottom)) 14px}
  #track{grid-column:1/-1} #play{width:42px;height:42px} #year b{font-size:22px} #year{display:flex;align-items:baseline;gap:8px}
  .city span{font-size:12px;line-height:16px} .realm{font-size:11.5px;line-height:15px;letter-spacing:.05em}
@@ -126,7 +127,7 @@ dialog h2{font-size:18px;margin:0 0 10px;outline:0} dialog h3{font-size:14px;mar
 /* a phone held sideways */
 @media (max-height:480px){
  #top{padding:8px max(12px,env(safe-area-inset-right)) 8px max(14px,env(safe-area-inset-left))}
- #card{top:8px;right:max(8px,env(safe-area-inset-right));max-height:calc(100% - 78px);width:290px;z-index:9}
+ #card.left{left:max(8px,env(safe-area-inset-left))} #card{top:8px;right:max(8px,env(safe-area-inset-right));max-height:calc(100% - 78px);width:290px;z-index:9}
  #bar{padding:5px max(18px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))} #play{width:40px;height:40px} #year b{font-size:21px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -193,18 +194,22 @@ const within=v=>{const[a,z]=limits();return Math.max(a,Math.min(z-(sel?.k==='per
 /* ---------- camera: the home view is the whole Muslim world, al-Andalus to Transoxiana, and it is also the furthest one can zoom out ---------- */
 const box=()=>{const r=$('#map').getBoundingClientRect();return{w:r.width,h:r.height}};
 const LANDS=[-8.6,-43.2,63.2,-12.4];
-function home(){const b=box(),s=small.matches,l=s?6:22,tp=s?56:44,bt=s?16:20,[x0,y0,x1,y1]=LANDS,k=Math.min((b.w-2*l)/(x1-x0),Math.max(60,b.h-tp-bt)/(y1-y0));return{k,x:b.w/2-(x0+x1)/2*k,y:tp+(b.h-tp-bt)/2-(y0+y1)/2*k}}
+// on a phone the card takes room from the map; the home view is worked out as if it did not, so opening one does not move the map
+const full=()=>{const b=box();if(small.matches&&sel)b.h+=$('#card').offsetHeight;return b};
+function home(){const b=full(),s=small.matches,l=s?6:22,tp=s?56:44,bt=s?16:20,[x0,y0,x1,y1]=LANDS,k=Math.min((b.w-2*l)/(x1-x0),Math.max(60,b.h-tp-bt)/(y1-y0));return{k,x:b.w/2-(x0+x1)/2*k,y:tp+(b.h-tp-bt)/2-(y0+y1)/2*k}}
 const least=()=>home().k;
 // the map can be moved as far as the edges of the home view, and a little further once zoomed in, so a city at the edge can clear the card
-const hold=c=>{const b=box(),h=home(),more=40*(1-h.k/c.k),x0=-h.x/h.k-more,x1=(b.w-h.x)/h.k+more,y0=-h.y/h.k-more/2,y1=(b.h-h.y)/h.k+more/2;return{k:c.k,x:Math.min(-x0*c.k,Math.max(b.w-x1*c.k,c.x)),y:Math.min(-y0*c.k,Math.max(b.h-y1*c.k,c.y))}};
-function fit([x0,y0,x1,y1],maxK){const b=box(),s=small.matches,side=sel&&!s?336:0,l=s?30:60,r=(s?44:70)+side,tp=s?64:72,bt=s?34:54,w=Math.max(60,b.w-l-r),h=Math.max(60,b.h-tp-bt);
+const hold=c=>{const b=box(),H=full().h,h=home(),more=40*(1-h.k/c.k),x0=-h.x/h.k-more,x1=(b.w-h.x)/h.k+more,y0=-h.y/h.k-more/2,y1=(H-h.y)/h.k+more/2;return{k:c.k,x:Math.min(-x0*c.k,Math.max(b.w-x1*c.k,c.x)),y:Math.min(-y0*c.k,Math.max(b.h-y1*c.k,c.y))}};
+function fit([x0,y0,x1,y1],maxK){const b=box(),s=small.matches,side=sel&&!s?336:0,l=s?30:60+(left?side:0),r=s?44:70+(left?0:side),tp=s?64:72,bt=s?34:54,w=Math.max(60,b.w-l-r),h=Math.max(60,b.h-tp-bt);
  const k=Math.max(least(),Math.min(maxK,w/Math.max(1,x1-x0),h/Math.max(1,y1-y0)));return hold({k,x:l+w/2-(x0+x1)/2*k,y:tp+h/2-(y0+y1)/2*k})}
-function goal(){const m=small.matches;if(!sel||far_)return home();
- if(sel?.k==='person'){const L=[...new Set(byId.get(sel.id).s.map(s=>s[0]))].map(k=>C[k]);return fit([Math.min(...L.map(c=>c.x)),Math.min(...L.map(c=>c.y)),Math.max(...L.map(c=>c.x)),Math.max(...L.map(c=>c.y))],m?26:38)}
- if(sel?.k==='city'){const c=C[sel.id],w=m?8:15;return fit([c.x-w,c.y-6,c.x+w,c.y+6],m?20:32)}
-}
-let far_=false; // the whole world is asked for while a city or person stays open
-function aim(wide){far_=wide===true;moved=false;$('#whole').hidden=true;glide={from:cam||goal(),t0:performance.now()};kick()}
+// opening a city leaves the map where it is; only a scholar's route is framed. own = the view the reader chose by dragging or zooming, null = home
+let own=null,far_=false,left=false,lift=0;
+function goal(){const m=small.matches;
+ if(!far_)if(sel?.k==='person'){const L=[...new Set(byId.get(sel.id).s.map(s=>s[0]))].map(k=>C[k]);return fit([Math.min(...L.map(c=>c.x)),Math.min(...L.map(c=>c.y)),Math.max(...L.map(c=>c.x)),Math.max(...L.map(c=>c.y))],m?26:38)}
+ const v=own?hold({...own,k:Math.max(least(),own.k)}):home();if(m&&sel?.k==='city'){lift=Math.max(lift,v.y+C[sel.id].y*v.k+30-box().h);v.y-=lift}return v}
+// the card moves to the other side when it would cover the open city
+function side(){const b=box(),c=sel?.k==='city'&&!small.matches&&C[sel.id];if(!sel)left=false;if(c){const g=goal(),x=g.x+c.x*g.k,R=x>b.w-356,L=x<356;if(left?L&&!R:R)left=!left}$('#card').classList.toggle('left',left)}
+function aim(wide){far_=wide===true;if(far_)own=null;moved=false;side();$('#whole').hidden=!own||sel?.k==='person';glide={from:cam||goal(),t0:performance.now()};kick()}
 
 /* ---------- who ruled: whole provinces in light tints, shown until hidden ---------- */
 const RU=$('#ruledata').textContent.length>9?JSON.parse($('#ruledata').textContent):null;let ruled=false;const showRule=on=>{ruled=on;$('#rule').setAttribute('aria-pressed',on);$('#rule').setAttribute('aria-label',on?'Hide who ruled':'Show who ruled');for(const q of['#tints','#sea'])$(q).toggleAttribute('hidden',!on)};
@@ -217,12 +222,12 @@ let placed='',wait_=0; // names are placed again when the year or the view chang
 function realms(X,Yy,b,used){const key=[Y(),cam.k,cam.x,cam.y,ruled,b.w,b.h,sel?.id].join();if(key===placed&&++wait_<5)return true;placed=key;wait_=0;if(!ruled){for(const k in realm)realm[k].e.classList.remove('in');return}
  const y=Y(),by={};for(const u in tint){const k=holder(u,y);if(k)(by[k]??=[]).push(u);if(tint[u].k!==k){tint[u].k=k;tint[u].e.style.fill=tint[u].e.style.stroke=k?RU.c[k]:'transparent'}}
  // a name stands inside its own land, clear of every city; one that does not fit waits until the map is zoomed in
- const edge=sel&&!small.matches?b.w-326:b.w,got=[],inside=(U,mx,my)=>U.some(u=>pen.isPointInPath(tint[u].p,mx,my,'evenodd')),all=Object.keys(tint);
- const seen=k=>by[k].flatMap(u=>RU.u[u].p.map((p,i)=>({id:u+i,x:X(p[0]),y:Yy(p[1])}))).filter(p=>p.x>20&&p.x<edge-20&&p.y>50&&p.y<b.h-14);
+ const wide=!small.matches&&sel,start=wide&&left?326:0,edge=wide&&!left?b.w-326:b.w,got=[],inside=(U,mx,my)=>U.some(u=>pen.isPointInPath(tint[u].p,mx,my,'evenodd')),all=Object.keys(tint);
+ const seen=k=>by[k].flatMap(u=>RU.u[u].p.map((p,i)=>({id:u+i,x:X(p[0]),y:Yy(p[1])}))).filter(p=>p.x>start+20&&p.x<edge-20&&p.y>50&&p.y<b.h-14);
  const list_=Object.keys(by).map(k=>[k,seen(k)]).filter(([,s])=>s.length).sort((a,c)=>c[1].length-a[1].length).slice(0,small.matches?5:9);const on=new Set();
  for(const[k,S]of list_){const o=realm[k]??=(()=>{const e=el('span','realm',RU.n[k].replace(/ (of \w+|Caliphs|al-Zubayr)$/,'\n$1'));$('#realms').append(e);return{e,w:0,h:0,at:''}})();if(!o.w){o.w=o.e.offsetWidth;o.h=o.e.offsetHeight}const h=o.h;
   const cx=S.reduce((a,p)=>a+p.x,0)/S.length,cy=S.reduce((a,p)=>a+p.y,0)/S.length;S.sort((p,q)=>(q.id===o.at)-(p.id===o.at)||Math.hypot(p.x-cx,(p.y-cy)*1.4)-Math.hypot(q.x-cx,(q.y-cy)*1.4));
-  let put=null;for(const loose of[false,true]){if(loose){const my=p=>(p.y-cam.y)/cam.k,n=p=>[-.5,-.25,.25,.5].filter(f=>inside(by[k],(p.x+f*o.w-cam.x)/cam.k,my(p))&&pen.isPointInPath(dry,(p.x+f*o.w-cam.x)/cam.k,my(p))).length;for(const p of S)p.n=n(p);S.sort((p,q)=>q.n-p.n)}for(const p of S){if(loose&&p.n<2)break;const q=[p.x-o.w/2-4,p.y-h/2-2,p.x+o.w/2+4,p.y+h/2+2];if(q[0]<6||q[2]>edge-6||q[1]<6||q[3]>b.h-4||[...used,...got].some(u=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1]))continue;
+  let put=null;for(const loose of[false,true]){if(loose){const my=p=>(p.y-cam.y)/cam.k,n=p=>[-.5,-.25,.25,.5].filter(f=>inside(by[k],(p.x+f*o.w-cam.x)/cam.k,my(p))&&pen.isPointInPath(dry,(p.x+f*o.w-cam.x)/cam.k,my(p))).length;for(const p of S)p.n=n(p);S.sort((p,q)=>q.n-p.n)}for(const p of S){if(loose&&p.n<2)break;const q=[p.x-o.w/2-4,p.y-h/2-2,p.x+o.w/2+4,p.y+h/2+2];if(q[0]<start+6||q[2]>edge-6||q[1]<6||q[3]>b.h-4||[...used,...got].some(u=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1]))continue;
     const my=(p.y-cam.y)/cam.k,E=[-.5,-.25,.25,.5].map(f=>(p.x+f*o.w-cam.x)/cam.k);if(loose?E.some(mx=>!inside(by[k],mx,my)&&inside(all.filter(u=>tint[u].k),mx,my)):!E.every(mx=>inside(by[k],mx,my)))continue;if(!E.every(mx=>pen.isPointInPath(dry,mx,my)))continue;put=[p,q];break}if(put)break}
   if(put){got.push(put[1]);on.add(k);const fresh=o.at!==put[0].id;o.at=put[0].id;if(fresh&&o.e.classList.contains('in')){o.e.style.transition='none';o.e.classList.remove('in');o.e.offsetWidth;o.e.style.transition=''}o.e.style.transform=`translate(${(put[0].x-o.w/2).toFixed(1)}px,${(put[0].y-h/2).toFixed(1)}px)`}}
  for(const k in realm)realm[k].e.classList.toggle('in',on.has(k))}
@@ -245,7 +250,7 @@ function frame(now){raf=0;let more=false;const g=goal();
  if(man)for(const k of route)want_[k]=small.matches?4:5;
  else{ // a small town that would sit on a bigger city's circle waits until the map is zoomed in
   const kept=[];for(const[k,v]of Object.entries(m).sort((a,b)=>(b[0]===sel?.id)-(a[0]===sel?.id)||b[1].length-a[1].length||(a[0]<b[0]?-1:1))){const c=C[k],q=size(v.length),x=c.x*cam.k,y=c.y*cam.k;if(k!==sel?.id&&kept.some(u=>Math.hypot(u[0]-x,u[1]-y)<u[2]+q+(small.matches?3:4)))continue;kept.push([x,y,q]);want_[k]=q}
-  if(sel?.k==='city')want_[sel.id]=want_[sel.id]||4}
+  if(sel?.k==='city')want_[sel.id]=Math.max(want_[sel.id]||0,5)}
  for(const k in C){const o=ce[k],c=C[k],want=want_[k]||0;
   if(Math.abs(o.r-want)>.15){o.r+=(want-o.r)*(still.matches||glide===null&&!playing&&o.r===0?1:.2);more=true}else o.r=want;
   if(o.r<.4){if(!o.e.hidden)o.e.hidden=true;continue}
@@ -254,14 +259,14 @@ function frame(now){raf=0;let more=false;const g=goal();
  list.sort((a,b)=>(b[0]===sel?.id)-(a[0]===sel?.id)||b[4]-a[4]);
  const zoom=cam.k/goalK(),most=man?99:Math.round((small.matches?4:7)*Math.max(1,zoom)**1.6),hit=(q,u)=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1],used=list.map(([k,o,x,y,c])=>[x-o.r-1,y-o.r-1,x+o.r+1,y+o.r+1,o,!man&&c<2&&k!==sel?.id,c]),cover=[$('#top h1'),$('#top div')].map(e=>{const r=e.getBoundingClientRect(),q=$('#map').getBoundingClientRect();return[r.left-q.left-4,r.top-q.top-4,r.right-q.left+4,r.bottom-q.top+4]});let n=0;
  for(const[k,o,x,y,c]of list){o.w=o.w||o.s.offsetWidth;const h=small.matches?16:18,on=x>4&&x<b.w-4&&y>4&&y<b.h-4;let ok=null;
-  if(on&&n<most)for(const over of o===list[0][1]&&!man?[0,1,2]:[0,1]){for(const[dx,dy]of[[-o.w/2,o.r+2],[o.r+5,-h/2],[-o.r-5-o.w,-h/2],[-o.w/2,-o.r-2-h],[-o.w*.85,o.r+1],[-o.w*.15,o.r+1],[-o.w*.85,-o.r-1-h],[-o.w*.15,-o.r-1-h]]){const q=[x+dx,y+dy,x+dx+o.w,y+dy+h];if(q[0]>2&&q[2]<b.w-2&&q[1]>2&&q[3]<b.h-2&&![...used,...cover].some(u=>u[4]!==o&&!(over&&u[5])&&!(over>1&&u[6]<c/2)&&hit(q,u))){ok=[dx,dy,q];break}}if(ok)break}
+  if(on&&n<most)for(const over of o===list[0][1]&&!man?[0,1,2]:[0,1]){for(const[dx,dy]of[[-o.w/2,o.r+2],[o.r+5,-h/2],[-o.r-5-o.w,-h/2],[-o.w/2,-o.r-2-h],[-o.w*.85,o.r+1],[-o.w*.15,o.r+1],[-o.w*.85,-o.r-1-h],[-o.w*.15,-o.r-1-h]]){const q=[x+dx,y+dy,x+dx+o.w,y+dy+h];if(q[0]>2&&q[2]<b.w-2&&q[1]>2&&q[3]<b.h-2&&![...used,...cover].some(u=>u[4]!==o&&!(over&&u[5])&&!(over>1&&(k===sel?.id||u[6]<c/2))&&hit(q,u))){ok=[dx,dy,q];break}}if(ok)break}
   if(ok){n++;used.push(ok[2])}o.e.classList.toggle('named',!!ok);const d=ok||[-o.w/2,o.r+2];o.s.style.left=d[0].toFixed(1)+'px';o.s.style.top=d[1].toFixed(1)+'px';o.e.classList.toggle('on',sel?.k==='city'&&sel.id===k);o.e.classList.toggle('one',!man&&(m[k]?.length||0)<2)}
  // the name of a big city may lie over a one-scholar town; that town steps back until there is room
  const words=used.slice(list.length);list.forEach(([,o],i)=>o.e.classList.toggle('under',!man&&words.some(q=>hit(q,used[i]))));
  $('#map').classList.toggle('dim',sel?.k==='city');$('#map').classList.toggle('solo',!!man);
  if(RU&&realms(X,Yy,b,[...used,...cover,...(man?.v||[]).map(k=>[X(C[k].x)-6,Yy(C[k].y)-6,X(C[k].x)+6,Yy(C[k].y)+6])]))more=true;way(man,X,Yy);if(run(now,X,Yy))more=true;
  if(more)kick()}
-const goalK=()=>{return goal().k};
+const goalK=()=>sel?.k==='person'?goal().k:home().k;
 const bend=(a,b)=>{const dx=b.x-a.x,dy=b.y-a.y;return[(a.x+b.x)/2-dy*.16,(a.y+b.y)/2+dx*.16]};
 function way(p,X,Yy){const g=$('#way'),me=$('#me');if(!p){if(g.firstChild)g.replaceChildren();me.setAttribute('cx',-50);return}
  const seen=new Set(),out=[];for(let i=1;i<p.s.length;i++){const a=C[p.s[i-1][0]],b=C[p.s[i][0]],id=p.s[i-1][0]+p.s[i][0];if(a===b||seen.has(id))continue;seen.add(id);const q=bend(a,b);out.push(`<path class="${p.s[i][3]?'':'guess'}" d="M${X(a.x).toFixed(1)} ${Yy(a.y).toFixed(1)}Q${X(q[0]).toFixed(1)} ${Yy(q[1]).toFixed(1)} ${X(b.x).toFixed(1)} ${Yy(b.y).toFixed(1)}"/>`)}
@@ -290,7 +295,7 @@ function flowRows(){const L=lastOf(sel.id,Y()),now=performance.now();return L.ma
 /* ---------- the card ---------- */
 const X_='<svg viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12"/></svg>';
 // play goes on through every change of view; near the end of what was opened it rests, so it does not jump back to the start
-function choose(s,y){const on=playing;stop();sel=s;open=null;all=false;if(y!=null)t=y;else if(s?.k==='person'){const p=byId.get(s.id);if(t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}if(s)t=within(t);card();draw();aim();if(on&&t<limits()[1]-2)play()}
+function choose(s,y){const on=playing;stop();sel=s;open=null;all=false;lift=0;if(y!=null)t=y;else if(s?.k==='person'){const p=byId.get(s.id);if(t<p.s[0][1]||t>=p.s[p.s.length-1][2])t=p.s[0][1]}if(s)t=within(t);card();draw();aim();if(on&&t<limits()[1]-2)play()}
 let all=false,last='';
 const yrs=p=>(p.b>0?`${p.ba?'about ':''}${p.b} to `:'Passed away ')+(p.da?'about ':'')+p.d+' AH';
 function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!sel;last='';if(!sel)return;h.replaceChildren();b.replaceChildren();b.scrollTop=0;
@@ -354,7 +359,7 @@ $('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#fi
 
 /* ---------- drag and zoom ---------- */
 {const M=$('#map'),pt=new Map();let start=null,far=0,slack=6;const skip='#seek,#top button,#whole';
- const user=()=>{moved=true;glide=null;if(cam.k<=least()*1.02){aim(true);glide=null;return}$('#whole').hidden=false;kick()};
+ const user=()=>{moved=true;glide=null;if(cam.k<=least()*1.02){aim(true);glide=null;return}if(sel?.k!=='person')own={...cam};$('#whole').hidden=false;kick()};
  const zoomAt=(x,y,f)=>{const k=Math.min(220,Math.max(least(),cam.k*f)),r=k/cam.k;cam=hold({k,x:x-(x-cam.x)*r,y:y-(y-cam.y)*r});user()};
  M.addEventListener('wheel',e=>{if(e.target.closest(skip))return;e.preventDefault();const r=M.getBoundingClientRect();zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*(e.deltaMode?.05:.0016)))},{passive:false});
  M.addEventListener('pointerdown',e=>{if(e.target.closest(skip))return;if(!$('#seek').hidden)shutSeek();pt.set(e.pointerId,[e.clientX,e.clientY]);far=pt.size>1?99:0;slack=e.pointerType==='touch'?11:6;start=e.target});
