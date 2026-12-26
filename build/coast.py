@@ -3,7 +3,7 @@
 import json,math,os,sys
 S=sys.argv[1]; HERE=os.path.dirname(os.path.abspath(__file__)); rd=lambda n:json.load(open(f'{S}/{n}.json',encoding='utf8'))['features']
 KX=math.cos(math.radians(29)); BOX=(-60,-52,125,84)
-near=lambda p:1 if -19<p[0]<82 and -2<p[1]<50 else .22
+near=lambda p:1 if -19<p[0]<82 and -13<p[1]<50 else .22
 def clip(ring,box):
     x0,y0,x1,y1=box
     def cut(P,ins,mid):

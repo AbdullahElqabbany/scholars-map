@@ -1,0 +1,1349 @@
+{
+ "w": [
+  {
+   "i": "path:shadhili",
+   "n": "Shadhiliyyah",
+   "a": "الطريقة الشاذلية",
+   "u": "shadhili shadhiliyya shadhiliya shadiliya shazili shazuli chadhili chadiliya sufi path tariqa tariqah silsila order tasawwuf",
+   "o": "From Alexandria to the Maghrib, Yemen, Sham and Istanbul",
+   "path": 1,
+   "s": [
+    [
+     "ghumarah",
+     591,
+     625,
+     1,
+     "b. 591",
+     -1,
+     "Imam Abu al-Hasan al-Shadhili"
+    ],
+    [
+     "shadhilah",
+     625,
+     642,
+     1,
+     "undated",
+     0,
+     ""
+    ],
+    [
+     "alexandria",
+     642,
+     656,
+     1,
+     "undated",
+     1,
+     ""
+    ],
+    [
+     "aydhab-desert",
+     656,
+     686,
+     1,
+     "d. 656",
+     2,
+     ""
+    ],
+    [
+     "alexandria",
+     686,
+     709,
+     1,
+     "d. 686",
+     2,
+     "Abu al-'Abbas al-Mursi"
+    ],
+    [
+     "cairo",
+     709,
+     732,
+     1,
+     "d. 709",
+     4,
+     "Ibn 'Ata' Allah"
+    ],
+    [
+     "alexandria",
+     732,
+     765,
+     1,
+     "d. 732",
+     4,
+     "Yaqut al-'Arshi"
+    ],
+    [
+     "cairo",
+     765,
+     797,
+     1,
+     "d. 765",
+     6,
+     "Muhammad Wafa"
+    ],
+    [
+     "cairo",
+     797,
+     828,
+     0,
+     "d. 797",
+     2,
+     "Ibn al-Maylaq"
+    ],
+    [
+     "mocha",
+     828,
+     870,
+     1,
+     "d. 828",
+     8,
+     "'Ali ibn 'Umar al-Qurashi"
+    ],
+    [
+     "afughal",
+     870,
+     899,
+     0,
+     "d. 870",
+     2,
+     "Muhammad al-Jazuli"
+    ],
+    [
+     "misratah",
+     899,
+     1239,
+     0,
+     "d. 899",
+     2,
+     "Ahmad Zarruq"
+    ],
+    [
+     "banu-zarwal",
+     1239,
+     1240,
+     0,
+     "d. 1239",
+     11,
+     "al-'Arabi al-Darqawi"
+    ],
+    [
+     "tripoli-maghrib",
+     1240,
+     1266,
+     1,
+     "after 1239",
+     12,
+     "Muhammad Hasan Zafir al-Madani"
+    ],
+    [
+     "acre",
+     1266,
+     1291,
+     1,
+     "1266",
+     13,
+     "'Ali al-Yashruti"
+    ],
+    [
+     "istanbul",
+     1291,
+     1317,
+     1,
+     "about 1291",
+     13,
+     "Muhammad Zafir al-Madani, his son"
+    ]
+   ],
+   "l": [
+    "Imam Abu al-Hasan al-Shadhili is born in Ghumarah, in the far Maghrib.",
+    "He settles at Shadhilah near Tunis, the village the path is named after.",
+    "He moves to Alexandria and teaches there.",
+    "Imam al-Shadhili passes away in the desert of 'Aydhab, on his way to Makkah.",
+    "His student Abu al-'Abbas al-Mursi carries on the path in Alexandria.",
+    "Ibn 'Ata' Allah, author of the Hikam, takes it to Cairo.",
+    "Yaqut al-'Arshi, from Abyssinia, is al-Mursi's student in Alexandria.",
+    "Muhammad Wafa begins the Wafa'iyyah branch in Cairo.",
+    "Ibn al-Maylaq, a judge in Cairo, belongs to the path.",
+    "'Ali ibn 'Umar al-Qurashi takes it to Mocha in Yemen.",
+    "Imam al-Jazuli, author of Dala'il al-Khayrat, spreads it in the far Maghrib.",
+    "Ahmad Zarruq of Fez settles in Misratah.",
+    "Al-'Arabi al-Darqawi teaches it in the hills north of Fez.",
+    "Muhammad Zafir al-Madani returns to Madinah, and his branch spreads most in Tripoli.",
+    "'Ali al-Yashruti of Bizerte brings it to Akka in Palestine.",
+    "Muhammad Zafir, son of al-Madani, teaches it in Istanbul."
+   ],
+   "e": "The map stops here, about 1300 AH. May Allah have mercy on them all."
+  },
+  {
+   "i": "path:qadiri",
+   "n": "Qadiriyyah",
+   "a": "الطريقة القادرية",
+   "u": "qadiri qadiriyya qadiriya kadiri jilani gilani sufi path tariqa tariqah silsila order tasawwuf",
+   "o": "From Baghdad to Yemen, Egypt, Sham, India and the Sahara",
+   "path": 1,
+   "s": [
+    [
+     "jilan",
+     471,
+     488,
+     1,
+     "b. 471",
+     -1,
+     "Shaykh 'Abd al-Qadir al-Jilani"
+    ],
+    [
+     "baghdad",
+     488,
+     560,
+     1,
+     "488",
+     0,
+     ""
+    ],
+    [
+     "shazhab",
+     560,
+     561,
+     1,
+     "undated",
+     1,
+     "'Ali al-Haddad"
+    ],
+    [
+     "baghdad",
+     561,
+     603,
+     1,
+     "d. 561",
+     1,
+     "Shaykh 'Abd al-Qadir"
+    ],
+    [
+     "baghdad",
+     603,
+     853,
+     1,
+     "d. 603",
+     1,
+     "'Abd al-Razzaq, his son"
+    ],
+    [
+     "cairo",
+     853,
+     880,
+     0,
+     "d. 853",
+     1,
+     "'Ali ibn Muhammad al-Qadiri"
+    ],
+    [
+     "aleppo",
+     880,
+     887,
+     0,
+     "before 887",
+     1,
+     "Muhammad ibn Shah Mir"
+    ],
+    [
+     "uch",
+     887,
+     985,
+     1,
+     "887",
+     6,
+     ""
+    ],
+    [
+     "delhi",
+     985,
+     1045,
+     0,
+     "985",
+     7,
+     "'Abd al-Haqq al-Dihlawi"
+    ],
+    [
+     "lahore",
+     1045,
+     1072,
+     0,
+     "d. 1045",
+     1,
+     "Miyan Mir"
+    ],
+    [
+     "kashmir",
+     1072,
+     1080,
+     1,
+     "d. 1072",
+     9,
+     "Mulla Shah al-Badakhshi"
+    ],
+    [
+     "hamah",
+     1080,
+     1143,
+     0,
+     "undated",
+     1,
+     "'Abd al-Razzaq al-Kilani"
+    ],
+    [
+     "damascus",
+     1143,
+     1226,
+     1,
+     "d. 1143",
+     11,
+     "'Abd al-Ghani al-Nabulusi"
+    ],
+    [
+     "azawad",
+     1226,
+     1283,
+     0,
+     "d. 1226",
+     1,
+     "al-Mukhtar al-Kunti"
+    ],
+    [
+     "boutilimit",
+     1283,
+     1300,
+     1,
+     "d. about 1283",
+     13,
+     "Sidiyya al-Kabir"
+    ]
+   ],
+   "l": [
+    "Shaykh 'Abd al-Qadir is born in Jilan.",
+    "He comes to Baghdad at eighteen, and later teaches in his madrasah.",
+    "'Ali al-Haddad takes it from him by the Ka'bah and brings it to Yemen.",
+    "Shaykh 'Abd al-Qadir passes away in Baghdad, and is buried in his madrasah.",
+    "His son 'Abd al-Razzaq follows him in Baghdad.",
+    "'Ali ibn Muhammad, of the Shaykh's family, leads the path in Cairo.",
+    "Muhammad ibn Shah Mir, of the Shaykh's family, grows up in Aleppo.",
+    "He settles at Uch, on the Indus, and teaches there until 923.",
+    "'Abd al-Haqq of Delhi, the hadith scholar, takes it from a shaykh of Uch.",
+    "Miyan Mir lives and teaches in Lahore for some sixty years.",
+    "His student Mulla Shah takes it to Kashmir.",
+    "In Hamah the Shaykh's family has led the path for generations.",
+    "'Abd al-Ghani al-Nabulusi takes it from him for Damascus.",
+    "Al-Mukhtar al-Kunti spreads it across the Sahara from Azawad.",
+    "Sidiyya al-Kabir brings it home to the land of Shinqit."
+   ],
+   "e": "The map stops here, about 1300 AH. May Allah have mercy on them all."
+  },
+  {
+   "i": "path:naqshbandi",
+   "n": "Naqshbandiyyah",
+   "a": "الطريقة النقشبندية",
+   "u": "naqshbandi naqshbandiyya naqshbandiya naqshibandi nakshbandi naqshband sufi path tariqa tariqah silsila order tasawwuf",
+   "o": "From Bukhara to Istanbul, India, Makkah and Damascus",
+   "path": 1,
+   "s": [
+    [
+     "bukhara",
+     791,
+     822,
+     1,
+     "d. 791",
+     -1,
+     "Shaykh Baha' al-Din Naqshband"
+    ],
+    [
+     "madinah",
+     822,
+     895,
+     1,
+     "d. 822",
+     0,
+     "Muhammad Parsa"
+    ],
+    [
+     "samarqand",
+     895,
+     896,
+     0,
+     "d. 895",
+     0,
+     "'Ubayd Allah al-Ahrar"
+    ],
+    [
+     "yenice",
+     896,
+     898,
+     1,
+     "d. 896",
+     2,
+     "'Abd Allah al-Ilahi"
+    ],
+    [
+     "herat",
+     898,
+     922,
+     1,
+     "d. 898",
+     2,
+     "'Abd al-Rahman al-Jami"
+    ],
+    [
+     "istanbul",
+     922,
+     1014,
+     1,
+     "d. 922",
+     3,
+     "Ahmad al-Bukhari"
+    ],
+    [
+     "delhi",
+     1014,
+     1034,
+     0,
+     "d. 1014",
+     2,
+     "Muhammad al-Baqi"
+    ],
+    [
+     "sirhind",
+     1034,
+     1050,
+     1,
+     "d. 1034",
+     6,
+     "Ahmad al-Sirhindi"
+    ],
+    [
+     "makkah",
+     1050,
+     1079,
+     1,
+     "d. 1050",
+     6,
+     "Taj al-Din al-'Uthmani"
+    ],
+    [
+     "sirhind",
+     1079,
+     1081,
+     1,
+     "d. 1079",
+     7,
+     "Muhammad Ma'sum"
+    ],
+    [
+     "damascus",
+     1081,
+     1092,
+     1,
+     "after 1080",
+     9,
+     "Murad al-Bukhari"
+    ],
+    [
+     "istanbul",
+     1092,
+     1195,
+     1,
+     "1092",
+     10,
+     ""
+    ],
+    [
+     "delhi",
+     1195,
+     1196,
+     0,
+     "d. 1195",
+     9,
+     "Mirza Jan-i Janan"
+    ],
+    [
+     "delhi",
+     1196,
+     1226,
+     1,
+     "from 1195",
+     12,
+     "Ghulam 'Ali"
+    ],
+    [
+     "baghdad",
+     1226,
+     1238,
+     1,
+     "1226",
+     13,
+     "Khalid al-Baghdadi"
+    ],
+    [
+     "damascus",
+     1238,
+     1243,
+     1,
+     "1238",
+     14,
+     ""
+    ]
+   ],
+   "l": [
+    "Shaykh Baha' al-Din Naqshband teaches in Bukhara.",
+    "His student Muhammad Parsa makes Hajj and passes away in Madinah.",
+    "'Ubayd Allah al-Ahrar teaches in Samarqand, and many come to him.",
+    "'Abd Allah al-Ilahi takes it from Samarqand to the Ottoman lands.",
+    "'Abd al-Rahman al-Jami, scholar and poet, belongs to it in Herat.",
+    "Ahmad al-Bukhari, his companion, brings it to Istanbul.",
+    "Muhammad al-Baqi of Kabul brings it to Delhi.",
+    "Ahmad al-Sirhindi carries it to Sirhind.",
+    "Taj al-Din al-'Uthmani takes it to Makkah.",
+    "Al-Sirhindi's son Muhammad Ma'sum teaches after him in Sirhind.",
+    "Murad al-Bukhari of Samarqand learns it in India and settles in Damascus.",
+    "He goes on to Istanbul, where he passes away in 1132.",
+    "Mirza Jan-i Janan teaches in Delhi.",
+    "Ghulam 'Ali takes his shaykh's place in Delhi, until 1240.",
+    "Khalid al-Baghdadi learns it in Delhi and brings it to Baghdad.",
+    "He moves to Damascus, and passes away there in 1242."
+   ],
+   "e": "The map stops here, in 1242 AH. May Allah have mercy on them all."
+  }
+ ],
+ "det": {
+  "path:shadhili": {
+   "0": [
+    {
+     "q": [
+      {
+       "ar": "منشؤه بالغرب الأقصى، ومبدأ ظهوره بشاذلة",
+       "at": "Husn al-Muhadarah, vol. 1, p. 520"
+      }
+     ],
+     "en": "He grew up in the far Maghrib, and first became known at Shadhilah."
+    },
+    {
+     "note": "The year and the district are in al-A'lam, vol. 4, p. 305."
+    }
+   ],
+   "1": [
+    {
+     "q": [
+      {
+       "ar": "منشؤه بالغرب الأقصى، ومبدأ ظهوره بشاذلة",
+       "at": "Husn al-Muhadarah, vol. 1, p. 520"
+      }
+     ],
+     "en": "He grew up in the far Maghrib, and first became known at Shadhilah."
+    },
+    {
+     "note": "The book gives no year for this, so the map estimates it."
+    }
+   ],
+   "2": [
+    {
+     "q": [
+      {
+       "ar": "فسكن الإسكندرية مدة، وسار إلى الحج وحج مرات",
+       "at": "Tarikh al-Islam, vol. 14, p. 829"
+      }
+     ],
+     "en": "He lived in Alexandria for a time, went for Hajj and made it several times."
+    },
+    {
+     "note": "The book gives no year for this, so the map estimates it."
+    }
+   ],
+   "3": [
+    {
+     "q": [
+      {
+       "ar": "مات في ذي القعدة سنة ست وخمسين وستمائة بصحراء عيذاب متوجها إلى مكة",
+       "at": "Husn al-Muhadarah, vol. 1, p. 520"
+      }
+     ],
+     "en": "He passed away in Dhu al-Qa'dah 656 in the desert of 'Aydhab, on his way to Makkah."
+    }
+   ],
+   "4": [
+    {
+     "q": [
+      {
+       "ar": "صحب الشاذلي، وصحبه تاج الدين بن عطاء الله، والشيخ ياقوت.",
+       "at": "Tabaqat al-Awliya of Ibn al-Mulaqqin, vol. 1, p. 419"
+      }
+     ],
+     "en": "He was the companion of al-Shadhili, and Taj al-Din ibn 'Ata' Allah and Shaykh Yaqut were his companions."
+    },
+    {
+     "q": [
+      {
+       "ar": "مات سنة ست وثمانين وستمائة",
+       "at": "Tabaqat al-Awliya of Ibn al-Mulaqqin, vol. 1, p. 419"
+      }
+     ],
+     "en": "He passed away in 686."
+    }
+   ],
+   "5": [
+    {
+     "q": [
+      {
+       "ar": "وصحب في التصوف، الشيخ أبا العباس المرسي",
+       "at": "Husn al-Muhadarah, vol. 1, p. 524"
+      }
+     ],
+     "en": "In tasawwuf he was the companion of Shaykh Abu al-'Abbas al-Mursi."
+    },
+    {
+     "q": [
+      {
+       "ar": "مات بالمدرسة المنصورية من القاهرة في ثالث عشر جمادى الآخرة سنة تسع وسبعمائة",
+       "at": "Husn al-Muhadarah, vol. 1, p. 524"
+      }
+     ],
+     "en": "He passed away in the Mansuriyyah madrasah in Cairo on 13 Jumada II 709."
+    }
+   ],
+   "6": [
+    {
+     "q": [
+      {
+       "ar": "أخذ الطريق عن الشيخ أبي العباس المرسي",
+       "at": "Husn al-Muhadarah, vol. 1, p. 525"
+      }
+     ],
+     "en": "He took the path from Shaykh Abu al-'Abbas al-Mursi."
+    }
+   ],
+   "7": [
+    {
+     "q": [
+      {
+       "ar": "وأخذ عن الشيخ ياقوت وغيره",
+       "at": "al-Durar al-Kaminah, vol. 6, p. 32"
+      }
+     ],
+     "en": "He took from Shaykh Yaqut and others."
+    },
+    {
+     "note": "The year is in al-A'lam, vol. 7, p. 37, which places him and his family in Egypt."
+    }
+   ],
+   "8": [
+    {
+     "q": [
+      {
+       "ar": "محمد بن عبد الدائم بن محمد بن سلامة المصري الشاذلي",
+       "at": "Husn al-Muhadarah, vol. 1, p. 527"
+      }
+     ],
+     "en": "Muhammad ibn 'Abd al-Da'im ibn Muhammad ibn Salamah, of Egypt, al-Shadhili."
+    },
+    {
+     "q": [
+      {
+       "ar": "مات سنة سبع وتسعين وسبعمائة",
+       "at": "Husn al-Muhadarah, vol. 1, p. 527"
+      }
+     ],
+     "en": "He passed away in 797."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "9": [
+    {
+     "q": [
+      {
+       "ar": "إلى المخا وأخذ عن جده أحد أصحاب القاضي ناصر الدين بن الميلق",
+       "at": "al-Daw' al-Lami', vol. 5, p. 83"
+      }
+     ],
+     "en": "[His grandson moved] to Mocha, and took from his grandfather, one of the companions of the judge Nasir al-Din ibn al-Maylaq."
+    },
+    {
+     "note": "The year is in al-A'lam, vol. 4, p. 316, which also says that he settled in Mocha."
+    }
+   ],
+   "10": [
+    {
+     "q": [
+      {
+       "ar": "نقل الشيخ الجزولي رضي الله عنه من مدفنه بآفغال إلى مراكش",
+       "at": "al-Istiqsa, vol. 5, p. 15"
+      }
+     ],
+     "en": "The moving of Shaykh al-Jazuli, may Allah be pleased with him, from his grave at Afughal to Marrakesh."
+    },
+    {
+     "note": "The year is in Shajarat al-Nur, vol. 1, p. 381. Al-A'lam, vol. 6, p. 151, counts his followers as a branch of the Shadhiliyyah."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "11": [
+    {
+     "q": [
+      {
+       "ar": "توفي بتكرين من عمل طرابلس في صفر عام تسعة وتسعين وثمانمائة",
+       "at": "Nayl al-Ibtihaj, vol. 1, p. 132"
+      }
+     ],
+     "en": "He passed away at Takrin, in the district of Tripoli, in Safar 899."
+    },
+    {
+     "q": [
+      {
+       "ar": "وكانت وفاته بمسراته من أعمال طرابلس",
+       "at": "al-Istiqsa, vol. 4, p. 101"
+      }
+     ],
+     "en": "He passed away at Misratah, in the district of Tripoli."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "12": [
+    {
+     "q": [
+      {
+       "ar": "عن الشيخ أحمد زروق بسنده للإمام الشاذلي",
+       "at": "Shajarat al-Nur, vol. 1, p. 546"
+      }
+     ],
+     "en": "[His chain goes back] to Shaykh Ahmad Zarruq, by his chain to Imam al-Shadhili."
+    },
+    {
+     "note": "Shajarat al-Nur names nine shaykhs between the two. The place, Banu Zarwal, is in al-A'lam, vol. 4, p. 223."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "13": [
+    {
+     "q": [
+      {
+       "ar": "ثم رجع لشيخه وأقام عنده سنين إلى أن توفي سنة 1239ه",
+       "at": "Shajarat al-Nur, vol. 1, p. 549"
+      }
+     ],
+     "en": "Then he returned to his shaykh and stayed with him for years, until [his shaykh] passed away in 1239."
+    },
+    {
+     "q": [
+      {
+       "ar": "وانتشرت واتسع مجالها بالجزائر وإفريقية وخصوصا في طرابلس",
+       "at": "Shajarat al-Nur, vol. 1, p. 549"
+      }
+     ],
+     "en": "It spread widely in Algeria and Ifriqiyah, and above all in Tripoli."
+    }
+   ],
+   "14": [
+    {
+     "q": [
+      {
+       "ar": "ثم أخذ الطريقة الشاذلية عن أستاذ العصر، وفرد الدهر، الأستاذ الكبير والعالم الشهير، أبي محمد بن حمزة ظافر المدني",
+       "at": "Hilyat al-Bashar, vol. 1, p. 1065"
+      }
+     ],
+     "en": "Then he took the Shadhili path from the master of the age, Abu Muhammad ibn Hamzah Zafir al-Madani."
+    },
+    {
+     "q": [
+      {
+       "ar": "فطلع إلى عكا",
+       "at": "Hilyat al-Bashar, vol. 1, p. 1065"
+      }
+     ],
+     "en": "So he went up to Akka.",
+     "note": "The book gives 1266 for his coming to Akka and nearby Tarshiha. He passed away there in 1316."
+    }
+   ],
+   "15": [
+    {
+     "q": [
+      {
+       "ar": "تمرض ودعاه داعي السعود إلى جنة الخلود، ودفن في الآستانة",
+       "at": "Hilyat al-Bashar, vol. 1, p. 765"
+      }
+     ],
+     "en": "He fell ill, and was called to the Garden of eternity, and was buried in Istanbul.",
+     "note": "That was in 1315. The year he settled there is worked out from the same entry."
+    },
+    {
+     "q": [
+      {
+       "ar": "أخذ عنه ابنه الشيخ محمد ظافر",
+       "at": "Shajarat al-Nur, vol. 1, p. 549"
+      }
+     ],
+     "en": "His son Shaykh Muhammad Zafir took from him."
+    }
+   ]
+  },
+  "path:qadiri": {
+   "0": [
+    {
+     "note": "Imam al-Dhahabi gives Jilan and 471 in Tarikh al-Islam. Ibn Rajab gives 490 or 491, though he too says that the Shaykh lived to ninety."
+    }
+   ],
+   "1": [
+    {
+     "q": [
+      {
+       "ar": "وظهر له صيت بالزهد",
+       "at": "Dhayl Tabaqat al-Hanabilah, vol. 2, p. 190"
+      }
+     ],
+     "en": "And he became well known for his zuhd."
+    },
+    {
+     "note": "The year 488 and his age are from Ibn al-Najjar, quoted in Tarikh al-Islam."
+    }
+   ],
+   "2": [
+    {
+     "q": [
+      {
+       "ar": "وغالب مشايخ اليمن يرجعون في نسبة الخرقة اليه",
+       "at": "Tabaqat al-Khawass, p. 204"
+      }
+     ],
+     "en": "Most of the shaykhs of Yemen trace the khirqah back to him."
+    },
+    {
+     "note": "The book gives Sha'ban 561 for their meeting. Ibn Rajab dates the Shaykh's passing to Rabi' II of that year, so the map leaves it undated."
+    }
+   ],
+   "3": [
+    {
+     "q": [
+      {
+       "ar": "ودفن من وقته بمدرسته. وبلغ تسعين سنة",
+       "at": "Dhayl Tabaqat al-Hanabilah, vol. 2, p. 206"
+      }
+     ],
+     "en": "He was buried at once in his madrasah. He had reached ninety."
+    },
+    {
+     "q": [
+      {
+       "ar": "ربيع الآخر سنة إحدى وستين وخمسمائة بعد المغرب",
+       "at": "Dhayl Tabaqat al-Hanabilah, vol. 2, p. 206"
+      }
+     ],
+     "en": "Rabi' II 561, after Maghrib."
+    }
+   ],
+   "4": [
+    {
+     "q": [
+      {
+       "ar": "وتوفي ليلة السبت سادس شوال سنة ثلاث وستمائة",
+       "at": "Dhayl Tabaqat al-Hanabilah, vol. 3, p. 78"
+      }
+     ],
+     "en": "He passed away on the night of Saturday, 6 Shawwal 603."
+    }
+   ],
+   "5": [
+    {
+     "q": [
+      {
+       "ar": "وشيخ القادرية لبس الخرقة القادرية من آبائه وألبسها جماعة",
+       "at": "al-Daw' al-Lami', vol. 5, p. 313"
+      }
+     ],
+     "en": "The shaykh of the Qadiriyyah. He received the Qadiri khirqah from his fathers and gave it to many."
+    },
+    {
+     "q": [
+      {
+       "ar": "مات في صفر سنة ثلاث وخمسين",
+       "at": "al-Daw' al-Lami', vol. 5, p. 313"
+      }
+     ],
+     "en": "He passed away in Safar [8]53."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "6": [
+    {
+     "q": [
+      {
+       "ar": "أحد المشايخ الجيلية، ولد ونشأ بمدينة حلب",
+       "at": "Nuzhat al-Khawatir, vol. 4, p. 409"
+      }
+     ],
+     "en": "One of the Jilani shaykhs. He was born and grew up in the city of Aleppo."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "7": [
+    {
+     "q": [
+      {
+       "ar": "فرجع إلى الهند وسكن بمدينة أج سنة سبع وثمانين وثمانمائة",
+       "at": "Nuzhat al-Khawatir, vol. 4, p. 409"
+      }
+     ],
+     "en": "He returned to India and settled in the city of Uch in 887."
+    }
+   ],
+   "8": [
+    {
+     "q": [
+      {
+       "ar": "وبايع الشيخ موسى ابن حامد الحسني الأجي سنة خمس وثمانين وتسعمائة",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 554"
+      }
+     ],
+     "en": "He gave the pledge to Shaykh Musa ibn Hamid al-Hasani of Uch in 985."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "9": [
+    {
+     "q": [
+      {
+       "ar": "وأخذ الطريقة عن الشيخ خضر السيوستاني، وانتقل باشارته إلى لاهور وله خمس وعشرون سنة",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 643"
+      }
+     ],
+     "en": "He took the path from Shaykh Khidr of Siwistan, and moved to Lahore at his word, aged twenty-five."
+    },
+    {
+     "q": [
+      {
+       "ar": "توفي لسبع خلون من ربيع الأول سنة خمس وأربعين وألف",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 643"
+      }
+     ],
+     "en": "He passed away on 7 Rabi' I 1045."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "10": [
+    {
+     "q": [
+      {
+       "ar": "ولازم الشيخ محمد مير اللاهوري، وأخذ عنه الطريقة",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 536"
+      }
+     ],
+     "en": "He stayed close to Shaykh Muhammad Mir of Lahore, and took the path from him."
+    },
+    {
+     "q": [
+      {
+       "ar": "توفي سنة اثنتين وسبعين وألف",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 537"
+      }
+     ],
+     "en": "He passed away in 1072."
+    }
+   ],
+   "11": [
+    {
+     "q": [
+      {
+       "ar": "شيخ السجادة القادرية بحماة",
+       "at": "Silk al-Durar, vol. 3, p. 246"
+      }
+     ],
+     "en": "[His kinsman 'Ali al-Kilani was] the head of the Qadiriyyah in Hamah."
+    },
+    {
+     "note": "The book gives no year for this, so the map estimates it."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "12": [
+    {
+     "q": [
+      {
+       "ar": "وأخذ طريق القادرية عن الشيخ السيد عبد الرزاق الحموي الكيلاني",
+       "at": "Silk al-Durar, vol. 3, p. 31"
+      }
+     ],
+     "en": "He took the way of the Qadiriyyah from the sayyid, Shaykh 'Abd al-Razzaq al-Kilani of Hamah."
+    }
+   ],
+   "13": [
+    {
+     "q": [
+      {
+       "ar": "كان الشيخ المذكور، من أفراد عصره علما وصلاحا",
+       "at": "al-Wasit fi Tarajim Udaba' Shinqit, p. 361"
+      }
+     ],
+     "en": "The Shaykh was among the few of his age in knowledge and righteousness."
+    },
+    {
+     "note": "His Qadiri chain is in Fahras al-Faharis, vol. 2, p. 719. The year is in al-A'lam, vol. 7, p. 92."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "14": [
+    {
+     "q": [
+      {
+       "ar": "ولما تضلع من علمه، شد الرحل إلى الشيخ المختار الكنتي بآزواد من مسيرة شهر",
+       "at": "al-Wasit fi Tarajim Udaba' Shinqit, p. 241"
+      }
+     ],
+     "en": "He set out for Shaykh al-Mukhtar al-Kunti in Azawad, a month away."
+    },
+    {
+     "q": [
+      {
+       "ar": "إنه مات سنة ثلاث وثمانين ومائتين وألف، أو نحو ذلك",
+       "at": "al-Wasit fi Tarajim Udaba' Shinqit, p. 243"
+      }
+     ],
+     "en": "He passed away in 1283 or about then."
+    },
+    {
+     "note": "He stayed with al-Mukhtar for six months, and then with his son for twenty years. The book names his people, and Boutilimit, their town, is general knowledge."
+    }
+   ]
+  },
+  "path:naqshbandi": {
+   "0": [
+    {
+     "q": [
+      {
+       "ar": "اصل هذه الطريقة خواجه بهاء الدين النقشبندي",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 154"
+      }
+     ],
+     "en": "The origin of this path is Khwajah Baha' al-Din Naqshband."
+    },
+    {
+     "q": [
+      {
+       "ar": "مات قدس سره ليلة الاثنين الثالثة من شهر ربيع الاول سنة احدى وتسعين وسبعمائة",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 155"
+      }
+     ],
+     "en": "He passed away on the night of Monday, 3 Rabi' I 791."
+    },
+    {
+     "note": "The path has its own chain before him. The map begins with the shaykh it is named after."
+    }
+   ],
+   "1": [
+    {
+     "q": [
+      {
+       "ar": "وهو من جملة اصحاب خواجه بهاء الدين",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 155"
+      }
+     ],
+     "en": "He was one of the companions of Khwajah Baha' al-Din."
+    },
+    {
+     "q": [
+      {
+       "ar": "وتوفي بعد زيارة النبي عليه السلام في اليوم الرابع والعشرين من ذي الحجة",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 155"
+      }
+     ],
+     "en": "He passed away after visiting the Prophet, upon him be peace, on 24 Dhu al-Hijjah."
+    }
+   ],
+   "2": [
+    {
+     "q": [
+      {
+       "ar": "أخذ جدي طريقة التصوف عن المولى يعقوب الجرخي",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 156"
+      }
+     ],
+     "en": "[His grandson said:] My grandfather took the way of tasawwuf from Mawla Ya'qub al-Charkhi."
+    },
+    {
+     "q": [
+      {
+       "ar": "توفي قدس سره في سنة خمس وتسعين وثمانمائة وقبره الشريف بظاهر سمرقند",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 159"
+      }
+     ],
+     "en": "He passed away in 895, and his grave is outside Samarqand."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "3": [
+    {
+     "q": [
+      {
+       "ar": "ووصل هناك إلى خدمة الشيخ العارف بالله خواجه عبيد الله السمرقندي وحصل عنده الطريقة",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 152"
+      }
+     ],
+     "en": "There he came into the service of Khwajah 'Ubayd Allah of Samarqand, and learnt the path from him."
+    },
+    {
+     "q": [
+      {
+       "ar": "ومات هناك سنة ست وتسعين وثمانمائة",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 152"
+      }
+     ],
+     "en": "He passed away there [at Vardar Yenicesi] in 896."
+    }
+   ],
+   "4": [
+    {
+     "q": [
+      {
+       "ar": "وصحب مع خواجه عبيدالله السمرقندي وانتسب اليه اتم الانتساب",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 159"
+      }
+     ],
+     "en": "He kept the company of Khwajah 'Ubayd Allah of Samarqand, and was wholly attached to him."
+    },
+    {
+     "q": [
+      {
+       "ar": "بهراة سنة ثمان وتسعين وثمانمائة",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 160"
+      }
+     ],
+     "en": "In Herat, in 898."
+    },
+    {
+     "note": "He first took it from Sa'd al-Din al-Kashghari, as the same page says."
+    }
+   ],
+   "5": [
+    {
+     "q": [
+      {
+       "ar": "صحب اولا الشيخ عبيد الله السمرقندي ثم صحب بامره الشيخ الالهي وسافر معه إلى بلاد الروم",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 215"
+      }
+     ],
+     "en": "He was first with Shaykh 'Ubayd Allah of Samarqand, then at his word with Shaykh al-Ilahi, and travelled with him to the lands of Rum."
+    },
+    {
+     "q": [
+      {
+       "ar": "مات رحمه الله تعالى في سنة اثنتين وعشرين وتسعمائة",
+       "at": "al-Shaqa'iq al-Nu'maniyyah, p. 217"
+      }
+     ],
+     "en": "He passed away in 922, may Allah have mercy on him."
+    }
+   ],
+   "6": [
+    {
+     "q": [
+      {
+       "ar": "وما انتشرت هذه السلسلة المباركة فى الهند الا منه",
+       "at": "Khulasat al-Athar, vol. 4, p. 289"
+      }
+     ],
+     "en": "This blessed chain spread in India only through him."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "7": [
+    {
+     "q": [
+      {
+       "ar": "الشيخ الأجل رضي الدين عبد الباقي النقشبندي رضي الله عنه، فأخذ عنه الطريقة النقشبندية",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 480"
+      }
+     ],
+     "en": "[He came to] the great Shaykh Radi al-Din 'Abd al-Baqi al-Naqshbandi, may Allah be pleased with him, and took the Naqshbandi path from him."
+    },
+    {
+     "q": [
+      {
+       "ar": "وكانت وفاة الشيخ أحمد المجدد لليلتين بقيتا من صفر سنة أربع وثلاثين وألف بمدينة سرهند",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 486"
+      }
+     ],
+     "en": "Shaykh Ahmad al-Mujaddid passed away in the city of Sirhind, two nights before the end of Safar 1034."
+    }
+   ],
+   "8": [
+    {
+     "q": [
+      {
+       "ar": "فله طريق النقشبندية من الخوجة محمد الباقي",
+       "at": "Khulasat al-Athar, vol. 1, p. 469"
+      }
+     ],
+     "en": "He has the way of the Naqshbandiyyah from Khwajah Muhammad al-Baqi."
+    },
+    {
+     "q": [
+      {
+       "ar": "ثامن عشر جمادى الأولى سنة خمسين وألف",
+       "at": "Khulasat al-Athar, vol. 1, p. 469"
+      }
+     ],
+     "en": "18 Jumada I 1050."
+    }
+   ],
+   "9": [
+    {
+     "q": [
+      {
+       "ar": "كان أحب أولاد أبيه وأشبههم سمتا به",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 650"
+      }
+     ],
+     "en": "He was the dearest of his father's children to him, and the most like him in conduct."
+    },
+    {
+     "q": [
+      {
+       "ar": "توفي في اليوم التاسع من ربيع الأول سنة تسع وسبعين وألف بمدينة سرهند",
+       "at": "Nuzhat al-Khawatir, vol. 5, p. 650"
+      }
+     ],
+     "en": "He passed away on 9 Rabi' I 1079 in the city of Sirhind."
+    }
+   ],
+   "10": [
+    {
+     "q": [
+      {
+       "ar": "الشيخ محمد معصوم الفاروقي المنسوب إلى الامام عمر الفاروق رضي الله عنه فلازمه وتتلمذ له وأخذ عنه",
+       "at": "Silk al-Durar, vol. 4, p. 129"
+      }
+     ],
+     "en": "[He came to] Shaykh Muhammad Ma'sum al-Faruqi, a descendant of our master 'Umar al-Faruq, may Allah be pleased with him, stayed with him, became his student and took from him."
+    },
+    {
+     "q": [
+      {
+       "ar": "ومنها وفد إلى دمشق وقطن بها وكان دخوله ووفوده إليها بعد الثمانين وألف",
+       "at": "Silk al-Durar, vol. 4, p. 130"
+      }
+     ],
+     "en": "From there he came to Damascus and made it his home. That was after 1080."
+    }
+   ],
+   "11": [
+    {
+     "q": [
+      {
+       "ar": "ففي سنة اثنتين وتسعين وألف قصد التوجه لبلاد الروم فارتحل إلى دار الملك قسطنطينية",
+       "at": "Silk al-Durar, vol. 4, p. 130"
+      }
+     ],
+     "en": "In 1092 he set out for the lands of Rum, and travelled to the capital, Istanbul."
+    },
+    {
+     "q": [
+      {
+       "ar": "وكانت وفاته في قسطنطينية في ليلة الثلاثاء ثاني عشر ربيع الثاني سنة اثنتين وثلاثين ومائة وألف",
+       "at": "Silk al-Durar, vol. 4, p. 130"
+      }
+     ],
+     "en": "He passed away in Istanbul on the night of Tuesday, 12 Rabi' II 1132."
+    }
+   ],
+   "12": [
+    {
+     "q": [
+      {
+       "ar": "ثم انجذب إلى الشيخ نور محمد البدايوني فأعرض عن الدنيا وصحبه أربع سنين وأخذ عنه الطريقة النقشبندية",
+       "at": "Nuzhat al-Khawatir, vol. 6, p. 705"
+      }
+     ],
+     "en": "Then he was drawn to Shaykh Nur Muhammad al-Badayuni, turned away from the world, stayed with him for four years and took the Naqshbandi path from him."
+    },
+    {
+     "note": "The line is dotted because it passes over shaykhs who are not shown."
+    }
+   ],
+   "13": [
+    {
+     "q": [
+      {
+       "ar": "جانجانان العلوي الدهلوي وله اثنان وعشرون سنة، واشتغل عليه بالأذكار والأشغال مدة طويلة",
+       "at": "Nuzhat al-Khawatir, vol. 7, p. 1055"
+      }
+     ],
+     "en": "[He stayed close to] Jan-i Janan when he was twenty-two, and was busy under him with dhikr for a long time."
+    },
+    {
+     "q": [
+      {
+       "ar": "مات لثمان بقين من صفر سنة أربعين ومائتين وألف بدهلي",
+       "at": "Nuzhat al-Khawatir, vol. 7, p. 1056"
+      }
+     ],
+     "en": "He passed away in Delhi, eight nights before the end of Safar 1240."
+    }
+   ],
+   "14": [
+    {
+     "q": [
+      {
+       "ar": "فلم يمض عليه نحو خمسة أشهر حتى صار من أهل الحضور والمشاهدة",
+       "at": "Hilyat al-Bashar, vol. 1, p. 579"
+      }
+     ],
+     "en": "[In the service of Shaykh 'Abd Allah of Delhi, who is Ghulam 'Ali,] some five months had not passed before he was among the people of presence and witnessing."
+    },
+    {
+     "q": [
+      {
+       "ar": "فوصل السليمانية عام ألف ومائتين وستة وعشرين",
+       "at": "Hilyat al-Bashar, vol. 1, p. 580"
+      }
+     ],
+     "en": "He reached Sulaymaniyyah in 1226 [and went on to Baghdad that year]."
+    }
+   ],
+   "15": [
+    {
+     "q": [
+      {
+       "ar": "ثم ارتحل قدس سره من بغداد إلى الشام بأهله وعياله واستوطن دمشق",
+       "at": "Hilyat al-Bashar, vol. 1, p. 584"
+      }
+     ],
+     "en": "Then he moved from Baghdad to Sham with his family, and made Damascus his home."
+    },
+    {
+     "q": [
+      {
+       "ar": "في عام قدومه دمشق، وذلك عام ألف ومائتين وثمانية وثلاثين",
+       "at": "Hilyat al-Bashar, vol. 1, p. 584"
+      }
+     ],
+     "en": "In the year he came to Damascus, 1238."
+    }
+   ]
+  }
+ }
+}

@@ -181,12 +181,14 @@ for d_ in DET.values():
 P.sort(key=lambda p:p['i']); EV.sort(key=lambda e:(e['t'],-e['w']))
 for p in P:
     for s in p['s']: assert s[1]>=FOUNDED.get(s[0],-999),(p['n'],s)
-used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}
+PATHS=json.load(open('paths.json',encoding='utf8')); DET.update(PATHS['det'])   # the three paths, made by paths.py
+used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}|{s[0] for w in PATHS['w'] for s in w['s']}
+assert all(map(place,used))
 C={}
 for k in sorted(used):
     ar,en=(EXTRA.get(k) or CITY.get(k))[:2]; x=EXTRA[k][2] if k in EXTRA else XY[k]
     C[k]=dict(lon=round(x[0],3),lat=round(x[1],3),en=en,ar=ar)
-idx=dict(p=P,c=C,ev=EV,open=240,star=6000,to=max(p['d'] for p in P),left=len(left)); idx['from']=T0
+idx=dict(p=P,w=PATHS['w'],c=C,ev=EV,open=240,star=6000,to=max(p['d'] for p in P),left=len(left)); idx['from']=T0
 json.dump(idx,open('source/index.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 json.dump(DET,open('../detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print(len(P),'people',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in P for s in p['s']),'moves',sum(len(p['s'])>1 for p in P))
