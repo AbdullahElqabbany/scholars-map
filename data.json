@@ -1,0 +1,1594 @@
+{
+ "people": [
+  {
+   "id": "malik",
+   "name": "Imam Malik",
+   "full": "Malik ibn Anas",
+   "ar": "مالك بن أنس",
+   "born": 93,
+   "died": 179.2,
+   "about": "The Imam of Madinah and author of the Muwatta'.",
+   "stays": [
+    {
+     "c": "madinah",
+     "a": 93,
+     "b": 179.2,
+     "sure": true,
+     "say": "Imam Malik is born. Madinah is his home for life.",
+     "en": "The birth of Malik, by the soundest report, was in the year 93.",
+     "note": "This sentence does not name the town. The same book calls him the Imam of the Abode of Emigration, which is Madinah.",
+     "q": [
+      {
+       "ar": "مولد مالك على الأصح: في سنة ثلاث وتسعين",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 8, p. 49"
+      }
+     ]
+    }
+   ],
+   "moments": [
+    {
+     "t": 118,
+     "c": "madinah",
+     "sure": true,
+     "say": "Shu'bah visits Madinah and finds Imam Malik already teaching, at about twenty-five.",
+     "en": "I came to Madinah in the year 118. I found that Malik had a circle, and I found that Nafi' had passed away.",
+     "q": [
+      {
+       "ar": "قدمت المدينة سنة ثمان عشرة ومائة، فوجدت لمالك حلقة، ووجدت نافعا قد مات",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 8, p. 127"
+      }
+     ]
+    },
+    {
+     "t": 148,
+     "c": "madinah",
+     "sure": true,
+     "say": "A crier at Hajj announces that only Imam Malik and Ibn al-Majishun may give fatwa.",
+     "en": "I made Hajj in the year 148, and a crier was calling out: \"No one is to give fatwa to the people except Malik ibn Anas and Ibn al-Majishun.\"",
+     "note": "Ibn Wahb is speaking. He does not say where he heard the crier, so the map leaves it in Madinah.",
+     "q": [
+      {
+       "ar": "حججت سنة ثمان وأربعين ومائة، وصائح يصيح: لا يفتي الناس إلا مالك بن أنس، وابن الماجشون",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 8, p. 108"
+      }
+     ]
+    },
+    {
+     "t": 160.97,
+     "c": "madinah",
+     "sure": false,
+     "say": "The caliph invites Imam Malik to Baghdad. He stays in Madinah.",
+     "en": "Al-Mahdi came and sent Malik two thousand dinars, or he said three thousand. Then al-Rabi' came to him and said: \"The Commander of the Faithful would like you to ride with him to the City of Peace [Baghdad].\" He said: \"The Prophet, may Allah bless him and give him peace, said: 'Madinah is better for them, if only they knew.' And the money is with me, untouched.\"",
+     "note": "The report has no year. Al-Mahdi made Hajj in 160 and visited Madinah on that journey, so the map puts it there.",
+     "q": [
+      {
+       "ar": "قدم المهدي، فبعث إلى مالك بألفي دينار -أو قال: بثلاثة آلاف دينار- ثم أتاه الربيع بعد ذلك، فقال: إن أمير المؤمنين يحب أن تعادله إلى مدينة السلام، فقال: قال النبي صلى الله عليه وسلم: (المدينة خير لهم لو كانوا يعلمون) والمال عندي على حاله",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 8, p. 62"
+      }
+     ]
+    }
+   ],
+   "death": {
+    "t": 179.2,
+    "c": "madinah",
+    "sure": true,
+    "say": "Imam Malik passes away in Madinah. May Allah have mercy on him.",
+    "en": "He passed away on the morning of the fourteenth of Rabi' al-Awwal in the year 179.",
+    "note": "Al-Dhahabi lists other days in the same month, and one report of Safar. All agree on the year.",
+    "q": [
+     {
+      "ar": "وتوفي: صبيحة أربع عشرة من ربيع الأول، سنة تسع وسبعين ومائة",
+      "book": "Siyar A'lam al-Nubala'",
+      "by": "al-Dhahabi",
+      "at": "vol. 8, p. 130"
+     }
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "id": "shafii",
+   "name": "Imam al-Shafi'i",
+   "full": "Muhammad ibn Idris al-Shafi'i",
+   "ar": "محمد بن إدريس الشافعي",
+   "born": 150,
+   "died": 204.58,
+   "about": "Student of Imam Malik and author of al-Risalah and al-Umm.",
+   "stays": [
+    {
+     "c": "gaza",
+     "a": 150,
+     "b": 152,
+     "sure": true,
+     "say": "Imam al-Shafi'i is born in Gaza.",
+     "en": "I was born in Gaza in the year 150, and I was carried to Makkah when I was two.",
+     "note": "Other reports say 'Asqalan, which is close to Gaza, or Yemen.",
+     "q": [
+      {
+       "ar": "ولدت بغزة، سنة خمسين ومائة، وحملت إلى مكة ابن سنتين",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 10, p. 10"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 152.1,
+     "b": 172.9,
+     "sure": true,
+     "say": "His mother takes the young al-Shafi'i to Makkah.",
+     "en": "He was born in the year 150 in Gaza and was carried to Makkah at the age of two. He grew up there.",
+     "note": "He also lived for years in the desert with the tribe of Hudhayl to learn their Arabic. The reports differ on how long.",
+     "q": [
+      {
+       "ar": "ولد سنة خمسين ومائة بغزة، وحمل إلى مكة وهو ابن سنتين فنشأ بها",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Shafi'i"
+      }
+     ]
+    },
+    {
+     "c": "madinah",
+     "a": 173.1,
+     "b": 179.2,
+     "sure": false,
+     "say": "Imam al-Shafi'i comes to Madinah and reads to Imam Malik.",
+     "en": "I came to Malik when I was thirteen. (So he said, but it seems he was twenty-three.) I went to a cousin of mine, the governor of Madinah, and he spoke to Malik, who said: \"Find someone to read for you.\" I said: \"I will read.\" So I read to him.",
+     "note": "The remark in brackets is al-Dhahabi's. Twenty-three gives 173, and the map follows him. Thirteen would give 163.",
+     "q": [
+      {
+       "ar": "أتيت مالكا وأنا ابن ثلاث عشرة سنة - كذا قال، والظاهر أنه كان ابن ثلاث وعشرين سنة - قال: فأتيت ابن عم لي والي المدينة، فكلم مالكا، فقال: اطلب من يقرأ لك. قلت: أنا أقرأ. فقرأت عليه",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 10, p. 12"
+      }
+     ]
+    },
+    {
+     "c": "sanaa",
+     "a": 179.4,
+     "b": 183.9,
+     "sure": false,
+     "say": "After Imam Malik passes away, Imam al-Shafi'i goes to Yemen.",
+     "en": "Then I stayed in Madinah until Malik ibn Anas passed away. Then I left for Yemen and stayed there.",
+     "note": "The book says Yemen and names no town, so the dot is put at San'a'. Other reports have him back in Makkah for a time, and in charge of Najran.",
+     "q": [
+      {
+       "ar": "ثم أقمت بالمدينة إلى أن توفي مالك بن أنس ثم خرجت إلى اليمن وأقمت بها",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 51, p. 286"
+      }
+     ]
+    },
+    {
+     "c": "raqqah",
+     "a": 184,
+     "b": 184.3,
+     "sure": false,
+     "say": "Someone writes to the caliph against Imam al-Shafi'i, and he is brought in irons to Harun al-Rashid at al-Raqqah.",
+     "en": "He sent word to Hammad al-Barbari, and I was bound in iron, until we came to Harun at al-Raqqah and I was brought in to him.",
+     "note": "The report has no year. The next stop explains the estimate.",
+     "q": [
+      {
+       "ar": "فبعث إلى حماد البربري، فأوثقت بالحديد، حتى قدمنا على هارون الرقة، فأدخلت عليه",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 10, p. 86"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 184.5,
+     "b": 189.2,
+     "sure": false,
+     "say": "Imam al-Shafi'i studies in Baghdad with Muhammad ibn al-Hasan, the student of Imam Abu Hanifah.",
+     "en": "He came to Baghdad in the hundred and eighty-somethings. Al-Rashid gave him money, and he kept close to Muhammad ibn al-Hasan for a time.",
+     "note": "Al-Dhahabi adds that Abu Yusuf had already passed away, which was in 182. Muhammad ibn al-Hasan passed away in 189. The visit falls between the two.",
+     "q": [
+      {
+       "ar": "قد قدم بغداد سنة بضع وثمانين ومائة، وأجازه الرشيد بمال، ولازم محمد بن الحسن مدة",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 10, p. 50"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 189.5,
+     "b": 194.9,
+     "sure": false,
+     "say": "Imam al-Shafi'i is back in Makkah, giving fatwa.",
+     "en": "I saw al-Shafi'i in Makkah giving fatwa to the people.",
+     "note": "No year is given. The report goes on to say that Imam Ahmad and Ishaq were present, so it may be the same meeting that the map shows in 197. The map brings Imam al-Shafi'i back to Makkah because it was his home before he came to Baghdad in 195.",
+     "q": [
+      {
+       "ar": "رأيت الشافعي بمكة يفتي الناس",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 51, p. 329"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 195.1,
+     "b": 197,
+     "sure": true,
+     "say": "Imam al-Shafi'i comes to Baghdad and stays two years.",
+     "en": "Al-Shafi'i came to us in Baghdad in the year 195 and stayed with us two years, then left for Makkah.",
+     "note": "Al-Za'farani, his student in Baghdad, is speaking.",
+     "q": [
+      {
+       "ar": "قدم علينا الشافعي بغداد سنة خمس وتسعين ومائة، فأقام عندنا سنتين، ثم خرج إلى مكة",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 2, p. 66"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 197.2,
+     "b": 198,
+     "sure": true,
+     "say": "Imam al-Shafi'i returns to Makkah.",
+     "en": "He stayed with us two years, then left for Makkah, then came to us in the year 98.",
+     "q": [
+      {
+       "ar": "فأقام عندنا سنتين، ثم خرج إلى مكة، ثم قدم علينا سنة ثمان وتسعين",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 2, p. 66"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 198.15,
+     "b": 198.7,
+     "sure": true,
+     "say": "Imam al-Shafi'i is in Baghdad again, for some months.",
+     "en": "Then he came to us in the year 98 and stayed with us some months, then left.",
+     "q": [
+      {
+       "ar": "ثم قدم علينا سنة ثمان وتسعين، فأقام عندنا أشهرا ثم خرج",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 2, p. 66"
+      }
+     ]
+    },
+    {
+     "c": "fustat",
+     "a": 199.1,
+     "b": 204.58,
+     "sure": true,
+     "say": "Imam al-Shafi'i settles in Egypt.",
+     "en": "Al-Shafi'i came to us in Misr in the year 199.",
+     "note": "Misr here is al-Fustat, in today's Cairo. Harmalah, his Egyptian student, is speaking.",
+     "q": [
+      {
+       "ar": "قدم علينا الشافعي مصر سنة تسع وتسعين ومائة",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Shafi'i"
+      }
+     ]
+    }
+   ],
+   "moments": [
+    {
+     "t": 195.4,
+     "c": "baghdad",
+     "sure": false,
+     "say": "In Baghdad, Imam al-Shafi'i notices a young man: Ahmad ibn Hanbal.",
+     "en": "I saw a young man in Baghdad. When he said \"haddathana\" (he narrated to us), the people all said: \"He has told the truth.\" I said: \"Who is he?\" He said: \"Ahmad ibn Hanbal.\"",
+     "note": "Al-Muzani is asking and Imam al-Shafi'i answers. The report has no year.",
+     "w": "ahmad",
+     "q": [
+      {
+       "ar": "رأيت ببغداد شابا، إذا قال: حدثنا، قال الناس كلهم: صدق. قلت: ومن هو؟ قال: أحمد بن حنبل",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 195"
+      }
+     ]
+    },
+    {
+     "t": 198.6,
+     "c": "baghdad",
+     "sure": false,
+     "say": "Leaving Baghdad for the last time, Imam al-Shafi'i praises Imam Ahmad.",
+     "en": "I left Baghdad, and I left no man behind me there better, or more learned, or with more understanding, or more mindful of Allah, than Ahmad ibn Hanbal.",
+     "note": "The report does not say which departure he means. The map puts it with the last.",
+     "w": "ahmad",
+     "q": [
+      {
+       "ar": "خرجت من بغداد، فما خلفت بها رجلا أفضل، ولا أعلم، ولا أفقه، ولا أتقى من أحمد بن حنبل",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 195"
+      }
+     ]
+    }
+   ],
+   "death": {
+    "t": 204.58,
+    "c": "fustat",
+    "sure": true,
+    "say": "Imam al-Shafi'i passes away in Egypt. May Allah have mercy on him.",
+    "en": "Al-Shafi'i was born in the year 150 and passed away on the last day of Rajab in the year 204. He lived fifty-four years.",
+    "q": [
+     {
+      "ar": "ولد الشافعي في سنة خمسين ومائة، ومات في آخر يوم من رجب سنة أربع ومائتين. عاش أربعا وخمسين سنة",
+      "book": "Tarikh Baghdad",
+      "by": "al-Khatib al-Baghdadi",
+      "at": "vol. 2, p. 68"
+     }
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "id": "ahmad",
+   "name": "Imam Ahmad",
+   "full": "Ahmad ibn Hanbal",
+   "ar": "أحمد بن حنبل",
+   "born": 164,
+   "died": 241.2,
+   "about": "Compiler of the Musnad. He studied with Imam al-Shafi'i, who also narrated from him.",
+   "stays": [
+    {
+     "c": "baghdad",
+     "a": 164.2,
+     "b": 183.7,
+     "sure": true,
+     "say": "Imam Ahmad is born in Baghdad.",
+     "en": "I was born in the month of Rabi' al-Awwal in the year 164. / He was born in Baghdad and grew up there.",
+     "q": [
+      {
+       "ar": "ولدت في شهر ربيع الأول، سنة أربع وستين ومائة",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 179"
+      },
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "kufah",
+     "a": 183.85,
+     "b": 184.3,
+     "sure": true,
+     "say": "Imam Ahmad makes his first journey, to hear hadith in Kufah.",
+     "en": "I left for Kufah in the year that Hushaym passed away, the year 183. It was the first year in which I travelled.",
+     "note": "Hushaym was his teacher in Baghdad. Another report adds that he and a friend walked to Kufah.",
+     "q": [
+      {
+       "ar": "وخرجت إلى الكوفة سنة مات هشيم سنة ثلاث وثمانين ومائة وهي أول سنة سافرت فيها",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 5, p. 265"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 184.5,
+     "b": 186.4,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "basrah",
+     "a": 186.5,
+     "b": 186.85,
+     "sure": true,
+     "say": "Imam Ahmad goes to Basrah for the first time.",
+     "en": "We entered Basrah at the beginning of Rajab in the year 186.",
+     "note": "The books do not say how long he stayed.",
+     "q": [
+      {
+       "ar": "ودخلنا البصرة في أول رجب سنة ست وثمانين ومائة",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 5, p. 264"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 187,
+     "b": 187.6,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 187.8,
+     "b": 188.1,
+     "sure": true,
+     "say": "Imam Ahmad makes his first Hajj.",
+     "en": "I asked him: \"In which year did you go to Sufyan ibn 'Uyaynah?\" He said: \"In the year 187. We came there when al-Fudayl ibn 'Iyad had passed away, and it was the first year in which I made Hajj.\"",
+     "note": "Sufyan ibn 'Uyaynah and al-Fudayl both lived in Makkah.",
+     "q": [
+      {
+       "ar": "قلت له أي سنة خرجت إلى سفيان بن عيينة قال في سنة سبع وثمانين قدمناها وقد مات الفضيل بن عياض وهي أول سنة حججت",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 5, p. 266"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 188.3,
+     "b": 189.9,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "basrah",
+     "a": 190.1,
+     "b": 190.8,
+     "sure": true,
+     "say": "Imam Ahmad is in Basrah again.",
+     "en": "I entered Basrah in the year 186. Then I entered it in the year 90.",
+     "q": [
+      {
+       "ar": "ودخلت البصرة سنة ست وثمانين. ثم دخلتها سنة تسعين",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam Ahmad"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 191,
+     "b": 191.6,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 191.8,
+     "b": 192.1,
+     "sure": true,
+     "say": "Imam Ahmad is in Makkah.",
+     "en": "[We came to Makkah in the year 187] ... and in the year 91, and in the year 96.",
+     "q": [
+      {
+       "ar": "وفي سنة إحدى وتسعين، وفي سنة ست وتسعين",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam Ahmad"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 192.3,
+     "b": 194.45,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "basrah",
+     "a": 194.6,
+     "b": 195.1,
+     "sure": true,
+     "say": "Imam Ahmad spends six months in Basrah with Yahya ibn Sa'id.",
+     "en": "I entered it the third time in 94 and left in the year 95. I stayed with Yahya ibn Sa'id for six months.",
+     "q": [
+      {
+       "ar": "ودخلت الثالثة أربع وتسعين وخرجت في سنة خمس وتسعين أقمت على يحيى بن سعيد ستة أشهر",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 5, p. 264"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 195.25,
+     "b": 196.6,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 196.8,
+     "b": 198.3,
+     "sure": true,
+     "say": "Imam Ahmad stays in Makkah through 197.",
+     "en": "... and in the year 96. I stayed in Makkah in the year 97, and we left in 98. I stayed with 'Abd al-Razzaq in the year 99.",
+     "q": [
+      {
+       "ar": "وفي سنة ست وتسعين. وأقمت بمكة سنة سبع، وخرجنا سنة ثمان. وأقمت سنة تسع وتسعين عند عبد الرزاق",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam Ahmad"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 198.45,
+     "b": 198.75,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 198.9,
+     "b": 199,
+     "sure": false,
+     "say": "At the Ka'bah, Imam Ahmad and Yahya ibn Ma'in come upon 'Abd al-Razzaq, the teacher they were travelling to see.",
+     "en": "My father said: \"We will make Hajj and go on to San'a', to 'Abd al-Razzaq.\" He said: \"We went on until we entered Makkah, and there was 'Abd al-Razzaq, making tawaf.\"",
+     "note": "He could have heard from him there and gone home. He went on to Yemen anyway, saying that he would not change his intention. The year comes from the next stop.",
+     "q": [
+      {
+       "ar": "فقال أبي: نحج ونمضي إلى صنعاء إلى عبد الرزاق، قال: فمضينا حتى دخلنا مكة، فإذا عبد الرزاق في الطواف",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "vol. 5, p. 1010"
+      }
+     ]
+    },
+    {
+     "c": "sanaa",
+     "a": 199.2,
+     "b": 199.9,
+     "sure": true,
+     "say": "Imam Ahmad hears hadith from 'Abd al-Razzaq in Yemen.",
+     "en": "I stayed in Makkah in the year 97, and I stayed with 'Abd al-Razzaq in the year 99.",
+     "q": [
+      {
+       "ar": "وأقمت بمكة سنة سبع وتسعين، وأقمت عند عبد الرزاق سنة تسع وتسعين",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 184"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 200.05,
+     "b": 200.3,
+     "sure": false,
+     "say": "Imam Ahmad is seen in Makkah, worn out from the road.",
+     "en": "When Ahmad ibn Hanbal came from 'Abd al-Razzaq, I saw in Makkah that he was pale, and the hardship and exhaustion showed on him. I spoke to him about it, and he said: \"It is little beside what we gained from 'Abd al-Razzaq.\"",
+     "note": "The year is counted from the stop before it.",
+     "q": [
+      {
+       "ar": "لما قدم أحمد بن حنبل من عند عبد الرزاق، رأيت به شحوبا بمكة، وقد تبين عليه النصب والتعب، فكلمته، فقال: هين فيما استفدنا من عبد الرزاق",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 215"
+      }
+     ]
+    },
+    {
+     "c": "basrah",
+     "a": 200.4,
+     "b": 200.85,
+     "sure": true,
+     "say": "Imam Ahmad goes to Basrah for the fourth time.",
+     "en": "The fourth was in the year 200, and we heard from 'Abd al-Samad and Abu Dawud al-Bursani.",
+     "note": "The printed text has probably lost an \"and\": Abu Dawud and al-Bursani are two men.",
+     "q": [
+      {
+       "ar": "والرابعة سنة مائتين فسمعنا من عبد الصمد وأبي داود البرساني",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 5, p. 264"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 201,
+     "b": 218.45,
+     "sure": false,
+     "say": "Imam Ahmad is home in Baghdad.",
+     "en": "He was born in Baghdad and grew up there.",
+     "note": "The books do not date this return. Baghdad was his home between journeys, so the map brings him back to it.",
+     "q": [
+      {
+       "ar": "ولد ببغداد ونشأ بها",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 181"
+      }
+     ]
+    },
+    {
+     "c": "adhanah",
+     "a": 218.55,
+     "b": 218.6,
+     "sure": false,
+     "say": "Imam Ahmad is taken in chains towards Tarsus. At Adhanah he learns that al-Ma'mun has died.",
+     "en": "When we came to Adhanah and set out from it in the depth of the night, and its gate was opened for us, a man came in and said: \"Good news! The man has died\", meaning al-Ma'mun.",
+     "note": "He was first questioned in Jumada al-Akhirah 218, so this is later in the same year.",
+     "q": [
+      {
+       "ar": "فلما صرنا إلى أذنة، ورحلنا منها في جوف الليل، وفتح لنا بابها، إذا رجل قد دخل، فقال: البشرى! قد مات الرجل -يعني: المأمون",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 241"
+      }
+     ]
+    },
+    {
+     "c": "raqqah",
+     "a": 218.68,
+     "b": 218.76,
+     "sure": false,
+     "say": "Imam Ahmad is held at al-Raqqah until the new caliph is recognised.",
+     "en": "Ahmad remained imprisoned at al-Raqqah until al-Mu'tasim was given the pledge after the death of his brother. Then Ahmad was sent back to Baghdad.",
+     "q": [
+      {
+       "ar": "وبقي أحمد محبوسا بالرقة حتى بويع المعتصم إثر موت أخيه، فرد أحمد إلى بغداد",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 242"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 218.9,
+     "b": 220.73,
+     "sure": true,
+     "say": "Imam Ahmad is imprisoned in Baghdad.",
+     "en": "His time in prison, from when he was taken until he was beaten and released, was twenty-eight months. / He was beaten with whips for the sake of Allah, and he stood where the truthful stand, in the last ten days of Ramadan in the year 220.",
+     "q": [
+      {
+       "ar": "وكان مكثه في السجن منذ أخذ إلى أن ضرب وخلي عنه، ثمانية وعشرين شهرا",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 252"
+      },
+      {
+       "ar": "وضرب بالسياط في الله، فقام مقام الصديقين في عشر الأواخر من شهر رمضان سنة عشرين ومائتين",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 187"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 220.76,
+     "b": 237,
+     "sure": true,
+     "say": "Imam Ahmad is home in Baghdad after his release.",
+     "en": "Then he was released and went to his home. / He was beaten with whips for the sake of Allah, and he stood where the truthful stand, in the last ten days of Ramadan in the year 220.",
+     "note": "His son Salih is speaking in the first sentence.",
+     "q": [
+      {
+       "ar": "ثم خلي عنه، فصار إلى منزله",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 252"
+      },
+      {
+       "ar": "وضرب بالسياط في الله، فقام مقام الصديقين في عشر الأواخر من شهر رمضان سنة عشرين ومائتين",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 187"
+      }
+     ]
+    },
+    {
+     "c": "samarra",
+     "a": 237.1,
+     "b": 237.15,
+     "sure": true,
+     "say": "The caliph al-Mutawakkil brings Imam Ahmad to Samarra.",
+     "en": "My father was brought to al-Mutawakkil in the year 37. After that, until my father passed away, hardly a day went by without al-Mutawakkil's messenger coming to him.",
+     "note": "His son Salih is speaking. The month is not given. Another son, 'Abd Allah, says that he stayed sixteen days.",
+     "q": [
+      {
+       "ar": "كان حمل أبي إلى المتوكل سنة سبع وثلاثين، ثم وإلى أن مات أبي قل يوم يمضي إلا ورسول المتوكل يأتيه",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 269"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 237.2,
+     "b": 241.2,
+     "sure": true,
+     "say": "Imam Ahmad returns to Baghdad for his last years.",
+     "en": "My father stayed in the camp [Samarra] with the caliph for sixteen days. / Then he returned home, and he did not recover his strength until six months later. / Abu 'Abd Allah passed away in the year 241, on a Friday in Rabi' al-Awwal, at the age of seventy-seven.",
+     "note": "The return is counted from the sixteen days.",
+     "q": [
+      {
+       "ar": "مكث أبي بالعسكر عند الخليفة ستة عشر يوما",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 5, p. 301"
+      },
+      {
+       "ar": "فرجع إلى البيت ولم ترجع إليه نفسه إلا بعد ستة أشهر",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 5, p. 301"
+      },
+      {
+       "ar": "ومات أبو عبد الله في سنة إحدى وأربعين ومائتين، في يوم الجمعة في ربيع الأول، وهو ابن سبع وسبعين سنة",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 187"
+      }
+     ]
+    }
+   ],
+   "moments": [
+    {
+     "t": 179.5,
+     "c": "baghdad",
+     "sure": true,
+     "say": "The year Imam Malik passes away in Madinah, Imam Ahmad begins to study hadith in Baghdad.",
+     "en": "He began to seek knowledge at fifteen, in the year in which Malik and Hammad ibn Zayd passed away. / I began to seek hadith in the year 79.",
+     "q": [
+      {
+       "ar": "طلب العلم وهو ابن خمس عشرة سنة، في العام الذي مات فيه مالك، وحماد بن زيد",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 180"
+      },
+      {
+       "ar": "طلبت الحديث سنة تسع وسبعين",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 179"
+      }
+     ]
+    },
+    {
+     "t": 197.4,
+     "c": "makkah",
+     "sure": false,
+     "say": "Imam Ahmad tells his friend Ishaq to come and see Imam al-Shafi'i, who is teaching in Makkah.",
+     "en": "Ahmad ibn Hanbal said to me in Makkah: \"Come, so that I may show you a man whose like your eyes have never seen.\" And he brought me to stand before al-Shafi'i.",
+     "note": "Ishaq ibn Rahawayh is speaking. He gives no year. The books date both Imams to Makkah in 197, so the map puts it there. An earlier Hajj is possible.",
+     "w": "shafii",
+     "q": [
+      {
+       "ar": "قال لي أحمد بن حنبل بمكة تعال حتى اريك رجلا لم تر عيناك مثله فاقامنى على الشافعي",
+       "book": "Tadhkirat al-Huffaz",
+       "by": "al-Dhahabi",
+       "at": "vol. 1, p. 362"
+      }
+     ]
+    },
+    {
+     "t": 218.42,
+     "c": "baghdad",
+     "sure": true,
+     "say": "Imam Ahmad is questioned in Baghdad and refuses to say that the Qur'an is created.",
+     "en": "The first day that Ishaq tested him, when he came out from him, and that was in Jumada al-Akhirah in the year 218, he sat in his mosque.",
+     "note": "Ishaq here is Ishaq ibn Ibrahim, the caliph's governor in Baghdad.",
+     "q": [
+      {
+       "ar": "أول يوم امتحنه إسحاق لما خرج من عنده، وذلك في جمادى الآخرة، سنة ثمان عشرة ومائتين، فقعد في مسجده",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 11, p. 239"
+      }
+     ]
+    },
+    {
+     "t": 220.73,
+     "c": "baghdad",
+     "sure": true,
+     "say": "Imam Ahmad is beaten and then released. He has not given in.",
+     "en": "He was beaten with whips for the sake of Allah, and he stood where the truthful stand, in the last ten days of Ramadan in the year 220.",
+     "q": [
+      {
+       "ar": "وضرب بالسياط في الله، فقام مقام الصديقين في عشر الأواخر من شهر رمضان سنة عشرين ومائتين",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 5, p. 187"
+      }
+     ]
+    }
+   ],
+   "death": {
+    "t": 241.2,
+    "c": "baghdad",
+    "sure": true,
+    "say": "Imam Ahmad passes away in Baghdad. May Allah have mercy on him.",
+    "en": "Abu 'Abd Allah passed away in the year 241, on a Friday in Rabi' al-Awwal, at the age of seventy-seven.",
+    "q": [
+     {
+      "ar": "ومات أبو عبد الله في سنة إحدى وأربعين ومائتين، في يوم الجمعة في ربيع الأول، وهو ابن سبع وسبعين سنة",
+      "book": "Tarikh Baghdad",
+      "by": "al-Khatib al-Baghdadi",
+      "at": "vol. 5, p. 187"
+     }
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "id": "bukhari",
+   "name": "Imam al-Bukhari",
+   "full": "Muhammad ibn Isma'il al-Bukhari",
+   "ar": "محمد بن إسماعيل البخاري",
+   "born": 194,
+   "died": 256.75,
+   "about": "Compiler of Sahih al-Bukhari.",
+   "stays": [
+    {
+     "c": "bukhara",
+     "a": 194.8,
+     "b": 208.9,
+     "sure": true,
+     "say": "Imam al-Bukhari is born in Bukhara.",
+     "en": "He was born on a Friday, after the Friday prayer, on the thirteenth of Shawwal in the year 194.",
+     "note": "This sentence does not name the town. The books say that he heard hadith in Bukhara, his own town, before he travelled.",
+     "q": [
+      {
+       "ar": "ولد يوم الجمعة بعد صلاة الجمعة لثلاث عشرة ليلة خلت من شهر شوال سنة أربع وتسعين ومائة",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 2, p. 6"
+      }
+     ]
+    },
+    {
+     "c": "nishapur",
+     "a": 209.1,
+     "b": 209.5,
+     "sure": true,
+     "say": "Imam al-Bukhari comes to Nishapur for the first time.",
+     "en": "The first time al-Bukhari came to Nishapur was in the year 209.",
+     "note": "The book does not say how long he stayed.",
+     "q": [
+      {
+       "ar": "أول ما ورد البخاري نيسابور سنة تسع ومائتين",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Bukhari"
+      }
+     ]
+    },
+    {
+     "c": "bukhara",
+     "a": 209.7,
+     "b": 210.5,
+     "sure": false,
+     "say": "Imam al-Bukhari is home in Bukhara before his long journey.",
+     "en": "He set out with his mother and his brother in the year 210, after hearing the narrations of his town.",
+     "note": "He came to Nishapur in 209 and set out with his family in 210, so the map brings him home in between.",
+     "q": [
+      {
+       "ar": "ورحل مع أمه وأخيه سنة عشر ومائتين بعد ان سمع مرويات بلده",
+       "book": "Tadhkirat al-Huffaz",
+       "by": "al-Dhahabi",
+       "at": "vol. 2, p. 555"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 210.78,
+     "b": 210.86,
+     "sure": true,
+     "say": "Imam al-Bukhari reaches Iraq.",
+     "en": "And in Baghdad, when he came to Iraq at the end of the year 210, he heard from Muhammad ibn 'Isa ibn al-Tabba'.",
+     "q": [
+      {
+       "ar": "وببغداد إذ قدم العراق في آخر سنة عشر ومائتين من: محمد بن عيسى بن الطباع",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 394"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 210.95,
+     "b": 211.3,
+     "sure": false,
+     "say": "Imam al-Bukhari makes Hajj with his mother and brother, then stays behind to study.",
+     "en": "Then I left for Makkah with my mother and my brother Ahmad. When I had made Hajj my brother took her home, and I stayed behind to seek hadith.",
+     "note": "Al-Dhahabi says that he set out with them in 210.",
+     "q": [
+      {
+       "ar": "ثم خرجت مع أمي وأخي أحمد إلى مكة، فلما حججت رجع أخي بها، وتخلفت في طلب الحديث",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 2, p. 7"
+      }
+     ]
+    },
+    {
+     "c": "qaysariyyah",
+     "a": 211.45,
+     "b": 211.7,
+     "sure": false,
+     "say": "Imam al-Bukhari studies in Sham, at the door of al-Firyabi.",
+     "en": "We wrote from Muhammad ibn Isma'il at the door of Muhammad ibn Yusuf al-Firyabi, and there was not a hair on his face. I said: \"How old were you?\" He said: \"I was seventeen.\" / And in Qaysariyyah, from Muhammad ibn Yusuf al-Firyabi.",
+     "note": "The year is counted from his age. It fits, since al-Firyabi passed away in 212.",
+     "q": [
+      {
+       "ar": "كتبنا عن محمد بن إسماعيل على باب محمد بن يوسف الفريابي وما في وجهه شعرة، فقلت: ابن كم كنت؟ قال: كنت ابن سبع عشرة سنة",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 2, p. 15"
+      },
+      {
+       "ar": "وبقيسارية من: محمد بن يوسف الفريابي",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Bukhari"
+      }
+     ]
+    },
+    {
+     "c": "madinah",
+     "a": 211.85,
+     "b": 212.6,
+     "sure": false,
+     "say": "Imam al-Bukhari writes his Tarikh in Madinah, beside the grave of the Prophet ﷺ.",
+     "en": "When I entered my eighteenth year I began to compile the virtues of the Companions and the Followers and their sayings, in the days of 'Ubayd Allah ibn Musa. I wrote the book of the Tarikh then, at the grave of the Messenger, may Allah bless him and give him peace, on moonlit nights.",
+     "note": "The year is counted from his age.",
+     "q": [
+      {
+       "ar": "فلما طعنت في ثمان عشرة جعلت أصنف فضائل الصحابة والتابعين وأقاويلهم، وذلك أيام عبيد الله بن موسى، وصنفت «كتاب التاريخ» إذ ذاك عند قبر الرسول صلى الله عليه وسلم في الليالي المقمرة",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 2, p. 7"
+      }
+     ]
+    },
+    {
+     "c": "basrah",
+     "a": 227.6,
+     "b": 228.4,
+     "sure": false,
+     "say": "By this year Imam al-Bukhari is known in Basrah.",
+     "en": "I heard Bundar Muhammad ibn Bashshar say in the year 228: \"No one has come to us like Muhammad ibn Isma'il.\"",
+     "note": "Bundar was a teacher of Basrah. The sentence shows that Imam al-Bukhari had been there by 228. It does not date the visit.",
+     "q": [
+      {
+       "ar": "سمعت بندارا محمد بن بشار سنة ثمان وعشرين ومائتين يقول: ما قدم علينا مثل محمد بن إسماعيل",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 421"
+      }
+     ]
+    },
+    {
+     "c": "rayy",
+     "a": 250.05,
+     "b": 250.35,
+     "sure": true,
+     "say": "Imam al-Bukhari comes to al-Rayy.",
+     "en": "Muhammad ibn Isma'il came to al-Rayy in the year 250, and my father and Abu Zur'ah heard from him.",
+     "note": "Ibn Abi Hatim is speaking.",
+     "q": [
+      {
+       "ar": "قدم محمد بن إسماعيل الري سنة خمسين ومائتين، وسمع منه: أبي، وأبو زرعة",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Bukhari"
+      }
+     ]
+    },
+    {
+     "c": "nishapur",
+     "a": 250.55,
+     "b": 255,
+     "sure": true,
+     "say": "Imam al-Bukhari settles in Nishapur and teaches.",
+     "en": "He came to it [Nishapur] the last time in the year 250 and stayed there five years, narrating without a break.",
+     "q": [
+      {
+       "ar": "ووردها في الأخير سنة خمسين ومائتين، فأقام بها خمس سنين يحدث على الدوام",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Bukhari"
+      }
+     ]
+    },
+    {
+     "c": "bukhara",
+     "a": 255.2,
+     "b": 256.35,
+     "sure": false,
+     "say": "Imam al-Bukhari comes home, and the people of Bukhara go out to meet him.",
+     "en": "When Abu 'Abd Allah came to Bukhara, pavilions were put up for him a farsakh from the town, and the people of the town came out to welcome him.",
+     "note": "The year is counted from the five years in Nishapur. The report says that he stayed some days before a letter came against him, and that the governor then ordered him to leave. The length of the stay on the map is a guess.",
+     "q": [
+      {
+       "ar": "لما قدم أبو عبد الله بخارى نصب له القباب على فرسخ من البلد، واستقبله عامة أهل البلد",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 463"
+      }
+     ]
+    },
+    {
+     "c": "nasaf",
+     "a": 256.45,
+     "b": 256.72,
+     "sure": true,
+     "say": "Imam al-Bukhari teaches his Sahih in Nasaf.",
+     "en": "He entered Nasaf in the year 56 and narrated his Sahih there. He left for Samarqand with ten days of Ramadan remaining, and passed away in the village of Khartank on the night of 'Id al-Fitr.",
+     "q": [
+      {
+       "ar": "دخل نسف سنة ست وخمسين وحدث بها بجامعة الصحيح، وخرج إلى سمرقند لعشر بقين من رمضان، ومات بقرية خرتنك ليلة الفطر",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Bukhari"
+      }
+     ]
+    },
+    {
+     "c": "samarqand",
+     "a": 256.73,
+     "b": 256.75,
+     "sure": true,
+     "say": "Imam al-Bukhari sets out for Samarqand and stops at Khartank, a village near it.",
+     "en": "He left for Samarqand with ten days of Ramadan remaining, and passed away in the village of Khartank on the night of 'Id al-Fitr.",
+     "note": "Khartank is close to Samarqand, so it shares the dot.",
+     "q": [
+      {
+       "ar": "دخل نسف سنة ست وخمسين وحدث بها بجامعة الصحيح، وخرج إلى سمرقند لعشر بقين من رمضان، ومات بقرية خرتنك ليلة الفطر",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Bukhari"
+      }
+     ]
+    }
+   ],
+   "moments": [
+    {
+     "t": 210.82,
+     "c": "baghdad",
+     "sure": false,
+     "say": "Imam al-Bukhari sits with Imam Ahmad in Baghdad, as he does on every visit.",
+     "en": "I entered Baghdad, the last of eight times, and each time I would sit with Ahmad ibn Hanbal. The last time, when I said farewell to him, he said to me: \"Abu 'Abd Allah, are you leaving knowledge and people behind and going to Khurasan?\"",
+     "note": "Eight visits, none of them dated in this report. The end of 210 is the first that the books date.",
+     "w": "ahmad",
+     "q": [
+      {
+       "ar": "دخلت بغداد آخر ثمان مرات، في كل ذلك أجالس أحمد بن حنبل، فقال لي في آخر ما ودعته: يا أبا عبد الله، تدع العلم والناس، وتصير إلى خراسان؟!",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 403"
+      }
+     ]
+    }
+   ],
+   "death": {
+    "t": 256.75,
+    "c": "samarqand",
+    "sure": true,
+    "say": "Imam al-Bukhari passes away on the night of 'Id al-Fitr. May Allah have mercy on him.",
+    "en": "Al-Bukhari passed away among us on the night of 'Id al-Fitr in the year 56. He had reached sixty-two.",
+    "q": [
+     {
+      "ar": "مات عندنا البخاري ليلة عيد الفطر، سنة ست وخمسين، وقد بلغ اثنتين وستين سنة",
+      "book": "Siyar A'lam al-Nubala'",
+      "by": "al-Dhahabi",
+      "at": "vol. 12, p. 468"
+     }
+    ]
+   },
+   "gaps": [
+    {
+     "a": 212.6,
+     "b": 250.05,
+     "say": "Travelling. The books name his cities in these years but not when he was in them.",
+     "en": "[I met] the people of Sham, Egypt and al-Jazirah twice, and in Basrah four times, over a number of years, and in the Hijaz six years. I cannot count how many times I entered Kufah and Baghdad with the hadith scholars of Khurasan.",
+     "note": "The printed text reads سنة أعوام. It should be ستة أعوام, six years.",
+     "q": [
+      {
+       "ar": "أهل الشام ومصر والجزيرة مرتين وبالبصرة أربع مرات في سنين ذوي عدد وبالحجاز سنة أعوام ولا أحصي كم دخلت الكوفة وبغداد مع محدثي أهل خراسان",
+       "book": "Tarikh Dimashq",
+       "by": "Ibn 'Asakir",
+       "at": "vol. 52, p. 58"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muslim",
+   "name": "Imam Muslim",
+   "full": "Muslim ibn al-Hajjaj al-Naysaburi",
+   "ar": "مسلم بن الحجاج النيسابوري",
+   "born": 204,
+   "died": 261.55,
+   "about": "Compiler of Sahih Muslim.",
+   "stays": [
+    {
+     "c": "nishapur",
+     "a": 204,
+     "b": 217.9,
+     "sure": false,
+     "say": "Imam Muslim is born, by one report, in this year.",
+     "en": "It is said that he was born in the year 204.",
+     "note": "In another book al-Dhahabi says he thinks it was earlier. Many others say 206.",
+     "q": [
+      {
+       "ar": "قيل: إنه ولد: سنة أربع ومائتين",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 558"
+      }
+     ]
+    },
+    {
+     "c": "nishapur",
+     "a": 218,
+     "b": 220.6,
+     "sure": true,
+     "say": "Imam Muslim begins to hear hadith in his own town, Nishapur.",
+     "en": "He heard in the year 218, in his own town, from Yahya ibn Yahya.",
+     "q": [
+      {
+       "ar": "سمع: سنة ثمان عشرة ومائتين ببلده من يحيى بن يحيى",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam Muslim"
+      }
+     ]
+    },
+    {
+     "c": "makkah",
+     "a": 220.9,
+     "b": 221.05,
+     "sure": true,
+     "say": "Imam Muslim makes Hajj while still a youth.",
+     "en": "He made Hajj in the year 20 while still beardless, and heard in Makkah from al-Qa'nabi, who is his most senior teacher.",
+     "q": [
+      {
+       "ar": "وحج في سنة عشرين وهو أمرد، فسمع بمكة من: القعنبي - فهو أكبر شيخ له",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 558"
+      }
+     ]
+    },
+    {
+     "c": "kufah",
+     "a": 221.2,
+     "b": 221.35,
+     "sure": false,
+     "say": "On the same journey Imam Muslim hears from Ahmad ibn Yunus in Kufah.",
+     "en": "And he heard in Kufah from Ahmad ibn Yunus and others. Then he hurried back to his homeland.",
+     "q": [
+      {
+       "ar": "وسمع بالكوفة من: أحمد بن يونس، وجماعة. وأسرع إلى وطنه",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 558"
+      }
+     ]
+    },
+    {
+     "c": "nishapur",
+     "a": 221.55,
+     "b": 229,
+     "sure": false,
+     "say": "Imam Muslim is home in Nishapur for some years.",
+     "en": "He hurried back to his homeland. Then he travelled again some years later, before the year 30.",
+     "q": [
+      {
+       "ar": "وأسرع إلى وطنه، ثم ارتحل بعد أعوام قبل الثلاثين",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 558"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 229.2,
+     "b": 230.4,
+     "sure": false,
+     "say": "Imam Muslim sets out again and hears from 'Ali ibn al-Ja'd in Baghdad.",
+     "en": "Then he travelled again some years later, before the year 30. He took a great deal from 'Ali ibn al-Ja'd.",
+     "note": "'Ali ibn al-Ja'd of Baghdad passed away in 230, so the visit cannot be later than that.",
+     "q": [
+      {
+       "ar": "ثم ارتحل بعد أعوام قبل الثلاثين. وأكثر عن علي بن الجعد",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 558"
+      }
+     ]
+    },
+    {
+     "c": "nishapur",
+     "a": 250.6,
+     "b": 258.9,
+     "sure": true,
+     "say": "Imam Muslim is in Nishapur, selecting hadith while Ishaq al-Kawsaj dictates.",
+     "en": "Ishaq al-Kawsaj dictated to us in the year 51 while Muslim made selections from him and I repeated his words. Ishaq looked at him and said: \"We will not lack good as long as Allah keeps you for the Muslims.\"",
+     "note": "The sentence does not name the town. That Imam Muslim was in Nishapur comes from his years with Imam al-Bukhari there.",
+     "q": [
+      {
+       "ar": "أملى علينا إسحاق الكوسج سنة إحدى وخمسين، ومسلم ينتخب عليه، وأنا أستملي، فنظر إليه إسحاق، وقال: لن نعدم الخير ما أبقاك الله للمسلمين",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 563"
+      }
+     ]
+    },
+    {
+     "c": "baghdad",
+     "a": 259.1,
+     "b": 259.6,
+     "sure": true,
+     "say": "Imam Muslim comes to Baghdad for the last time.",
+     "en": "His last visit to Baghdad was in the year 259.",
+     "q": [
+      {
+       "ar": "وآخر قدومه بغداد كان في سنة تسع وخمسين ومائتين",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "entry on Imam Muslim"
+      }
+     ]
+    },
+    {
+     "c": "nishapur",
+     "a": 259.8,
+     "b": 261.55,
+     "sure": true,
+     "say": "Imam Muslim is home in Nishapur.",
+     "en": "Muslim passed away in the month of Rajab in the year 261, in Nishapur.",
+     "q": [
+      {
+       "ar": "توفي مسلم: في شهر رجب، سنة إحدى وستين ومائتين، بنيسابور",
+       "book": "Siyar A'lam al-Nubala'",
+       "by": "al-Dhahabi",
+       "at": "vol. 12, p. 580"
+      }
+     ]
+    }
+   ],
+   "moments": [
+    {
+     "t": 250.8,
+     "c": "nishapur",
+     "sure": true,
+     "say": "Imam Muslim keeps close to Imam al-Bukhari in Nishapur.",
+     "en": "When al-Bukhari came to Nishapur near the end of his life, Muslim kept close to him and went to him constantly. / He came to it [Nishapur] the last time in the year 250.",
+     "note": "When a disagreement in the city kept others away from Imam al-Bukhari, Imam Muslim went on visiting him.",
+     "w": "bukhari",
+     "q": [
+      {
+       "ar": "ولما ورد البخاري نيسابور في آخر أمره لازمه مسلم وأدام الاختلاف إليه",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "vol. 13, p. 103"
+      },
+      {
+       "ar": "ووردها في الأخير سنة خمسين ومائتين",
+       "book": "Tarikh al-Islam",
+       "by": "al-Dhahabi",
+       "at": "entry on Imam al-Bukhari"
+      }
+     ]
+    }
+   ],
+   "death": {
+    "t": 261.55,
+    "c": "nishapur",
+    "sure": true,
+    "say": "Imam Muslim passes away in Nishapur. May Allah have mercy on him.",
+    "en": "Muslim passed away in the month of Rajab in the year 261, in Nishapur.",
+    "q": [
+     {
+      "ar": "توفي مسلم: في شهر رجب، سنة إحدى وستين ومائتين، بنيسابور",
+      "book": "Siyar A'lam al-Nubala'",
+      "by": "al-Dhahabi",
+      "at": "vol. 12, p. 580"
+     }
+    ]
+   },
+   "gaps": [
+    {
+     "a": 230.4,
+     "b": 250.6,
+     "say": "Travelling, or at home. The books name the lands he went to but not the years.",
+     "en": "He travelled to Iraq, the Hijaz, Sham and Egypt.",
+     "q": [
+      {
+       "ar": "رحل إلى العراق، والحجاز والشام، ومصر",
+       "book": "Tarikh Baghdad",
+       "by": "al-Khatib al-Baghdadi",
+       "at": "entry on Imam Muslim"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cities": {
+  "madinah": {
+   "en": "Madinah",
+   "rank": 1,
+   "x": 39.609,
+   "y": 24.478,
+   "ar": "المدينة"
+  },
+  "makkah": {
+   "en": "Makkah",
+   "rank": 1,
+   "x": 39.836,
+   "y": 21.391,
+   "ar": "مكة"
+  },
+  "gaza": {
+   "en": "Gaza",
+   "rank": 3,
+   "x": 34.457,
+   "y": 31.497,
+   "ar": "غزة"
+  },
+  "baghdad": {
+   "en": "Baghdad",
+   "rank": 1,
+   "x": 44.357,
+   "y": 33.359,
+   "ar": "بغداد"
+  },
+  "kufah": {
+   "en": "Kufah",
+   "rank": 2,
+   "x": 44.394,
+   "y": 32.038,
+   "ar": "الكوفة"
+  },
+  "basrah": {
+   "en": "Basrah",
+   "rank": 2,
+   "x": 47.717,
+   "y": 30.401,
+   "ar": "البصرة"
+  },
+  "sanaa": {
+   "en": "San'a'",
+   "rank": 2,
+   "x": 44.202,
+   "y": 15.374,
+   "ar": "صنعاء"
+  },
+  "fustat": {
+   "en": "al-Fustat",
+   "rank": 1,
+   "x": 31.25,
+   "y": 30.043,
+   "ar": "الفسطاط"
+  },
+  "raqqah": {
+   "en": "al-Raqqah",
+   "rank": 3,
+   "x": 39.051,
+   "y": 35.949,
+   "ar": "الرقة"
+  },
+  "adhanah": {
+   "en": "Adhanah",
+   "rank": 3,
+   "x": 35.343,
+   "y": 36.96,
+   "ar": "أذنة"
+  },
+  "samarra": {
+   "en": "Samarra",
+   "rank": 3,
+   "x": 43.881,
+   "y": 34.21,
+   "ar": "سامراء"
+  },
+  "nishapur": {
+   "en": "Nishapur",
+   "rank": 1,
+   "x": 58.798,
+   "y": 36.121,
+   "ar": "نيسابور"
+  },
+  "bukhara": {
+   "en": "Bukhara",
+   "rank": 1,
+   "x": 64.465,
+   "y": 39.852,
+   "ar": "بخارى"
+  },
+  "rayy": {
+   "en": "al-Rayy",
+   "rank": 2,
+   "x": 51.508,
+   "y": 35.628,
+   "ar": "الري"
+  },
+  "nasaf": {
+   "en": "Nasaf",
+   "rank": 3,
+   "x": 65.81,
+   "y": 38.862,
+   "ar": "نسف"
+  },
+  "samarqand": {
+   "en": "Samarqand",
+   "rank": 2,
+   "x": 67.032,
+   "y": 39.679,
+   "ar": "سمرقند"
+  },
+  "qaysariyyah": {
+   "en": "Qaysariyyah",
+   "rank": 3,
+   "x": 34.892,
+   "y": 32.5,
+   "ar": "قيسارية"
+  }
+ },
+ "links": [
+  {
+   "teacher": "malik",
+   "student": "shafii",
+   "where": [
+    "madinah"
+   ],
+   "en": "Malik is my teacher, and from him I took knowledge.",
+   "note": "",
+   "q": [
+    {
+     "ar": "مالك معلمي، وعنه أخذت العلم",
+     "book": "Siyar A'lam al-Nubala'",
+     "by": "al-Dhahabi",
+     "at": "vol. 8, p. 75"
+    }
+   ]
+  },
+  {
+   "teacher": "shafii",
+   "student": "ahmad",
+   "where": [
+    "makkah",
+    "baghdad"
+   ],
+   "en": "",
+   "note": "",
+   "q": []
+  },
+  {
+   "teacher": "ahmad",
+   "student": "bukhari",
+   "where": [
+    "baghdad"
+   ],
+   "en": "",
+   "note": "",
+   "q": []
+  },
+  {
+   "teacher": "ahmad",
+   "student": "muslim",
+   "where": null,
+   "en": "He heard much from Yahya ibn Yahya al-Tamimi ... and Ahmad ibn Hanbal, and many others.",
+   "note": "The book does not say where or when.",
+   "q": [
+    {
+     "ar": "فأكثر عن يحيى بن يحيى التميمي والقعنبي وأحمد بن يونس اليربوعي وإسماعيل بن أبي أويس وسعيد بن منصور وعون بن سلام وأحمد بن حنبل وخلق كثير",
+     "book": "Tadhkirat al-Huffaz",
+     "by": "al-Dhahabi",
+     "at": "vol. 2, p. 588"
+    }
+   ]
+  },
+  {
+   "teacher": "bukhari",
+   "student": "muslim",
+   "where": [
+    "nishapur"
+   ],
+   "en": "",
+   "note": "",
+   "q": []
+  }
+ ]
+}
