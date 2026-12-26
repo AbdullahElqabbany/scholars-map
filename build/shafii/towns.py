@@ -248,6 +248,12 @@ baradan|البردان|al-Baradan|44.361,33.508 T
 burjand|بيرجند|Birjand|59.22,32.87
 iskandariyyah-dijlah|الإسكندرية|al-Iskandariyyah|46.15,32.25 ~wasit
 shawafi|الشوافي|al-Shawafi|44.20,14.02 ~ibb
+manfalut|منفلوط|Manfalut|30.97,27.31
+uyun-al-qasab|عيون القصب|'Uyun al-Qasab|35.10,28.05 ~aynunah
+abnas|أبناس|Abnas|31.05,30.58 ~shibin
+ghabaghib|غباغب|Ghabaghib|36.23,33.18
+ariha-aleppo|أريحا|Ariha|36.61,35.81
+wadi-bani-salim|وادي بني سالم|Wadi Bani Salim|39.20,24.10 ~madinah
 region:faris|فارس|Faris|52.8,29.4
 region:azerbaijan|أذربيجان|Adharbayjan|47.0,38.0
 region:rum|الروم|al-Rum|33.0,39.0

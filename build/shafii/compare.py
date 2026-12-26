@@ -15,14 +15,18 @@ def load(d):
             o[x['p']]=x
     return o
 FACT=('about','how','by','month','day','week','night','spelled','worked')   # a slip is a reason, not a reading: either reader may note it
-norm=lambda c:tuple((k,c.get(k)) for k in FACT if c.get(k))
 short=lambda c:' '.join(f"{k}={c[k]}" for k in('y','city','from','to','sure','about','how','by','month','day','week','spelled','worked','slip','byName') if c.get(k) not in(None,''))
+last=lambda v:(v or '').split()[-1:]   # "al-Shirazi" and "Abu Ishaq al-Shirazi" are one source
+def alike(x,y,split):
+    """the same reading? A detail only one reader noted (the day, the source) matters only where the years differ, since it is used to choose between them"""
+    if bool(x.get('about'))!=bool(y.get('about')): return False
+    return all(last(x.get(k))==last(y.get(k)) if k=='by' and x.get(k) and y.get(k) else x.get(k)==y.get(k) or not split and not(x.get(k) and y.get(k)) for k in FACT)
 def years(a,b,k):
     """-> agreed claims, disputed [(reader, claim)]"""
-    A={(c['e'],c['y']):c for c in a.get(k,[])}; B={(c['e'],c['y']):c for c in b.get(k,[])}; ok=[];no=[]
+    A={(c['e'],c['y']):c for c in a.get(k,[])}; B={(c['e'],c['y']):c for c in b.get(k,[])}; ok=[];no=[]; split=len({y for e,y in [*A,*B]})>1
     for key in dict.fromkeys([*A,*B]):
         x,y=A.get(key),B.get(key)
-        if x and y and norm(x)==norm(y): ok.append({**y,**x,**({'slip':x.get('slip') or y.get('slip')} if x.get('slip') or y.get('slip') else {})})
+        if x and y and alike(x,y,split): ok.append({**y,**x,**({'slip':x.get('slip') or y.get('slip')} if x.get('slip') or y.get('slip') else {})})
         else: no+=[(w,c) for w,c in(('A',x),('B',y)) if c]
     return ok,no
 def compare(a,b):
@@ -59,6 +63,32 @@ def compare(a,b):
     key=lambda s:re.sub('[^a-z ]','',(s or '').lower().replace('al-','').replace('-',' ')).split()
     if fold(a['ar'])!=fold(b['ar']) and not set(key(a['name']))&set(key(b['name'])): no+=[(w,'name',dict(e=P[a['p']][0],q='',city=f"{x['name']} / {x['ar']}")) for w,x in(('A',a),('B',b))]
     return ok,no
+def settle(A,B,AG,NO,V):
+    """the agreed claims plus every differing one its judge let stand. V: {"812.3": "yes" | "no" | {what to change}}"""
+    F=[];miss=[]
+    for p in sorted(A):
+        if p not in AG: miss.append((p,'read once')); continue
+        x=AG[p]
+        for j,(w,k,c) in enumerate(NO.get(p,[]),1):
+            v=V.get(f'{p}.{j}')
+            if v is None: miss.append(f'{p}.{j}'); continue
+            if isinstance(v,dict): c={**c,**v}; c={a:b for a,b in c.items() if b is not None}; v='yes'
+            if k=='order':
+                if v=='yes': o=c['city'].split(' > '); x['homes'].sort(key=lambda h:o.index(h['city']) if h['city'] in o else 99)
+            elif k=='name':
+                if v=='yes': y=(A if w=='A' else B)[p]; x['name'],x['ar']=y['name'],y['ar']
+            elif k=='not':
+                if v=='yes': x['not']=sorted({*x['not'],c['e']})
+            elif k=='homes' and any(h['city']==c['city'] and h['e']==c['e'] for h in x['homes']):   # only the year he moved was in question
+                for h in x['homes']:
+                    if h['city']==c['city'] and h['e']==c['e']: h.pop('from',None); h.update({'from':c['from']} if v=='yes' else {})
+            elif v=='yes':
+                key=lambda c:(c['e'],c.get('y'),c.get('city'),c.get('from'))
+                if key(c) not in [key(o) for o in x.setdefault(k,[])]: x[k].append(c)
+        no=set(x.get('not',[]))
+        for k in('born','died','diedCity','homes','stays','seen','fiqh','knew'): x[k]=[c for c in x.get(k,[]) if c['e'] not in no]
+        F.append(x)
+    return F,miss
 if __name__=='__main__':
     A,B=load('out'),load('out2'); both=[p for p in A if p in B]; AG={};NO={}; n=collections.Counter()
     for p in both:
@@ -81,3 +111,6 @@ if __name__=='__main__':
             if w+m>WORDS: flush()
             cur+=s+'\n'; w+=m
         flush(); json.dump(ITEMS,open(R+'items.json','w',encoding='utf8'),ensure_ascii=False); print(f,'files for judges')
+    else:
+        V={k:v for f in sorted(glob.glob(R+'verdict/d*.json')) for k,v in json.load(open(f,encoding='utf8')).items()}
+        F,miss=settle(A,B,AG,NO,V); json.dump(F,open(R+'final.json','w',encoding='utf8'),ensure_ascii=False); print(len(F),'people settled;',len(miss),'still open',miss[:20])

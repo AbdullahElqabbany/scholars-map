@@ -71,3 +71,18 @@ def year(claims,book,knew=(),cls={}):
     if len(o[0][1])>len(o[1][1]): return out(o[0][0],7,f"{who([c for c in own if c['y']==o[0][0]])} agree on it.")
     # 8. still open: the book whose dates most often match the others, and the page says it is disputed
     c=min(own,key=lambda c:RANK.index(c['b'])); return dict(out(c['y'],8,f"The books differ and none settles it. The map follows {who([c])}."),open=True)
+def place(claims,book,knew=()):
+    """the city of passing away, by the same order as far as it applies: an author who knew him, then more books, then the most reliable book"""
+    C=[dict(c,b=book(c['e'])) for c in claims]
+    if not C: return None
+    def out(k,rule,why):
+        mine=[c for c in C if c['city']==k]; seen=set(); return dict(city=k,use=min(mine,key=lambda c:AGE.index(c['b'])),rule=rule,why=why,all=C,others=[c for c in C if c['city']!=k and not(c['city'] in seen or seen.add(c['city']))])
+    n=collections.defaultdict(set)
+    for c in C: n[c['city']].add(c['b'])
+    if len(n)==1: return out(C[0]['city'],0,'')
+    who=lambda L:and_([NAMES[b] for b in sorted(L,key=AGE.index)])
+    k={c['city'] for c in C if c['e'] in knew}
+    if len(k)==1: k=k.pop(); return out(k,3,f"{who({c['b'] for c in C if c['e'] in knew})} knew him.")
+    o=sorted(n.items(),key=lambda x:-len(x[1]))
+    if len(o[0][1])>len(o[1][1]): return out(o[0][0],7,f'{who(o[0][1])} agree on it.')
+    c=min(C,key=lambda c:RANK.index(c['b'])); return out(c['city'],8,f"The books differ and none settles it. The map follows {who({c['b']})}.")

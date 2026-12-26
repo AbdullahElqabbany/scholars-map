@@ -1,0 +1,238 @@
+# the settled reading -> shafii/index.html and shafii/detail.json, the same map as the first one with a citation beside every fact.
+#   make.py        from source/shafii/read/final.json      make.py first   from the first read alone, to try the page
+import json,re,sys,os,glob,collections
+os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..'); sys.path[:0]=['shafii','.']; sys.dont_write_bytecode=True; sys.stdout.reconfigure(encoding='utf8')
+from cities import CITY
+from extra import EXTRA,ALIAS as A0
+from towns import TOWNS,UNKNOWN,ALIAS
+from settle import year,place,NAMES,AGE,and_
+O='source/shafii/out/'; R='source/shafii/read/'
+XY=json.load(open('coords.json',encoding='utf8')); E=json.load(open(O+'entries3.json',encoding='utf8')); GROUP=json.load(open(O+'people2.json'))['people']; SPAN={int(k):v for k,v in json.load(open(O+'classes.json')).items()}
+WHERE={**{k:(v[0],v[1],XY[k]) for k,v in CITY.items() if k in XY},**{k:v[:3] for k,v in TOWNS.items()},**{k:v[:3] for k,v in EXTRA.items()}}
+key=lambda k:A0.get(ALIAS.get(k,k),ALIAS.get(k,k)); en=lambda k:WHERE[k][1]
+
+# ---------- citations ----------
+MK=re.compile(r'PageV(\d+)P(\d+)'); JUNK=re.compile(r'PageV\d+P\d+|DIC_NIS\$|---|\s+'); MANY={'subki','isnawi','shuhba'}   # books of several volumes, each paged on its own
+FLAT={}
+def flat(e):
+    """the entry without page markers and with single spaces, and where each of its letters stands in the original"""
+    if e not in FLAT:
+        t=E[e]['raw']; s=[];ix=[]; at=0
+        def put(c,i):
+            if c!=' ' or s and s[-1]!=' ': s.append(c); ix.append(i)
+        for m in [*JUNK.finditer(t),None]:
+            for i in range(at,m.start() if m else len(t)): put(t[i],i)
+            if m: put(' ',m.start()); at=m.end()
+        FLAT[e]=(''.join(s),ix)
+    return FLAT[e]
+def page(e,q):
+    """volume and page of a quote: the marker stands at the end of its page, so it is the next one after the quote"""
+    s,ix=flat(e); p=s.find(re.sub(r'\s+',' ',JUNK.sub(' ',q)).strip()); assert p>=0,(e,q); m=MK.search(E[e]['raw'],ix[p]); return (int(m[1]),int(m[2])) if m else tuple(E[e]['pl'])
+def cite(e,q=None):
+    v,p=page(e,q) if q else E[e]['p']; b=E[e]['b']; return f"{NAMES[b]} {v}:{p}" if b in MANY else f"{NAMES[b]} {p}"
+quote=lambda c:[dict(ar=x,at=cite(c['e'],x)) for x in (c['q'],c.get('q2')) if x]
+def cites(L):
+    """all the pages, each book named once: Ibn Kathir 533, 534"""
+    r={}
+    for c in sorted(L,key=lambda c:AGE.index(E[c['e']]['b'])): n,_,at=cite(c['e'],c['q']).rpartition(' '); r.setdefault(n,{})[at]=1
+    return ', '.join(n+' '+', '.join(v) for n,v in r.items())
+book=lambda e:E[e]['b']
+
+# ---------- people ----------
+FIRST=sys.argv[1:]==['first']; L={}
+if FIRST:
+    for f in sorted(glob.glob(R+'out/b*.json')):
+        for x in json.load(open(f,encoding='utf8')): L[x['p']]=x
+else: L={x['p']:x for x in json.load(open(R+'final.json',encoding='utf8'))}
+LISTS=('born','died','diedCity','homes','stays','seen','fiqh','knew')
+for p,x in L.items():
+    x['es']=[e for e in GROUP[p] if e not in x.get('not',[])]
+    for k in LISTS: x.setdefault(k,[])
+    for k in('diedCity','homes','stays','seen'):
+        for c in x[k]: c['city']=key(c['city'])
+if os.path.exists(R+'doubles.json'):   # one man the program had split in two
+    J=json.load(open(R+'doubles.json')); up={}
+    def top(p):
+        while p in up: p=up[p]
+        return p
+    for k,v in J.items():
+        a,b=(top(int(i)) for i in k.split('-'))
+        if v=='same' and a!=b and a in L and b in L:
+            if len(L[a]['es'])<len(L[b]['es']): a,b=b,a
+            x,y=L[a],L.pop(b); up[b]=a; x['es']+=y['es']
+            if len(y['homes'])>len(x['homes']): x['homes'],y['homes']=y['homes'],x['homes']
+            for k in LISTS: x[k]+=y[k]
+            for k in('about','full','woman'):
+                if y.get(k) and not x.get(k): x[k]=y[k]
+DROP=set(json.load(open(R+'drop.json'))) if os.path.exists(R+'drop.json') else {988,1571,2034,2057,2108,2120,2255,2261,2411}   # headings and passing mentions, not entries on a person
+
+# cities founded after the map begins; an estimate never puts anyone there before that year
+FOUNDED=dict(samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495,sijilmasa=140,fez=172,murcia=210)|{'dhu-jiblah':458,'mansurah':616,'sultaniyyah':704,'siryaqus':725,'taizz':550,'hisn-kayfa':17,'karak':536,'salihiyyah-damascus':555,'qalat-bani-hammad':398}
+YOUNG=re.compile('ولد|مولد|نشأ|منشأ|منشؤه|ولادت'); LATE=re.compile('[آا]خر عمره|أواخر عمره|بأخرة|بآخرة')
+box=lambda k:WHERE[k][2]
+INSIDE={'region:sham':lambda x,y:34<x<39 and 30<y<37.3,'region:yemen':lambda x,y:42.3<x<49.5 and 12.5<y<17.6,'region:iraq':lambda x,y:42.5<x<48.3 and 30<y<35.3,'region:hijaz':lambda x,y:35<x<41 and 20<y<29,'region:khurasan':lambda x,y:56<x<69 and 33<y<39,'region:andalus':lambda x,y:x<4 and y>35.95,
+ 'region:maghrib':lambda x,y:x<11.5 and 29<y<37.3,'region:jazirah':lambda x,y:37.5<x<43.6 and 35.5<y<38.5,'region:egypt':lambda x,y:29<x<34 and 24<y<31.7,'region:faris':lambda x,y:50<x<55 and 27.5<y<31,'region:tabaristan':lambda x,y:50.5<x<54.5 and 35.8<y<37.2,'region:azerbaijan':lambda x,y:44<x<49 and 36.5<y<40,
+ 'region:india':lambda x,y:x>68 and y<33,'region:sind':lambda x,y:65<x<71 and 23<y<29,'region:rum':lambda x,y:27<x<41 and 36.5<y<41.5,'region:khuzistan':lambda x,y:47.5<x<50.5 and 30<y<32.8,'region:sughd':lambda x,y:64<x<69 and 38.5<y<40.6}
+T0=150; PEOPLE=[];DET={};EV=[]; left=collections.Counter(); miss=collections.Counter(); RULE=collections.Counter(); odd=[]
+def ok(k):
+    if k in WHERE: return True
+    if k not in UNKNOWN: miss[k]+=1
+    return False
+def others(s,what=''):
+    """the other years, each with its own words, then the rule that chose"""
+    r=[];Y=collections.OrderedDict()
+    for c in s['others']: Y.setdefault(c['y'],[]).append(c)
+    for y,C in Y.items(): r.append(dict(say=f"Another date: {'about ' if all(c.get('about') for c in C) else ''}{y} AH",q=quote(C[0]),note='Also '+cites(C[1:]) if len(C)>1 else ''))
+    if s['why']: r.append(dict(note=s['why']))
+    return r
+def told(s):
+    """the words the year is taken from, and where the other books that agree have it"""
+    same=[c for c in s['all'] if c['y']==s['y'] and c['e']!=s['use']['e']]; return dict(q=quote(s['use']),**({'note':'Also '+cites(same)} if same else {}))
+for p,x in sorted(L.items()):
+    if p in DROP or not x['es']: left['not a person']+=1; continue
+    n=x['name']; him='her' if x.get('woman') else 'him'
+    for c in x['born']:
+        if c.get('worked'): c['about']=True
+    knew={c['e'] for c in x['knew']}
+    D=year(x['died'],book,knew,SPAN)
+    if D:
+        for c in x['born']:
+            if not 5<D['y']-c['y']<=130: c['slip']='before or after his lifetime'   # al-Warki is said to have reached 130
+    B=year(x['born'],book,knew); RULE.update([f"died {D['rule']}"] if D else []); RULE.update([f"born {B['rule']}"] if B else [])
+    for s,k in((D,'died'),(B,'born')):
+        if s: s['all']=x[k]
+    if D: d=D['y']; da=bool(D['use'].get('about')); dq=cite(D['use']['e'],D['use']['q'])+(', disputed' if D['rule']==8 else ''); end=[told(D),*others(D)]
+    else:   # no book gives the year: the middle of the years its chapter covers, when that is no more than thirty
+        S=sorted((SPAN[e][1]-SPAN[e][0],e) for e in x['es'] if e in SPAN)
+        if not S or S[0][0]>30: left['no year']+=1; continue
+        e=S[0][1]; a,z=SPAN[e]; d=(a+z)//2; da=True; dq=cite(e)+', by its chapter'; head=(E[e]['sub'] if E[e]['b']=='kathir' and E[e]['sub'] else E[e]['sec']).strip()
+        end=[dict(q=[dict(ar=head,at=cite(e))],note=f'No book gives the year. {NAMES[E[e]["b"]]} has {him} in the chapter of those who passed away from {a} to {z}, so the map takes the middle.')]
+    b=B['y'] if B else None; ba=bool(B and B['use'].get('about'))
+    if b is not None and not 5<d-b<=130: odd.append((p,n,'born',b,'passed away',d)); b=B=None
+    C=place(x['diedCity'],book,knew); dc=C['city'] if C and ok(C['city']) and not C['city'].startswith('region:') else None
+    # homes: one stop for each city, with every book that names it
+    homes=[]
+    for h in x['homes']:
+        if not ok(h['city']): continue
+        o=next((o for o in homes if o['city']==h['city']),None)
+        if o: o['c'].append(h)
+        else: homes.append(dict(city=h['city'],c=[h]))
+    towns={h['city'] for h in homes if not h['city'].startswith('region:')}
+    homes=[h for h in homes if not(h['city'].startswith('region:') and any(INSIDE.get(h['city'],lambda *a:False)(*box(k)) for k in towns))]   # "Yemen" adds nothing beside Zabid
+    for h in homes: h['from']=next((c['from'] for c in h['c'] if c.get('from')),None); h['q']=' '.join(c['q'] for c in h['c'])
+    low=b if b is not None else -99
+    stays=[s for s in x['stays'] if low<=s['from']<=d]; onmap=[s for s in stays if not s['city'].startswith('region:') and ok(s['city'])]
+    onmap.sort(key=lambda s:s['from'])
+    only_end=False
+    if not homes and not onmap:
+        if dc: homes=[dict(city=dc,c=x['diedCity'] and [c for c in x['diedCity'] if c['city']==dc],q='',**{'from':None})]; only_end=True
+        else: left['no place']+=1; continue
+    first=min([s['from'] for s in stays]+[d]); on=b+20 if b is not None else d-40; on=max(T0,min(on,max(first,low),d-1)); start=on if b is None or b<T0 else b; yr={}
+    if homes:
+        N=len(homes); bd=[None]*(N+1); bd[0]=on; bd[N]=d+1; J=0
+        while J<N-1 and YOUNG.search(homes[J]['q']) and not homes[J+1]['from']: J+=1
+        if J:
+            if start>=on: start=max(T0,on-20)
+            J=min(J,on-start) if on>start else 0
+        for k in range(J+1): bd[k]=round(start+(on-start)*k/J) if J else on
+        for k in range(J+1,N):
+            f=homes[k]['from']
+            if f and on<f<=d and all(v is None or v<f for v in bd[:k]): bd[k]=f
+        if N>1 and bd[N-1] is None and LATE.search(homes[-1]['q']): bd[N-1]=max(on+1,d-5)
+        k=J
+        while k<N:
+            j=k+1
+            while bd[j] is None: j+=1
+            for m in range(k+1,j): bd[m]=round(bd[k]+(bd[j]-bd[k])*(m-k)/(j-k))
+            k=j
+        for k in range(N):
+            for y in range(start if k==0 else bd[k],bd[k+1]): yr[y]=('h',k)
+    for k,s in enumerate(onmap):
+        a=max(s['from'],start); z=max(a,min(s.get('to') or a,d))
+        for y in range(a,z+1): yr[y]=('s',k)
+    of=lambda r:(homes if r[0]=='h' else onmap)[r[1]]['city'] if r[0]!='d' else dc
+    if dc and (d not in yr or of(yr[d])!=dc): yr[d]=('d',0)
+    if not homes:
+        last=None
+        for y in range(min(yr),d+1): last=yr.setdefault(y,last)
+        start=min(yr); on=max(on,start)
+    early=set()
+    for y in range(start,d+1):
+        c=of(yr[y])
+        if y>=FOUNDED.get(c,-999) or yr[y][0]!='h': continue
+        early.add(c)
+        if y-1 in yr: yr[y]=yr[y-1]
+        else: del yr[y]
+    if early: start=min(yr); on=max(on,start)
+    runs=[]
+    for y in range(start,d+1):
+        r=yr[y]
+        if runs and of(runs[-1][0])==of(r): runs[-1][2]=y; r in runs[-1][3] or runs[-1][3].append(r)
+        else: runs.append([r,y,y,[r]])
+    S=[];LN=[];DD={}
+    for k,(r,a,z,ev) in enumerate(runs):
+        c=of(r); H=homes[r[1]] if r[0]=='h' else None; s0=onmap[r[1]] if r[0]=='s' else None
+        sure=bool(s0 and s0.get('sure') and not s0.get('about')) or r[0]=='d' and not da or bool(H and H['from'] and H['from']==a)
+        lab=(str(a) if a==z else f'{a} to {z}') if r[0]!='h' and all(v[0]!='h' for v in ev) else f'from {a}' if sure else ''
+        if lab and not sure: lab='about '+str(a)
+        items=[]; src=[]
+        for v in ev:
+            if v[0]=='h':
+                if only_end: items.append(dict(note='The books name only the city where '+('she' if x.get('woman') else 'he')+' passed away.')); src+=homes[v[1]]['c']; continue
+                C_=homes[v[1]]['c']; items+=[dict(q=quote(c)) for c in C_[:3]]; src+=C_
+                if len(C_)>3: items.append(dict(note='Also '+cites(C_[3:])))
+            elif v[0]=='s':
+                s=onmap[v[1]]; items.append(dict(say=s['say'],en=s['en'],q=quote(s),**({} if s.get('sure') else dict(note='The year is worked out, the book does not state it with the place.')))); src.append(s)
+        for s in stays:
+            if s not in onmap and a<=s['from']<=z: items.append(dict(say=s['say'],en=s['en'],q=quote(s)))
+        if any(v[0]=='h' for v in ev) and not sure and len(runs)>1: items.append(dict(note='The books give no years here, so the map estimates them.'))
+        if c in early and a==FOUNDED[c]: items.append(dict(note=f'{en(c)} was founded about {a} AH, so the map does not show anyone there earlier.'))
+        at=cite(src[0]['e'],src[0]['q']) if src else ''
+        S.append([c,a,z+1,int(sure),lab,at]); DD[k]=items
+        say=next((onmap[v[1]]['say'] for v in ev if v[0]=='s' and v==r),'')
+        LN.append(say or (f'{n} passes away in {en(c)}.' if r[0]=='d' else f'{n} in {en(c)}.' if k==0 or r[0]!='h' else f'Then {en(c)}, by estimate.' if not sure else f'{n} moves to {en(c)}.'))
+        if r[0]=='s' and sure and say: EV.append(dict(t=a,c=c,i=p,say=say))
+    if C and ok(C['city']):
+        # the words for the place, unless a quote already shown has them
+        shown=[q['ar'] for it in end for q in it.get('q',[])]; mine=[c for c in C['all'] if c['city']==C['city']]
+        if not any(c['q'] in q for c in mine for q in shown):
+            own=next((c for c in mine if D and c['e']==D['use']['e']),None)
+            if own and D['use']['q'] in own['q']: end[0]['q']=quote(own)
+            else: end.insert(1,dict(q=quote(own or C['use'])))
+        for c in C['others']:
+            if ok(c['city']): end.append(dict(say=f"Another place: {en(c['city'])}",q=quote(c)))
+        if C['others'] and C['why']: end.append(dict(note=C['why']))
+    w=len({book(e) for e in x['es']})*2500+min(20000,sum(len(E[e]['raw']) for e in x['es']))
+    q=dict(i=p,n=n,a=x['ar'],o=(x.get('about','').rstrip('.')+'.') if x.get('about') else '',u=x.get('full',''),b=b,d=d,w=w,s=S,on=on,l=LN,dq=dq)
+    if B: q['bq']=cite(B['use']['e'],B['use']['q'])+(', disputed' if B['rule']==8 else ''); DD['born']=[told(B),*others(B)]
+    if ba and B: q['ba']=1
+    if da: q['da']=1
+    if x.get('woman'): q['f']=1
+    if dc: q['dc']=dc
+    seen={}
+    for c in x['seen']:
+        if ok(c['city']) and not c['city'].startswith('region:') and c['city'] not in {s[0] for s in S}: seen.setdefault(c['city'],c)
+    if seen: q['v']=list(seen); q['vq']=cites(seen.values()); DD['seen']=[dict(say=en(k),q=quote(c)) for k,c in seen.items()]
+    DD['end']=end; DET[p]={k:[{a:v for a,v in it.items() if v} for it in v] for k,v in DD.items()}; PEOPLE.append(q)
+    EV.append(dict(t=d,c=of(runs[-1][0]),i=p,say=f'{n} passes away'+(f' in {en(dc)}' if dc else '')+f'. May Allah have mercy on {him}.'))
+cap=lambda s:'A'+s[1:] if s.startswith('al-') else s
+W={p['i']:p['w'] for p in PEOPLE}
+for e in EV: e['say']=cap(e['say']); e['w']=round(W[e['i']]*(1 if 'passes away' in e['say'] else 1.15))
+for p in PEOPLE: p['l']=[cap(s) for s in p['l']]
+EV.sort(key=lambda e:(e['t'],-e['w'])); used={s[0] for p in PEOPLE for s in p['s']}|{v for p in PEOPLE for v in p.get('v',[])}
+C={k:dict(lon=round(box(k)[0],3),lat=round(box(k)[1],3),en=en(k),ar=WHERE[k][0]) for k in sorted(used)}
+end=max(p['d'] for p in PEOPLE); star=sorted(W.values())[-len(W)//8]
+idx={'p':PEOPLE,'w':[],'c':C,'ev':EV,'open':450,'star':star,'to':end,'left':left['no year']+left['no place'],'from':T0}
+os.makedirs('../shafii',exist_ok=True); dump=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
+json.dump(DET,open('../shafii/detail.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':')); esc=lambda s:s.replace('</','<\\/'); read=lambda f:open(f,encoding='utf8').read()
+t=read('template.html').replace('/*DATA*/',esc(dump(idx))).replace('/*GEO*/',esc(read('geo.json'))).replace('/*RULE*/',esc(read('shafii/rulers.json'))).replace('/*EXT*/',esc(read('rulers/extent.json')))
+def swap(a,b,n=1):
+    global t
+    assert t.count(a)>=1,a; t=t.replace(a,b)
+swap('<title>Scholars map</title>',"<title>Shafi'i scholars map</title>"); swap('content="Scholars map"',"content=\"Shafi'i scholars map\""); swap('<h1>Scholars map</h1>',"<h1>Shafi'i scholars map</h1>")
+swap('the scholars of hadith lived in, year by year, from 11 to END AH',f"the Shafi'i scholars lived in, year by year, from {T0} to {end} AH"); swap('scholars-map/">\n<meta property="og:image"','scholars-map/shafii/">\n<meta property="og:image"')
+swap('placeholder="Scholar, city or path"','placeholder="Scholar or city"'); swap('Search for a scholar, a city or a path','Search for a scholar or a city'); swap('min="11" max="748"',f'min="{T0}" max="{end}"')
+a,z=t.index('<dialog id="about">'),t.index('</dialog>'); t=t[:a]+read('shafii/about.html').replace('PEOPLE',f'{len(PEOPLE):,}').replace('LEFT',str(idx['left'])).rstrip()+t[z:]
+open('../shafii/index.html','w',encoding='utf8',newline='\n').write(t)
+print(len(PEOPLE),'people',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in PEOPLE for s in p['s']),'moves',sum(len(p['s'])>1 for p in PEOPLE),'| left out',dict(left),'| to',end,'|',len(t)//1024,'KB, detail',os.path.getsize('../shafii/detail.json')//1024,'KB')
+print('rules',dict(sorted(RULE.items()))); print('towns without a place',dict(miss)); print('odd ages',odd)
