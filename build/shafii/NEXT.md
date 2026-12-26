@@ -21,7 +21,7 @@ One page at the live address: all scholars by default, a filter at the top left 
 - `overlap.json`: the 136 scholars on both lists, read by eye. Their record is settled with the Shafi'i books, with Tadhkirat al-Huffaz as one more book. The five Imams keep the journeys read by hand. Scholars only on the hadith list have the same cities and years as on the live page (checked).
 - `together.py` gives a Shafi'i scholar the number 10000 + his own; one on both lists keeps his hadith number.
 - The paths of tasawwuf stay out until pull request 2 is approved. The green land from that pull request is on this page.
-- To ask a scholar: rule 4 (earliest named source) gives al-Za'farani 249, on al-Sam'ani's word, against 260 in five books and in al-Dhahabi. The live page has 260.
+- Open question: rule 5 (earliest named source) gives al-Za'farani 249, on Ibn al-Sam'ani's word, against 260 in six books, al-Dhahabi among them. The page shows 249 and lists 260 beside it.
 
 ## Captions
 
