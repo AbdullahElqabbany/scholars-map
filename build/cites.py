@@ -22,6 +22,7 @@ CITES=[
 (393,'basrah','T393','قال لي المأمون من تركت بالبصرة فوصفت له مشايخ منهم سليمان بن حرب',"[Yahya ibn Aktham said:] Al-Ma'mun said to me, whom did you leave in Basrah? So I described some shaykhs to him, among them Sulayman ibn Harb."),
 (448,'baghdad','T448','وقال بن سعد مات بالكرخ في المحرم سنة سبع وعشرين ومائتين',"Ibn Sa'd said: He passed away in al-Karkh in al-Muharram of the year 227.",'Al-Karkh is a quarter of Baghdad.'),
 (766,'baghdad','T726','والمتقن أبو محمد الهيثم بن خلف بن محمد الدوري ثم البغدادي',"and the precise Abu Muhammad al-Haytham ibn Khalaf ibn Muhammad al-Duri, then al-Baghdadi [of Baghdad]."),
+(900,'nishapur','T900','أبو علي الحسين بن محمد بن أحمد بن محمد بن الحسين بن عيسى بن ماسرجس الماسرجسي النيسابوري صاحب المسند الأكبر',"Abu 'Ali al-Husayn ibn Muhammad ibn Ahmad ibn Muhammad ibn al-Husayn ibn 'Isa ibn Masarjis al-Masarjisi al-Naysaburi [of Nishapur], author of the largest Musnad."),
 (981,'cordoba','T981','لم نر مثل بن الفرضي بقرطبة في سعة الرواية وحفظ الحديث ومعرفة الرجال',"[Abu Marwan ibn Hayyan said:] In Cordoba we saw no one like Ibn al-Faradi in breadth of narration, memorising hadith and knowledge of the narrators."),
 (1080,'cordoba','T1111','ولقي بقرطبة أبا القاسم بن بقى وأبا الحسن بن مغيث وابن مكي والحافظ أبا جعفر البطروجى',"In Cordoba he [Ibn 'Ubayd Allah al-Hajri] met Abu al-Qasim ibn Baqi, Abu al-Hasan ibn Mughith, Ibn Makki and the hafiz Abu Ja'far al-Bitruji."),
 ]
