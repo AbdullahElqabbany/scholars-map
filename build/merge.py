@@ -46,6 +46,7 @@ FOUNDED=dict(basrah=14,kufah=17,fustat=21,qayrawan=50,wasit=83,ramlah=96,hashimi
 BOOK=dict(siyar="Siyar A'lam al-Nubala'",ti='Tarikh al-Islam',tb='Tarikh Baghdad',tadh='Tadhkirat al-Huffaz')
 ORDER={}   # number: {year: towns}, where the towns of one year came in another order than the book names them
 YEARS={y['i']:y for y in json.load(open('years.json',encoding='utf8'))}   # the year found in another book
+CITE=json.load(open('cites.json',encoding='utf8'))   # sentences from elsewhere for homes the entry does not name, made by cites.py
 JOURNEY=json.load(open('journeys.json',encoding='utf8')) if os.path.exists('journeys.json') else {}   # stays the book puts in order without a year
 P=[];DET={};EV=[];left=[]
 for _ in (0,):
@@ -129,7 +130,9 @@ for _ in (0,):
             S.append([c,p0,p1,int(sure),lab]); items=[]
             for x in ev:
                 if x[0]=='h':
-                    h=homes[x[1]]; items.append(dict(q=Q(i,h.get('q')),**({} if h.get('q') else dict(note='The entry does not name this city. It is general knowledge.'))))
+                    h=homes[x[1]]; c_=CITE.get(str(i),{}).get(h['city']) if not h.get('q') else None
+                    if c_: items+=[dict(x) for x in c_]
+                    else: items.append(dict(q=Q(i,h.get('q')),**({} if h.get('q') else dict(note='The entry does not name this city. It is general knowledge.'))))
                 elif x[0]=='s':
                     s=onmap[x[1]]; items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q')),**({} if s.get('sure') else dict(note=s.get('note') or 'The year is worked out, the book does not state it with the place.'))))
             for j,s in enumerate(stays):
