@@ -4338,6 +4338,30 @@
    "say": "'Abd al-Qadir al-Ruhawi hears from Ibn 'Asakir in Damascus.",
    "en": "And in Damascus from Abu al-Qasim al-Hafiz [Ibn 'Asakir] and Muhammad ibn Barakah al-Silhi.",
    "note": "The book names Damascus after the cities of the east. Ibn 'Asakir passed away in 571."
+  },
+  {
+   "city": "fustat",
+   "from": 571,
+   "to": 572,
+   "about": true,
+   "sure": false,
+   "e": 1117,
+   "q": "وبمصر من محمد بن علي الرحبي وابن برى",
+   "say": "'Abd al-Qadir al-Ruhawi hears hadith in Misr.",
+   "en": "And in Misr from Muhammad ibn 'Ali al-Rahbi and Ibn Barri.",
+   "note": "The book gives no year. It names Misr after Damascus, and al-Silafi, whom he heard next in Alexandria, passed away in 576."
+  },
+  {
+   "city": "alexandria",
+   "from": 573,
+   "to": 574,
+   "about": true,
+   "sure": false,
+   "e": 1117,
+   "q": "وبالإسكندرية من السلفي",
+   "say": "'Abd al-Qadir al-Ruhawi hears from al-Silafi in Alexandria.",
+   "en": "And in Alexandria from al-Silafi.",
+   "note": "The book gives no year. Al-Silafi passed away in 576."
   }
  ],
  "1120": [
@@ -5187,15 +5211,21 @@
  "1148": [
   {
    "city": "baghdad",
-   "from": 622,
+   "from": 623,
    "to": 623,
-   "about": true,
-   "sure": false,
+   "about": false,
+   "sure": true,
    "e": 1148,
-   "q": "وببغداد من الفتح بن عبد السلام وعلي بن نورندان وأبي علي الجواليقي",
-   "say": "Sayf al-Din ibn al-Majd journeys to Baghdad to hear hadith.",
-   "en": "And in Baghdad from al-Fath ibn 'Abd al-Salam, 'Ali ibn Burandaz and Abu 'Ali al-Jawaliqi.",
-   "note": "The book gives no year. He was born in 605, and other books put the passing of Ibn Burandaz in 623 and al-Fath in 624."
+   "say": "Sayf al-Din ibn al-Majd journeys to Baghdad to hear hadith."
+  },
+  {
+   "city": "baghdad",
+   "from": 626,
+   "to": 626,
+   "about": false,
+   "sure": true,
+   "e": 1148,
+   "say": "Sayf al-Din ibn al-Majd journeys to Baghdad again."
   }
  ],
  "1149": [

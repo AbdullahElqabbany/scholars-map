@@ -46,6 +46,9 @@ FOUNDED=dict(basrah=14,kufah=17,fustat=21,qayrawan=50,wasit=83,ramlah=96,hashimi
 BOOK=dict(siyar="Siyar A'lam al-Nubala'",ti='Tarikh al-Islam',tb='Tarikh Baghdad',tadh='Tadhkirat al-Huffaz')
 ORDER={}   # number: {year: towns}, where the towns of one year came in another order than the book names them
 YEARS={y['i']:y for y in json.load(open('years.json',encoding='utf8'))}   # the year found in another book
+CITE=json.load(open('cites.json',encoding='utf8'))   # sentences from elsewhere for homes and stays the entry does not name, made by cites.py
+def cited(i,c,a):   # those for city c in a stop that starts in year a; a key can carry years: basrah@215-
+    return [dict(x) for k,v in CITE.get(str(i),{}).items() for m in [re.fullmatch(r'([^@]+)(?:@(\d*)-(\d*))?',k)] if m[1]==c and int(m[2] or 0)<=a<=int(m[3] or 9999) for x in v]
 JOURNEY=json.load(open('journeys.json',encoding='utf8')) if os.path.exists('journeys.json') else {}   # stays the book puts in order without a year
 P=[];DET={};EV=[];left=[]
 for _ in (0,):
@@ -66,7 +69,7 @@ for _ in (0,):
             homes=homes[next(k for k,h in enumerate(homes) if h['city']=='madinah'):]
         H_=[]
         for h in homes:
-            if H_ and H_[-1]['city']==h['city']: H_[-1]['q']=H_[-1].get('q') or h.get('q'); continue
+            if H_ and H_[-1]['city']==h['city'] and not (YOUNG.search(H_[-1].get('q') or '') and not YOUNG.search(h.get('q') or '')): H_[-1]['q']=H_[-1].get('q') or h.get('q'); continue
             H_.append(dict(h))
         homes=H_
         low=T0 if co or b is not None and b<T0 else b if b is not None else -99
@@ -123,18 +126,22 @@ for _ in (0,):
         S=[];L=[];D=[]; runs=share(runs,onmap,cityof,ORDER.get(i)); lands=set()
         for k,(r,a,z,ev,p0,p1) in enumerate(runs):
             c=cityof(r); src=(homes[r[1]] if r[0]=='h' else onmap[r[1]] if r[0]=='s' else {})
-            sure=r[0]=='s' and bool(src.get('sure')) or r[0]=='d' and not e.get('diedAbout') or r[0]=='h' and bool(src.get('from')) and src.get('from')==a
-            lab=(str(a) if a==z else f'{a} to {z}') if r[0]!='h' and all(x[0]!='h' for x in ev) else f'from {a}' if sure else ''
+            sure=r[0]=='s' and bool(src.get('sure')) or r[0]=='d' and not e.get('diedAbout') or r[0]=='h' and bool(src.get('from')) and src.get('from')==a and not src.get('about')
+            lab=(str(a) if a==z else f'{a} to {z}') if r[0]!='h' and all(x[0]!='h' for x in ev) else f'from {a}' if sure or r[0]=='h' and src.get('about') and src.get('from')==a else ''
             if lab and not sure: lab='about '+str(a)
             S.append([c,p0,p1,int(sure),lab]); items=[]
             for x in ev:
                 if x[0]=='h':
-                    h=homes[x[1]]; items.append(dict(q=Q(i,h.get('q')),**({} if h.get('q') else dict(note='The entry does not name this city. It is general knowledge.'))))
+                    h=homes[x[1]]; c_=cited(i,h['city'],a) if not h.get('q') else None
+                    if c_: items+=c_
+                    else: items.append(dict(q=Q(i,h.get('q')),**({} if h.get('q') else dict(note='The entry does not name this city. It is general knowledge.'))))
                 elif x[0]=='s':
-                    s=onmap[x[1]]; items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q')),**({} if s.get('sure') else dict(note=s.get('note') or 'The year is worked out, the book does not state it with the place.'))))
+                    s=onmap[x[1]]; c_=cited(i,s['city'],s['from']) if not s.get('q') else None
+                    if c_: items+=[dict(c_[0],say=s.get('say','')),*c_[1:]]; continue
+                    items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q')),**({} if s.get('sure') else dict(note=s.get('note') or 'The year is worked out, the book does not state it with the place.'))))
             for j,s in enumerate(stays):
                 if s not in onmap and a<=s['from']<=z and j not in lands: lands.add(j); items.append(dict(say=s.get('say',''),en=s.get('en',''),q=Q(i,s.get('q'))))
-            if any(x[0]=='h' for x in ev) and not sure and (len(runs)>1): items.append(dict(note='The book gives no years here, so the map estimates them.'))
+            if any(x[0]=='h' for x in ev) and not sure and not lab and (len(runs)>1): items.append(dict(note='The book gives no years here, so the map estimates them.'))
             en=(EXTRA.get(c) or CITY.get(c))[1]
             if c in early and a==FOUNDED[c]: items.append(dict(note=f'{en} was founded about {a} AH, so the map does not show anyone there earlier.'))
             D.append(items)
