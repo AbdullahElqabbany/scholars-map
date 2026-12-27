@@ -67,7 +67,7 @@ for _ in (0,):
             homes=homes[next(k for k,h in enumerate(homes) if h['city']=='madinah'):]
         H_=[]
         for h in homes:
-            if H_ and H_[-1]['city']==h['city']: H_[-1]['q']=H_[-1].get('q') or h.get('q'); continue
+            if H_ and H_[-1]['city']==h['city'] and not (YOUNG.search(H_[-1].get('q') or '') and h.get('q') and not YOUNG.search(h['q'])): H_[-1]['q']=H_[-1].get('q') or h.get('q'); continue
             H_.append(dict(h))
         homes=H_
         low=T0 if co or b is not None and b<T0 else b if b is not None else -99

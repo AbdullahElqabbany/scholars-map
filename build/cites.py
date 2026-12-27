@@ -25,6 +25,7 @@ CITES=[
 (900,'nishapur','T900','أبو علي الحسين بن محمد بن أحمد بن محمد بن الحسين بن عيسى بن ماسرجس الماسرجسي النيسابوري صاحب المسند الأكبر',"Abu 'Ali al-Husayn ibn Muhammad ibn Ahmad ibn Muhammad ibn al-Husayn ibn 'Isa ibn Masarjis al-Masarjisi al-Naysaburi [of Nishapur], author of the largest Musnad."),
 (981,'cordoba','T981','لم نر مثل بن الفرضي بقرطبة في سعة الرواية وحفظ الحديث ومعرفة الرجال',"[Abu Marwan ibn Hayyan said:] In Cordoba we saw no one like Ibn al-Faradi in breadth of narration, memorising hadith and knowledge of the narrators."),
 (1080,'cordoba','T1111','ولقي بقرطبة أبا القاسم بن بقى وأبا الحسن بن مغيث وابن مكي والحافظ أبا جعفر البطروجى',"In Cordoba he [Ibn 'Ubayd Allah al-Hajri] met Abu al-Qasim ibn Baqi, Abu al-Hasan ibn Mughith, Ibn Makki and the hafiz Abu Ja'far al-Bitruji."),
+(1117,'harran','T1133','وعبد القادر الرهاوي بحران',"[Ibn Nuqtah heard from] 'Abd al-Qadir al-Ruhawi in Harran."),
 ]
 BOOK=dict(shirazi=('source/shafii/shirazi.txt','al-Shirazi',1))   # file, name on the card, volumes
 JUNK=re.compile(r'PageV\d+P\d+|~:\w+:|\s*\(¬?\d+\)|\bms\d+\b|\n~~|### [|$]+|\n#|[\[\]]'); MARK=re.compile(r'PageV(\d+)P(\d+)'); TX={}
