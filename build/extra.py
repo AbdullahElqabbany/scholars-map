@@ -1,5 +1,7 @@
 # places the readers added: key -> (Arabic, English, (lon, lat))
 EXTRA={
+# from the lives settled by hand
+'bada':('شغب وبدا','Shaghb and Bada',(36.75,27.03)),
 # only on the three paths
 'ghumarah':('غمارة','Ghumarah',(-4.95,35.30)),'shadhilah':('شاذلة','Shadhilah',(9.95,36.62)),'aydhab-desert':('صحراء عيذاب',"Desert of 'Aydhab",(34.64,24.20)),'mocha':('المخا','Mocha',(43.25,13.32)),'afughal':('آفغال','Afughal',(-9.30,31.55)),
 'misratah':('مصراتة','Misratah',(15.09,32.377)),'karkar':('جبل كركر','Jabal Karkar',(-3.25,34.95)),'mustaghanim':('مستغانم','Mustaghanim',(0.09,35.93)),'banu-zarwal':('بنو زروال','Banu Zarwal',(-4.85,34.60)),'istanbul':('إستانبول','Istanbul',(28.97,41.01)),'yenice':('يكيجه وارطار','Vardar Yenicesi',(22.41,40.79)),'jilan':('جيلان','Jilan',(49.60,37.20)),
