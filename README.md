@@ -20,6 +20,7 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 | `build/share.py` | gives towns that the books date to one year each a part of it |
 | `build/journeys.json` | journeys the books give in order without a year, with the quote and how the years were worked out |
 | `build/cites.py` | sentences from other books for a city the scholar's own entry does not name; it looks each one up and writes `cites.json` with the page |
+| `build/lives.py` | lives settled by hand from the books after a comparison with outside biographies; `lives.json` holds them, and they replace the estimates |
 | `build/shafii/` | the same for the Shafi'i scholars: the plan, the readings' rules, `journeys.json`, `hand.json` and the scripts; `NEXT.md` explains the steps |
 | `build/story.py` | the captions that show while the map plays |
 | `build/years.json` | years of passing away found in Siyar A'lam al-Nubala' or Tarikh al-Islam, used in place of the first file |

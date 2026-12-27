@@ -12,9 +12,9 @@ Updated 27 December 2026. The map has 2,881 scholars, 11 to 840 AH. Both reading
 ## Known gaps
 
 - 462 people are left out because the books give no year or no city for them.
-- Every stop has a citation but one: Abu Musa al-Ash'ari in Madinah, 11 to 22. The books put him elsewhere in some of those years.
 - About ten stops rest on a name only ("al-Basri", of Basrah). The English line on the card shows it. The weakest is al-Masarjisi (900) in Nishapur after 350: no book here says he went back.
-- Only the best-known scholars were compared with an outside biography.
+- The 124 best-known scholars were compared with an outside biography, and 86 of them were corrected from the books. The other 2,757 were not compared.
+- Gaps the books here do not fill: Abu Dawud's years in Tarsus, al-Nasa'i as judge of Hims (no year), Ibn Hazm's exile in Almeria and Seville.
 
 ## Do not
 
