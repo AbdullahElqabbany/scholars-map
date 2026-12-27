@@ -19,6 +19,7 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 | `build/scholars.json` | one line per person: names, years, homes, dated stays, each with its Arabic quote |
 | `build/share.py` | gives towns that the books date to one year each a part of it |
 | `build/journeys.json` | journeys the books give in order without a year, with the quote and how the years were worked out |
+| `build/cites.py` | sentences from other books for a city the scholar's own entry does not name; it looks each one up and writes `cites.json` with the page |
 | `build/shafii/` | the same for the Shafi'i scholars: the plan, the readings' rules, `journeys.json`, `hand.json` and the scripts; `NEXT.md` explains the steps |
 | `build/story.py` | the captions that show while the map plays |
 | `build/years.json` | years of passing away found in Siyar A'lam al-Nubala' or Tarikh al-Islam, used in place of the first file |
@@ -38,6 +39,6 @@ The run needs the texts in `build/source/`, cut into their entries, which are no
 
 ## Sources
 
-- Arabic texts: OpenITI (Tadhkirat al-Huffaz, Siyar A'lam al-Nubala', Tarikh al-Islam, Tarikh Baghdad, Tarikh Dimashq, and the seven books of tabaqat)
+- Arabic texts: OpenITI (Tadhkirat al-Huffaz, Siyar A'lam al-Nubala', Tarikh al-Islam, Tarikh Baghdad, Tarikh Dimashq, Tabaqat Ibn Sa'd, and the seven books of tabaqat)
 - City positions: al-Thurayya gazetteer, Apache 2.0, with some added by hand in `build/extra.py`
 - Coastlines and rivers: Natural Earth, public domain

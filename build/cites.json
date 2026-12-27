@@ -305,7 +305,7 @@
 "at": "Tabaqat Ibn Sa'd, vol. 5, p. 420"
 }
 ],
-"en": "The written collection of al-'Ala' is well known in Madinah."
+"en": "[Muhammad ibn 'Umar said:] The written collection of al-'Ala' is well known in Madinah."
 }
 ]
 },
@@ -362,11 +362,11 @@
 {
 "q": [
 {
-"ar": "الإمام، المحدث الكبير، الصادق، أبو يزيد المدني",
-"at": "Siyar A'lam al-Nubala', vol. 5, p. 458"
+"ar": "وكان ثقة كثير الحديث وروى عنه أهل المدينة وأهل العراق",
+"at": "Tabaqat Ibn Sa'd, vol. 5, p. 427"
 }
 ],
-"en": "The imam, the great scholar of hadith, the truthful, Abu Yazid al-Madani [of Madinah]."
+"en": "He was trustworthy, with many hadith, and the people of Madinah and the people of Iraq narrated from him."
 }
 ]
 },
@@ -515,11 +515,11 @@
 {
 "q": [
 {
-"ar": "محمد بن أبي عدي السلمي مولاهم البصري الحافظ",
-"at": "Tarikh al-Islam, vol. 4, p. 1197"
+"ar": "ومات بالبصرة سنة أربع وتسعين ومائة",
+"at": "Tabaqat Ibn Sa'd, vol. 7, p. 214"
 }
 ],
-"en": "Muhammad ibn Abi 'Adi al-Sulami by clientage, al-Basri [of Basrah], the hafiz."
+"en": "He passed away in Basrah in the year 194."
 }
 ]
 },
@@ -541,11 +541,11 @@
 {
 "q": [
 {
-"ar": "الملقب: بقراد، نزيل بغداد، كان من علماء الحديث",
+"ar": "الملقب: بقراد، نزيل بغداد، كان من علماء الحديث، وله ما ينكر",
 "at": "Siyar A'lam al-Nubala', vol. 9, p. 518"
 }
 ],
-"en": "known as Qurad, who settled in Baghdad. He was one of the scholars of hadith."
+"en": "Nicknamed Qurad, he settled in Baghdad. He was one of the scholars of hadith, and he has some narrations that were rejected."
 }
 ]
 },
@@ -604,11 +604,11 @@
 {
 "q": [
 {
-"ar": "المحدث، الحافظ، الصدوق، أبو حذيفة موسى بن مسعود النهدي، البصري",
-"at": "Siyar A'lam al-Nubala', vol. 10, p. 137"
+"ar": "وتوفي أبو حذيفة بالبصرة في جمادى الآخرة سنة عشرين ومائتين",
+"at": "Tabaqat Ibn Sa'd, vol. 7, p. 221"
 }
 ],
-"en": "The scholar of hadith, the hafiz, the truthful, Abu Hudhayfah Musa ibn Mas'ud al-Nahdi al-Basri [of Basrah]."
+"en": "Abu Hudhayfah passed away in Basrah in Jumada al-Akhirah in the year 220."
 }
 ]
 },
@@ -617,11 +617,11 @@
 {
 "q": [
 {
-"ar": "محدث الديار المصرية، أبو محمد سعيد بن الحكم بن محمد بن سالم الجمحي مولاهم، المصري",
-"at": "Siyar A'lam al-Nubala', vol. 10, p. 327"
+"ar": "وكان عاقلا، لم أر بمصر أعقل منه، ومن عبد الله بن عبد الحكم",
+"at": "Siyar A'lam al-Nubala', vol. 10, p. 328"
 }
 ],
-"en": "The hadith scholar of the land of Misr, Abu Muhammad Sa'id ibn al-Hakam ibn Muhammad ibn Salim al-Jumahi by clientage, al-Misri [of Misr]."
+"en": "[Al-'Ijli said:] He was a man of good sense. I saw no one in Misr with more sense than him and 'Abd Allah ibn 'Abd al-Hakam."
 }
 ]
 },
@@ -786,11 +786,11 @@
 {
 "q": [
 {
-"ar": "المؤرخ العالم أبو العرب محمد بن أحمد بن تميم القيرواني",
-"at": "Siyar A'lam al-Nubala', vol. 12, p. 506"
+"ar": "وقال المؤرخ أبو العرب محمد بن أحمد بن تميم الحافظ بالقيروان",
+"at": "Tarikh al-Islam, vol. 6, p. 270"
 }
 ],
-"en": "The historian and scholar Abu al-'Arab Muhammad ibn Ahmad ibn Tamim al-Qayrawani [of al-Qayrawan]."
+"en": "The historian Abu al-'Arab Muhammad ibn Ahmad ibn Tamim, the hafiz, said in al-Qayrawan."
 }
 ]
 },
@@ -810,11 +810,11 @@
 {
 "q": [
 {
-"ar": "وقد سمعته يقول: سمعت أبي يقول: سمعت مسلم بن الحجاج",
+"ar": "وقد سمعته يقول: سمعت أبي يقول: سمعت مسلم بن الحجاج يقول: صنفت هذا (المسند) - يعني: صحيحه - من ثلاث مائة ألف حديث مسموعة",
 "at": "Siyar A'lam al-Nubala', vol. 16, p. 288"
 }
 ],
-"en": "[Al-Hakim said:] I heard him say: I heard my father say: I heard Muslim ibn al-Hajjaj.",
+"en": "[Al-Hakim said:] I heard him say: I heard my father say: I heard Muslim ibn al-Hajjaj say: I compiled this Musnad (he means his Sahih) from three hundred thousand hadith that I had heard.",
 "note": "The book does not say where. Al-Hakim was from Nishapur and was born in 321."
 }
 ]
@@ -885,11 +885,11 @@
 {
 "q": [
 {
-"ar": "بن يوسف بن داحة الأنصاري، الأندلسي، القرطبي",
+"ar": "أبو القاسم خلف بن عبد الملك بن مسعود بن موسى بن بشكوال بن يوسف بن داحة الأنصاري، الأندلسي، القرطبي",
 "at": "Siyar A'lam al-Nubala', vol. 21, p. 139"
 }
 ],
-"en": "ibn Yusuf ibn Dahah al-Ansari al-Andalusi al-Qurtubi [of Cordoba]."
+"en": "Abu al-Qasim Khalaf ibn 'Abd al-Malik ibn Mas'ud ibn Musa ibn Bashkuwal ibn Yusuf ibn Dahah al-Ansari al-Andalusi al-Qurtubi [of Cordoba]."
 }
 ],
 "cordoba@530-": [
@@ -933,7 +933,7 @@
 "at": "Tadhkirat al-Huffaz, vol. 4, p. 1388"
 }
 ],
-"en": "And in Mosul from Abu al-Fadl al-Tusi and Yahya ibn Sa'dun al-Qurtubi."
+"en": "[He heard] in Mosul from Abu al-Fadl al-Tusi and Yahya ibn Sa'dun al-Qurtubi."
 }
 ],
 "mosul@571-": [
@@ -969,7 +969,8 @@
 "at": "Tarikh al-Islam, vol. 14, p. 434"
 }
 ],
-"en": "He journeyed to Baghdad in the year [6]23, and heard from al-Fath ibn 'Abd al-Salam and 'Ali ibn Burandaz."
+"en": "He journeyed to Baghdad in the year [6]23, and heard from al-Fath ibn 'Abd al-Salam and 'Ali ibn Burandaz.",
+"note": "The printed book misspells the name here. His own entry has Burandaz."
 }
 ],
 "baghdad@626-626": [
