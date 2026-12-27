@@ -38,9 +38,10 @@ for e in EV: e['say']=imam(e['say'])
 for d in DET.values():
     for x in (x for v in d.values() for x in v if x.get('say')): x['say']=imam(x['say'])
 EV.sort(key=lambda e:(e['t'],-e['w'])); P.sort(key=lambda p:p['i'])
-used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}; C={k:H['c'].get(k) or S['c'].get(k) or lives.town(k) for k in sorted(used)}
+WAYS=H['w']; DET.update({w['i']:HD[w['i']] for w in WAYS})   # the three paths of tasawwuf, made by paths.py
+used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}|{s[0] for w in WAYS for s in w['s']}; C={k:H['c'].get(k) or S['c'].get(k) or lives.town(k) for k in sorted(used)}
 end=max(p['d'] for p in P); left=H['left']+S['left']
-idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from']}
+idx={'k':KINDS,'p':P,'w':WAYS,'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from']}
 # the captions; every Arabic line behind them is looked up in the books again
 HE={x['i']:x['text'] for x in load('source/entries.json')}; SE=load('source/shafii/out/entries3.json'); GR=load('source/shafii/out/people2.json')['people']; back={h:s for s,h in both.items()}; clean=lambda t:re.sub(r'PageV\d+P\d+|DIC_NIS\$|---|~:\w+:|[\[\]]|\s+',' ',t)
 def arabic(i):
@@ -59,7 +60,6 @@ if __name__=='__main__':
         global t
         assert a in t,a; t=t.replace(a,b)
     swap('the scholars of hadith lived in, year by year, from 11 to END AH',f'the scholars of hadith and the Shafi\'i scholars lived in, year by year, from 11 to {end} AH'); swap('max="748"',f'max="{end}"')
-    swap('placeholder="Scholar, city or path"','placeholder="Scholar or city"'); swap('Search for a scholar, a city or a path','Search for a scholar or a city')
     a,z=t.index('<dialog id="about">'),t.index('</dialog>'); n=lambda k:f"{sum(k in p['t'] for p in P):,}"
     t=t[:a]+read('about.html').replace('ALL',f'{len(P):,}').replace('HADITH',n('h')).replace('SHAFII',n('s')).replace('BOTH',f"{sum(p['t']=='hs' for p in P)}").replace('LEFT',str(left)).rstrip()+t[z:]
     open('../index.html','w',encoding='utf8',newline='\n').write(t); open('../detail.json','w',encoding='utf8',newline='\n').write(dump(DET))

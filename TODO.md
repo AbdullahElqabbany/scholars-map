@@ -7,7 +7,6 @@ Updated 27 December 2026. The map has 2,881 scholars, 11 to 840 AH. Both reading
 - [ ] Have a scholar look at the order of the books and the list of dates they differ on, both on `dates.html`.
 - [ ] Have a scholar read the captions and the one-line descriptions.
 - [ ] Have someone who knows the period check the dates of the rulers from 740 to 851 AH. They were checked by AI only.
-- [ ] Decide on the paths of tasawwuf. GitHub marks pull request 2 as merged since 26 December, because pull request 7 was built on top of it. Of its work only the green land (how far Islam had reached) is on the page. The three paths are not, and wait for approval.
 
 ## Known gaps
 
