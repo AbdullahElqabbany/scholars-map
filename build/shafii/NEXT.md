@@ -20,7 +20,7 @@ One page at the live address: all scholars by default, a filter at the top left 
 - Order: `merge.py` (hadith, to `source/`), `shafii/compare.py`, `shafii/make.py`, `together.py` (writes `index.html` and `detail.json`). `page.py` is no longer used.
 - `overlap.json`: the 136 scholars on both lists, read by eye. Their record is settled with the Shafi'i books, with Tadhkirat al-Huffaz as one more book. The five Imams keep the journeys read by hand. Scholars only on the hadith list have the same cities and years as on the live page (checked).
 - `together.py` gives a Shafi'i scholar the number 10000 + his own; one on both lists keeps his hadith number.
-- The paths of tasawwuf stay out until they are approved. GitHub marks pull request 2 as merged, because pull request 7 was built on top of it, but only the green land from it is on this page.
+- The three paths of tasawwuf come from `../paths.py` (`paths.json`, then `source/index.json`), and `together.py` puts them on the page (`WAYS`).
 
 ## Captions
 
