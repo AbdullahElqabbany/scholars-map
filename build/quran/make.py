@@ -10,11 +10,19 @@ QT=runpy.run_path('quran/towns.py')['TOWNS']; load=lambda f:json.load(open(f,enc
 WHERE={**{k:(v[0],v[1],v[2]) for k,v in QT.items()},**{k:(v[0],v[1],XY[k]) for k,v in CITY.items() if k in XY},**{k:v[:3] for k,v in TOWNS.items()},**{k:v[:3] for k,v in EXTRA.items()}}
 key=lambda k:A0.get(ALIAS.get(k,k),ALIAS.get(k,k)); en=lambda k:WHERE[k][1]; reg=lambda k:k.startswith('region:')
 E={e['no']:e for e in load('source/quran/entries.json')}; TREE=load('source/quran/trees.json')   # page of al-Salasil al-Dhahabiyyah -> the dates printed on it
+# men Ghayat al-Nihayah does not have: their quotes stand in the passages saved from other books, entry number 5000 + their number in the trees
+SHORT={'سير أعلام النبلاء':'Siyar','تاريخ الإسلام':'Tarikh al-Islam','العبر في خبر من غبر':"al-Dhahabi, al-'Ibar",'معجم الشيوخ الكبير':"al-Dhahabi, Mu'jam al-Shuyukh",'الدرر الكامنة في أعيان المئة الثامنة':'Ibn Hajar, al-Durar al-Kaminah','التكملة لكتاب الصلة':'Ibn al-Abbar','الصلة':'Ibn Bashkuwal','التكملة لوفيات النقلة':'al-Mundhiri'}
+OTHER=load('quran/others.json')
+for x in load('source/quran/late.json'):
+    A=[(f['quote'],f['source']) for f in (x.get('born'),x.get('died'),*x['places']) if f and f.get('source')]; at=lambda k:(lambda s:f"{SHORT.get(s['book'],s['book'])} {s['volume']}:{s['page']}")(x['sources'][k-1])
+    if x['id']==462: x['sources'][1]['page']=171   # the page of his passing, corrected against the book
+    E[5000+x['id']]=dict(text=' | '.join(q for q,_ in A),cites=[(q,at(k)) for q,k in A])
 BOOK='Ibn al-Jazari'; CHAINS='al-Salasil al-Dhahabiyyah'; bad=[]
 def cite(no,q):
     """the page a quote stands on: an entry that runs over pages keeps its page marks in 'marks', else its first page"""
     e=E[no]; p=e['text'].find(q)
     if p<0: bad.append((no,q)); p=0
+    if 'cites' in e: return next((c for t,c in e['cites'] if q in t),'')
     pg=e['page']
     for at,n in e.get('marks',[]):
         if at<=p: pg=n
@@ -34,12 +42,12 @@ def ended(m):
     if not x: return None
     if x['text'] not in TREE[str(x['page'])]: bad.append((no,x))
     return x['y'],bool(x.get('about')),[dict(q=[dict(ar=x['text'],at=f"{CHAINS} {x['page']}")],note=f"Ghayat al-Nihayah gives no year. This is the one printed beside {'her' if m.get('woman') else 'his'} name in {CHAINS}.")],f"{CHAINS} {x['page']}"
-for m in load('quran/men.json'):
+for m in [*load('quran/men.json'),*OTHER]:
     no=m['no']; i=20000+no; n=m.get('name'); him='her' if m.get('woman') else 'him'; H=[dict(h,city=key(h['city'])) for h in m.get('homes',[])]; Sy=[dict(s,city=key(s['city'])) for s in m.get('stays',[])]; seen=[dict(s,city=key(s['city'])) for s in m.get('seen',[])]; dcx=m.get('diedCity') and dict(m['diedCity'],city=key(m['diedCity']['city']))
     for x in [*H,*Sy,*seen,*([dcx] if dcx else [])]: assert x['city'] in WHERE,(no,x['city'])
     fin=ended(m); born=m.get('born'); show=lambda x,**k:{a:v for a,v in dict(k,en=x.get('en',''),q=quote(no,x['q'])).items() if v}
     if m.get('map'):   # already on the map: he keeps his stops, and the towns this book adds go under "also travelled to"
-        ADD[m['map']]=dict(o=m['about'],seen=[[x['city'],show(x,say=en(x['city']))] for x in [*Sy,*H,*seen,*([dcx] if dcx else [])] if not reg(x['city'])],end=fin if m.get('died') else None,born=[born['y'],bool(near(born)),show(born),cite(no,born['q'])] if born else None); continue
+        ADD[m['map']]=dict(o=m['about'],seen=[[x['city'],show(x,say=en(x['city']))] for x in [*Sy,*H,*seen,*([dcx] if dcx else [])] if not reg(x['city'])],end=[*fin,near(m['died'])] if m.get('died') else None,born=[born['y'],bool(near(born)),show(born),cite(no,born['q'])] if born else None); continue
     if not fin: left.append((no,m['ar'],'no year')); continue
     d,da,end,dq=fin; b=born['y'] if born else m.get('tree',{}).get('b') if not m.get('died') else None
     if b is not None and not 5<d-b<=130: bad.append((no,'born',b,'passed away',d))
@@ -146,5 +154,6 @@ for e in EV: e['say']=cap(e['say']); e['w']=round(W[e['i']]*(1 if 'passes away' 
 for p in P: p['l']=[cap(s) for s in p['l']]
 used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}|{c for a in ADD.values() for c,_ in a['seen']}
 C={k:dict(lon=round(WHERE[k][2][0],3),lat=round(WHERE[k][2][1],3),en=en(k),ar=WHERE[k][0]) for k in sorted(used)}
+A=load('source/quran/left0.json')+[dict(no=5000+x['id'],ar=x['ar'],reason=x['reason']) for x in load('source/quran/left1.json')]+[dict(no=n,ar=a,reason=w) for n,a,w in left]; json.dump(sorted(A,key=lambda x:x['no']),open('quran/left.json','w',encoding='utf8',newline='\n'),ensure_ascii=False,indent=1)
 json.dump(dict(p=P,c=C,ev=EV,add=ADD,left=left),open('source/quran/index.json','w',encoding='utf8'),ensure_ascii=False); json.dump(DET,open('source/quran/detail.json','w',encoding='utf8'),ensure_ascii=False)
-print(len(P),'men of the chains of the Quran, and',len(ADD),'who were on the map |',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in P for s in p['s']),'| left out',dict(collections.Counter(x[2] for x in left)))
+print(len(P),'men of the chains of the Quran, and',len(ADD),'who were on the map |',len(C),'places',len(EV),'events; dated stops',sum(s[3] for p in P for s in p['s']),'| left out',dict(collections.Counter(x['reason'] for x in A)))

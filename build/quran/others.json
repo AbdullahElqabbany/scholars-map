@@ -1,0 +1,659 @@
+[
+ {
+  "no": 5177,
+  "ids": [
+   177
+  ],
+  "late": 177,
+  "name": "Yahya ibn Sa'd al-Maqdisi",
+  "ar": "يحيى ابن سعد المقدسي",
+  "full": "Yahya ibn Muhammad ibn Sa'd al-Maqdisi",
+  "about": "In the chains, transmitted from al-Safrawi to Abu Ishaq al-Shami.",
+  "died": {
+   "y": 721,
+   "q": "المقدسي في ذي الحجة عن تسعين سنة وتسعة أشهر",
+   "en": "al-Maqdisi, in Dhu al-Hijjah, at the age of ninety years and nine months",
+   "note": "The book has him among those who passed away in 721."
+  },
+  "diedCity": {
+   "city": "damascus",
+   "q": "ومات بالصالحية مسند الوقت سعد الدين يحيى بن محمد بن سعد المقدسي",
+   "en": "and there passed away in al-Salihiyyah [a quarter of Damascus] the leading transmitter of the time, Sa'd al-Din Yahya ibn Muhammad ibn Sa'd al-Maqdisi"
+  }
+ },
+ {
+  "no": 5178,
+  "ids": [
+   178
+  ],
+  "late": 178,
+  "name": "Abu Bakr ibn 'Abd al-Da'im",
+  "ar": "أبو بكر بن عبد الدائم",
+  "full": "Abu Bakr ibn Ahmad ibn 'Abd al-Da'im al-Maqdisi",
+  "about": "In the chains, transmitted from al-Safrawi to Abu Ishaq al-Shami.",
+  "died": {
+   "y": 718,
+   "q": "ومات في شهر رمضان سنة 718",
+   "en": "and he passed away in the month of Ramadan of the year 718"
+  },
+  "born": {
+   "y": 626,
+   "q": "ولد سنة 5 أو 626",
+   "note": "The book says 625 or 626."
+  },
+  "homes": [
+   {
+    "city": "nabulus",
+    "q": "بن نعمة النابلسي الأصل الصالحي",
+    "en": "ibn Ni'mah, from Nabulus by origin, al-Salihi [of al-Salihiyyah, a quarter of Damascus]",
+    "nisba": true
+   },
+   {
+    "city": "damascus",
+    "q": "بن نعمة النابلسي الأصل الصالحي",
+    "en": "ibn Ni'mah, from Nabulus by origin, al-Salihi [of al-Salihiyyah, a quarter of Damascus]",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 5183,
+  "ids": [
+   183
+  ],
+  "late": 183,
+  "name": "Abu al-Qasim al-Khazraji",
+  "ar": "أبو القاسم الخزرجي",
+  "full": "Ahmad ibn 'Umar ibn Ahmad al-Khazraji al-Qurtubi",
+  "about": "In the chains, transmitted from Abu Ja'far ibn al-Badhash to the judge Ibn Abi al-Ahwas.",
+  "died": {
+   "y": 616,
+   "q": "لسبع خلون من جمادي الأولى سنة ست عشرة المذكورة",
+   "en": "on the 7th of Jumada al-Ula of the year [6]16 mentioned"
+  },
+  "born": {
+   "y": 531,
+   "q": "مولده في أول سنة إحدى وثلاثين وخمسمائة"
+  },
+  "homes": [
+   {
+    "city": "cordoba",
+    "q": "من أهل قرطبة يكنى أبا القاسم",
+    "en": "of the people of Cordoba, with the kunyah Abu al-Qasim"
+   },
+   {
+    "city": "niebla",
+    "q": "وانتقل في أهله إلى لبلة واستوطنها",
+    "en": "and he moved with his family to Niebla and settled there"
+   },
+   {
+    "city": "fez",
+    "q": "ثم نزل مدينة فاس واحترف بالتجارة",
+    "en": "then he settled in the city of Fez and worked in trade"
+   }
+  ]
+ },
+ {
+  "no": 5373,
+  "ids": [
+   373
+  ],
+  "late": 373,
+  "name": "Ibn al-Shirji",
+  "ar": "ابن الشيرجي",
+  "full": "Muhammad ibn Musa ibn Sulayman al-Ansari al-Dimashqi",
+  "about": "In the chains, transmitted from Ibn al-Bukhari to Ibn al-Jazari.",
+  "died": {
+   "y": 770,
+   "q": "ومات في المحرم سنة 770",
+   "en": "and he passed away in al-Muharram of the year 770"
+  },
+  "born": {
+   "y": 682,
+   "q": "ولد سنة 682 وسمع من الفخر ابن البخاري جزء الأنصاري"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "بن أبي البركات الدمشقي الشهير بابن الشيرجي",
+    "en": "ibn Abi al-Barakat al-Dimashqi [of Damascus], known as Ibn al-Shirji",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 5378,
+  "ids": [
+   378
+  ],
+  "late": 378,
+  "name": "Abu Sa'd al-Asbahani",
+  "ar": "أبو سعد الأصبهاني",
+  "full": "Ahmad ibn Ibrahim ibn Musa al-Naysaburi",
+  "about": "In the chains, transmitted from Ibn Mihran to Zahir al-Shahhami.",
+  "died": {
+   "y": 454,
+   "q": "ومات في شعبان، سنة أربع وخمسين وأربع مائة",
+   "en": "and he passed away in Sha'ban of the year 454"
+  },
+  "homes": [
+   {
+    "city": "nishapur",
+    "q": "اختاره المشايخ لنيابة الرئاسة بنيسابور مدة",
+    "en": "the shaykhs chose him as deputy to the headship in Nishapur for a time"
+   }
+  ],
+  "flag": "The trees call him al-Isbahani; al-Dhahabi writes al-Naysaburi al-Shamati, with the same teachers, student and death year."
+ },
+ {
+  "no": 5383,
+  "ids": [
+   383
+  ],
+  "late": 383,
+  "name": "Zaynab al-Sha'riyyah",
+  "ar": "زينب الشعرية",
+  "full": "Umm al-Mu'ayyad Zaynab bint 'Abd al-Rahman al-Naysaburi",
+  "about": "In the chains, transmitted from Zahir al-Shahhami to Ibn al-Najjar and Ibn 'Asakir.",
+  "died": {
+   "y": 615,
+   "q": "أنها توفيت في جمادى الآخرة بنيسابور",
+   "en": "that she passed away in Jumada al-Akhirah in Nishapur",
+   "note": "The book has her among those who passed away in 615."
+  },
+  "born": {
+   "y": 524,
+   "q": "ولدت في سنة أربع وعشرين وخمسمائة"
+  },
+  "woman": true,
+  "homes": [
+   {
+    "city": "nishapur",
+    "q": "الجرجاني الأصل النيسابوري الشعري",
+    "en": "from Jurjan by origin, al-Naysaburi [of Nishapur] al-Sha'ri",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "nishapur",
+   "q": "أنها توفيت في جمادى الآخرة بنيسابور",
+   "en": "that she passed away in Jumada al-Akhirah in Nishapur"
+  }
+ },
+ {
+  "no": 5399,
+  "ids": [
+   399
+  ],
+  "late": 399,
+  "name": "Abu Muhammad al-Saraqusti",
+  "ar": "أبو محمد السرقسطي",
+  "full": "'Abd Allah ibn Yusuf ibn 'Abd al-Rahman al-Saraqusti",
+  "about": "In the chains, transmitted from Abu al-Hasan al-Husri to Ibn Hudhayl.",
+  "died": {
+   "y": 535,
+   "q": "توفي في رمضان سنة 535",
+   "en": "he passed away in Ramadan of the year 535"
+  },
+  "homes": [
+   {
+    "city": "zaragoza",
+    "q": "السرقسطي منها وسكن بلنسية",
+    "en": "al-Saraqusti, from there [Zaragoza], and he lived in Valencia"
+   },
+   {
+    "city": "valencia",
+    "q": "السرقسطي منها وسكن بلنسية",
+    "en": "al-Saraqusti, from there [Zaragoza], and he lived in Valencia"
+   },
+   {
+    "city": "shatibah",
+    "q": "وولي الصلاة والخطبة بشاطبة",
+    "en": "and he was put in charge of the prayer and the khutbah in Shatibah"
+   }
+  ],
+  "stays": [
+   {
+    "city": "tanjah",
+    "sure": true,
+    "from": 490,
+    "q": "بطنجة في سنة 490",
+    "en": "in Tanjah in the year 490",
+    "say": "Abu Muhammad al-Saraqusti is in Tanjah."
+   }
+  ]
+ },
+ {
+  "no": 5400,
+  "ids": [
+   400
+  ],
+  "late": 400,
+  "name": "Ibn Sawab",
+  "ar": "ابن صواب",
+  "full": "Khalaf ibn Muhammad ibn 'Abd Allah al-Lakhmi",
+  "about": "In the chains, transmitted from Abu al-Hasan al-Husri to Ibn al-Ni'mah.",
+  "died": {
+   "y": 514,
+   "q": "من جمادى الأول سنة أربع عشرة وخمس مائة",
+   "en": "of Jumada al-Ula of the year 514"
+  },
+  "born": {
+   "y": 424,
+   "q": "لثلاث بقين من المحرم سنة أربع وعشرين وأربع مائة"
+  },
+  "homes": [
+   {
+    "city": "cordoba",
+    "q": "اللخمي: من أهل قرطبة",
+    "en": "al-Lakhmi, of the people of Cordoba"
+   }
+  ]
+ },
+ {
+  "no": 5408,
+  "ids": [
+   408
+  ],
+  "late": 408,
+  "name": "Abu 'Abd Allah al-Quda'i",
+  "ar": "أبو عبد الله القضاعي",
+  "full": "Muhammad ibn al-Zubayr al-Quda'i",
+  "about": "In the chains, transmitted from Ibn al-Ni'mah to Ibn Abi al-Ahwas.",
+  "died": {
+   "y": 627,
+   "q": "السادس عشر من جمادى الاخرة سنة 627",
+   "en": "the 16th of Jumada al-Akhirah of the year 627"
+  },
+  "born": {
+   "y": 544,
+   "q": "للنصف من جمادى الأولى سنة 544"
+  },
+  "homes": [
+   {
+    "city": "murbaytar",
+    "q": "القضاعي من أهل مربيطر وأصله من أندة عمل بلنسية",
+    "en": "al-Quda'i, of the people of Murbaytar; his origin is from Andah, in the district of Valencia"
+   }
+  ],
+  "diedCity": {
+   "city": "valencia",
+   "q": "ودفن بقبلي المصلى من ظاهر بلنسية",
+   "en": "and he was buried on the qiblah side of the prayer ground outside Valencia"
+  }
+ },
+ {
+  "no": 5423,
+  "ids": [
+   423,
+   495
+  ],
+  "late": 423,
+  "name": "Zayn al-Dar al-Wajihiyyah",
+  "ar": "زين الدار الوجيهية",
+  "full": "Zayn al-Dar bint 'Ali ibn Yahya al-Sa'idi",
+  "about": "In the chains, transmitted from Ibn Wathiq to Abu al-Ma'ali ibn al-Labban.",
+  "died": {
+   "y": 732,
+   "q": "ماتت في شهر رجب سنة 732 بالإسكندرية"
+  },
+  "born": {
+   "y": 639,
+   "q": "وقال ابن رافع والصفدي ولدت سنة 639"
+  },
+  "woman": true,
+  "homes": [
+   {
+    "city": "region:upper-egypt",
+    "q": "الصعيدية ثم الإسكندرانية زين الدار",
+    "en": "al-Sa'idiyyah [of Upper Egypt], then al-Iskandaraniyyah [of Alexandria], Zayn al-Dar",
+    "nisba": true
+   },
+   {
+    "city": "alexandria",
+    "q": "الصعيدية ثم الإسكندرانية زين الدار",
+    "en": "al-Sa'idiyyah [of Upper Egypt], then al-Iskandaraniyyah [of Alexandria], Zayn al-Dar",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "alexandria",
+   "q": "ماتت في شهر رجب سنة 732 بالإسكندرية",
+   "en": "she passed away in the month of Rajab of the year 732 in Alexandria"
+  }
+ },
+ {
+  "no": 5426,
+  "ids": [
+   426
+  ],
+  "late": 426,
+  "name": "Ibn Baqi al-Qurtubi",
+  "ar": "ابن بقي القرطبي",
+  "full": "Ahmad ibn Yazid ibn 'Abd al-Rahman al-Qurtubi",
+  "about": "In the chains, transmitted from Shurayh al-Ru'ayni to Ibn Abi al-Ahwas.",
+  "died": {
+   "y": 625,
+   "q": "الخامس عشر من رمضان سنة خمس وعشرين وستمائة",
+   "en": "the 15th of Ramadan of the year 625"
+  },
+  "born": {
+   "y": 537,
+   "q": "لذي قعدة سنة سبع وثلاثين وخمسمائة"
+  },
+  "homes": [
+   {
+    "city": "cordoba",
+    "q": "قاضي قضاة المغرب من أهل قرطبة",
+    "en": "chief judge of the Maghrib, of the people of Cordoba"
+   },
+   {
+    "city": "marrakesh",
+    "q": "وولي قضاء الجماعة بمراكش",
+    "en": "and he was made chief judge in Marrakesh"
+   }
+  ]
+ },
+ {
+  "no": 5438,
+  "ids": [
+   438
+  ],
+  "late": 438,
+  "name": "Ibn al-Muqayyar",
+  "ar": "ابن المقير",
+  "full": "'Ali ibn al-Husayn ibn 'Ali al-Baghdadi",
+  "about": "In the chains, transmitted from Abu al-'Ala' al-Hamadhani to al-Qasim ibn 'Asakir.",
+  "died": {
+   "y": 643,
+   "q": "توفي ليلة نصف ذي القعدة",
+   "en": "he passed away on the night of the middle of Dhu al-Qa'dah",
+   "note": "The book has him among those who passed away in 643."
+  },
+  "born": {
+   "y": 545,
+   "q": "ولد ليلة عيد الفطر سنة خمس وأربعين"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "ابن المقير البغدادي الأزجي، الحنبلي",
+    "en": "Ibn al-Muqayyar al-Baghdadi [of Baghdad] al-Azaji, al-Hanbali",
+    "nisba": true
+   },
+   {
+    "city": "cairo",
+    "q": "وحج وراح إلى مصر فأقام بها",
+    "en": "and he made hajj and went to Misr [Cairo] and stayed there"
+   }
+  ],
+  "stays": [
+   {
+    "city": "damascus",
+    "sure": true,
+    "from": 632,
+    "to": 634,
+    "q": "وقدم دمشق سنة اثنتين وثلاثين فأقام بها سنتين",
+    "en": "and he came to Damascus in the year [6]32 and stayed there two years",
+    "say": "Ibn al-Muqayyar comes to Damascus and stays two years."
+   }
+  ],
+  "seen": [
+   {
+    "city": "makkah",
+    "q": "وجاور بمكة أيضا",
+    "en": "and he also stayed near the Haram in Makkah"
+   }
+  ],
+  "diedCity": {
+   "city": "cairo",
+   "q": "وتوفي بمصر",
+   "en": "and he passed away in Misr [Cairo]"
+  }
+ },
+ {
+  "no": 5440,
+  "ids": [
+   440
+  ],
+  "late": 440,
+  "name": "Abu Hafs ibn al-Qawwas",
+  "ar": "أبو حفص ابن القواس",
+  "full": "'Umar ibn Ghadir ibn al-Qawwas al-Dimashqi",
+  "about": "In the chains, transmitted from Abu al-Yumn al-Kindi to Ibn Fallah al-Sikandari.",
+  "died": {
+   "y": 698,
+   "q": "توفي في ثاني ذي القعدة بدمشق",
+   "note": "The book has him among those who passed away in 698."
+  },
+  "born": {
+   "y": 605,
+   "q": "ولد سنة خمس وستمائة"
+  },
+  "diedCity": {
+   "city": "damascus",
+   "q": "توفي في ثاني ذي القعدة بدمشق",
+   "en": "he passed away on the 2nd of Dhu al-Qa'dah in Damascus"
+  }
+ },
+ {
+  "no": 5441,
+  "ids": [
+   441
+  ],
+  "late": 441,
+  "name": "al-Qasim ibn 'Asakir",
+  "ar": "القاسم ابن عساكر",
+  "full": "al-Qasim ibn Muzaffar ibn Mahmud ibn 'Asakir",
+  "about": "In the chains, transmitted from Ibn al-Muqayyar to Ibn al-Nahhas.",
+  "died": {
+   "y": 723,
+   "q": "مات في شعبان سنة ثلاث وعشرين وسبع مائة",
+   "en": "he passed away in Sha'ban of the year 723"
+  },
+  "born": {
+   "y": 629,
+   "q": "وعشرين صفر سنة تسع وعشرين وست مائة"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "أبو محمد بن أبي غالب الدمشقي",
+    "en": "Abu Muhammad ibn Abi Ghalib al-Dimashqi [of Damascus]",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 5459,
+  "ids": [
+   459
+  ],
+  "late": 459,
+  "name": "Abu Bakr al-Karkhi",
+  "ar": "أبو بكر الكرخي",
+  "full": "Ahmad ibn al-Muqarrab ibn al-Husayn al-Karkhi",
+  "about": "In the chains, transmitted from Ibn Siwar to Ibn al-Qubbayti.",
+  "died": {
+   "y": 563,
+   "q": "توفي في الخامس والعشرين من ذي الحجة",
+   "en": "he passed away on the 25th of Dhu al-Hijjah",
+   "note": "The book has him among those who passed away in 563."
+  },
+  "born": {
+   "y": 479,
+   "q": "ولدت ليلة عرفة سنة تسع وسبعين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "الكرخي البغدادي",
+    "en": "al-Karkhi al-Baghdadi [of Baghdad]",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 5461,
+  "ids": [
+   461
+  ],
+  "late": 461,
+  "name": "Ibn al-Qubbayti",
+  "ar": "ابن القبيطي",
+  "full": "Abu Talib 'Abd al-Latif ibn Muhammad al-Baghdadi",
+  "about": "In the chains, transmitted from Abu Bakr al-Karkhi to Ibn al-Shihnah al-Hajjar.",
+  "died": {
+   "y": 641,
+   "q": "توفي: سنة إحدى وأربعين وست مائة، في شهر جمادى الأولى",
+   "en": "he passed away in the year 641, in the month of Jumada al-Ula"
+  },
+  "born": {
+   "y": 554,
+   "q": "سنة أربع وخمسين وخمس مائة، في شعبان"
+  },
+  "homes": [
+   {
+    "city": "harran",
+    "q": "ابن القبيطي الحراني، ثم البغدادي",
+    "en": "Ibn al-Qubbayti al-Harrani [of Harran], then al-Baghdadi [of Baghdad]",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "ابن القبيطي الحراني، ثم البغدادي",
+    "en": "Ibn al-Qubbayti al-Harrani [of Harran], then al-Baghdadi [of Baghdad]",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 5462,
+  "ids": [
+   462
+  ],
+  "late": 462,
+  "name": "al-Anjab ibn Abi al-Sa'adat",
+  "ar": "الأنجب بن أبي السعادات",
+  "full": "al-Anjab ibn Abi al-Sa'adat ibn Muhammad al-Hammami",
+  "about": "In the chains, transmitted from Abu Bakr al-Karkhi to Ibn al-Shihnah al-Hajjar.",
+  "died": {
+   "y": 635,
+   "q": "في تاسع عشر ربيع الآخر",
+   "en": "on the 19th of Rabi' al-Akhir",
+   "note": "The book has him among those who passed away in 635."
+  },
+  "born": {
+   "y": 554,
+   "q": "ولد في المحرم سنة أربع وخمسين وخمسمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "الأنجب بن أبي السعادات بن محمد بن عبد الرحمن، أبو محمد البغدادي",
+    "en": "al-Anjab ibn Abi al-Sa'adat ibn Muhammad ibn 'Abd al-Rahman, Abu Muhammad al-Baghdadi [of Baghdad]",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 5476,
+  "ids": [
+   476
+  ],
+  "late": 476,
+  "name": "Abu Hafs ibn Bakrun",
+  "ar": "أبو حفص ابن بكرون",
+  "full": "'Umar ibn Bakrun al-Nahrawani al-Baghdadi",
+  "about": "In the chains, transmitted from Abu al-Karam al-Shahrazuri to Ibn al-Bukhari.",
+  "died": {
+   "y": 597,
+   "q": "وفي ليلة العاشر من رجب توفي الشيخ الأجل أبو حفص عمر",
+   "en": "and on the night of the 10th of Rajab the eminent shaykh Abu Hafs 'Umar passed away",
+   "note": "The book has him among those who passed away in 597."
+  },
+  "born": {
+   "y": 523,
+   "q": "ومولده في شهر رمضان سنة ثلاث وعشرين وخمس مئة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "النهرواني الأصل البغدادي المولد والدار",
+    "en": "from al-Nahrawan by origin, born and resident in Baghdad"
+   }
+  ],
+  "diedCity": {
+   "city": "baghdad",
+   "q": "العدل، ببغداد، ودفن من الغد بمقابر الشهداء بباب حرب",
+   "en": "the upright witness, in Baghdad, and he was buried the next day in the Martyrs' Cemetery at Bab Harb"
+  }
+ },
+ {
+  "no": 6093,
+  "ids": [
+   1093
+  ],
+  "late": 1093,
+  "name": "Abu al-Qasim ibn al-Busri",
+  "ar": "أبو القاسم ابن البسري",
+  "full": "'Ali ibn Ahmad ibn Muhammad al-Baghdadi",
+  "about": "In the chains, transmitted from Abu al-Hasan al-Hammami to Abu al-Karam al-Shahrazuri.",
+  "died": {
+   "y": 474,
+   "q": "في سادس رمضان، سنة أربع وسبعين وأربع مائة",
+   "en": "on the 6th of Ramadan of the year 474"
+  },
+  "born": {
+   "y": 386,
+   "q": "في صفر، سنة ست وثمانين وثلاث مائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "بن علي بن البسري البغدادي، البندار",
+    "en": "ibn 'Ali ibn al-Busri al-Baghdadi [of Baghdad], al-Bundar",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 6142,
+  "ids": [
+   1142
+  ],
+  "late": 1142,
+  "name": "Abu Bakr al-Dinawari",
+  "ar": "أبو بكر الدينوري",
+  "full": "Muhammad ibn 'Ali ibn Ibrahim al-Dinawari",
+  "about": "In the chains, transmitted from Abu al-Faraj al-Nahrawani to Abu al-Khattab ibn al-Jarrah.",
+  "died": {
+   "y": 449,
+   "q": "وكان صالحا ورعا، توفي في شوال",
+   "en": "and he was righteous and scrupulous; he passed away in Shawwal",
+   "note": "The book has him among those who passed away in 449."
+  },
+  "homes": [
+   {
+    "city": "dinawar",
+    "q": "أبو بكر الدينوري القارئ",
+    "en": "Abu Bakr al-Dinawari [of al-Dinawar], the reciter",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "نزيل بغداد",
+    "en": "who settled in Baghdad"
+   }
+  ]
+ },
+ {
+  "no": 5385,
+  "ids": [
+   385
+  ],
+  "map": 1140,
+  "late": 385,
+  "about": "In the chains, transmitted from al-Mu'ayyad al-Tusi to 'Izz al-Din al-Faruthi."
+ }
+]

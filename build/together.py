@@ -40,7 +40,7 @@ for i,a in Q['add'].items():
         d[k]=[*d.get(k,[]),dict(items[0],say=f"Another date: {'about ' if about else ''}{y} AH")]
         if ', other dates' not in p[cite]: d[k].append(dict(note=f'The map keeps the year in {book(p[cite])}.',how=1)); p[cite]+=', other dates'
     e=a['end']; b=a['born']
-    if e and e[0]!=p['d']: other('end','dq',*e[:3])
+    if e and e[0]!=p['d'] and not('after' in e[4] and 0<p['d']-e[0]<=20 or e[4]=='about' and abs(p['d']-e[0])<=10): other('end','dq',*e[:3])
     if b and p.get('b') is None and b[0]<=p['s'][0][1]: p['b']=b[0]; p['bq']=b[3]; d['born']=[b[2]]; b[1] and p.__setitem__('ba',1)
     elif b and p.get('b') is not None and b[0]!=p['b'] and p.get('bq'): other('born','bq',b[0],b[1],[b[2]])
 for p in Q['p']: P.append(dict(p,t='q')); DET[p['i']]=QD[str(p['i'])]
@@ -56,7 +56,7 @@ for d in DET.values():
     for x in (x for v in d.values() for x in v if x.get('say')): x['say']=imam(x['say'])
 EV.sort(key=lambda e:(e['t'],-e['w'])); P.sort(key=lambda p:p['i'])
 used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}; C={k:H['c'].get(k) or S['c'].get(k) or Q['c'].get(k) or lives.town(k) for k in sorted(used)}
-end=max(p['d'] for p in P); left=H['left']+S['left']+len(load('quran/left.json'))
+end=max(p['d'] for p in P); left=H['left']+S['left']+sum(x['reason'].startswith('no') or x['reason']=='only passed through' for x in load('quran/left.json'))
 idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from']}
 # the captions; every Arabic line behind them is looked up in the books again
 HE={x['i']:x['text'] for x in load('source/entries.json')}; SE=load('source/shafii/out/entries3.json'); GR=load('source/shafii/out/people2.json')['people']; back={h:s for s,h in both.items()}; QE={x['no']:x['text'] for x in load('source/quran/entries.json')}; QN={m.get('map') or 20000+m['no']:m['no'] for m in load('quran/men.json')}; clean=lambda t:re.sub(r'PageV\d+P\d+|DIC_NIS\$|---|~:\w+:|[\[\]]|\s+',' ',t)

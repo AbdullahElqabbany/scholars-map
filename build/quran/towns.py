@@ -40,6 +40,7 @@ muhawwal|المحول|al-Muhawwal|44.28,33.32 ~baghdad
 awana|أوانا|Awana|44.20,33.89 ~ukbara
 ihnas|أهناس|Ihnas|30.93,29.08
 arsuf|أرسوف|Arsuf|34.81,32.19
+murbaytar|مربيطر|Murbaytar|-0.27,39.68
 famiyah|فامية|Famiyah|36.22,33.42 ~damascus
 region:upper-egypt|الصعيد|Upper Egypt|32.30,26.20'''
 TOWNS={a:(b,c,tuple(float(x) for x in d.split()[0].split(','))) for a,b,c,d in (l.split('|') for l in TOWNS.split('\n'))}

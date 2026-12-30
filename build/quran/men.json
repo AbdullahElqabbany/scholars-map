@@ -806,7 +806,7 @@
    987
   ],
   "map": 10176,
-  "about": "Author of al-Ghayah on the ten readings; he read to Ibn al-Akhram, Ibn Buyan and Bakkar.",
+  "about": "Read to Ibn al-Akhram, Ibn Buyan and Bakkar.",
   "died": {
    "y": 381,
    "q": "توفي في شوال سنة أحدى وثمانين وثلثمائة"
@@ -4082,7 +4082,7 @@
    1097
   ],
   "map": 10274,
-  "about": "Author of al-Badi' on the readings, which he took from Ibn Mujahid.",
+  "about": "Wrote al-Badi' on the readings, which he took from Ibn Mujahid.",
   "died": {
    "y": 370,
    "q": "ومات بحلب سنة سبعين وثلاثمائة"
@@ -4310,12 +4310,17 @@
    "y": 61,
    "q": "سنة إحدى وستين"
   },
-  "diedCity": {
-   "city": "karbala",
-   "q": "توفي شهيدا بكربلا في يوم عاشوراء سنة إحدى وستين",
-   "en": "he passed away as a martyr in Karbala' on the day of 'Ashura' in the year 61"
-  },
-  "flag": "The entry names no city where he lived, only Karbala'."
+  "flag": "The entry names no city where he lived, only Karbala'.",
+  "stays": [
+   {
+    "city": "karbala",
+    "q": "توفي شهيدا بكربلا في يوم عاشوراء سنة إحدى وستين",
+    "en": "he passed away as a martyr in Karbala' on the day of 'Ashura' in the year 61",
+    "from": 61,
+    "sure": true,
+    "say": "Al-Husayn ibn 'Ali is martyred in Karbala'."
+   }
+  ]
  },
  {
   "no": 1129,
@@ -5324,13 +5329,6 @@
   "ar": "سلامة الموصلي",
   "full": "Salamah ibn al-Husayn ibn 'Ali al-Hulwani al-Mawsili",
   "about": "Read to Isma'il al-Nahhas and Harun al-Akhfash; al-Hasan ibn Muhammad ibn al-Fahham read to him.",
-  "died": {
-   "y": 282,
-   "about": true,
-   "q": "مات سنة اثنتين أو ثلاث وثمانين ومائتين بدمشق بباب الجابية",
-   "en": "he passed away in the year 282 or 283 in Damascus, at Bab al-Jabiyah",
-   "note": "The digital text gives this as the year of his passing. The printed edition has it as the year he read to al-Akhfash in Damascus."
-  },
   "homes": [
    {
     "city": "mosul",
@@ -5672,7 +5670,7 @@
    982
   ],
   "map": 250,
-  "about": "Read the Quran three times to 'Asim, whose reading he transmitted.",
+  "about": "Transmitted the reading of 'Asim.",
   "born": {
    "y": 95,
    "q": "ولد سنة خمس وتسعين"
@@ -5916,7 +5914,7 @@
    245
   ],
   "map": 12373,
-  "about": "Author of al-Tadhkirah on the eight readings; read to his father and taught Abu 'Amr al-Dani.",
+  "about": "Read to his father and taught Abu 'Amr al-Dani.",
   "died": {
    "y": 399,
    "q": "وتوفي بمصر لعشر مضين من شوال سنة تسع وتسعين وثلاثمائة"
@@ -6390,7 +6388,7 @@
    126
   ],
   "map": 1157,
-  "about": "Read the readings to al-Sakhawi in 616; author of a well known commentary on al-Shatibiyyah.",
+  "about": "Read the readings to al-Sakhawi in 616.",
   "born": {
    "y": 599,
    "q": "ولد في أحد الربيعين سنة تسع وتسعين وخمسمائة"
@@ -7091,7 +7089,7 @@
    256
   ],
   "map": 10606,
-  "about": "Author of al-Talkhis on the eight readings, who read to al-Karazini and taught Ibn Ballimah.",
+  "about": "Read to al-Karazini and taught Ibn Ballimah.",
   "died": {
    "y": 478,
    "q": "توفي بمكة سنة ثمان وسبعين وأربعمائة"
@@ -8042,7 +8040,7 @@
    150
   ],
   "map": 10345,
-  "about": "Author of al-Irshad on the seven readings, who taught his son Tahir and Makki al-Qaysi.",
+  "about": "Taught the seven readings to his son Tahir and to Makki al-Qaysi.",
   "born": {
    "y": 309,
    "q": "من رجب سنة تسع وثلاثمائة بحلب"
@@ -8672,7 +8670,7 @@
    279
   ],
   "map": 1006,
-  "about": "Author of al-Taysir and Jami' al-Bayan on the seven readings; read to Tahir ibn Ghalbun.",
+  "about": "Wrote al-Taysir and Jami' al-Bayan on the seven readings; read to Tahir ibn Ghalbun.",
   "born": {
    "y": 371,
    "q": "ولد سنة إحدى وسبعين وثلاثمائة"
@@ -8759,7 +8757,7 @@
    1275
   ],
   "map": 3,
-  "about": "Memorized the whole Quran in the lifetime of the Prophet ﷺ and read it to him.",
+  "about": "Memorised the whole Quran in the lifetime of the Prophet ﷺ and read it to him.",
   "died": {
    "y": 35,
    "q": "سنة خمس وثلاثين"
@@ -9911,7 +9909,7 @@
    325
   ],
   "map": 11547,
-  "about": "Student of al-Shatibi and first to explain al-Shatibiyyah; taught in Damascus for over forty years.",
+  "about": "First to explain al-Shatibiyyah; taught in Damascus for over forty years.",
   "born": {
    "y": 558,
    "q": "ولد سنة ثمان أوتسع وخمسين وخمسمائة بسخا",
@@ -10395,7 +10393,7 @@
    1280
   ],
   "map": 11,
-  "about": "Memorized the whole Quran in the lifetime of the Prophet ﷺ and taught it in Damascus.",
+  "about": "Memorised the whole Quran in the lifetime of the Prophet ﷺ and taught it in Damascus.",
   "died": {
    "y": 32,
    "q": "توفي سنة اثنتين وثلاثين"
@@ -10786,7 +10784,7 @@
    570
   ],
   "map": 11275,
-  "about": "Author of al-Shatibiyyah on the seven readings; read the readings to Ibn Hudhayl in Valencia.",
+  "about": "Read the readings to Ibn Hudhayl in Valencia; wrote al-Shatibiyyah on the seven.",
   "born": {
    "y": 538,
    "q": "ولد في آخر سنة ثمان وثلاثين وخمسمائة"
@@ -10993,7 +10991,7 @@
    1253
   ],
   "map": 83,
-  "about": "Read the Quran repeatedly to Ibn 'Abbas; taught Ibn Kathir al-Makki and Abu 'Amr ibn al-'Ala'.",
+  "about": "Taught Ibn Kathir al-Makki and Abu 'Amr ibn al-'Ala'.",
   "died": {
    "y": 103,
    "q": "مات سنة ثلاث ومائة"
@@ -15690,7 +15688,7 @@
    355
   ],
   "map": 11308,
-  "about": "Author of al-Shir'ah on the seven readings and of a commentary on al-Shatibiyyah.",
+  "about": "Wrote al-Shir'ah on the seven readings and a commentary on al-Shatibiyyah.",
   "born": {
    "y": 645,
    "q": "ولد سنة خمس وأربعين وستمائة"
