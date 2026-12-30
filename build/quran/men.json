@@ -4310,8 +4310,17 @@
    "y": 61,
    "q": "سنة إحدى وستين"
   },
-  "flag": "The entry names no city where he lived, only Karbala'.",
   "stays": [
+   {
+    "city": "makkah",
+    "from": 60,
+    "to": 60,
+    "sure": false,
+    "q": "وخرج الحسين وابن الزبير لوقتهما إلى مكة، ونزل الحسين بمكة دار العباس",
+    "en": "And al-Husayn and Ibn al-Zubayr left at once for Makkah, and al-Husayn stayed in Makkah in the house of al-'Abbas",
+    "say": "Al-Husayn ibn 'Ali leaves Madinah for Makkah and stays in the house of al-'Abbas.",
+    "note": "This was when the news of Mu'awiyah's passing had come to Madinah, in the year 60."
+   },
    {
     "city": "karbala",
     "q": "توفي شهيدا بكربلا في يوم عاشوراء سنة إحدى وستين",
@@ -4319,6 +4328,13 @@
     "from": 61,
     "sure": true,
     "say": "Al-Husayn ibn 'Ali is martyred in Karbala'."
+   }
+  ],
+  "homes": [
+   {
+    "city": "madinah",
+    "q": "لما جاء نعي معاوية إلى المدينة، كان بها الحسين",
+    "en": "When the news of Mu'awiyah's passing came to Madinah, al-Husayn was there"
    }
   ]
  },
@@ -8656,7 +8672,18 @@
    "q": "توفي ورش بمصر سنة سبع وتسعين ومائة عن سبع وثمانين سنة",
    "en": "Warsh passed away in Misr [Fustat] in the year 197, at the age of eighty-seven"
   },
-  "flag": "He travelled to Nafi' and read to him in 155; the entry does not name Madinah, so no stay is written. A person may want to add it."
+  "stays": [
+   {
+    "city": "madinah",
+    "from": 155,
+    "to": 155,
+    "sure": false,
+    "q": "ورحل إلى \"ع\" نافع بن أبي نعيم فعرض عليه القرآن عدة ختمات في سنة خمس وخمسين ومائة",
+    "en": "and he travelled to Nafi' ibn Abi Nu'aym and read the whole Quran to him several times in the year 155",
+    "say": "Warsh travels to Nafi' in Madinah and reads the whole Quran to him several times.",
+    "note": "The year is stated. The city is Madinah because Nafi' taught there; this line does not name it."
+   }
+  ]
  },
  {
   "no": 2091,

@@ -18,9 +18,14 @@ for x in load('source/quran/late.json'):
     if x['id']==462: x['sources'][1]['page']=171   # the page of his passing, corrected against the book
     E[5000+x['id']]=dict(text=' | '.join(q for q,_ in A),cites=[(q,at(k)) for q,k in A])
 BOOK='Ibn al-Jazari'; CHAINS='al-Salasil al-Dhahabiyyah'; bad=[]
+# what other books add to a man of Ghayat al-Nihayah: quotes.json, the page looked up in the texts of build/source/openiti
+import lives
+for x in load('quran/quotes.json'):
+    if 'no' in x: c=lives.quote(x['b'],x['q'])['at']; E[x['no']].setdefault('more',{})[x['q']]=re.sub(r"^(Siyar|Tarikh al-Islam|Tabaqat Ibn Sa'd|Tarikh Baghdad)[^,]*, vol\. (\d+), p\. (\d+)$",r'\1 \2:\3',c)
 def cite(no,q):
     """the page a quote stands on: an entry that runs over pages keeps its page marks in 'marks', else its first page"""
     e=E[no]; p=e['text'].find(q)
+    if p<0 and q in e.get('more',{}): return e['more'][q]
     if p<0: bad.append((no,q)); p=0
     if 'cites' in e: return next((c for t,c in e['cites'] if q in t),'')
     pg=e['page']
