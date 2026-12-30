@@ -29,7 +29,7 @@ def cite(no,q):
     return f"{BOOK} {e['vol']}:{pg}"
 quote=lambda no,q:[dict(ar=q,at=cite(no,q))]
 FOUNDED=dict(basrah=14,kufah=17,fustat=21,qayrawan=50,wasit=83,ramlah=96,baghdad=145,samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495,sijilmasa=140,fez=172,murcia=210)
-YOUNG=re.compile('ولد|مولد|نشأ|منشأ|منشؤه|ولادت'); LATE=re.compile('[آا]خر عمره|أواخر عمره|بأخرة|بآخرة')
+young=lambda h:h.get('birth') or YOUNG.search(h['q']); YOUNG=re.compile('ولد|مولد|نشأ|منشأ|منشؤه|ولادت'); LATE=re.compile('[آا]خر عمره|أواخر عمره|بأخرة|بآخرة')
 BIG=load('quran/known.json')   # the best known men lead the lists: the ten readers, their two transmitters each, and the authors of the books
 T0=11; P=[];DET={};EV=[];ADD={};left=[]; cap=lambda s:'A'+s[1:] if s.startswith('al-') else s
 def near(x): return ' '.join(k for k in('after','before') if x.get(k)) or ('about' if x.get('about') else '')
@@ -57,12 +57,12 @@ for m in [*load('quran/men.json'),*OTHER]:
     if not homes and not onmap:
         if dcx: homes=[dict(dcx)]; only_end=True
         else: left.append((no,m['ar'],'only passed through' if seen else 'no city')); continue
-    first=min([s['from'] for s in onmap]+[h['from'] for h in homes if h.get('from')]+[d]); on=T0 if co else b+20 if b is not None else d-40; on=max(T0,min(on,max(first,low),d-1 if d>T0 else d)); start=on if b is None or b<T0 or homes and not YOUNG.search(homes[0]['q']) and not homes[0].get('nisba') else b; yr={}
+    first=min([s['from'] for s in onmap]+[h['from'] for h in homes if h.get('from')]+[d]); on=T0 if co else b+20 if b is not None else d-40; on=max(T0,min(on,max(first,low),d-1 if d>T0 else d)); on-=int(bool(b is None and not co and homes and onmap and onmap[0]['from']==on>T0 and onmap[0]['city']!=homes[0]['city'] and len({s['city'] for s in onmap}|{h['city'] for h in homes})>1)); start=max(T0,b) if b is not None and b<T0 and not co and homes and young(homes[0]) else on if b is None or b<T0 or homes and not young(homes[0]) and not homes[0].get('nisba') else b; yr={}
     for k,h in enumerate(homes):
         t=[s['from'] for s in onmap if s['city']==h['city']]; h['j']=h.get('from') or (min(t) if t and k else None)
     if homes:
         N=len(homes); bd=[None]*(N+1); bd[0]=on; bd[N]=d+1; J=0
-        while J<N-1 and YOUNG.search(homes[J]['q']) and not homes[J+1].get('j'): J+=1
+        while J<N-1 and young(homes[J]) and not homes[J+1].get('j'): J+=1
         if J:
             if start>=on: start=max(T0,on-20)
             J=min(J,on-start) if on>start else 0

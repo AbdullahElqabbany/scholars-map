@@ -6153,8 +6153,8 @@
   "homes": [
    {
     "city": "damascus",
-    "q": "ولما حصل الروايات ورجع إلى دمشق يقرئ بها",
-    "en": "and when he had gathered the transmissions and returned to Damascus, teaching the Quran there"
+    "q": "الأصل الدمشقي المولد",
+    "en": "by origin, born in Damascus"
    },
    {
     "city": "fustat",
@@ -6584,12 +6584,6 @@
    "q": "مات في ربيع الآخر سنة ست وثلاثين وستمائة"
   },
   "homes": [
-   {
-    "city": "wadi-al-safra",
-    "q": "أبو القاسم الصفراوي نسبة إلى وادي الصفراء بالحجاز ثم الإسكندري",
-    "en": "Abu al-Qasim al-Safrawi, named for Wadi al-Safra' in the Hijaz, then al-Iskandari [of Alexandria]",
-    "nisba": true
-   },
    {
     "city": "alexandria",
     "q": "ثم الإسكندري الأستاذ المقرئ المكثر مؤلف كتاب الإعلان وغيره كان إماما كبيرا مفتيا على مذهب مالك انتهت إليه رئاسة العلم ببلده",
@@ -13842,7 +13836,8 @@
    {
     "city": "damascus",
     "q": "سنة إحدى وخمسين وسبعمائة داخل خط القصاعين بين السورين بدمشق",
-    "en": "[he was born in] the year 751, inside the quarter of al-Qassa'in, between the two walls, in Damascus"
+    "en": "[he was born in] the year 751, inside the quarter of al-Qassa'in, between the two walls, in Damascus",
+    "birth": true
    },
    {
     "city": "bursa",
@@ -15434,8 +15429,8 @@
   "ids": [
    541
   ],
-  "name": "Nafi'",
-  "ar": "نافع",
+  "name": "Nafi' ibn Abi Nu'aym",
+  "ar": "نافع بن أبي نعيم",
   "full": "Nafi' ibn 'Abd al-Rahman al-Laythi al-Madani",
   "about": "One of the seven readers; taught the Quran in Madinah for more than seventy years.",
   "died": {
@@ -15443,12 +15438,6 @@
    "q": "مات سنة تسع وستين ومائة"
   },
   "homes": [
-   {
-    "city": "isfahan",
-    "q": "أصله من أصبهان",
-    "en": "his origin was from Isfahan",
-    "nisba": true
-   },
    {
     "city": "madinah",
     "q": "وأقرأ الناس دهرا طويلا نيفا عن سبعين سنة وانتهت إليه رياسة القراءة بالمدينة",
