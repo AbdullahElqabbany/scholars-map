@@ -17,7 +17,7 @@ The people in the chains by which the Quran reached us, as they stand in the tre
 
 - `men.json`: every man on the list, with a quote and an English line for each city.
 - `others.json`: 22 people of the chains whom Ghayat al-Nihayah does not have, read from other books. Their quotes are checked against the passages saved when they were read. What they are in the chains comes from the trees.
-- `quotes.json`: lines from other books. Those with `no` add a stop to a man of Ghayat al-Nihayah, and the build looks up their page in `source/openiti`. Those with `i` stand behind a caption; the lines of al-Nashr were copied from Wikisource, which shows no pages, so the build cannot check them.
+- `quotes.json`: lines from other books. Those with `no` add a stop to a man of Ghayat al-Nihayah: `b` is a book in `source/openiti`, `entry` is another entry of Ghayat al-Nihayah, and the build looks up the page of both. Those with `i` stand behind a caption; the lines of al-Nashr were copied from Wikisource, which shows no pages, so the build cannot check them.
 - `towns.py`: towns the map did not have. Their positions are of the modern places, put in by hand; one marked `~` stands beside the town it is named with.
 - `known.json`: the best known, so that search and captions lead with them.
 - `left.json`: those left out, each with the reason.

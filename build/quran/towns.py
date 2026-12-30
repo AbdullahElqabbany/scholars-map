@@ -1,6 +1,7 @@
 # towns the reciters lived in that the map did not have: key|Arabic|English|lon,lat   (~: a village whose exact site is not known, set beside the town the book names)
 TOWNS='''unayzah|عنيزة|'Unayzah|43.99,26.09
 region:sicily|صقلية|Sicily|14.0,37.5
+biskra|بسكرة|Biskra|5.73,34.85
 bursa|برصة|Bursa|29.06,40.18
 jamidah|الجامدة|al-Jamidah|46.20,32.00 ~wasit
 ubeda|أبدة|Ubeda|-3.37,38.01

@@ -152,6 +152,16 @@
     "q": "ثم قدم القاهرة سنة اثنتين وثلاثين واختص بالقاضي بدر الدين بن جماعة",
     "en": "then he came to Cairo in the year [7]32 and attached himself to the judge Badr al-Din ibn Jama'ah",
     "say": "Abu Ishaq al-Shami comes to Cairo."
+   },
+   {
+    "city": "alexandria",
+    "from": 731,
+    "to": 731,
+    "sure": false,
+    "q": "وقرأ التيسير على أحمد بن محمد العشاب بالإسكندرية ثم قدم القاهرة سنة اثنتين وثلاثين",
+    "en": "He read al-Taysir to Ahmad ibn Muhammad al-'Ashshab in Alexandria, then he came to Cairo in the year [7]32",
+    "say": "Abu Ishaq al-Shami reads al-Taysir in Alexandria.",
+    "note": "The book puts Alexandria just before he came to Cairo in 732, so the map places it in the year before."
    }
   ],
   "seen": [
@@ -314,6 +324,13 @@
     "city": "seville",
     "q": "ولد سنة سبع وستين وخمسمائة بإشبيلية",
     "en": "he was born in the year 567 in Seville"
+   },
+   {
+    "city": "cairo",
+    "q": "وطاف البلاد وأقرأ بالشام والموصل ومصر",
+    "en": "He travelled the lands and taught recitation in al-Sham, Mosul and Misr",
+    "about": true,
+    "from": 633
    }
   ],
   "seen": [
@@ -338,7 +355,19 @@
    "q": "وتوفي بالإسكندرية في يوم الاثنين رابع ربيع الآخر سنة أربع وخمسين وستمائة",
    "en": "and he passed away in Alexandria on Monday, the 4th of Rabi' al-Akhir in the year 654"
   },
-  "flag": "Misr beside al-Sham may mean Egypt at large; the only Egyptian town the entry names is Alexandria."
+  "flag": "Misr beside al-Sham may mean Egypt at large; the only Egyptian town the entry names is Alexandria.",
+  "stays": [
+   {
+    "city": "mosul",
+    "from": 630,
+    "to": 632,
+    "sure": false,
+    "q": "وطاف البلاد وأقرأ بالشام والموصل ومصر",
+    "en": "He travelled the lands and taught recitation in al-Sham, Mosul and Misr",
+    "say": "Ibn Wathiq teaches the Quran in Mosul.",
+    "note": "The book names Mosul before Misr and gives no years. He taught there after leaving al-Andalus and before he passed away in Alexandria in 654."
+   }
+  ]
  },
  {
   "no": 102,
@@ -1598,6 +1627,16 @@
     "q": "ثم دخل بلاد الأندلس سنة عشرين وأربعمائة فأخذ عنه أبو عمر الطلمنكي",
     "en": "then he entered the lands of al-Andalus in the year 420, and Abu 'Umar al-Talamanki took from him",
     "say": "Taj al-A'immah enters al-Andalus, where Abu 'Umar al-Talamanki takes from him."
+   },
+   {
+    "city": "baghdad",
+    "from": 415,
+    "to": 416,
+    "sure": false,
+    "q": "ودخل بغداد فقرأ على أبي الحسن بن الحمامي، ثم دخل بلاد الأندلس سنة عشرين وأربعمائة",
+    "en": "He entered Baghdad and read to Abu al-Hasan ibn al-Hammami, then he entered the lands of al-Andalus in the year 420",
+    "say": "Taj al-A'immah reads to Abu al-Hasan ibn al-Hammami in Baghdad.",
+    "note": "The book puts Baghdad before his journey to al-Andalus in 420 and gives no year for it, so the map places it a few years earlier."
    }
   ],
   "seen": [
@@ -2283,7 +2322,19 @@
    "q": "توفي فجأة سنة ثمان وعشرين وسبعمائة في جرب بالقدس عن ثمانين سنة",
    "en": "he passed away suddenly in the year 728, in Rajab, in al-Quds [Jerusalem], at the age of eighty"
   },
-  "flag": "The text prints جرب for رجب (Rajab). His nisba al-Maqdisi comes before al-Salihi, so Jerusalem may also be his first home."
+  "flag": "The text prints جرب for رجب (Rajab). His nisba al-Maqdisi comes before al-Salihi, so Jerusalem may also be his first home.",
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 667,
+    "to": 668,
+    "sure": false,
+    "q": "ورحل إلى القاهرة فقرأ بها على الشيخ حسن الراشدي وقرأ النحو على ابن النحاس والأصول على القرافي، ثم قدم دمشق",
+    "en": "He travelled to Cairo and read there to Shaykh Hasan al-Rashidi, and read grammar to Ibn al-Nahhas and usul to al-Qarafi, then he came to Damascus",
+    "say": "Ibn Jubarah travels to Cairo and reads to Hasan al-Rashidi.",
+    "note": "The book puts Cairo before Damascus and gives no years. He was born in 647 or 648, so the map places the journey at about the age of twenty."
+   }
+  ]
  },
  {
   "no": 569,
@@ -2621,7 +2672,29 @@
     "en": "and in al-Sham to Hisham ibn 'Ammar, to whom he made three journeys"
    }
   ],
-  "flag": "Al-Qassa' gives 250 for his passing; Ibn al-Jazari thinks it was some years after 250."
+  "flag": "Al-Qassa' gives 250 for his passing; Ibn al-Jazari thinks it was some years after 250.",
+  "stays": [
+   {
+    "city": "madinah",
+    "from": 212,
+    "to": 213,
+    "sure": false,
+    "q": "وبالمدينة على \"س غا ج ف ك\" قالون رحل إليه مرتين",
+    "en": "and in Madinah to Qalun, to whom he travelled twice",
+    "say": "Al-Hulwani travels to Qalun in Madinah and reads the Quran to him.",
+    "note": "The book says that he travelled to Qalun twice, without years. In another entry it says that Qalun passed away in 220, so the map places both journeys before that."
+   },
+   {
+    "city": "madinah",
+    "from": 218,
+    "to": 219,
+    "sure": false,
+    "q": "وبالمدينة على \"س غا ج ف ك\" قالون رحل إليه مرتين",
+    "en": "and in Madinah to Qalun, to whom he travelled twice",
+    "say": "Al-Hulwani travels to Qalun in Madinah a second time.",
+    "note": "The book says that he travelled to Qalun twice, without years. In another entry it says that Qalun passed away in 220, so the map places both journeys before that."
+   }
+  ]
  },
  {
   "no": 703,
@@ -2646,7 +2719,9 @@
    {
     "city": "aleppo",
     "q": "ثم أقام بحلب هو وصاحبه أبو عبد الله محمد بن أحمد بن جابر الضرير",
-    "en": "then he stayed in Aleppo, he and his companion Abu 'Abd Allah Muhammad ibn Ahmad ibn Jabir al-Darir"
+    "en": "then he stayed in Aleppo, he and his companion Abu 'Abd Allah Muhammad ibn Ahmad ibn Jabir al-Darir",
+    "from": 742,
+    "about": true
    }
   ],
   "stays": [
@@ -2665,6 +2740,46 @@
     "q": "قرأت عليه قصدية القيجاطي بدمشق وكذلك التيسير في أوائل سنة إحدى وسبعين وسبعمائة",
     "en": "I read to him the poem of al-Qayjati in Damascus, and likewise al-Taysir, in the first part of the year 771",
     "say": "Ibn al-Jazari reads al-Taysir to Abu Ja'far al-Gharnati in Damascus."
+   },
+   {
+    "city": "makkah",
+    "from": 738,
+    "to": 738,
+    "sure": false,
+    "q": "وخرج منها للحج سنة ثمان وثلاثين وسبعمائة فحج وقدم القاهرة",
+    "en": "He left it for Hajj in the year 738, performed Hajj, and came to Cairo",
+    "say": "Abu Ja'far al-Gharnati performs Hajj.",
+    "note": "The book gives 738 as the year in which he left Granada for Hajj."
+   },
+   {
+    "city": "cairo",
+    "from": 739,
+    "to": 739,
+    "sure": false,
+    "q": "وقدم القاهرة فأخذ عن أبي حيان قليلا",
+    "en": "and he came to Cairo and learned a little from Abu Hayyan",
+    "say": "Abu Ja'far al-Gharnati comes to Cairo and learns from Abu Hayyan.",
+    "note": "The book gives the order of his journey after he left Granada in 738, not the years, so the map estimates them."
+   },
+   {
+    "city": "damascus",
+    "from": 740,
+    "to": 740,
+    "sure": false,
+    "q": "ثم قدم دمشق فسمع من المزي",
+    "en": "then he came to Damascus and heard from al-Mizzi",
+    "say": "Abu Ja'far al-Gharnati comes to Damascus and hears from al-Mizzi.",
+    "note": "The book gives the order of his journey after he left Granada in 738, not the years, so the map estimates them."
+   },
+   {
+    "city": "balabakk",
+    "from": 741,
+    "to": 741,
+    "sure": false,
+    "q": "ثم توجه إلى بعلبك وسمع الشاطبية من فاطمة بنت اليونيني",
+    "en": "then he set out for Ba'labakk and heard al-Shatibiyyah from Fatimah bint al-Yunini",
+    "say": "Abu Ja'far al-Gharnati hears al-Shatibiyyah from Fatimah bint al-Yunini in Ba'labakk.",
+    "note": "The book gives the order of his journey after he left Granada in 738, not the years, so the map estimates them."
    }
   ],
   "seen": [
@@ -3612,7 +3727,9 @@
    {
     "city": "alexandria",
     "q": "القيرواني نزيل الإسكندرية ومؤلف كتاب تلخيص العبارات بلطيف الإشارات",
-    "en": "al-Qayrawani [of Qayrawan], who settled in Alexandria, author of the book Talkhis al-'Ibarat bi-Latif al-Isharat"
+    "en": "al-Qayrawani [of Qayrawan], who settled in Alexandria, author of the book Talkhis al-'Ibarat bi-Latif al-Isharat",
+    "from": 453,
+    "about": true
    }
   ],
   "seen": [
@@ -3632,7 +3749,29 @@
    "q": "توفي بالإسكندرية ثالث عشر رجب سنة أربع عشرة وخمسمائة",
    "en": "he passed away in Alexandria on the 13th of Rajab in the year 514"
   },
-  "flag": "The entry prints الهوازي (al-Hawazi), perhaps for الهواري (al-Hawwari). Al-Malili may be Malilah, a branch of that tribe, or the town of Melilla."
+  "flag": "The entry prints الهوازي (al-Hawazi), perhaps for الهواري (al-Hawwari). Al-Malili may be Malilah, a branch of that tribe, or the town of Melilla.",
+  "stays": [
+   {
+    "city": "makkah",
+    "from": 449,
+    "to": 450,
+    "sure": false,
+    "q": "ثم رحل فقرأ بمكة على أبي معشر الطبري",
+    "en": "Then he travelled and read in Makkah to Abu Ma'shar al-Tabari",
+    "say": "Ibn Ballimah reads to Abu Ma'shar al-Tabari in Makkah.",
+    "note": "The book gives the order of his journey and not the years. In another entry it says that al-Qazwini, his teacher in Misr, passed away in 452, so the map places the journey just before."
+   },
+   {
+    "city": "fustat",
+    "from": 451,
+    "to": 452,
+    "sure": false,
+    "q": "وبمصر على محمد بن أحمد بن علي القزويني وأحمد بن نفيس",
+    "en": "and in Misr to Muhammad ibn Ahmad ibn 'Ali al-Qazwini and Ahmad ibn Nafis",
+    "say": "Ibn Ballimah reads to al-Qazwini and Ibn Nafis in Misr.",
+    "note": "The book names Misr after Makkah, without a year. In another entry it says that al-Qazwini passed away in 452, so the stay cannot be later."
+   }
+  ]
  },
  {
   "no": 978,
@@ -3806,6 +3945,36 @@
    }
   ],
   "stays": [
+   {
+    "city": "basrah",
+    "from": 383,
+    "to": 384,
+    "sure": false,
+    "q": "أبي القاسم عبد الله بن نافع بن هارون العنبري بالبصرة",
+    "en": "[he read to] Abu al-Qasim 'Abd Allah ibn Nafi' ibn Harun al-'Anbari in Basrah",
+    "say": "Abu 'Ali al-Ahwazi reads the Quran in Basrah.",
+    "note": "The book says that he read in al-Ahwaz and in those lands before he came to Damascus in 391. It gives neither the years of these cities nor their order, so the map estimates both."
+   },
+   {
+    "city": "bataih",
+    "from": 385,
+    "to": 385,
+    "sure": false,
+    "q": "وأبي الحسن محمد بن عبد الرحيم بن يعقوب الفسوي بالبطايح",
+    "en": "and [to] Abu al-Hasan Muhammad ibn 'Abd al-Rahim ibn Ya'qub al-Fasawi in al-Bata'ih",
+    "say": "Abu 'Ali al-Ahwazi reads the Quran in al-Bata'ih.",
+    "note": "The book says that he read in al-Ahwaz and in those lands before he came to Damascus in 391. It gives neither the years of these cities nor their order, so the map estimates both."
+   },
+   {
+    "city": "baghdad",
+    "from": 386,
+    "to": 390,
+    "sure": false,
+    "q": "إبراهيم بن أحمد بن محمد بن أحمد الطبري ببغداد",
+    "en": "[he read to] Ibrahim ibn Ahmad ibn Muhammad ibn Ahmad al-Tabari in Baghdad",
+    "say": "Abu 'Ali al-Ahwazi reads the Quran in Baghdad.",
+    "note": "The book says that he read in al-Ahwaz and in those lands before he came to Damascus in 391. It gives neither the years of these cities nor their order, so the map estimates both."
+   },
    {
     "city": "damascus",
     "from": 391,
@@ -3986,6 +4155,28 @@
     "city": "makkah",
     "q": "وبمكة على \"ف\" أبي عبد الله بن الحسين الكارزيني",
     "en": "and in Makkah to Abu 'Abd Allah ibn al-Husayn al-Karazini"
+   }
+  ],
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 398,
+    "to": 400,
+    "sure": false,
+    "q": "وببغداد على \"غا ف\" عبد الملك النهرواني و\"ف\" أبي أحمد بن أبي مسلم الفرضي و\"غا ف\" أحمد بن عبد الله السوسنجردي",
+    "en": "and in Baghdad to 'Abd al-Malik al-Nahrawani, Abu Ahmad ibn Abi Muslim al-Faradi, and Ahmad ibn 'Abd Allah al-Sawsanjirdi",
+    "say": "Ghulam al-Harras reads to many teachers in Baghdad.",
+    "note": "The book gives no year. In another entry it says that al-Sawsanjirdi passed away in 402, so the map places it before that."
+   },
+   {
+    "city": "kufah",
+    "from": 401,
+    "to": 401,
+    "sure": false,
+    "q": "وبالكوفة على \"غا ف\" القاضي محمد بن عبد الله الجعفي",
+    "en": "and in Kufah to the judge Muhammad ibn 'Abd Allah al-Ju'fi",
+    "say": "Ghulam al-Harras reads to the judge al-Ju'fi in Kufah.",
+    "note": "The book gives no year. In another entry it says that al-Ju'fi passed away in 402, so the map places it before that."
    }
   ]
  },
@@ -4729,7 +4920,29 @@
    "city": "baghdad",
    "q": "مات في جمادى الآخرة سنة تسع وعشرين ومائتين ببغداد",
    "en": "he passed away in Jumada al-Akhirah of the year 229 in Baghdad"
-  }
+  },
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 174,
+    "to": 174,
+    "sure": false,
+    "q": "قال أنت الذي لم تخلف ببغداد أحدا أقرأ منك",
+    "en": "He said: You are the one who left behind nobody in Baghdad who reads better than you",
+    "say": "Khalaf is known in Baghdad for his recitation.",
+    "note": "Abu Bakr ibn 'Ayyash says this to him in Kufah, so he lived in Baghdad before that journey. The book gives no year, so the map estimates it."
+   },
+   {
+    "city": "kufah",
+    "from": 175,
+    "to": 176,
+    "sure": false,
+    "q": "قدمت الكوفة فصرت إلى سليم فقال ما أقدمك قلت أقرأ على أبي بكر بن عياش",
+    "en": "I came to Kufah and went to Sulaym. He said: What has brought you? I said: [To] read to Abu Bakr ibn 'Ayyash",
+    "say": "Khalaf comes from Baghdad to Kufah, to Sulaym, to learn the readings.",
+    "note": "Khalaf is speaking. The story shows that he came from Baghdad and was still young. He was born in 150, so the map places it in his middle twenties."
+   }
+  ]
  },
  {
   "no": 1238,
@@ -4986,7 +5199,19 @@
    "city": "kufah",
    "q": "ولد أبو عمرو بمكة ونشأ بالبصرة ومات بالكوفة",
    "en": "Abu 'Amr was born in Makkah, grew up in Basrah and passed away in Kufah"
-  }
+  },
+  "stays": [
+   {
+    "city": "madinah",
+    "from": 93,
+    "to": 94,
+    "sure": false,
+    "q": "وتوجه مع أبيه لما هرب من الحجاج فقرأ بمكة والمدينة",
+    "en": "He set out with his father when he fled from al-Hajjaj, and he read in Makkah and Madinah",
+    "say": "Abu 'Amr ibn al-'Ala' reads the Quran in Madinah.",
+    "note": "The book puts this when his father fled from al-Hajjaj, and says that the news of al-Hajjaj's passing reached them on the road. Tarikh al-Islam (2:1071) gives that as the year 95."
+   }
+  ]
  },
  {
   "no": 1286,
@@ -6186,6 +6411,26 @@
     "q": "أدركت أبا إسحاق إبراهيم بن عبد الرزاق بأنطاكية وجلست معه في مجلسه وهو يقرئ في سنة أربع وثلاثين وثلاثمائة",
     "en": "I met Abu Ishaq Ibrahim ibn 'Abd al-Razzaq in Antioch and sat with him in his gathering while he was teaching the Quran, in the year 334",
     "say": "'Abd al-Baqi sits in the gathering of Ibrahim ibn 'Abd al-Razzaq in Antioch."
+   },
+   {
+    "city": "baghdad",
+    "from": 336,
+    "to": 337,
+    "sure": false,
+    "q": "كان عبد الباقي سمع معنا ببغداد على أبي بكر الأبهري وكتب عنه كتبه في الشرح ثم قدم مصر",
+    "en": "'Abd al-Baqi heard with us in Baghdad from Abu Bakr al-Abhari and wrote down from him his books of commentary, then he came to Misr",
+    "say": "'Abd al-Baqi ibn al-Hasan studies with Abu Bakr al-Abhari in Baghdad.",
+    "note": "The book puts Baghdad before Misr and gives no year. The map places it after Antioch, where he was in 334."
+   },
+   {
+    "city": "fustat",
+    "from": 340,
+    "to": 340,
+    "sure": false,
+    "q": "ثم قدم مصر فقامت له بها رئاسة عظيمة",
+    "en": "then he came to Misr, and he gained a great standing there",
+    "say": "'Abd al-Baqi ibn al-Hasan comes to Misr and becomes a leading teacher there.",
+    "note": "The book puts Misr after Baghdad and after a time of teaching at home in Damascus. It gives no year, so the map estimates it."
    }
   ],
   "seen": [
@@ -7514,7 +7759,39 @@
    "city": "baghdad",
    "q": "توفي -رحمه الله تعالى- ببغداد في العشرين من شوال أو القعدة سنة أربعين وسبعمائة ودفن بمقبرة الشونيزية",
    "en": "he passed away, may Allah Most High have mercy on him, in Baghdad on the 20th of Shawwal or [Dhu] al-Qa'dah in the year 740, and he was buried in the Shuniziyyah cemetery"
-  }
+  },
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 720,
+    "to": 720,
+    "sure": false,
+    "q": "ثم قدم دمشق وبادر إلى إدراك التقي الصائغ بمصر",
+    "en": "Then he came to Damascus and hastened to reach al-Taqi al-Sa'igh in Misr",
+    "say": "Ibn 'Abd al-Mu'min al-Wasiti comes to Damascus on his way to Misr.",
+    "note": "The book gives the order: Wasit, Damascus, then Misr. In another entry it puts his journey to Misr after 700, and he passed away in 740, so the map takes a year between the two."
+   },
+   {
+    "city": "cairo",
+    "from": 721,
+    "to": 721,
+    "sure": false,
+    "q": "وبادر إلى إدراك التقي الصائغ بمصر فقرأ عليه ختمة بمضمن عدة كتب في سبعة عشر يوما",
+    "en": "He hastened to reach al-Taqi al-Sa'igh in Misr, and read to him one complete reading [of the Quran] according to several books in seventeen days",
+    "say": "Ibn 'Abd al-Mu'min al-Wasiti reads the whole Quran to al-Taqi al-Sa'igh in seventeen days.",
+    "note": "The book puts Misr straight after Damascus. In another entry it puts this journey after 700, and he passed away in 740, so the map takes a year between the two."
+   },
+   {
+    "city": "damascus",
+    "from": 733,
+    "to": 733,
+    "sure": false,
+    "q": "وبدمشق الشيخ أحمد بن منحلة سبط السلعوس والشيخ محمد اليمني إمام دار الحديث",
+    "en": "and in Damascus [there read to him] Shaykh Ahmad ibn Nahlah, the grandson of al-Sal'us, and Shaykh Muhammad al-Yamani, the imam of Dar al-Hadith",
+    "say": "Ibn 'Abd al-Mu'min al-Wasiti teaches the ten readings in Damascus.",
+    "note": "This entry gives no year. The entry of his student Ibn al-Labban in the same book dates his reading to him in Damascus to 733."
+   }
+  ]
  },
  {
   "no": 1817,
@@ -7796,6 +8073,36 @@
     "q": "ورحل إلى دمشق بعد الحج سنة اثنتي عشرة وسبعمائة فسمع من الدشني والتقي سليمان وابن الخرائطي",
     "en": "and he travelled to Damascus after the hajj in the year 712, and heard from al-Dashni, al-Taqi Sulayman and Ibn al-Khara'iti",
     "say": "Baha' al-Din al-'Uthmani travels to Damascus after the hajj and hears from its teachers."
+   },
+   {
+    "city": "aleppo",
+    "from": 713,
+    "to": 713,
+    "sure": false,
+    "q": "ثم رحل إلى حلب فسمع من بيبرس القديمي وأحمد بن العجمي وغيرهما",
+    "en": "Then he travelled to Aleppo and heard from Baybars al-Qadimi and Ahmad ibn al-'Ajami and others",
+    "say": "Baha' al-Din al-'Uthmani hears from Ibn al-'Ajami in Aleppo.",
+    "note": "The book dates his journey to Damascus to 712 and puts Aleppo after it, so the map places it in the next year."
+   },
+   {
+    "city": "cairo",
+    "from": 714,
+    "to": 714,
+    "sure": false,
+    "q": "ثم توجه إلى القاهرة والإسكندرية وأكثر من السماع",
+    "en": "Then he set out for Cairo and Alexandria, and heard a great deal",
+    "say": "Baha' al-Din al-'Uthmani comes to Cairo, where he later settles.",
+    "note": "The book puts Cairo after Damascus in 712 and Aleppo. It gives no year for it, so the map counts on from there."
+   },
+   {
+    "city": "alexandria",
+    "from": 715,
+    "to": 715,
+    "sure": false,
+    "q": "ثم توجه إلى القاهرة والإسكندرية وأكثر من السماع",
+    "en": "Then he set out for Cairo and Alexandria, and heard a great deal",
+    "say": "Baha' al-Din al-'Uthmani studies in Alexandria.",
+    "note": "The book names Alexandria after Cairo on the journey that began in 712. It gives no year for it, so the map counts on from there."
    }
   ],
   "seen": [
@@ -7996,6 +8303,18 @@
     "city": "damascus",
     "q": "وفد دمشق وهو شاب فأقرأ بها وروى بها كتاب الغاية لابن مهران",
     "en": "he came to Damascus as a young man, taught the Quran there, and transmitted there the book al-Ghayah of Ibn Mihran"
+   }
+  ],
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 526,
+    "to": 527,
+    "sure": false,
+    "q": "وفد دمشق وهو شاب فأقرأ بها",
+    "en": "He came to Damascus as a young man and taught recitation there",
+    "say": "Ibn al-Baqillani al-Wasiti teaches the Quran in Damascus as a young man.",
+    "note": "The book says that he was a young man and gives no year. He was born in 500, so the map places the stay in his middle twenties."
    }
   ]
  },
@@ -9034,9 +9353,11 @@
     "nisba": true
    },
    {
-    "city": "region:egypt",
+    "city": "fustat",
     "q": "وأقرأ بالديار المصرية حتى مات",
-    "en": "and he taught recitation in the lands of Egypt until he passed away"
+    "en": "and he taught recitation in the lands of Egypt until he passed away",
+    "about": true,
+    "note": "The book says only \"the land of Egypt\", so the map places him in its main city."
    }
   ],
   "seen": [
@@ -9134,6 +9455,18 @@
     "city": "fustat",
     "q": "رحل بن أبوه فأخذ القراءات بمصر عن أحمد بن الحطية وأبي الفتوح ناصر الخطيب",
     "en": "his father took him travelling, and he took the readings in Misr [Fustat] from Ahmad ibn al-Hutay'ah and Abu al-Futuh Nasir al-Khatib"
+   }
+  ],
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 549,
+    "to": 550,
+    "sure": false,
+    "q": "رحل بن أبوه فأخذ القراءات بمصر عن أحمد بن الحطية وأبي الفتوح ناصر الخطيب",
+    "en": "His father took him on the journey, and he learned the readings in Misr from Ahmad ibn al-Hutay'ah and Abu al-Futuh Nasir al-Khatib",
+    "say": "Ibn Kawthar, brought by his father, learns the readings in Misr.",
+    "note": "The book says that his father took him, and that he taught in al-Andalus after his return. It gives no years, so the map places the journey early in his life."
    }
   ]
  },
@@ -9372,7 +9705,29 @@
    "city": "ranbuyah",
    "q": "سنة تسع وثمانين ومائة صحبة هارون الرشيد بقرية رنبويه من عمل الري متوجهين إلى خراسان",
    "en": "in the year 189, in the company of Harun al-Rashid, in the village of Ranbuyah in the district of Rayy, as they were heading to Khurasan"
-  }
+  },
+  "stays": [
+   {
+    "city": "basrah",
+    "from": 160,
+    "to": 161,
+    "sure": false,
+    "q": "ورحل إلى البصرة فأخذ اللغة عن الخليل",
+    "en": "He travelled to Basrah and learned the language from al-Khalil",
+    "say": "Al-Kisa'i travels to Basrah and learns the Arabic language from al-Khalil.",
+    "note": "The book gives no year. It says that he travelled the lands at first and lived in Baghdad only at the end, so the map places Basrah before Baghdad."
+   },
+   {
+    "city": "damascus",
+    "from": 167,
+    "to": 168,
+    "sure": false,
+    "q": "ولا يمنع دخول الكسائي دمشق فإنه كان أولا يطوف البلاد كما ذكر غير واحد وإنما أقام ببغداد في آخر وقت",
+    "en": "Nothing rules out that al-Kisa'i entered Damascus, for at first he used to travel the lands, as more than one has mentioned, and he stayed in Baghdad only at the end",
+    "say": "Al-Kisa'i teaches the Quran in the mosque of Damascus.",
+    "note": "Al-Kisa'i himself says in this entry that he taught in the mosque of Damascus. Ibn al-Jazari puts his travels before Baghdad and gives no year, so the map estimates it."
+   }
+  ]
  },
  {
   "no": 2216,
@@ -9401,7 +9756,9 @@
    {
     "city": "cordoba",
     "q": "وتصدر بجامع قرطبة فقرأ عليه يحيى بن محمد بن سعادة",
-    "en": "and he became a leading teacher in the great mosque of Cordoba, and Yahya ibn Muhammad ibn Sa'adah read to him"
+    "en": "and he became a leading teacher in the great mosque of Cordoba, and Yahya ibn Muhammad ibn Sa'adah read to him",
+    "from": 442,
+    "about": true
    }
   ],
   "seen": [
@@ -9409,6 +9766,18 @@
     "city": "fustat",
     "q": "ورحل إلى مصر فقرأ على أبي العباس أحمد بن نفيس",
     "en": "and he travelled to Misr [Fustat] and read to Abu al-'Abbas Ahmad ibn Nafis"
+   }
+  ],
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 440,
+    "to": 441,
+    "sure": false,
+    "q": "ورحل إلى مصر فقرأ على أبي العباس أحمد بن نفيس، وتصدر بجامع قرطبة",
+    "en": "He travelled to Misr and read to Abu al-'Abbas Ahmad ibn Nafis, and he became a leading teacher in the great mosque of Cordoba",
+    "say": "Abu al-Hasan al-'Absi travels to Misr and reads to Ibn Nafis.",
+    "note": "The book names Misr before his teaching in Cordoba and gives no years. He was born in 417, so the map places the journey in his early twenties."
    }
   ]
  },
@@ -10167,6 +10536,46 @@
     "q": "ثم قدم دمشق سنة ثلاث وتسعين وستمائة فقرأ بالتيسير على الشيخ إبراهيم الإسكندري",
     "en": "then he came to Damascus in the year 693 and read by al-Taysir to the shaykh Ibrahim al-Iskandari",
     "say": "Al-Diwani comes to Damascus and reads by al-Taysir to Ibrahim al-Iskandari."
+   },
+   {
+    "city": "hebron",
+    "from": 694,
+    "to": 694,
+    "sure": false,
+    "q": "وتوجه إلى الخليل فأخذ عن الجعبري، وعاد إلى بلاده",
+    "en": "He set out for al-Khalil and learned from al-Ja'bari, and he returned to his land",
+    "say": "Al-Diwani learns from al-Ja'bari in al-Khalil.",
+    "note": "The book dates his coming to Damascus to 693 and puts al-Khalil after it, so the map places it in the next year."
+   },
+   {
+    "city": "tabriz",
+    "from": 730,
+    "to": 730,
+    "sure": false,
+    "q": "وقدم تبريز وشيراز وأصبهان فقرأ عليه العشر وقرأ عليه كتبه المذكورة شيخنا محمد بن محمود السيواسي",
+    "en": "He came to Tabriz, Shiraz and Isfahan, and our teacher Muhammad ibn Mahmud al-Siwasi read to him the ten [readings], and read to him his books mentioned above",
+    "say": "Al-Diwani comes to Tabriz and teaches the ten readings on this journey.",
+    "note": "The book names the three cities after his return and his books, without years. The student was later a teacher of Ibn al-Jazari, who was born in 751, so the map places the journey late in al-Diwani's life."
+   },
+   {
+    "city": "shiraz",
+    "from": 731,
+    "to": 731,
+    "sure": false,
+    "q": "وقدم تبريز وشيراز وأصبهان فقرأ عليه العشر وقرأ عليه كتبه المذكورة شيخنا محمد بن محمود السيواسي",
+    "en": "He came to Tabriz, Shiraz and Isfahan, and our teacher Muhammad ibn Mahmud al-Siwasi read to him the ten [readings], and read to him his books mentioned above",
+    "say": "Al-Diwani goes on to Shiraz.",
+    "note": "The book names Shiraz after Tabriz and gives no year. The map estimates it in the same way as Tabriz."
+   },
+   {
+    "city": "isfahan",
+    "from": 732,
+    "to": 732,
+    "sure": false,
+    "q": "وقدم تبريز وشيراز وأصبهان فقرأ عليه العشر وقرأ عليه كتبه المذكورة شيخنا محمد بن محمود السيواسي",
+    "en": "He came to Tabriz, Shiraz and Isfahan, and our teacher Muhammad ibn Mahmud al-Siwasi read to him the ten [readings], and read to him his books mentioned above",
+    "say": "Al-Diwani goes on to Isfahan.",
+    "note": "The book names Isfahan after Shiraz and gives no year. The map estimates it in the same way as Tabriz."
    }
   ],
   "seen": [
@@ -10711,6 +11120,26 @@
     "en": "\"I read to him in his house in Darb al-Nawus in the year 434\"",
     "say": "Abu al-Fath al-Wasiti teaches Ibn Siwar at his house in Baghdad.",
     "note": "The year is stated for his house in Darb al-Nawus; that this was in Baghdad follows from his living there until he passed away in 436."
+   },
+   {
+    "city": "jamidah",
+    "from": 377,
+    "to": 378,
+    "sure": false,
+    "q": "وبالجامدة على علي بن أحمد بن العريف الجامدي, وببغداد على \"س\" صالح بن محمد بن المؤدب، ثم سكنها حتى مات",
+    "en": "and in al-Jamidah to 'Ali ibn Ahmad ibn al-'Arif al-Jamidi, and in Baghdad to Salih ibn Muhammad ibn al-Mu'addib, then he lived there until he passed away",
+    "say": "Abu al-Fath al-Wasiti reads to Ibn al-'Arif in al-Jamidah.",
+    "note": "The book dates his reading in Wasit to 376, then names al-Jamidah and then Baghdad, where he settled. The map counts on from 376."
+   },
+   {
+    "city": "baghdad",
+    "from": 379,
+    "to": 380,
+    "sure": false,
+    "q": "وببغداد على \"س\" صالح بن محمد بن المؤدب، ثم سكنها حتى مات",
+    "en": "and in Baghdad to Salih ibn Muhammad ibn al-Mu'addib, then he lived there until he passed away",
+    "say": "Abu al-Fath al-Wasiti reads in Baghdad and settles there.",
+    "note": "The book puts Baghdad after Wasit, where he read in 376, and al-Jamidah. It gives no year for it, so the map estimates it."
    }
   ],
   "seen": [
@@ -10797,7 +11226,39 @@
     "en": "and he met al-Jazuli in the Maghrib and asked him about a difficult question in his Muqaddimah, and he answered him"
    }
   ],
-  "flag": "That he settled in Damascus rests on his posts at al-'Aziziyyah and al-'Adiliyyah; the entry only says he came there."
+  "flag": "That he settled in Damascus rests on his posts at al-'Aziziyyah and al-'Adiliyyah; the entry only says he came there.",
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 602,
+    "to": 603,
+    "sure": false,
+    "q": "ثم قدم مصر فقرأ بها على أبي الجود",
+    "en": "Then he came to Misr and read there to Abu al-Jud",
+    "say": "Al-Lawraqi comes to Misr and reads to Abu al-Jud.",
+    "note": "The book says that he studied in his own land before 600 and then came to Misr. The map places it soon after 600."
+   },
+   {
+    "city": "damascus",
+    "from": 604,
+    "to": 605,
+    "sure": false,
+    "q": "ثم قدم دمشق فقرأ بها على الكندي وابن باسويه",
+    "en": "Then he came to Damascus and read there to al-Kindi and Ibn Basuwayh",
+    "say": "Al-Lawraqi reads to al-Kindi and Ibn Basuwayh in Damascus.",
+    "note": "The book puts Damascus after Misr and before Baghdad. It gives no year, so the map estimates it."
+   },
+   {
+    "city": "baghdad",
+    "from": 606,
+    "to": 607,
+    "sure": false,
+    "q": "ثم رحل إلى بغداد فسمع من ابن الأخضر",
+    "en": "Then he travelled to Baghdad and heard from Ibn al-Akhdar",
+    "say": "Al-Lawraqi travels to Baghdad and hears from Ibn al-Akhdar.",
+    "note": "The book puts Baghdad after Damascus. It adds that he hoped to reach Fakhr al-Din al-Razi when the news of his passing came. Tarikh al-Islam (13:137) gives that as the year 606."
+   }
+  ]
  },
  {
   "no": 2600,
@@ -11121,7 +11582,29 @@
    "city": "jerusalem",
    "q": "ثم جاور بالقدس حتى مات في سنة ثلاث وعشرين وسبعمائة بالقدس",
    "en": "then he lived beside the sanctuary in Jerusalem until he passed away in the year 723 in Jerusalem"
-  }
+  },
+  "stays": [
+   {
+    "city": "madinah",
+    "from": 703,
+    "to": 704,
+    "sure": false,
+    "q": "فأقرأ بالقدس, وحج وجاور فأقرأ بالمدينة وبمكة",
+    "en": "He taught recitation in Jerusalem, and he performed Hajj and stayed beside [the sanctuaries], and taught recitation in Madinah and in Makkah",
+    "say": "Al-Qasri lives in Madinah for a time and teaches the Quran.",
+    "note": "The book puts Madinah and Makkah between his first teaching in Jerusalem and his last years there. It gives no years, so the map estimates them."
+   },
+   {
+    "city": "makkah",
+    "from": 705,
+    "to": 706,
+    "sure": false,
+    "q": "فأقرأ بالقدس, وحج وجاور فأقرأ بالمدينة وبمكة",
+    "en": "He taught recitation in Jerusalem, and he performed Hajj and stayed beside [the sanctuaries], and taught recitation in Madinah and in Makkah",
+    "say": "Al-Qasri lives in Makkah for a time and teaches the Quran.",
+    "note": "The book names Makkah after Madinah, before he returned to Jerusalem for good. It gives no years, so the map estimates them."
+   }
+  ]
  },
  {
   "no": 2693,
@@ -11407,7 +11890,9 @@
    {
     "city": "damascus",
     "q": "وولي مشيخة الإقراء بالدار الأشرفية وبجامع التوبة والجامع الأموي",
-    "en": "and he was given the headship of Quran teaching at al-Dar al-Ashrafiyyah, at Jami' al-Tawbah and at the Umayyad Mosque [in Damascus]"
+    "en": "and he was given the headship of Quran teaching at al-Dar al-Ashrafiyyah, at Jami' al-Tawbah and at the Umayyad Mosque [in Damascus]",
+    "from": 727,
+    "about": true
    }
   ],
   "stays": [
@@ -11434,6 +11919,36 @@
     "q": "لما توفي الشهاب أحمد بن بلبان البعلبكي سنة أربع وستين ولي مكانه مشيخة مشايخ الإقراء بتربة أم الصالح بدمشق",
     "en": "when al-Shihab Ahmad ibn Balaban al-Ba'labakki passed away in the year [7]64, he took his place in the post of chief of the Quran teachers at Turbat Umm al-Salih in Damascus",
     "say": "Abu al-Ma'ali ibn al-Labban becomes chief of the Quran teachers at Turbat Umm al-Salih in Damascus."
+   },
+   {
+    "city": "hebron",
+    "from": 728,
+    "to": 728,
+    "sure": false,
+    "q": "ثم رحل إلى الخليل وقرأ على الجعبري نصف حزب جمعا للسبعة",
+    "en": "Then he travelled to al-Khalil and read to al-Ja'bari half a hizb, combining the seven [readings]",
+    "say": "Abu al-Ma'ali ibn al-Labban reads to al-Ja'bari in al-Khalil.",
+    "note": "The book says that he began in 727 and then went to al-Khalil and Jerusalem. In another entry it says that Ibn Jubarah, his teacher in Jerusalem, passed away in 728."
+   },
+   {
+    "city": "jerusalem",
+    "from": 728,
+    "to": 730,
+    "sure": false,
+    "q": "ودخل المقدس, وقرأ على ابن جبارة بعض مفردات",
+    "en": "He entered Jerusalem and read to Ibn Jubarah some single readings",
+    "say": "Abu al-Ma'ali ibn al-Labban reads to Ibn Jubarah in Jerusalem.",
+    "note": "The book puts Jerusalem after al-Khalil and before Misr in 731. In another entry it says that Ibn Jubarah passed away in Jerusalem in 728."
+   },
+   {
+    "city": "alexandria",
+    "from": 732,
+    "to": 732,
+    "sure": false,
+    "q": "ثم دخل الإسكندرية فأخذ التيسير عن أحمد العشاب المرادي وسمع الوجيهية ثم عاد إلى دمشق",
+    "en": "Then he entered Alexandria and learned al-Taysir from Ahmad al-'Ashshab al-Muradi, and heard [from] al-Wajihiyyah, then he returned to Damascus",
+    "say": "Abu al-Ma'ali ibn al-Labban learns al-Taysir in Alexandria.",
+    "note": "The book puts Alexandria between his reading in Misr in 731 and his reading in Damascus in 733."
    }
   ],
   "seen": [
@@ -11509,7 +12024,9 @@
    {
     "city": "fustat",
     "q": "أبو عبد الله بن أبي سعيد القزويني, نزيل مصر, مقرئ كبير حاذق شهير",
-    "en": "Abu 'Abd Allah ibn Abi Sa'id al-Qazwini [of Qazvin], who settled in Misr [Fustat], a great, skilled and famous Quran teacher"
+    "en": "Abu 'Abd Allah ibn Abi Sa'id al-Qazwini [of Qazvin], who settled in Misr [Fustat], a great, skilled and famous Quran teacher",
+    "from": 389,
+    "about": true
    }
   ],
   "seen": [
@@ -11517,6 +12034,18 @@
     "city": "damascus",
     "q": "قرأ على علي بن داود الداراني بدمشق",
     "en": "he read to 'Ali ibn Dawud al-Darani in Damascus"
+   }
+  ],
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 387,
+    "to": 388,
+    "sure": false,
+    "q": "قرأ على علي بن داود الداراني بدمشق",
+    "en": "He read to 'Ali ibn Dawud al-Darani in Damascus",
+    "say": "Ibn Abi Sa'id al-Qazwini reads to 'Ali ibn Dawud al-Darani in Damascus.",
+    "note": "The book gives no year. He also heard from 'Abd al-Mun'im ibn Ghalbun, who passed away in Misr in 389 (Ibn al-Jazari 1:470), so the map places Damascus just before that."
    }
   ]
  },
@@ -11588,6 +12117,18 @@
     "city": "rayy",
     "q": "رحل إلى العراق وإلى الري بعد سنة ثلاثمائة",
     "en": "he travelled to Iraq and to Rayy after the year 300"
+   }
+  ],
+  "stays": [
+   {
+    "city": "rayy",
+    "from": 302,
+    "to": 303,
+    "sure": false,
+    "q": "رحل إلى العراق وإلى الري بعد سنة ثلاثمائة",
+    "en": "He travelled to Iraq and to al-Rayy after the year 300",
+    "say": "Al-Dajuni travels to Iraq and to al-Rayy.",
+    "note": "The book says after 300 and names Iraq first. The map estimates the exact years."
    }
   ]
  },
@@ -11958,6 +12499,38 @@
     "q": "وسمع بالمرية من أبي جعفر أحمد بن ثعبان وأخذ عنه تلخيص أبي معشر",
     "en": "and he heard in Almeria from Abu Ja'far Ahmad ibn Thu'ban, and took from him al-Talkhis of Abu Ma'shar"
    }
+  ],
+  "stays": [
+   {
+    "city": "seville",
+    "from": 534,
+    "to": 535,
+    "sure": false,
+    "q": "أخذ القراءات بإشبيلية عن شريح القاضي",
+    "en": "He learned the readings in Seville from Shurayh al-Qadi",
+    "say": "Ibn Humayd learns the readings from Shurayh al-Qadi in Seville.",
+    "note": "The book names Seville, Granada and al-Mariyah in this order, before his post as judge of Valencia. It gives no years. He was born in 513, so the map places the journey in his early twenties."
+   },
+   {
+    "city": "granada",
+    "from": 536,
+    "to": 536,
+    "sure": false,
+    "q": "وتلا بغرناطة على أبي الحسن بن ثابت الخطيب وأبي عبد الله بن أبي سمرة",
+    "en": "and he recited in Granada to Abu al-Hasan ibn Thabit al-Khatib and Abu 'Abd Allah ibn Abi Samurah",
+    "say": "Ibn Humayd recites the Quran to his teachers in Granada.",
+    "note": "The book names Granada after Seville and before his post in Valencia. It gives no year, so the map estimates it from his birth in 513."
+   },
+   {
+    "city": "almeria",
+    "from": 537,
+    "to": 537,
+    "sure": false,
+    "q": "وسمع بالمرية من أبي جعفر أحمد بن ثعبان وأخذ عنه تلخيص أبي معشر",
+    "en": "and he heard in al-Mariyah from Abu Ja'far Ahmad ibn Thu'ban, and learned from him al-Talkhis of Abu Ma'shar",
+    "say": "Ibn Humayd studies al-Talkhis of Abu Ma'shar in al-Mariyah.",
+    "note": "The book names al-Mariyah after Granada and before his post in Valencia. It gives no year, so the map estimates it from his birth in 513."
+   }
   ]
  },
  {
@@ -12216,7 +12789,29 @@
    "city": "aleppo",
    "q": "توفي في أحد الربيعين سنة ست وخمسين وستمائة بحلب, وكانت جنازته مشهورة",
    "en": "he passed away in one of the two months of Rabi' of the year 656 in Aleppo, and his funeral was a famous one"
-  }
+  },
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 606,
+    "to": 607,
+    "sure": false,
+    "q": "ثم قدم مصر بعد أبي الجود فقرأ على أبي القاسم عبد الرحمن بن سعيد الشافعي وأبي موسى عيسى بن يوسف المقدسي",
+    "en": "Then he came to Misr after [the time of] Abu al-Jud, and read to Abu al-Qasim 'Abd al-Rahman ibn Sa'id al-Shafi'i and Abu Musa 'Isa ibn Yusuf al-Maqdisi",
+    "say": "Abu 'Abd Allah al-Fasi comes to Misr and reads to two students of al-Shatibi.",
+    "note": "The book puts Misr after Fez and before Aleppo and gives no year. He was born shortly after 580, so the map places it in his middle twenties."
+   },
+   {
+    "city": "aleppo",
+    "from": 608,
+    "to": 608,
+    "sure": false,
+    "q": "ثم أخذ القراءة بحلب عن القاضي يوسف بن رافع بن شداد وتفقه على مذهب أبي حنيفة",
+    "en": "Then he learned the reading in Aleppo from the judge Yusuf ibn Rafi' ibn Shaddad, and studied fiqh in the school of Abu Hanifah",
+    "say": "Abu 'Abd Allah al-Fasi comes to Aleppo and studies with the judge Ibn Shaddad.",
+    "note": "The book puts Aleppo after Misr. It gives no year, so the map counts on from there."
+   }
+  ]
  },
  {
   "no": 2945,
@@ -12559,6 +13154,16 @@
     "en": "and he left Qayrawan to perform the obligation of Hajj in the year 413, and he performed Hajj and stayed beside the Sacred Mosque in Makkah",
     "say": "Ibn Sufyan performs Hajj and stays in Makkah.",
     "note": "The year is the one in which he left Qayrawan for Hajj; he passed away in Madinah in 415."
+   },
+   {
+    "city": "fustat",
+    "from": 378,
+    "to": 379,
+    "sure": false,
+    "q": "وعرض الروايات على أبي الطيب بن غلبون رحل إليه قبل سنة ثمانين وثلاثمائة وعاد من مصر ولم يحج",
+    "en": "He read the transmissions to Abu al-Tayyib ibn Ghalbun, having travelled to him before the year 380, and he returned from Misr without performing Hajj",
+    "say": "Ibn Sufyan travels to Misr and reads to Abu al-Tayyib ibn Ghalbun.",
+    "note": "The book says that this was before 380, so the map places it just before that year."
    }
   ],
   "seen": [
@@ -12663,6 +13268,16 @@
     "en": "and he set out in the year 433 and read to Abu al-'Abbas ibn Nafis in Misr [Fustat]",
     "say": "Ibn Shurayh reads to Abu al-'Abbas ibn Nafis in Fustat.",
     "note": "The year 433 is that of his setting out from al-Andalus, and Misr is the first place named on the journey."
+   },
+   {
+    "city": "makkah",
+    "from": 434,
+    "to": 434,
+    "sure": false,
+    "q": "ورحل سنة ثلاث وثلاثين وأربعمائة فقرأ على أبي العباس بن نفيس بمصر وأحمد بن محمد القنطري بمكة",
+    "en": "He travelled in the year 433 and read to Abu al-'Abbas ibn Nafis in Misr and Ahmad ibn Muhammad al-Qantari in Makkah",
+    "say": "Ibn Shurayh reads to Ahmad ibn Muhammad al-Qantari in Makkah.",
+    "note": "The book dates the journey to 433 and names Misr and then Makkah, so the map places Makkah in the next year."
    }
   ],
   "seen": [
@@ -12904,7 +13519,29 @@
    "city": "baghdad",
    "q": "مات ببغداد سنة ست وتسعين ومائتين",
    "en": "he passed away in Baghdad in the year 296"
-  }
+  },
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 252,
+    "to": 253,
+    "sure": false,
+    "q": "دخلت إلى مصر ومعي ثمانون ألفا فأنفقتها على ثمانين ختمة",
+    "en": "I entered Misr with eighty thousand [coins], and I spent them on eighty complete readings [of the Quran]",
+    "say": "Abu Bakr al-Asbahani reads the Quran eighty times in Misr.",
+    "note": "He is speaking himself. The book gives no year. He settled in Baghdad afterwards, so the map places the journey early in his life."
+   },
+   {
+    "city": "makkah",
+    "from": 254,
+    "to": 254,
+    "sure": false,
+    "q": "والفضل بن يعقوب الحمراوي بمصر و\"ج\" محمد بن عبد الله بن يزيد المقرئ بمكة",
+    "en": "and al-Fadl ibn Ya'qub al-Hamrawi in Misr, and Muhammad ibn 'Abd Allah ibn Yazid al-Muqri' in Makkah",
+    "say": "Abu Bakr al-Asbahani reads to Muhammad ibn 'Abd Allah ibn Yazid in Makkah.",
+    "note": "The book names Makkah after Misr, among those from whom he learned the reading of Warsh. It gives no year, so the map estimates it."
+   }
+  ]
  },
  {
   "no": 3145,
@@ -13274,12 +13911,16 @@
    {
     "city": "wasit",
     "q": "أصله من فم الصلح ونشأ بواسط",
-    "en": "he was from Fam al-Silh by origin, and grew up in Wasit"
+    "en": "he was from Fam al-Silh by origin, and grew up in Wasit",
+    "from": 352,
+    "about": true
    },
    {
     "city": "baghdad",
     "q": "أبو العلاء الواسطي, القاضي نزيل بغداد, إمام محقق وأستاذ متقن",
-    "en": "Abu al-'Ala' al-Wasiti, the judge, who settled in Baghdad, an exacting imam and a precise master"
+    "en": "Abu al-'Ala' al-Wasiti, the judge, who settled in Baghdad, an exacting imam and a precise master",
+    "from": 371,
+    "about": true
    }
   ],
   "stays": [
@@ -13290,6 +13931,16 @@
     "q": "ويوسف بن محمد الضرير وهو أول شيوخه قرأ عليه بواسط سنة خمس وستين وثلاثمائة",
     "en": "and [he read to] Yusuf ibn Muhammad al-Darir, who was the first of his teachers; he read to him in Wasit in the year 365",
     "say": "Abu al-'Ala' al-Wasiti reads in Wasit to his first teacher, Yusuf ibn Muhammad al-Darir."
+   },
+   {
+    "city": "dinawar",
+    "from": 369,
+    "to": 370,
+    "sure": false,
+    "q": "ورحل إلى الدينور",
+    "en": "and he travelled to al-Dinawar",
+    "say": "Abu al-'Ala' al-Wasiti travels to al-Dinawar to read the Quran.",
+    "note": "The book gives no year. He read to his first teacher in Wasit in 365, so the map places the journey a few years later."
    }
   ],
   "seen": [
@@ -13408,6 +14059,16 @@
     "q": "ثم قدم دمشق سنة سبع عشرة وسبعمائة فروى التجريد لابن الفحام وسمعه الذهبي",
     "en": "then he came to Damascus in the year 717 and transmitted al-Tajrid of Ibn al-Fahham, and al-Dhahabi heard it",
     "say": "Ibn al-Kharuf comes to Damascus and transmits al-Tajrid; al-Dhahabi hears it."
+   },
+   {
+    "city": "baghdad",
+    "from": 661,
+    "to": 662,
+    "sure": false,
+    "q": "وقصد الأخذ عن شعلة فمات, فرحل إلى بغداد فتلا بها على عبد الصمد بن أبي الجيش",
+    "en": "He set out to learn from Shu'lah, but [Shu'lah] passed away, so he travelled to Baghdad and recited there to 'Abd al-Samad ibn Abi al-Jaysh",
+    "say": "Ibn al-Kharuf al-Mawsili recites the Quran to 'Abd al-Samad ibn Abi al-Jaysh in Baghdad.",
+    "note": "The book puts Baghdad after his first studies and before his long teaching in Mosul. He was born about 640, so the map places it soon after the age of twenty."
    }
   ],
   "seen": [
@@ -13903,6 +14564,43 @@
     "say": "Ibn al-Jazari journeys to Egypt and reads to Ibn al-Jundi."
    },
    {
+    "city": "cairo",
+    "from": 769,
+    "to": 769,
+    "sure": true,
+    "q": "ثم إني لما رحلت إليه في سنة تسع وستين جمع بيني وبينه شيخنا ابن الجندي",
+    "en": "Then when I travelled to him [to Cairo] in the year [7]69, our teacher Ibn al-Jundi brought me together with him",
+    "say": "Ibn al-Jazari travels to Cairo and reads the seven readings to Ibn al-Sa'igh at night."
+   },
+   {
+    "city": "cairo",
+    "from": 771,
+    "to": 771,
+    "sure": true,
+    "q": "ثم رحلت إليه الرحلة الثانية سنة إحدى وسبعين فقرأت عليه جمعا للسبعة وللعشرة بمضمن عدة كتب",
+    "en": "Then I travelled to him [to Cairo] on the second journey, in the year [7]71, and read to him, combining the seven and the ten, according to several books",
+    "say": "Ibn al-Jazari travels to Cairo a second time and reads the ten readings."
+   },
+   {
+    "city": "cairo",
+    "from": 778,
+    "to": 778,
+    "sure": true,
+    "q": "وبقي حيا حتى رحلت الثالثة إلى الديار المصرية سنة ثمان وسبعين فاستجزته لابني أبي الفتح محمد فأجازه، وبقي بعد رجوعي من القاهرة",
+    "en": "He lived until I made the third journey to the land of Egypt in the year [7]78. I asked him for an ijazah for my son Abu al-Fath Muhammad, and he gave it to him; and he lived on after my return from Cairo",
+    "say": "Ibn al-Jazari travels to Cairo a third time."
+   },
+   {
+    "city": "alexandria",
+    "from": 778,
+    "to": 778,
+    "sure": false,
+    "q": "ورحل إلى الإسكندرية فسمع من أصحاب ابن عبد السلام وابن نصر وغيرهم",
+    "en": "He travelled to Alexandria and heard from the companions of Ibn 'Abd al-Salam and Ibn Nasr and others",
+    "say": "Ibn al-Jazari travels to Alexandria and hears from its teachers.",
+    "note": "The book puts this in his third journey to Misr, when he studied with Diya' al-Din al-Qazwini. It dates the permission that Diya' al-Din gave him for fatwa to 778."
+   },
+   {
     "city": "region:sham",
     "from": 793,
     "sure": true,
@@ -13928,6 +14626,16 @@
     "note": "The year 805 is that of Timur's campaign in al-Rum, after which he was taken to Kish."
    },
    {
+    "city": "samarqand",
+    "from": 806,
+    "to": 806,
+    "sure": false,
+    "q": "فأنزله بمدينة كش, فقرأ عليه بها وبسمرقند جماعة",
+    "en": "He lodged him in the city of Kish, and a group read to him there and in Samarqand",
+    "say": "Ibn al-Jazari teaches the Quran in Samarqand.",
+    "note": "The book puts Samarqand after he was brought to Kish in 805 and before he left those lands in 807."
+   },
+   {
     "city": "herat",
     "from": 807,
     "sure": false,
@@ -13937,12 +14645,52 @@
     "note": "He left after Timur passed away in Sha'ban 807, and he had reached Shiraz by Ramadan 808."
    },
    {
+    "city": "yazd",
+    "from": 808,
+    "to": 808,
+    "sure": false,
+    "q": "ثم وصل راجعا إلى مدينة يزد, فقرأ عليه للعشرة جماعة",
+    "en": "then on his way back he reached the city of Yazd, and a group read the ten [readings] to him",
+    "say": "Ibn al-Jazari teaches the ten readings in Yazd.",
+    "note": "The book puts this after Herat, which he entered after Sha'ban 807, and before he reached Shiraz in Ramadan 808."
+   },
+   {
+    "city": "isfahan",
+    "from": 808,
+    "to": 808,
+    "sure": false,
+    "q": "ثم دخل أصبهان فقرأ عليه بها جماعة أيضا",
+    "en": "then he entered Isfahan, and a group read to him there as well",
+    "say": "Ibn al-Jazari teaches in Isfahan.",
+    "note": "The book puts this after Herat, which he entered after Sha'ban 807, and before he reached Shiraz in Ramadan 808."
+   },
+   {
     "city": "shiraz",
     "from": 808,
     "sure": true,
     "q": "ثم وصل إلى شيراز في رمضان سنة ثمان وثمانمائة فأمسكه بها سلطانها بير محمد",
     "en": "then he reached Shiraz in Ramadan of the year 808, and its sultan Pir Muhammad kept him there",
     "say": "Ibn al-Jazari reaches Shiraz in Ramadan, and many read the ten readings to him."
+   },
+   {
+    "city": "basrah",
+    "from": 822,
+    "to": 822,
+    "sure": false,
+    "q": "فخرج منها متوجها إلى البصرة",
+    "en": "so he left it, heading for Basrah",
+    "say": "Ibn al-Jazari leaves Shiraz for Basrah.",
+    "note": "The book puts this after he left Shiraz and before he stayed in Madinah in 823. It gives no year."
+   },
+   {
+    "city": "unayzah",
+    "from": 822,
+    "to": 822,
+    "sure": false,
+    "q": "فرجعا إلى عنيزة فنظم بها الدرة في قراءات الثلاثة",
+    "en": "so they returned to 'Unayzah, and there he composed al-Durrah on the readings of the three",
+    "say": "Ibn al-Jazari composes al-Durrah on the three readings in 'Unayzah.",
+    "note": "The book puts this after he left Shiraz and before he stayed in Madinah in 823. It gives no year."
    },
    {
     "city": "madinah",
@@ -14031,6 +14779,18 @@
     "city": "damascus",
     "q": "قدم الشام وهو شاب فقرأ بدمشق للسبعة على المنتجب الهمذاني",
     "en": "he came to al-Sham as a young man, and in Damascus read the seven [readings] to al-Muntajab al-Hamadhani"
+   }
+  ],
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 642,
+    "to": 643,
+    "sure": false,
+    "q": "قدم الشام وهو شاب فقرأ بدمشق للسبعة على المنتجب الهمذاني وتفقه للشافعي، ثم دخل الروم",
+    "en": "He came to al-Sham as a young man and read the seven [readings] in Damascus to al-Muntajab al-Hamadhani, and studied fiqh in the school of al-Shafi'i, then he entered al-Rum",
+    "say": "Al-Sa'in al-Darir reads the seven readings in Damascus as a young man.",
+    "note": "The book says that he was a young man and gives no year. He passed away in 684, so the map places the stay about forty years before."
    }
   ]
  },
@@ -15845,6 +16605,14 @@
     "city": "qasr-ibn-hubayrah",
     "q": "ولد سنة ثمان وثمانين وثلاثمائة بقصر ابن هبيرة",
     "en": "he was born in the year 388 in Qasr Ibn Hubayrah"
+   },
+   {
+    "city": "baghdad",
+    "q": "وقدم بغداد، فقرأ الروايات على أبي الحسن الحمامي",
+    "en": "and he came to Baghdad and read the transmissions to Abu al-Hasan al-Hammami",
+    "note": "The book names no city after Baghdad.",
+    "about": true,
+    "from": 410
    }
   ],
   "seen": [
@@ -15852,6 +16620,18 @@
     "city": "baghdad",
     "q": "وقدم بغداد، فقرأ الروايات على أبي الحسن الحمامي ومحمد بن المظفر الدينوري",
     "en": "and he came to Baghdad and read the transmissions to Abu al-Hasan al-Hammami and Muhammad ibn al-Muzaffar al-Dinawari"
+   }
+  ],
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 410,
+    "to": 411,
+    "sure": false,
+    "q": "وقدم بغداد، فقرأ الروايات على أبي الحسن الحمامي ومحمد بن المظفر الدينوري",
+    "en": "He came to Baghdad and read the transmissions to Abu al-Hasan al-Hammami and Muhammad ibn al-Muzaffar al-Dinawari",
+    "say": "Abu al-Qasim al-Sibi comes to Baghdad and reads to Abu al-Hasan al-Hammami.",
+    "note": "The book puts this after his birth in Qasr Ibn Hubayrah in 388 and gives no year. The map places it in his early twenties."
    }
   ]
  },
@@ -16005,7 +16785,29 @@
     "en": "and in Damascus he heard from the jurist Nasr al-Maqdisi"
    }
   ],
-  "flag": "The chains have him read to Abu Ma'shar al-Tabari; the entry quotes al-Dhahabi that they did not meet."
+  "flag": "The chains have him read to Abu Ma'shar al-Tabari; the entry quotes al-Dhahabi that they did not meet.",
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 487,
+    "to": 488,
+    "sure": false,
+    "q": "ولقي ببغداد أبا طاهر بن سوار وسمع بدمشق من الفقيه نصر المقدسي",
+    "en": "In Baghdad he met Abu Tahir ibn Siwar, and in Damascus he heard from the faqih Nasr al-Maqdisi",
+    "say": "Ibn al-Khaluf meets Abu Tahir ibn Siwar in Baghdad.",
+    "note": "The book names Baghdad and then Damascus, before his teaching in the great mosque of Granada. It gives no years. He was born in 466, so the map places the journey in his early twenties."
+   },
+   {
+    "city": "damascus",
+    "from": 489,
+    "to": 489,
+    "sure": false,
+    "q": "وسمع بدمشق من الفقيه نصر المقدسي",
+    "en": "and in Damascus he heard from the faqih Nasr al-Maqdisi",
+    "say": "Ibn al-Khaluf hears from the faqih Nasr al-Maqdisi in Damascus.",
+    "note": "The book names Damascus after Baghdad, before his teaching in Granada. It gives no year, so the map estimates it from his birth in 466."
+   }
+  ]
  },
  {
   "no": 3844,
@@ -16067,7 +16869,59 @@
    "city": "mosul",
    "q": "توفي يوم الفطر سنة سبع وستين وخمسمائة بالموصل",
    "en": "he passed away on the day of al-Fitr in the year 567 in Mosul"
-  }
+  },
+  "stays": [
+   {
+    "city": "mahdiyyah",
+    "from": 506,
+    "to": 507,
+    "sure": false,
+    "q": "ورحل فقرأ بالمهدية على محمد بن سعيد الضرير",
+    "en": "He travelled and read in al-Mahdiyyah to Muhammad ibn Sa'id al-Darir",
+    "say": "Yahya ibn Sa'dun leaves Cordoba and reads the Quran in al-Mahdiyyah.",
+    "note": "The book names the cities of his journey in order, from Cordoba to Mosul, without years. He was born in 486, so the map counts from the age of twenty."
+   },
+   {
+    "city": "alexandria",
+    "from": 508,
+    "to": 509,
+    "sure": false,
+    "q": "وبالإسكندرية على أبي القاسم بن الفحام",
+    "en": "and in Alexandria to Abu al-Qasim ibn al-Fahham",
+    "say": "Yahya ibn Sa'dun reads to Abu al-Qasim ibn al-Fahham in Alexandria.",
+    "note": "The book names Alexandria after al-Mahdiyyah. It gives no years, so the map estimates them."
+   },
+   {
+    "city": "fustat",
+    "from": 510,
+    "to": 511,
+    "sure": false,
+    "q": "وبمصر من ابن صادق المديني وأبي عبد الله الرازي",
+    "en": "and in Misr from Ibn Sadiq al-Madini and Abu 'Abd Allah al-Razi",
+    "say": "Yahya ibn Sa'dun hears from Ibn Sadiq al-Madini in Misr.",
+    "note": "The book names Misr before Damascus. It gives no years, so the map estimates them."
+   },
+   {
+    "city": "damascus",
+    "from": 512,
+    "to": 513,
+    "sure": false,
+    "q": "وبدمشق من جمال الإسلام السلمي",
+    "en": "and in Damascus from Jamal al-Islam al-Sulami",
+    "say": "Yahya ibn Sa'dun hears from Jamal al-Islam al-Sulami in Damascus.",
+    "note": "The book names Damascus after Misr. It gives no years, so the map estimates them."
+   },
+   {
+    "city": "baghdad",
+    "from": 514,
+    "to": 515,
+    "sure": false,
+    "q": "وببغداد من ابن الحصين ونزل بالموصل",
+    "en": "and in Baghdad from Ibn al-Husayn, and he settled in Mosul",
+    "say": "Yahya ibn Sa'dun hears from Ibn al-Husayn in Baghdad.",
+    "note": "The book names Baghdad last, before he settled in Mosul. It gives no years, so the map estimates them."
+   }
+  ]
  },
  {
   "no": 3854,
@@ -16403,12 +17257,128 @@
   },
   "homes": [
    {
+    "city": "biskra",
+    "nisba": true,
+    "q": "أبو القاسم الهذلي المقرئ المغربي البسكري",
+    "en": "Abu al-Qasim al-Hudhali, the teacher of the Quran, al-Maghribi al-Biskri"
+   },
+   {
     "city": "nishapur",
     "q": "وكان قد قرره الوزير نظام الدين في مدرسته بنيسابور فقعد سنين وأفاد",
     "en": "and the vizier Nizam al-Din had appointed him in his madrasah in Nishapur, where he sat for years and benefited [people]"
    }
   ],
   "stays": [
+   {
+    "city": "qayrawan",
+    "from": 425,
+    "to": 425,
+    "sure": false,
+    "q": "وإسماعيل بن عمرو الحداد بالقيروان",
+    "en": "and Isma'il ibn 'Amr al-Haddad in al-Qayrawan",
+    "say": "Al-Hudhali reads the Quran in al-Qayrawan.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "fustat",
+    "from": 426,
+    "to": 426,
+    "sure": false,
+    "q": "أحمد بن علي بن هاشم بمصر",
+    "en": "Ahmad ibn 'Ali ibn Hashim in Misr",
+    "say": "Al-Hudhali reads the Quran in al-Fustat.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "damascus",
+    "from": 427,
+    "to": 427,
+    "sure": false,
+    "q": "الحسن بن علي بن إبراهيم الأهوازي بدمشق",
+    "en": "al-Hasan ibn 'Ali ibn Ibrahim al-Ahwazi in Damascus",
+    "say": "Al-Hudhali reads the Quran in Damascus.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "aleppo",
+    "from": 428,
+    "to": 428,
+    "sure": false,
+    "q": "وإسماعيل بن الطبر بحلب",
+    "en": "and Isma'il ibn al-Tabar in Aleppo",
+    "say": "Al-Hudhali reads the Quran in Aleppo.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "harran",
+    "from": 429,
+    "to": 429,
+    "sure": false,
+    "q": "حمزة بن علي الزيدي بحران",
+    "en": "Hamzah ibn 'Ali al-Zaydi in Harran",
+    "say": "Al-Hudhali reads the Quran in Harran.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "baghdad",
+    "from": 430,
+    "to": 431,
+    "sure": false,
+    "q": "وإبراهيم بن الخطيب ببغداد",
+    "en": "and Ibrahim ibn al-Khatib in Baghdad",
+    "say": "Al-Hudhali reads the Quran in Baghdad.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "basrah",
+    "from": 432,
+    "to": 435,
+    "sure": false,
+    "q": "وحبشي بن عبد العزيز بالبصرة",
+    "en": "and Habashi ibn 'Abd al-'Aziz in Basrah",
+    "say": "Al-Hudhali reads the Quran in Basrah.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "shiraz",
+    "from": 436,
+    "to": 440,
+    "sure": false,
+    "q": "وأبو طاهر بشيراز",
+    "en": "and Abu Tahir in Shiraz",
+    "say": "Al-Hudhali reads the Quran in Shiraz.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "isfahan",
+    "from": 441,
+    "to": 445,
+    "sure": false,
+    "q": "وما شاء الله بأصبهان",
+    "en": "and Ma Sha' Allah in Isfahan",
+    "say": "Al-Hudhali reads the Quran in Isfahan.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "bukhara",
+    "from": 446,
+    "to": 450,
+    "sure": false,
+    "q": "محمد بن أحمد بن النوجاباذي ببخارى",
+    "en": "Muhammad ibn Ahmad ibn al-Nujabadhi in Bukhara",
+    "say": "Al-Hudhali reads the Quran in Bukhara.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
+   {
+    "city": "samarqand",
+    "from": 451,
+    "to": 457,
+    "sure": false,
+    "q": "نصر بن أبي نصر الحداد بسمرقند",
+    "en": "Nasr ibn Abi Nasr al-Haddad in Samarqand",
+    "say": "Al-Hudhali reads the Quran in Samarqand.",
+    "note": "Al-Dhahabi says that he travelled from the far Maghrib until he reached Farghanah (Tarikh al-Islam 10:135). Neither book gives the order of the cities or their years. The map takes a few of them from west to east, between 425, when he set out, and 458, when he was in Nishapur."
+   },
    {
     "city": "nishapur",
     "from": 458,
@@ -16641,7 +17611,7 @@
     "en": "[among his shaykhs in the readings:] and Abu Tahir in Shiraz"
    }
   ],
-  "flag": "Kufah rests only on Ibn Khushaysh, whom Ibn al-Jazari finds unknown; al-Jazirah may be the town; nisba printed اليشكري."
+  "flag": "Kufah rests only on Ibn Khushaysh, whom Ibn al-Jazari finds unknown; al-Jazirah may be the town; nisba printed اليشكري. The order of his cities is an estimate from west to east; a person who knows al-Kamil could settle it."
  },
  {
   "no": 3934,
@@ -16706,7 +17676,19 @@
     "en": "[there read to him] Abu 'Abd Allah Muhammad ibn al-Husayn ibn al-Karizini, in Wasit"
    }
   ],
-  "flag": "The entry prints his byname as Ibn Babis or Ibn Babus, the chains as Ibn Babish (ابن بابش)."
+  "flag": "The entry prints his byname as Ibn Babis or Ibn Babus, the chains as Ibn Babish (ابن بابش).",
+  "stays": [
+   {
+    "city": "wasit",
+    "from": 365,
+    "to": 365,
+    "sure": false,
+    "q": "قرأ عليه \"مب\" أبو عبد الله محمد بن الحسين بن الكارزيني بواسط",
+    "en": "Abu 'Abd Allah Muhammad ibn al-Husayn ibn al-Karizini read to him in Wasit",
+    "say": "Ibn Babis teaches in Wasit, where al-Karizini reads to him.",
+    "note": "This entry gives no year. The entries of his students al-Karizini and Abu al-'Ala' al-Wasiti in the same book date their reading to him in Wasit to 365."
+   }
+  ]
  },
  {
   "no": 3943,
