@@ -59,9 +59,9 @@ used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}; C=
 end=max(p['d'] for p in P); left=H['left']+S['left']+sum(x['reason'].startswith('no') or x['reason']=='only passed through' for x in load('quran/left.json'))
 idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from']}
 # the captions; every Arabic line behind them is looked up in the books again
-HE={x['i']:x['text'] for x in load('source/entries.json')}; SE=load('source/shafii/out/entries3.json'); GR=load('source/shafii/out/people2.json')['people']; back={h:s for s,h in both.items()}; QE={x['no']:x['text'] for x in load('source/quran/entries.json')}; QN={m.get('map') or 20000+m['no']:m['no'] for m in load('quran/men.json')}; clean=lambda t:re.sub(r'PageV\d+P\d+|DIC_NIS\$|---|~:\w+:|[\[\]]|\s+',' ',t)
+HE={x['i']:x['text'] for x in load('source/entries.json')}; SE=load('source/shafii/out/entries3.json'); GR=load('source/shafii/out/people2.json')['people']; back={h:s for s,h in both.items()}; QE={x['no']:x['text'] for x in load('source/quran/entries.json')}; QN={m.get('map') or 20000+m['no']:m['no'] for m in load('quran/men.json')}; NASHR={i:' | '.join(x['q'] for x in load('quran/quotes.json') if x.get('i')==i) for i in {x.get('i') for x in load('quran/quotes.json')}}; clean=lambda t:re.sub(r'PageV\d+P\d+|DIC_NIS\$|---|~:\w+:|[\[\]]|\s+',' ',t)
 def arabic(i):
-    s=None if i>=20000 else i-10000 if i>=10000 else back.get(i); return clean(HE.get(i,''))+' | '+clean(QE.get(QN.get(i),''))+' | '+' | '.join(clean(SE[e]['raw']) for e in (GR[s] if s is not None else []))
+    s=None if i>=20000 else i-10000 if i>=10000 else back.get(i); return clean(HE.get(i,''))+' | '+clean(QE.get(QN.get(i),''))+' | '+NASHR.get(i,'')+' | '+' | '.join(clean(SE[e]['raw']) for e in (GR[s] if s is not None else []))
 idx['tale'],bad=tell(idx,KINDS,arabic); idx['tale']={k:[[*x[:1],imam(x[1]),*x[2:]] for x in v] for k,v in idx['tale'].items()}
 if bad: print('CAPTIONS TO FIX',*bad,sep='\n  ')
 if __name__=='__main__':
