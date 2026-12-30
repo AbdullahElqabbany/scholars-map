@@ -228,7 +228,7 @@ const LANDS=[-8.6,-43.2,63.2,-12.4],SOUTH=12.8;
 const lands=()=>{const w=sel?.k==='path'&&W.get(sel.id);if(!w)return LANDS;return w.box??=(()=>{const L=w.s.map(s=>C[s[0]]),x=L.map(c=>c.x),y=L.map(c=>c.y);return[Math.min(LANDS[0],...x.map(v=>v-3)),LANDS[1],Math.max(LANDS[2],...x.map(v=>v+3)),LANDS[3]]})()};
 // on a phone the card takes room from the map; the home view is worked out as if it did not, so opening one does not move the map
 const full=()=>{const b=box();if(small.matches){if(sel)b.h+=$('#card').offsetHeight;b.h+=$('#line').offsetHeight-20}return b};
-function home(){const b=full(),s=small.matches,l=s?6:22,r=l+(sel?.k==='path'&&!s?336:0),tp=s?56:44,bt=s?16:20,[x0,y0,x1,y1]=lands(),k=Math.min((b.w-l-r)/(x1-x0),Math.max(60,b.h-tp-bt)/(y1-y0));return{k,x:(b.w+l-r)/2-(x0+x1)/2*k,y:tp+(b.h-tp-bt)/2-(y0+y1)/2*k}}
+function home(){const b=full(),s=small.matches,l=s?6:22,r=l+(trip()&&!s?336:0),tp=s?56:44,bt=s?16:20,[x0,y0,x1,y1]=lands(),k=Math.min((b.w-l-r)/(x1-x0),Math.max(60,b.h-tp-bt)/(y1-y0));return{k,x:(b.w+l-r)/2-(x0+x1)/2*k,y:tp+(b.h-tp-bt)/2-(y0+y1)/2*k}}
 const least=()=>home().k;
 // the map can be moved as far as the edges of the home view, and a little further once zoomed in, so a city at the edge can clear the card
 // far = the reader is moving the map, and may follow East Africa further south
