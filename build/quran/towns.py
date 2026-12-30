@@ -39,10 +39,12 @@ batirqan|باطرقان|Batirqan|51.75,32.72 ~isfahan
 muhawwal|المحول|al-Muhawwal|44.28,33.32 ~baghdad
 awana|أوانا|Awana|44.20,33.89 ~ukbara
 ihnas|أهناس|Ihnas|30.93,29.08
-arsuf|أرسوف|Arsuf|34.81,32.19'''
+arsuf|أرسوف|Arsuf|34.81,32.19
+famiyah|فامية|Famiyah|36.22,33.42 ~damascus
+region:upper-egypt|الصعيد|Upper Egypt|32.30,26.20'''
 TOWNS={a:(b,c,tuple(float(x) for x in d.split()[0].split(','))) for a,b,c,d in (l.split('|') for l in TOWNS.split('\n'))}
 # the same town as the map already writes it
-SAME={'القدس':'jerusalem','الصالحية':'salihiyyah-damascus','الإسكندرية':'alexandria','جنجة':'janzah','فيروزآباذ':'firuzabad','شقر':'jazirat-shuqr','شغب':'bada','أذفو':'adfu','قلعة جعبر':'jabar','المعرة':'maarrah','أطرابلس المغرب':'tripoli-maghrib',
- 'قنطرة بردان':'baghdad','باب الطاق':'baghdad','قاسيون':'salihiyyah-damascus','الثغر':'alexandria','كربلا':'karbala','حلوان':'hulwan','كش':'kish','المهجم':'mahjam','صقلية':'region:sicily','لرستان':'region:luristan'}
+SAME={'القدس':'jerusalem','الصالحية':'damascus','الإسكندرية':'alexandria','جنجة':'janzah','فيروزآباذ':'firuzabad','شقر':'jazirat-shuqr','شغب':'bada','أذفو':'adfu','قلعة جعبر':'jabar','المعرة':'maarrah','أطرابلس المغرب':'tripoli-maghrib',
+ 'قنطرة بردان':'baghdad','باب الطاق':'baghdad','قاسيون':'damascus','الثغر':'alexandria','كربلا':'karbala','حلوان':'hulwan','كش':'kish','المهجم':'mahjam','صقلية':'region:sicily','لرستان':'region:luristan','الصعيد':'region:upper-egypt','الصعيد الأعلى':'region:upper-egypt'}
 # not placed: the place is not known to us, or the entry names only a wide land
-SKIP={'مطخشارش','بلد العناب','الشارشوك','الجرش','المشرق','الصعيد','الصعيد الأعلى','الجبال','فامية'}
+SKIP={'بلد العناب','مطخشارش','الشارشوك','الجرش','المشرق','الجبال'}

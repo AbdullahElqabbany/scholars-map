@@ -1,0 +1,2519 @@
+[
+ {
+  "no": 2,
+  "ids": [
+   1337
+  ],
+  "map": 195,
+  "about": "Read to 'Asim; Bakkar ibn 'Abd Allah and Yunus ibn Habib transmitted the reading from him.",
+  "died": {
+   "y": 160,
+   "q": "توفي سنة بضع وستين ومائة تقريبا وكذا ذكر الذهبي في كتابه التذهيب ثم ظهر لي أنه توفي بعد ذلك بسنين",
+   "about": true,
+   "after": true
+  },
+  "homes": [
+   {
+    "city": "basrah",
+    "q": "أبو يزيد البصري العطار النحوي",
+    "en": "Abu Yazid al-Basri [of Basrah] al-'Attar, the grammarian",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 4,
+  "ids": [
+   442
+  ],
+  "name": "Ibn Fallah al-Sikandari",
+  "ar": "ابن فلاح السكندري",
+  "full": "Ibrahim ibn Ahmad ibn Fallah al-Sikandari",
+  "about": "Teacher of Ibn al-Jazari, who transmitted the readings of al-Kamil from 'Umar ibn al-Qawwas.",
+  "born": {
+   "y": 694,
+   "q": "ولد سنة أربع وتسعين وستمائة بدمشق"
+  },
+  "died": {
+   "y": 780,
+   "q": "وتوفي بها سنة ثمانين وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "ولد سنة أربع وتسعين وستمائة بدمشق",
+    "en": "he was born in the year 694 in Damascus"
+   }
+  ],
+  "diedCity": {
+   "city": "damascus",
+   "q": "ولد سنة أربع وتسعين وستمائة بدمشق وتوفي بها سنة ثمانين وسبعمائة",
+   "en": "he was born in the year 694 in Damascus and passed away there in the year 780"
+  }
+ },
+ {
+  "no": 5,
+  "ids": [
+   572
+  ],
+  "name": "Abu Ishaq al-Tabari",
+  "ar": "أبو إسحاق الطبري",
+  "full": "Ibrahim ibn Ahmad ibn Ishaq al-Tabari al-Baghdadi",
+  "about": "Master of Quran recitation and author of al-Istibsar on the readings.",
+  "born": {
+   "y": 324,
+   "q": "ولد سنة أربع وعشرين وثلاثمائة"
+  },
+  "died": {
+   "y": 393,
+   "q": "توفي سنة ثلاث وتسعين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "إبراهيم بن أحمد بن إسحاق الطبري المالكي البغدادي",
+    "en": "Ibrahim ibn Ahmad ibn Ishaq al-Tabari al-Maliki al-Baghdadi [of Baghdad]",
+    "nisba": true
+   }
+  ],
+  "flag": "The entry does not print his kunyah; Abu Ishaq is supplied."
+ },
+ {
+  "no": 6,
+  "ids": [
+   132
+  ],
+  "name": "Kamal al-Din Ibn Faris",
+  "ar": "كمال الدين ابن فارس",
+  "full": "Ibrahim ibn Ahmad ibn Isma'il al-Tamimi al-Dimashqi",
+  "about": "The last to read to Abu al-Yumn al-Kindi; people came to him from far lands.",
+  "born": {
+   "y": 596,
+   "q": "ولد سنة ست وتسعين وخمسمائة"
+  },
+  "died": {
+   "y": 676,
+   "q": "توفي في صفر سنة ست وسبعين وستمائة"
+  },
+  "homes": [
+   {
+    "city": "alexandria",
+    "q": "أبو إسحاق التميمي الإسكندري الأصل ثم الدمشقي",
+    "en": "Abu Ishaq al-Tamimi, from Alexandria by origin, then of Damascus",
+    "nisba": true
+   },
+   {
+    "city": "damascus",
+    "q": "أبو إسحاق التميمي الإسكندري الأصل ثم الدمشقي",
+    "en": "Abu Ishaq al-Tamimi, from Alexandria by origin, then of Damascus",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 13,
+  "ids": [
+   179,
+   356,
+   486,
+   498
+  ],
+  "name": "Abu Ishaq al-Shami",
+  "ar": "أبو إسحاق الشامي",
+  "full": "Ibrahim ibn Ahmad ibn 'Abd al-Wahid al-Shami",
+  "about": "Taught the ten readings in Cairo, the last of those with high chains in Egypt.",
+  "born": {
+   "y": 709,
+   "q": "ولد سنة تسع وسبعمائة بدمشق"
+  },
+  "died": {
+   "y": 800,
+   "q": "توفي ليلة الاثنين ثامن جمادى الآخرة سنة ثمانمائة بمصر"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "ولد سنة تسع وسبعمائة بدمشق، وقرأ القراءات بدمشق على الرقى",
+    "en": "he was born in the year 709 in Damascus, and he read the readings in Damascus to al-Raqqi"
+   },
+   {
+    "city": "cairo",
+    "q": "أبو إسحاق الشامي الجريري نزيل القاهرة",
+    "en": "Abu Ishaq al-Shami al-Jariri, who settled in Cairo",
+    "from": 732
+   }
+  ],
+  "stays": [
+   {
+    "city": "cairo",
+    "from": 732,
+    "to": 800,
+    "sure": true,
+    "q": "ثم قدم القاهرة سنة اثنتين وثلاثين واختص بالقاضي بدر الدين بن جماعة",
+    "en": "then he came to Cairo in the year [7]32 and attached himself to the judge Badr al-Din ibn Jama'ah",
+    "say": "Abu Ishaq al-Shami comes to Cairo."
+   }
+  ],
+  "seen": [
+   {
+    "city": "alexandria",
+    "q": "وقرأ التيسير على أحمد بن محمد العشاب بالإسكندرية",
+    "en": "and he read al-Taysir to Ahmad ibn Muhammad al-'Ashshab in Alexandria"
+   }
+  ],
+  "diedCity": {
+   "city": "cairo",
+   "q": "توفي ليلة الاثنين ثامن جمادى الآخرة سنة ثمانمائة بمصر",
+   "en": "he passed away on the night before Monday, the 8th of Jumada al-Akhirah in the year 800, in Misr [Cairo]"
+  }
+ },
+ {
+  "no": 23,
+  "ids": [
+   343
+  ],
+  "name": "Abu Ishaq al-Waziri",
+  "ar": "أبو إسحاق الوزيري",
+  "full": "Ibrahim ibn Ishaq ibn al-Muzaffar al-Waziri al-Misri",
+  "about": "Skilled master who read to al-Kamal al-Darir and taught his own son Ishaq.",
+  "born": {
+   "y": 619,
+   "q": "ولد سنة تسع عشرة وستمائة"
+  },
+  "died": {
+   "y": 684,
+   "q": "توفي قافلا من الحج بين الحرمين في الخامس والعشرين من الحجة سنة أربع وثمانين وستمائة"
+  },
+  "homes": [
+   {
+    "city": "cairo",
+    "q": "الإمام أبو إسحاق الوزيري المصري أستاذ ماهر",
+    "en": "the imam Abu Ishaq al-Waziri al-Misri [of Cairo], a skilled master",
+    "nisba": true
+   }
+  ],
+  "seen": [
+   {
+    "city": "region:upper-egypt",
+    "q": "وبالصعيد على محمد بن محمد الفصال",
+    "en": "and in al-Sa'id [Upper Egypt] to Muhammad ibn Muhammad al-Fassal"
+   },
+   {
+    "city": "damascus",
+    "q": "وبدمشق على القاسم اللورقي والكمال بن فارس",
+    "en": "and in Damascus to al-Qasim al-Lurqi and al-Kamal ibn Faris"
+   }
+  ],
+  "diedCity": {
+   "city": "region:hijaz",
+   "q": "توفي قافلا من الحج بين الحرمين",
+   "en": "he passed away on his way back from the hajj, between the two sanctuaries [Makkah and Madinah]"
+  }
+ },
+ {
+  "no": 37,
+  "ids": [
+   1225
+  ],
+  "name": "al-Shatti",
+  "ar": "الشطي",
+  "full": "Ibrahim ibn al-Husayn al-Nassaj al-Baghdadi",
+  "about": "Quran teacher who read to Idris al-Haddad; 'Ali ibn Muhammad al-Hadhdha' read to him.",
+  "tree": {
+   "text": "ت 370 تقريباً",
+   "page": 476,
+   "y": 370,
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو إسحاق النساج البغدادي المعروف بالشطي",
+    "en": "Abu Ishaq al-Nassaj al-Baghdadi [of Baghdad], known as al-Shatti",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 54,
+  "ids": [
+   1076
+  ],
+  "name": "Abu Ishaq al-Qantari",
+  "ar": "أبو إسحاق القنطري",
+  "full": "Ibrahim ibn Ziyad al-Qantari",
+  "about": "Quran teacher who carried the reading from Muhammad ibn Yahya, the younger al-Kisa'i.",
+  "died": {
+   "y": 310,
+   "q": "توفي في نحو سنة عشر وثلاثمائة",
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو إسحاق القنطري نسبة إلى قنطرة بردان",
+    "en": "Abu Ishaq al-Qantari, named after Qantarat Baradan [a quarter of Baghdad]",
+    "nisba": true
+   }
+  ],
+  "flag": "Baghdad rests only on Qantarat Baradan being a quarter of Baghdad; the entry does not say so."
+ },
+ {
+  "no": 84,
+  "ids": [
+   391
+  ],
+  "map": 11793,
+  "about": "Commented on al-Shatibiyyah and taught the ten readings to Abu Bakr ibn al-Jundi.",
+  "born": {
+   "y": 640,
+   "q": "ولد سنة أربعين وستمائة أو قبلها تقريبا بربض قلعة جعبر",
+   "about": true
+  },
+  "died": {
+   "y": 732,
+   "q": "توفي في ثالث عشر من شهر رمضان سنة اثنتين وثلاثين وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "jabar",
+    "q": "ولد سنة أربعين وستمائة أو قبلها تقريبا بربض قلعة جعبر",
+    "en": "he was born in the year 640, or before it, approximately, in the outskirts of Qal'at Ja'bar"
+   },
+   {
+    "city": "hebron",
+    "q": "واستوطن بلد الخليل عليه أفضل الصلاة والسلام",
+    "en": "and he settled in the town of al-Khalil [Hebron], upon him the best of blessings and peace"
+   }
+  ],
+  "diedCity": {
+   "city": "hebron",
+   "q": "واستوطن بلد الخليل عليه أفضل الصلاة والسلام حتى توفي",
+   "en": "and he settled in the town of al-Khalil [Hebron], upon him the best of blessings and peace, until he passed away"
+  }
+ },
+ {
+  "no": 101,
+  "ids": [
+   422
+  ],
+  "name": "Ibn Wathiq",
+  "ar": "ابن وثيق",
+  "full": "Ibrahim ibn Muhammad ibn Wathiq al-Andalusi al-Ishbili",
+  "about": "Travelling teacher of Quran recitation, with whom al-Makin al-Asmar completed the seven readings.",
+  "born": {
+   "y": 567,
+   "q": "ولد سنة سبع وستين وخمسمائة بإشبيلية"
+  },
+  "died": {
+   "y": 654,
+   "q": "وتوفي بالإسكندرية في يوم الاثنين رابع ربيع الآخر سنة أربع وخمسين وستمائة"
+  },
+  "homes": [
+   {
+    "city": "seville",
+    "q": "ولد سنة سبع وستين وخمسمائة بإشبيلية",
+    "en": "he was born in the year 567 in Seville"
+   }
+  ],
+  "seen": [
+   {
+    "city": "region:sham",
+    "q": "وطاف البلاد وأقرأ بالشام والموصل ومصر",
+    "en": "and he travelled the lands and taught recitation in al-Sham, Mosul and Misr [Cairo]"
+   },
+   {
+    "city": "mosul",
+    "q": "وطاف البلاد وأقرأ بالشام والموصل ومصر",
+    "en": "and he travelled the lands and taught recitation in al-Sham, Mosul and Misr [Cairo]"
+   },
+   {
+    "city": "cairo",
+    "q": "وطاف البلاد وأقرأ بالشام والموصل ومصر",
+    "en": "and he travelled the lands and taught recitation in al-Sham, Mosul and Misr [Cairo]"
+   }
+  ],
+  "diedCity": {
+   "city": "alexandria",
+   "q": "وتوفي بالإسكندرية في يوم الاثنين رابع ربيع الآخر سنة أربع وخمسين وستمائة",
+   "en": "and he passed away in Alexandria on Monday, the 4th of Rabi' al-Akhir in the year 654"
+  },
+  "flag": "Misr beside al-Sham may mean Egypt at large; the only Egyptian town the entry names is Alexandria."
+ },
+ {
+  "no": 102,
+  "ids": [
+   997
+  ],
+  "name": "Niftawayh",
+  "ar": "نفطويه",
+  "full": "Ibrahim ibn Muhammad ibn 'Arafah al-Azdi al-Baghdadi",
+  "about": "Grammarian and author who heard the variant readings from Shu'ayb ibn Ayyub al-Sarifini.",
+  "died": {
+   "y": 323,
+   "q": "توفي في صفر سنة ثلاث وعشرين وثلاثمائة ببغداد"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو عبد الله البغدادي نفطويه النحوي",
+    "en": "Abu 'Abd Allah al-Baghdadi [of Baghdad], Niftawayh, the grammarian",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "baghdad",
+   "q": "توفي في صفر سنة ثلاث وعشرين وثلاثمائة ببغداد",
+   "en": "he passed away in Safar of the year 323 in Baghdad"
+  }
+ },
+ {
+  "no": 104,
+  "ids": [
+   699
+  ],
+  "name": "Ibn Marwan al-Shami",
+  "ar": "ابن مروان الشامي",
+  "full": "Ibrahim ibn Muhammad ibn Marwan al-Shami al-Misri",
+  "about": "Expert in the reading of Warsh, who read to Abu Bakr ibn Sayf in 298.",
+  "tree": {
+   "text": "ت بين 360-370",
+   "page": 249,
+   "y": 360,
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "region:sham",
+    "q": "أبو إسحاق الشامي الأصل المصري الدار",
+    "en": "Abu Ishaq, from al-Sham by origin, a resident of Misr [Fustat]",
+    "nisba": true
+   },
+   {
+    "city": "fustat",
+    "q": "أبو إسحاق الشامي الأصل المصري الدار",
+    "en": "Abu Ishaq, from al-Sham by origin, a resident of Misr [Fustat]"
+   }
+  ]
+ },
+ {
+  "no": 131,
+  "ids": [
+   1235
+  ],
+  "map": 6,
+  "about": "Recited the Quran to the Prophet ﷺ and taught it to Ibn 'Abbas and Abu Hurayrah.",
+  "tree": {
+   "text": "ت 30",
+   "page": 489,
+   "y": 30
+  },
+  "homes": [
+   {
+    "city": "madinah",
+    "q": "أبو المنذر الأنصاري المدني سيد القراء",
+    "en": "Abu al-Mundhir al-Ansari al-Madani [of Madinah], master of the reciters",
+    "nisba": true
+   }
+  ],
+  "flag": "The entry lists 19, 20, 23, 30, 32 and 33, and leans to a date near or after the passing of 'Uthman; the map has 19."
+ },
+ {
+  "no": 132,
+  "ids": [
+   187
+  ],
+  "map": 1169,
+  "about": "Read to Abu al-Walid al-'Attar and taught the Quran to Abu Hayyan al-Andalusi.",
+  "born": {
+   "y": 627,
+   "q": "ولد أواخر سنة سبع وعشرين وستمائة"
+  },
+  "died": {
+   "y": 708,
+   "q": "توفي ابن الزبير سنة ثمان وسبعمائة بغرناطة"
+  },
+  "homes": [
+   {
+    "city": "granada",
+    "q": "أبو جعفر الثقفي العاصمي الغرناطي",
+    "en": "Abu Ja'far al-Thaqafi al-'Asimi al-Gharnati [of Granada]",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "granada",
+   "q": "توفي ابن الزبير سنة ثمان وسبعمائة بغرناطة",
+   "en": "Ibn al-Zubayr passed away in the year 708 in Granada"
+  }
+ },
+ {
+  "no": 134,
+  "ids": [
+   447,
+   540
+  ],
+  "name": "Ibn al-Tahhan",
+  "ar": "ابن الطحان",
+  "full": "Ahmad ibn Ibrahim ibn Dawud al-Manbiji",
+  "about": "Teacher of Ibn al-Jazari, who read part of the Quran to him by several readings.",
+  "born": {
+   "y": 702,
+   "q": "ولد سنة اثنتين وسبعمائة"
+  },
+  "died": {
+   "y": 782,
+   "q": "توفي ليلة الثلاثاء سادس عشر صفر سنة اثنتين وثمانين وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "وولي مشيخة دار الحديث الأشرفية بعد ابن اللبان للإقراء",
+    "en": "and he was made shaykh of Dar al-Hadith al-Ashrafiyyah [in Damascus] after Ibn al-Labban, to teach recitation"
+   }
+  ],
+  "flag": "The entry does not name Damascus; it rests on Dar al-Hadith al-Ashrafiyyah being there."
+ },
+ {
+  "no": 140,
+  "ids": [
+   144,
+   386,
+   444
+  ],
+  "map": 11667,
+  "about": "Read the ten readings with his father and taught recitation in Damascus.",
+  "born": {
+   "y": 614,
+   "q": "ولد سنة أربع عشرة وستمائة بواسط"
+  },
+  "died": {
+   "y": 694,
+   "q": "توفي الفاروثي في ذي الحجة سنة أربع وتسعين وستمائة بعد رجوعه إلى واسط"
+  },
+  "homes": [
+   {
+    "city": "wasit",
+    "q": "ولد سنة أربع عشرة وستمائة بواسط",
+    "en": "he was born in the year 614 in Wasit"
+   },
+   {
+    "city": "damascus",
+    "q": "أحد الأعلام خطيب دمشق",
+    "en": "one of the eminent scholars, the khatib of Damascus"
+   }
+  ],
+  "diedCity": {
+   "city": "wasit",
+   "q": "توفي الفاروثي في ذي الحجة سنة أربع وتسعين وستمائة بعد رجوعه إلى واسط",
+   "en": "al-Faruthi passed away in Dhu al-Hijjah of the year 694, after his return to Wasit"
+  }
+ },
+ {
+  "no": 142,
+  "ids": [
+   346
+  ],
+  "name": "al-Mi'sarani",
+  "ar": "المعصراني",
+  "full": "Ahmad ibn Ibrahim ibn Mahmud al-Salihi al-Shirji",
+  "about": "Quran teacher who recited by the seven to al-Harrani; Ibn al-Jazari read al-Rawdah to him.",
+  "died": {
+   "y": 784,
+   "q": "بقي إلى سنة أربع وثمانين وسبعمائة",
+   "after": true
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "أحمد بن إبراهيم بن محمود بن أحمد الصالحي الشيرجي",
+    "en": "Ahmad ibn Ibrahim ibn Mahmud ibn Ahmad al-Salihi [of al-Salihiyyah, a quarter of Damascus] al-Shirji",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 144,
+  "ids": [
+   378
+  ],
+  "name": "Ibn Abi Shams",
+  "ar": "ابن أبي شمس",
+  "full": "Ahmad ibn Ibrahim ibn Musa al-Naysaburi",
+  "about": "Quran teacher who transmitted the variant readings from Abu Bakr ibn Mihran.",
+  "died": {
+   "y": 454,
+   "q": "توفي في شعبان سنة أربع وخمسين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "nishapur",
+    "q": "أبو سعيد المقري النيسابوري يعرف بابن أبي شمس",
+    "en": "Abu Sa'id, the Quran teacher, al-Naysaburi [of Nishapur], known as Ibn Abi Shams",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 156,
+  "ids": [
+   671
+  ],
+  "name": "Ibn Usamah al-Tujibi",
+  "ar": "ابن أسامة التجيبي",
+  "full": "Ahmad ibn Usamah ibn Ahmad al-Tujibi al-Misri",
+  "about": "Carried the transmission of Warsh, which he read to Isma'il al-Nahhas.",
+  "died": {
+   "y": 356,
+   "q": "توفي في شهر رجب سنة ست وخمسين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "fustat",
+    "q": "بن أبي السمح التجيبي المصري",
+    "en": "ibn Abi al-Samh al-Tujibi al-Misri [of Fustat]",
+    "nisba": true
+   }
+  ],
+  "flag": "Al-Dani has 342, at the age of 110; the entry finds 356 more correct."
+ },
+ {
+  "no": 160,
+  "ids": [
+   496
+  ],
+  "name": "al-Najm al-Maqdisi",
+  "ar": "النجم المقدسي",
+  "full": "Ahmad ibn Isma'il ibn Ahmad al-Maqdisi",
+  "about": "Transmitted Ibn al-Fahham's book on the reading of Ya'qub to Ibn al-Jazari.",
+  "died": {
+   "y": 773,
+   "q": "توفي سنة ثلاث وسبعين وسبعمائة في جمادى الآخرة"
+  },
+  "flag": "No city in the entry. His family is that of Abu 'Umar ibn Qudamah; a person should choose his city."
+ },
+ {
+  "no": 166,
+  "ids": [
+   246
+  ],
+  "name": "Ibn Babashadh",
+  "ar": "ابن بابشاذ",
+  "full": "Ahmad ibn Babashadh al-Jawhari",
+  "about": "Grammarian who transmitted al-Tadhkirah from its author, Ibn Ghalbun.",
+  "died": {
+   "y": 445,
+   "q": "توفي في مصر في حدود سنة خمس وأربعين بياض",
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "region:iraq",
+    "q": "أبو الفتح الجوهري النحوي إمام شهير عراقي الأصل",
+    "en": "Abu al-Fath al-Jawhari, the grammarian, a famous imam, from Iraq by origin",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "fustat",
+   "q": "توفي في مصر في حدود سنة خمس وأربعين",
+   "en": "he passed away in Misr [Fustat] around the year [4]45"
+  },
+  "flag": "The hundreds of his year are blank in the entry; 445 is worked out from his teacher and student."
+ },
+ {
+  "no": 183,
+  "ids": [
+   1102
+  ],
+  "map": 828,
+  "about": "Read to Idris ibn 'Abd al-Karim; Ahmad ibn Salih al-Baghdadi and al-Shadha'i read to him.",
+  "died": {
+   "y": 336,
+   "q": "توفي سنة ست وثلاثين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو الحسين البغدادي المعروف بابن المنادي",
+    "en": "Abu al-Husayn al-Baghdadi [of Baghdad], known as Ibn al-Munadi",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 190,
+  "ids": [
+   882
+  ],
+  "map": 1034,
+  "about": "Quran teacher who passed the readings on to his brother's son, Muhammad ibn 'Abd al-Malik.",
+  "tree": {
+   "text": "ت 488",
+   "page": 305,
+   "y": 488
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو الفضل البغدادي أستاذ مقرئ ثقة",
+    "en": "Abu al-Fadl al-Baghdadi [of Baghdad], a master, a reliable Quran teacher",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 196,
+  "ids": [
+   234,
+   271,
+   301,
+   515,
+   529
+  ],
+  "name": "Ibn al-Suwaydawi",
+  "ar": "ابن السويداوي",
+  "full": "Ahmad ibn al-Hasan ibn Muhammad al-Misri",
+  "about": "Heard the readings from Abu Hayyan; Ibn al-Jazari read al-Taysir to him.",
+  "died": {
+   "y": 804,
+   "q": "مات سنة أربع وثمانمائة بمنزله خالج باب النصر من القاهرة"
+  },
+  "homes": [
+   {
+    "city": "cairo",
+    "q": "مات سنة أربع وثمانمائة بمنزله خالج باب النصر من القاهرة",
+    "en": "he passed away in the year 804 at his house outside Bab al-Nasr in Cairo"
+   }
+  ],
+  "diedCity": {
+   "city": "cairo",
+   "q": "مات سنة أربع وثمانمائة بمنزله خالج باب النصر من القاهرة",
+   "en": "he passed away in the year 804 at his house outside Bab al-Nasr in Cairo"
+  },
+  "flag": "The text prints خالج for خارج (outside)."
+ },
+ {
+  "no": 199,
+  "ids": [
+   1075,
+   1087
+  ],
+  "name": "al-Batti",
+  "ar": "البطي",
+  "full": "Ahmad ibn al-Hasan al-Baghdadi",
+  "about": "Quran teacher, among the foremost companions of Muhammad ibn Yahya, the younger al-Kisa'i.",
+  "died": {
+   "y": 330,
+   "q": "توفي سنة ثلاثين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو الحسن البغدادي المعروف بالبطي مقري ضابط",
+    "en": "Abu al-Hasan al-Baghdadi [of Baghdad], known as al-Batti, a precise Quran teacher",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 204,
+  "ids": [
+   794,
+   1105
+  ],
+  "name": "Abu Bakr al-Maqdisi",
+  "ar": "أبو بكر المقدسي",
+  "full": "Ahmad ibn al-Husayn ibn Ahmad al-Maqdisi al-Qattan",
+  "about": "Quran teacher who read in Harran, Damascus and Makkah; Abu Bakr al-Mazrafi read to him.",
+  "died": {
+   "y": 468,
+   "q": "توفي سنة ثمان وستين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "jerusalem",
+    "q": "أبو بكر المقدسي القطان مقرئ حاذق حافل",
+    "en": "Abu Bakr al-Maqdisi [of Jerusalem] al-Qattan, a skilled and accomplished Quran teacher",
+    "nisba": true
+   }
+  ],
+  "seen": [
+   {
+    "city": "harran",
+    "q": "قرأ على أبي القاسم الزيدي بحران",
+    "en": "he read to Abu al-Qasim al-Zaydi in Harran"
+   },
+   {
+    "city": "damascus",
+    "q": "وأبي علي الأهوازي بدمشق",
+    "en": "and [to] Abu 'Ali al-Ahwazi in Damascus"
+   },
+   {
+    "city": "makkah",
+    "q": "وأبي عبد الله الكارزيني بمكة",
+    "en": "and [to] Abu 'Abd Allah al-Karizini in Makkah"
+   }
+  ]
+ },
+ {
+  "no": 205,
+  "ids": [
+   214
+  ],
+  "name": "Abu al-'Abbas al-Kafri",
+  "ar": "أبو العباس الكفري",
+  "full": "Ahmad ibn al-Husayn ibn Sulayman al-Kafri al-Hanafi",
+  "about": "Chief judge in Damascus and teacher of Ibn al-Jazari, who read the seven readings to him.",
+  "born": {
+   "y": 691,
+   "q": "ولد سنة أحدى وتسعين وستمائة"
+  },
+  "died": {
+   "y": 776,
+   "q": "تاسع عشر صفر سنة تسع وسبعين وسبعمائة بدمشق",
+   "note": "The digital text has 779. The printed edition of 2017 has 776, as the map does."
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "أبو العباس الكفري الحنفي شيخنا قاضي القضاة بدمشق",
+    "en": "Abu al-'Abbas al-Kafri al-Hanafi, our shaykh, chief judge in Damascus"
+   }
+  ],
+  "stays": [
+   {
+    "city": "damascus",
+    "from": 714,
+    "sure": false,
+    "q": "تصدر للإقراء بالمقدمية والزنجيلية سنة أربع عشرة ولم يزل يقرئ حتى توفي",
+    "en": "he took the seat of teaching recitation at al-Muqaddamiyyah and al-Zanjiliyyah in the year [7]14, and he did not cease teaching until he passed away",
+    "say": "Al-Kafri begins teaching recitation at al-Muqaddamiyyah and al-Zanjiliyyah.",
+    "note": "The entry does not place the two schools; he taught without a break until he passed away in Damascus."
+   }
+  ],
+  "diedCity": {
+   "city": "damascus",
+   "q": "توفي في ليلة الأحد تاسع عشر صفر سنة تسع وسبعين وسبعمائة بدمشق ودفن بالسفح",
+   "en": "he passed away on the night before Sunday, the 19th of Safar in the year 779, in Damascus, and was buried on the slope [of the mountain]"
+  },
+  "flag": "Our text has 779; the scan and the trees have 776."
+ },
+ {
+  "no": 208,
+  "ids": [
+   573,
+   987
+  ],
+  "map": 10176,
+  "about": "Author of al-Ghayah on the ten readings; he read to Ibn al-Akhram, Ibn Buyan and Bakkar.",
+  "died": {
+   "y": 381,
+   "q": "توفي في شوال سنة أحدى وثمانين وثلثمائة"
+  },
+  "homes": [
+   {
+    "city": "isfahan",
+    "q": "الأستاذ أبو بكر الأصبهاني ثم النيسابوري",
+    "en": "the master Abu Bakr al-Asbahani [of Isfahan], then al-Naysaburi [of Nishapur]",
+    "nisba": true
+   },
+   {
+    "city": "nishapur",
+    "q": "الأستاذ أبو بكر الأصبهاني ثم النيسابوري",
+    "en": "the master Abu Bakr al-Asbahani [of Isfahan], then al-Naysaburi [of Nishapur]",
+    "nisba": true
+   }
+  ],
+  "seen": [
+   {
+    "city": "damascus",
+    "q": "قرأ بدمشق على \"ك\" ابن الأخرم",
+    "en": "he read in Damascus to Ibn al-Akhram"
+   },
+   {
+    "city": "baghdad",
+    "q": "وببغداد على أبي الحسين أحمد بن بويان",
+    "en": "and in Baghdad to Abu al-Husayn Ahmad ibn Buyan"
+   }
+  ]
+ },
+ {
+  "no": 229,
+  "ids": [
+   360,
+   448
+  ],
+  "name": "Ahmad ibn Rajab",
+  "ar": "أحمد بن رجب",
+  "full": "Ahmad ibn Rajab ibn al-Husayn al-Salami al-Baghdadi",
+  "about": "Teacher of Ibn al-Jazari who read the seven readings to Ibn Mu'min al-Wasiti.",
+  "died": {
+   "y": 775,
+   "q": "توفي ليلة الأربعاء ثاني ربيع الآخر سنة خمس وسبعين وسبعمائة بدمشق"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "الشيخ أبو العباس البغدادي نزيل دمشق شيخنا الصالح",
+    "en": "the shaykh Abu al-'Abbas al-Baghdadi [of Baghdad], who settled in Damascus, our righteous shaykh",
+    "nisba": true
+   },
+   {
+    "city": "damascus",
+    "q": "الشيخ أبو العباس البغدادي نزيل دمشق شيخنا الصالح",
+    "en": "the shaykh Abu al-'Abbas al-Baghdadi [of Baghdad], who settled in Damascus, our righteous shaykh"
+   }
+  ],
+  "diedCity": {
+   "city": "damascus",
+   "q": "توفي ليلة الأربعاء ثاني ربيع الآخر سنة خمس وسبعين وسبعمائة بدمشق",
+   "en": "he passed away on the night before Wednesday, the 2nd of Rabi' al-Akhir in the year 775, in Damascus"
+  }
+ },
+ {
+  "no": 230,
+  "ids": [
+   1145
+  ],
+  "name": "Ibn Ridwan al-Saydalani",
+  "ar": "ابن رضوان الصيدلاني",
+  "full": "Ahmad ibn Ridwan ibn Muhammad al-Saydalani al-Baghdadi",
+  "about": "Author of al-Wadih on the ten readings, who read to Ibn al-'Allaf and al-Nahrawani.",
+  "died": {
+   "y": 423,
+   "q": "توفي سنة ثلاث وعشرين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "الأستاذ أبو الحسين الصيدلاني البغدادي حاذق متقن",
+    "en": "the master Abu al-Husayn al-Saydalani al-Baghdadi [of Baghdad], skilled and exact",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 243,
+  "ids": [
+   606
+  ],
+  "name": "Ibn Nafis",
+  "ar": "ابن نفيس",
+  "full": "Ahmad ibn Sa'id ibn Ahmad al-Tarabulusi al-Misri",
+  "about": "Quran teacher in Misr with the highest chains of his time, who read to Ibn Ghalbun.",
+  "died": {
+   "y": 453,
+   "q": "توفي في رجب سنة ثلاث وخمسين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "fustat",
+    "q": "أبو العباس الطرابلسي الأصل ثم المصري",
+    "en": "Abu al-'Abbas, from Tarabulus by origin, then of Misr [Fustat]",
+    "nisba": true
+   }
+  ],
+  "flag": "Which Tripoli he came from is not stated; a person should decide. The entry also gives 445 for his passing."
+ },
+ {
+  "no": 246,
+  "ids": [
+   989
+  ],
+  "name": "al-Muthallathi",
+  "ar": "المثلثي",
+  "full": "Ahmad ibn Sa'id ibn 'Uthman al-Darir",
+  "about": "Shaykh of Wasit, widely travelled, who read to Shu'ayb al-Sarifini and Abu 'Awn.",
+  "died": {
+   "y": 323,
+   "q": "توفي سنة ثلاث وعشرين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "wasit",
+    "q": "المعروف بالمثلثي شيخ واسط جليل ضابط",
+    "en": "known as al-Muthallathi, the shaykh of Wasit, eminent and precise"
+   }
+  ]
+ },
+ {
+  "no": 252,
+  "ids": [
+   361
+  ],
+  "name": "Ibn Marwan al-Ba'labakki",
+  "ar": "ابن مروان البعلبكي",
+  "full": "Ahmad ibn Sulayman ibn Marwan al-Ba'labakki al-Dimashqi",
+  "about": "Read three transmissions to al-Sakhawi and presented al-Shatibiyyah to him.",
+  "died": {
+   "y": 712,
+   "q": "توفي في ربيع الآخر سنة اثنتي عشرة وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "balabakk",
+    "q": "أحمد بن سليمان بن مروان البعلبكي ثم الدمشقي المعدل",
+    "en": "Ahmad ibn Sulayman ibn Marwan al-Ba'labakki [of Ba'labakk], then al-Dimashqi [of Damascus], the certified witness",
+    "nisba": true
+   },
+   {
+    "city": "damascus",
+    "q": "أحمد بن سليمان بن مروان البعلبكي ثم الدمشقي المعدل",
+    "en": "Ahmad ibn Sulayman ibn Marwan al-Ba'labakki [of Ba'labakk], then al-Dimashqi [of Damascus], the certified witness",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 257,
+  "ids": [
+   977
+  ],
+  "name": "al-Ushnani",
+  "ar": "الأشناني",
+  "full": "Ahmad ibn Sahl ibn al-Fayruzan al-Ushnani",
+  "about": "Carried the transmission of Hafs, which he read to 'Ubayd ibn al-Sabbah.",
+  "died": {
+   "y": 307,
+   "q": "سنة سبع وثلاثمائة ببغداد"
+  },
+  "diedCity": {
+   "city": "baghdad",
+   "q": "والصحيح أنه لأربع عشرة خلت من المحرم سنة سبع وثلاثمائة ببغداد",
+   "en": "and what is correct is that it was when fourteen [nights] of al-Muharram had passed in the year 307, in Baghdad"
+  }
+ },
+ {
+  "no": 266,
+  "ids": [
+   751
+  ],
+  "name": "Ahmad ibn Salih al-Baghdadi",
+  "ar": "أحمد بن صالح البغدادي",
+  "full": "Ahmad ibn Salih ibn 'Umar al-Baghdadi",
+  "about": "Quran teacher in Ramlah who read to Ibn Mujahid, Ibn Shanabudh and al-Hasan ibn al-Hubab.",
+  "died": {
+   "y": 350,
+   "q": "توفي بعد الخمسين وثلاثمائة بالرملة",
+   "after": true
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو بكر البغدادي نزيل الرملة مقرئ ثقة ضابط",
+    "en": "Abu Bakr al-Baghdadi [of Baghdad], who settled in Ramlah, a reliable and precise Quran teacher",
+    "nisba": true
+   },
+   {
+    "city": "ramlah",
+    "q": "أبو بكر البغدادي نزيل الرملة مقرئ ثقة ضابط",
+    "en": "Abu Bakr al-Baghdadi [of Baghdad], who settled in Ramlah, a reliable and precise Quran teacher"
+   }
+  ],
+  "diedCity": {
+   "city": "ramlah",
+   "q": "توفي بعد الخمسين وثلاثمائة بالرملة قاله الذهبي",
+   "en": "he passed away after 350 in Ramlah; al-Dhahabi said so"
+  }
+ },
+ {
+  "no": 274,
+  "ids": [
+   344,
+   466
+  ],
+  "name": "Ibn al-Shihnah al-Hajjar",
+  "ar": "ابن الشحنة الحجار",
+  "full": "Ahmad ibn Abi Talib al-Salihi al-Hajjar",
+  "about": "Leading transmitter of his time, who transmitted al-Mustanir and held the readings from al-Hamdani by licence.",
+  "died": {
+   "y": 730,
+   "q": "وحدث حتى توفي في صفر سنة ثلاثين وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "بن بيان الصالحي الحجار المعروف بابن الشحنة",
+    "en": "ibn Bayan al-Salihi [of al-Salihiyyah, a quarter of Damascus] al-Hajjar, known as Ibn al-Shihnah",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 286,
+  "ids": [
+   196
+  ],
+  "name": "al-Qasabi",
+  "ar": "القصبي",
+  "full": "Ahmad ibn 'Abd al-Rahman al-Thaqafi al-Burji al-Andalusi",
+  "about": "Read to Musa ibn Sulayman, the companion of Makki; al-Yasa' ibn Hazm read to him.",
+  "died": {
+   "y": 540,
+   "q": "توفي في حدود سنة أربعين وخمسائة",
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "region:andalus",
+    "q": "أبو العباس الثقفي البرجي الأندلسي عرف بالقصبي",
+    "en": "Abu al-'Abbas al-Thaqafi al-Burji al-Andalusi [of al-Andalus], known as al-Qasabi",
+    "nisba": true
+   }
+  ],
+  "flag": "Al-Burji may point to a town, which the entry does not explain. Entry 2548 has Fath reading to him in Almeria."
+ },
+ {
+  "no": 288,
+  "ids": [
+   1021,
+   1070
+  ],
+  "name": "al-Wali",
+  "ar": "الولي",
+  "full": "Ahmad ibn 'Abd al-Rahman al-'Ijli al-Marwazi al-Baghdadi",
+  "about": "Quran teacher who read to his father, Ibn Mujahid and al-Ushnani; al-Hammami read to him.",
+  "died": {
+   "y": 355,
+   "q": "سنة خمس وخمسين وثلاثمائة ببغداد"
+  },
+  "homes": [
+   {
+    "city": "marw",
+    "q": "أبو بكر العجلي المروزي ثم البغدادي الدقاق المعروف بالولي",
+    "en": "Abu Bakr al-'Ijli al-Marwazi [of Marw], then al-Baghdadi [of Baghdad], al-Daqqaq, known as al-Wali",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "أبو بكر العجلي المروزي ثم البغدادي الدقاق المعروف بالولي",
+    "en": "Abu Bakr al-'Ijli al-Marwazi [of Marw], then al-Baghdadi [of Baghdad], al-Daqqaq, known as al-Wali",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "baghdad",
+   "q": "توفي يوم السبت لثمان بقين من رجب سنة خمس وخمسين وثلاثمائة ببغداد",
+   "en": "he passed away on Saturday, with eight [nights] left of Rajab in the year 355, in Baghdad"
+  }
+ },
+ {
+  "no": 300,
+  "ids": [
+   836
+  ],
+  "name": "Ibn Budhan",
+  "ar": "ابن بدهن",
+  "full": "Ahmad ibn 'Abd al-'Aziz al-Khwarazmi al-Baghdadi",
+  "about": "The most skilled student of Ibn Mujahid, known for his beautiful voice and delivery.",
+  "died": {
+   "y": 359,
+   "q": "توفي ببيت المقدس سنة تسع وخمسين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "khwarazm",
+    "q": "أبو الفتح الخوارزمي الأصل ثم البغدادي الإمام نزيل مصر",
+    "en": "Abu al-Fath, from Khwarazm by origin, then of Baghdad, the imam, who settled in Misr [Fustat]",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "أبو الفتح الخوارزمي الأصل ثم البغدادي الإمام نزيل مصر",
+    "en": "Abu al-Fath, from Khwarazm by origin, then of Baghdad, the imam, who settled in Misr [Fustat]",
+    "nisba": true
+   },
+   {
+    "city": "fustat",
+    "q": "أبو الفتح الخوارزمي الأصل ثم البغدادي الإمام نزيل مصر",
+    "en": "Abu al-Fath, from Khwarazm by origin, then of Baghdad, the imam, who settled in Misr [Fustat]"
+   }
+  ],
+  "diedCity": {
+   "city": "jerusalem",
+   "q": "توفي ببيت المقدس سنة تسع وخمسين وثلاثمائة",
+   "en": "he passed away in Bayt al-Maqdis [Jerusalem] in the year 359"
+  }
+ },
+ {
+  "no": 303,
+  "ids": [
+   205,
+   267
+  ],
+  "name": "Ibn al-Murahhil",
+  "ar": "ابن المرحل",
+  "full": "Ahmad ibn 'Abd al-'Aziz al-Harrani al-Qahiri",
+  "about": "Held a licence from Ibn al-Sawwaf and wrote licences to Ibn al-Jazari from Aleppo.",
+  "born": {
+   "y": 690,
+   "q": "ولد بعد التسعين وستمائة",
+   "after": true
+  },
+  "died": {
+   "y": 788,
+   "q": "سنة ثمان وثمانين وسبعمائة بحلب"
+  },
+  "homes": [
+   {
+    "city": "harran",
+    "q": "الحراني الأصل القاهري المولد والمنشأ نزيل حلب",
+    "en": "from Harran by origin, born and raised in Cairo, who settled in Aleppo",
+    "nisba": true
+   },
+   {
+    "city": "cairo",
+    "q": "الحراني الأصل القاهري المولد والمنشأ نزيل حلب",
+    "en": "from Harran by origin, born and raised in Cairo, who settled in Aleppo"
+   },
+   {
+    "city": "aleppo",
+    "q": "الحراني الأصل القاهري المولد والمنشأ نزيل حلب",
+    "en": "from Harran by origin, born and raised in Cairo, who settled in Aleppo"
+   }
+  ],
+  "diedCity": {
+   "city": "aleppo",
+   "q": "مات في الثامن من ربيع الآخر سنة ثمان وثمانين وسبعمائة بحلب",
+   "en": "he passed away on the 8th of Rabi' al-Akhir in the year 788 in Aleppo"
+  }
+ },
+ {
+  "no": 304,
+  "ids": [
+   876
+  ],
+  "name": "Ibn al-Utrush",
+  "ar": "ابن الأطروش",
+  "full": "Ahmad ibn 'Abd al-'Aziz al-Baghdadi",
+  "about": "Quran teacher to whom Hibat Allah ibn al-Tabar read the reading of Abu 'Amr in 456.",
+  "tree": {
+   "text": "ت بعد 456",
+   "page": 303,
+   "y": 456,
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو العباس بن الأطروش البغدادي مقرئ",
+    "en": "Abu al-'Abbas ibn al-Utrush al-Baghdadi [of Baghdad], a Quran teacher",
+    "nisba": true
+   }
+  ],
+  "flag": "May be the same man as entry 1578, which has the same teacher and student."
+ },
+ {
+  "no": 315,
+  "ids": [
+   216
+  ],
+  "name": "Ibn al-Hutay'ah",
+  "ar": "ابن الحطية",
+  "full": "Ahmad ibn 'Abd Allah al-Lakhmi al-Fasi al-Misri",
+  "about": "Read to Ibn al-Fahham and Ibn Ballimah; Shuja' al-Mudliji read to him.",
+  "died": {
+   "y": 560,
+   "q": "توفي سنة ستين وخمسمائة في المحرم"
+  },
+  "homes": [
+   {
+    "city": "fez",
+    "q": "أبو العباس اللخمي الفاسي ثم المصري إمام صالح",
+    "en": "Abu al-'Abbas al-Lakhmi al-Fasi [of Fez], then al-Misri [of Fustat], a righteous imam",
+    "nisba": true
+   },
+   {
+    "city": "fustat",
+    "q": "أبو العباس اللخمي الفاسي ثم المصري إمام صالح",
+    "en": "Abu al-'Abbas al-Lakhmi al-Fasi [of Fez], then al-Misri [of Fustat], a righteous imam",
+    "nisba": true
+   }
+  ],
+  "stays": [
+   {
+    "city": "fustat",
+    "from": 533,
+    "sure": false,
+    "q": "عين لقضاء مصر سنة ثلاث وثلاثين وخمسمائة",
+    "en": "he was named for the judgeship of Misr in the year 533",
+    "say": "Ibn al-Hutay'ah is named judge of Misr, and does not take the post.",
+    "note": "The entry dates his being named judge of Misr; that he was living there then is understood from it."
+   }
+  ]
+ },
+ {
+  "no": 321,
+  "ids": [
+   830
+  ],
+  "name": "al-Susanjirdi",
+  "ar": "السوسنجردي",
+  "full": "Ahmad ibn 'Abd Allah al-Susanjirdi al-Baghdadi",
+  "about": "Quran teacher who read to Zayd ibn Abi Bilal, Ibn Abi Hashim and Bakkar.",
+  "born": {
+   "y": 325,
+   "q": "ولد في جمادى الآخرة سنة خمس وعشرين وثلاثمائة"
+  },
+  "died": {
+   "y": 402,
+   "q": "توفي يوم الأربعاء لثلاث خلون من رجب سنة اثنتين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "susanjird",
+    "q": "أبو الحسن السوسنجردي ثم البغدادي ضابط ثقة مشهور",
+    "en": "Abu al-Hasan al-Susanjirdi [of Susanjird], then al-Baghdadi [of Baghdad], precise, reliable and well known",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "أبو الحسن السوسنجردي ثم البغدادي ضابط ثقة مشهور",
+    "en": "Abu al-Hasan al-Susanjirdi [of Susanjird], then al-Baghdadi [of Baghdad], precise, reliable and well known",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 333,
+  "ids": [
+   679
+  ],
+  "name": "Ibn Hilal",
+  "ar": "ابن هلال",
+  "full": "Ahmad ibn 'Abd Allah al-Azdi al-Misri",
+  "about": "Great master in the chains of Warsh, who read to Isma'il al-Nahhas.",
+  "died": {
+   "y": 310,
+   "q": "توفي سنة عشر وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "fustat",
+    "q": "أبو جعفر الأزدي المصري أستاذ كبير محقق ضابط",
+    "en": "Abu Ja'far al-Azdi al-Misri [of Fustat], a great master, exacting and precise",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 356,
+  "ids": [
+   1032,
+   1048
+  ],
+  "name": "Ibn Hamdan al-Baghdadi",
+  "ar": "ابن حمدان البغدادي",
+  "full": "Ahmad ibn 'Ubayd Allah ibn Hamdan al-Baghdadi",
+  "about": "Learned the whole Quran from Idris ibn 'Abd al-Karim; 'Abd al-Baqi ibn al-Hasan read to him.",
+  "died": {
+   "y": 340,
+   "q": "مات في حدود الأربعين وثلاثمائة",
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو علي البغدادي مقرئ ضابط",
+    "en": "Abu 'Ali al-Baghdadi [of Baghdad], a precise Quran teacher",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 358,
+  "ids": [
+   845
+  ],
+  "name": "Abu Ghalib al-Mu'ayir",
+  "ar": "أبو غالب المعاير",
+  "full": "Ahmad ibn 'Ubayd Allah al-Baghdadi al-Nahri",
+  "about": "Quran teacher who read to Ibn Makki al-Sawwaq; Abu al-'Ala' al-Hamadhani read to him.",
+  "tree": {
+   "text": "428-508",
+   "page": 297,
+   "y": 508,
+   "b": 428
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو غالب البغدادي النهري المعاير شيخ مقرئ متصدر",
+    "en": "Abu Ghalib al-Baghdadi [of Baghdad] al-Nahri al-Mu'ayir, a shaykh and Quran teacher who held a teaching seat",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 362,
+  "ids": [
+   548
+  ],
+  "name": "Ibn Buyan",
+  "ar": "ابن بويان",
+  "full": "Ahmad ibn 'Uthman ibn Muhammad al-Baghdadi al-Harbi",
+  "about": "Read to Idris ibn 'Abd al-Karim and Ibn al-Ash'ath; Ibn Mihran and al-Shadha'i read to him.",
+  "born": {
+   "y": 260,
+   "q": "ولد سنة ستين ومائتين"
+  },
+  "died": {
+   "y": 344,
+   "q": "مات سنة أربع وأربعين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو الحسين الخراساني البغدادي الحربي القطان",
+    "en": "Abu al-Husayn al-Khurasani al-Baghdadi [of Baghdad] al-Harbi al-Qattan",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 376,
+  "ids": [
+   180,
+   402
+  ],
+  "name": "Ibn al-Badhish",
+  "ar": "ابن الباذش",
+  "full": "Ahmad ibn 'Ali ibn Ahmad al-Ansari al-Gharnati",
+  "about": "Author of al-Iqna' on the seven readings and khatib of Granada.",
+  "born": {
+   "y": 491,
+   "q": "ولد سنة إحدى وتسعين وأربعمائة"
+  },
+  "died": {
+   "y": 540,
+   "q": "توفي في جمادى الآخرة سنة أربعين وخمسمائة وقيل سنة ثنتين وأربعين"
+  },
+  "homes": [
+   {
+    "city": "granada",
+    "q": "أبو جعفر بن الباذش الأنصاري الغرناطي خطيبها",
+    "en": "Abu Ja'far ibn al-Badhish al-Ansari al-Gharnati [of Granada], its khatib"
+   }
+  ],
+  "flag": "The entry gives 540 and also 542 for his passing."
+ },
+ {
+  "no": 381,
+  "ids": [
+   312
+  ],
+  "map": 10794,
+  "about": "Quran teacher who read to Ibn Faris al-Khayyat and taught Sibt al-Khayyat.",
+  "born": {
+   "y": 420,
+   "q": "ومولده سنة عشرين وأربعمائة"
+  },
+  "died": {
+   "y": 507,
+   "q": "توفي سنة سبع وخمسمائة في جمادى الآخرة"
+  }
+ },
+ {
+  "no": 388,
+  "ids": [
+   634
+  ],
+  "name": "Abu al-Khattab al-Sufi",
+  "ar": "أبو الخطاب الصوفي",
+  "full": "Ahmad ibn 'Ali ibn 'Abd Allah al-Baghdadi",
+  "about": "Author of a poem on the count of the verses, who read to Abu al-Hasan al-Hammami.",
+  "born": {
+   "y": 392,
+   "q": "ولد سنة اثنتين وتسعين وثلاثمائة"
+  },
+  "died": {
+   "y": 476,
+   "q": "توفي في سنة ست وسبعين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو الخطاب الصوفي البغدادي شيخ مشهور",
+    "en": "Abu al-Khattab al-Sufi al-Baghdadi [of Baghdad], a well-known shaykh",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 390,
+  "ids": [
+   583
+  ],
+  "name": "Ibn Siwar",
+  "ar": "ابن سوار",
+  "full": "Ahmad ibn 'Ali ibn 'Ubayd Allah al-Baghdadi",
+  "about": "Author of al-Mustanir on the ten readings; Sibt al-Khayyat and al-Shahrazuri read to him.",
+  "died": {
+   "y": 496,
+   "q": "توفي سنة ست وتسعين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "الأستاذ أبو طاهر البغدادي الحنفي مؤلف المستنير في العشر",
+    "en": "the master Abu Tahir al-Baghdadi [of Baghdad] al-Hanafi, author of al-Mustanir on the ten [readings]",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 393,
+  "ids": [
+   203,
+   435
+  ],
+  "name": "Ibn al-Tabba'",
+  "ar": "ابن الطباع",
+  "full": "Ahmad ibn 'Ali ibn Muhammad al-Ru'ayni al-Gharnati",
+  "about": "Read the seven readings to Ibn al-Kawwab and taught Abu Hayyan al-Andalusi.",
+  "born": {
+   "y": 607,
+   "q": "وكان مولده سن سبع وستمائة"
+  },
+  "died": {
+   "y": 680,
+   "q": "توفي سنة ثمانين وستمائة"
+  },
+  "homes": [
+   {
+    "city": "granada",
+    "q": "أبو جعفر بن الطباع الرعيني الغرناطي إمام حاذق",
+    "en": "Abu Ja'far ibn al-Tabba' al-Ru'ayni al-Gharnati [of Granada], a skilled imam",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 398,
+  "ids": [
+   407
+  ],
+  "name": "Ibn al-Fahham al-Malaqi",
+  "ar": "ابن الفحام المالقي",
+  "full": "Ahmad ibn 'Ali ibn Muhammad al-Ansari al-Malaqi",
+  "about": "Read in Valencia to Ahmad al-Lurqi; Muhammad ibn Yahya al-Malaqi heard al-Taysir from him.",
+  "born": {
+   "y": 562,
+   "q": "ولد سنة اثنتين وستين وخمسمائة"
+  },
+  "died": {
+   "y": 645,
+   "q": "توفي في جمادى الآخرة سنة خمس وأربعين وستمائة"
+  },
+  "homes": [
+   {
+    "city": "malaga",
+    "q": "أبو جعفر وأبو العباس الأنصاري المالقي يعرف بابن الفحام",
+    "en": "Abu Ja'far and Abu al-'Abbas, al-Ansari al-Malaqi [of Malaga], known as Ibn al-Fahham",
+    "nisba": true
+   }
+  ],
+  "seen": [
+   {
+    "city": "valencia",
+    "q": "قرأ ببلنسية على أحمد بن محمد اللورقي وأحمد بن الحسن الكلاعي",
+    "en": "he read in Valencia to Ahmad ibn Muhammad al-Lurqi and Ahmad ibn al-Hasan al-Kala'i"
+   }
+  ]
+ },
+ {
+  "no": 400,
+  "ids": [
+   765
+  ],
+  "name": "al-'Aji",
+  "ar": "العاجي",
+  "full": "Ahmad ibn 'Ali al-Hashimi al-Habbari al-Basri al-Baghdadi",
+  "about": "Widely travelled reciter who read to al-Hammami; al-Shahrazuri read to him up to Surat al-Fath.",
+  "died": {
+   "y": 490,
+   "q": "توفي بعد سنة تسعين وأربعمائة",
+   "after": true
+  },
+  "homes": [
+   {
+    "city": "basrah",
+    "q": "أبو نصر الهاشمي الهباري البصري ثم البغدادي رحال جوال",
+    "en": "Abu Nasr al-Hashimi al-Habbari al-Basri [of Basrah], then al-Baghdadi [of Baghdad], a great traveller who roamed [the lands]",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "أبو نصر الهاشمي الهباري البصري ثم البغدادي رحال جوال",
+    "en": "Abu Nasr al-Hashimi al-Habbari al-Basri [of Basrah], then al-Baghdadi [of Baghdad], a great traveller who roamed [the lands]",
+    "nisba": true,
+    "from": 410
+   }
+  ],
+  "stays": [
+   {
+    "city": "baghdad",
+    "from": 410,
+    "sure": true,
+    "q": "قد بغداد سنة عشر وأربعمائة وقرأ على أبي الحسن الحمامي",
+    "en": "he came to Baghdad in the year 410 and read to Abu al-Hasan al-Hammami",
+    "say": "Al-'Aji comes to Baghdad and reads to al-Hammami."
+   }
+  ],
+  "seen": [
+   {
+    "city": "harran",
+    "q": "وبحران على الشريف أبي القاسم الزيدي",
+    "en": "and in Harran to the sharif Abu al-Qasim al-Zaydi"
+   },
+   {
+    "city": "damascus",
+    "q": "وبدمشق على أبي علي الحسن بن إبراهيم الأهوازي",
+    "en": "and in Damascus to Abu 'Ali al-Hasan ibn Ibrahim al-Ahwazi"
+   }
+  ],
+  "flag": "The text prints قد for قدم (he came)."
+ },
+ {
+  "no": 403,
+  "ids": [
+   603
+  ],
+  "name": "Taj al-A'immah",
+  "ar": "تاج الأئمة",
+  "full": "Ahmad ibn 'Ali ibn Hashim al-Misri",
+  "about": "Quran teacher who read to 'Umar ibn 'Irak and Ibn Ghalbun; al-Hudhali read to him.",
+  "died": {
+   "y": 445,
+   "q": "توفي سنة خمس وأربعين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "fustat",
+    "q": "تاج الأئمة أبو العباس المصري شيخ حافظ أستاذ",
+    "en": "Taj al-A'immah Abu al-'Abbas al-Misri [of Fustat], a shaykh, a hafiz, a master",
+    "nisba": true
+   }
+  ],
+  "stays": [
+   {
+    "city": "region:andalus",
+    "from": 420,
+    "sure": true,
+    "q": "ثم دخل بلاد الأندلس سنة عشرين وأربعمائة فأخذ عنه أبو عمر الطلمنكي",
+    "en": "then he entered the lands of al-Andalus in the year 420, and Abu 'Umar al-Talamanki took from him",
+    "say": "Taj al-A'immah enters al-Andalus, where Abu 'Umar al-Talamanki takes from him."
+   }
+  ],
+  "seen": [
+   {
+    "city": "baghdad",
+    "q": "ودخل بغداد فقرأ على أبي الحسن بن الحمامي",
+    "en": "and he entered Baghdad and read to Abu al-Hasan ibn al-Hammami"
+   }
+  ]
+ },
+ {
+  "no": 404,
+  "ids": [
+   212,
+   285
+  ],
+  "name": "Abu Ja'far al-Hassar",
+  "ar": "أبو جعفر الحصار",
+  "full": "Ahmad ibn 'Ali ibn Yahya al-Hassar al-Dani",
+  "about": "Quran teacher in Valencia who read to Ibn Hudhayl; al-Lurqi and Ibn al-Abbar read to him.",
+  "born": {
+   "y": 530,
+   "q": "ولد في حدود سنة ثلاثين وخمسمائة",
+   "about": true
+  },
+  "died": {
+   "y": 609,
+   "q": "توفي في ثالث صفر سنة تسع وستمائة"
+  },
+  "homes": [
+   {
+    "city": "denia",
+    "q": "الإمام أبو جعفر الحصار الداني المقرئ نزيل بلنسية",
+    "en": "the imam Abu Ja'far al-Hassar al-Dani [of Denia], the Quran teacher, who settled in Valencia",
+    "nisba": true
+   },
+   {
+    "city": "valencia",
+    "q": "الإمام أبو جعفر الحصار الداني المقرئ نزيل بلنسية",
+    "en": "the imam Abu Ja'far al-Hassar al-Dani [of Denia], the Quran teacher, who settled in Valencia"
+   }
+  ]
+ },
+ {
+  "no": 412,
+  "ids": [
+   990
+  ],
+  "name": "Ibn al-Misri al-Wasiti",
+  "ar": "ابن المصري الواسطي",
+  "full": "Ahmad ibn 'Ali al-Wasiti",
+  "about": "Quran teacher in Wasit who read to al-Muthallathi; the judge Abu al-'Ala' read to him.",
+  "tree": {
+   "text": "ت بعد 367",
+   "page": 359,
+   "y": 367,
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "wasit",
+    "q": "أبو علي الواسطي يعرف بابن المصري مقرئ",
+    "en": "Abu 'Ali al-Wasiti [of Wasit], known as Ibn al-Misri, a Quran teacher",
+    "nisba": true
+   }
+  ],
+  "stays": [
+   {
+    "city": "wasit",
+    "from": 367,
+    "sure": true,
+    "q": "القاضي أبو العلاء محمد بن علي بن يعقوب الواسطي بواسط سنة سبع وستين وثلاثمائة",
+    "en": "the judge Abu al-'Ala' Muhammad ibn 'Ali ibn Ya'qub al-Wasiti [read to him] in Wasit in the year 367",
+    "say": "The judge Abu al-'Ala' reads to Ibn al-Misri in Wasit."
+   }
+  ],
+  "flag": "The entry prints ابن المصري; the trees and entry 3241 have البصري."
+ },
+ {
+  "no": 417,
+  "ids": [
+   519
+  ],
+  "name": "al-Mahdawi",
+  "ar": "المهدوي",
+  "full": "Ahmad ibn 'Ammar ibn Abi al-'Abbas al-Mahdawi",
+  "about": "Author of al-Hidayah on the seven readings and of a well-known commentary on the Quran.",
+  "died": {
+   "y": 430,
+   "q": "توفي بعد الثلاثين وأربعمائة",
+   "after": true
+  },
+  "homes": [
+   {
+    "city": "mahdiyyah",
+    "q": "الإمام أبو العباس المهدوي نسبه إلى المهدية بالمغرب أستاذ مشهور",
+    "en": "the imam Abu al-'Abbas al-Mahdawi, named after al-Mahdiyyah in the Maghrib, a well-known master",
+    "nisba": true
+   }
+  ],
+  "seen": [
+   {
+    "city": "makkah",
+    "q": "وأبي الحسن أحمد بن محمد القنطري بمكة",
+    "en": "and [to] Abu al-Hasan Ahmad ibn Muhammad al-Qantari in Makkah"
+   }
+  ]
+ },
+ {
+  "no": 432,
+  "ids": [
+   170,
+   392,
+   611,
+   796
+  ],
+  "name": "Ibn Ghazal al-Wasiti",
+  "ar": "ابن غزال الواسطي",
+  "full": "Ahmad ibn Ghazal ibn Muzaffar al-Wasiti",
+  "about": "Skilled shaykh who read to al-Sharif al-Da'i; Ibn 'Abd al-Mu'min al-Wasiti read to him.",
+  "born": {
+   "y": 627,
+   "q": "ولد سنة سبع وعشرين وستمائة"
+  },
+  "died": {
+   "y": 707,
+   "q": "توفي بواسط صبيحة الأحد خامس شهر رجب سنة سبع وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "wasit",
+    "q": "الشيخ أبو العباس الواسطي أخو محمد بن غزال شيخ ماهر",
+    "en": "the shaykh Abu al-'Abbas al-Wasiti [of Wasit], brother of Muhammad ibn Ghazal, a skilled shaykh",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "wasit",
+   "q": "توفي بواسط صبيحة الأحد خامس شهر رجب سنة سبع وسبعمائة",
+   "en": "he passed away in Wasit on the morning of Sunday, the 5th of the month of Rajab in the year 707"
+  }
+ },
+ {
+  "no": 433,
+  "ids": [
+   1009
+  ],
+  "name": "Abu al-'Abbas al-Mawsili",
+  "ar": "أبو العباس الموصلي",
+  "full": "Ahmad ibn al-Fath ibn 'Abd al-Jabbar al-Mawsili",
+  "about": "Quran teacher of sound recitation, who read in Harran and Baghdad; Muhammad al-Muhawwali read to him.",
+  "died": {
+   "y": 484,
+   "q": "توفي في سنة أربع وثمانين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "mosul",
+    "q": "أبو العباس الموصلي نزيل نهر الملك",
+    "en": "Abu al-'Abbas al-Mawsili [of Mosul], who settled at Nahr al-Malik",
+    "nisba": true
+   },
+   {
+    "city": "nahr-al-malik",
+    "q": "أبو العباس الموصلي نزيل نهر الملك",
+    "en": "Abu al-'Abbas al-Mawsili [of Mosul], who settled at Nahr al-Malik"
+   }
+  ],
+  "seen": [
+   {
+    "city": "harran",
+    "q": "قرأ بحران على الشريف الزيدي",
+    "en": "he read in Harran to the sharif al-Zaydi"
+   },
+   {
+    "city": "baghdad",
+    "q": "وببغداد على نذير بن علي البازي",
+    "en": "and in Baghdad to Nadhir ibn 'Ali al-Bazi"
+   }
+  ]
+ },
+ {
+  "no": 437,
+  "ids": [
+   810,
+   872
+  ],
+  "name": "Ibn Farah",
+  "ar": "ابن فرح",
+  "full": "Ahmad ibn Farah ibn Jibril al-Baghdadi",
+  "about": "Quran commentator who read to al-Duri by all the readings he had, and to al-Bazzi.",
+  "died": {
+   "y": 303,
+   "q": "وقيل سنة إحدى وثلاثمائة",
+   "note": "The digital text has 301. The printed edition of 2017 has 303, as the map does."
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو جعفر الضرير البغدادي المفسر وفرح بالحاء المهملة",
+    "en": "Abu Ja'far al-Darir al-Baghdadi [of Baghdad], the Quran commentator; Farah is written with an undotted ha'",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "kufah",
+   "q": "وقال أسعد اليزدي سنة أربع بالكوفة",
+   "en": "and As'ad al-Yazdi said: in the year [30]4, in Kufah"
+  },
+  "flag": "Words are lost before the first date; our text leaves 301 and 304, the scan and the trees have 303."
+ },
+ {
+  "no": 440,
+  "ids": [
+   604
+  ],
+  "name": "al-Batirqani",
+  "ar": "الباطرقاني",
+  "full": "Ahmad ibn al-Fadl ibn Muhammad al-Batirqani al-Asbahani",
+  "about": "Author of a book on the classes of the reciters; al-Hudhali read to him.",
+  "born": {
+   "y": 372,
+   "q": "ولد سنة اثنتين وسبعين وثلاثمائة"
+  },
+  "died": {
+   "y": 460,
+   "q": "من صفر سنة ستين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "batirqan",
+    "q": "الشيخ أبو بكر الباطرقاني الأصبهاني أستاذ كبير مقرئ محدث ثقة",
+    "en": "the shaykh Abu Bakr al-Batirqani [of Batirqan] al-Asbahani [of Isfahan], a great master, a Quran teacher, a reliable hadith scholar",
+    "nisba": true
+   },
+   {
+    "city": "isfahan",
+    "q": "الشيخ أبو بكر الباطرقاني الأصبهاني أستاذ كبير مقرئ محدث ثقة",
+    "en": "the shaykh Abu Bakr al-Batirqani [of Batirqan] al-Asbahani [of Isfahan], a great master, a Quran teacher, a reliable hadith scholar",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 452,
+  "ids": [
+   725
+  ],
+  "name": "Abu Sa'd al-Akfani",
+  "ar": "أبو سعد الأكفاني",
+  "full": "Ahmad ibn al-Mubarak al-Mukharrimi al-Akfani",
+  "about": "Read to al-Hammami as far as Surat Saba'; al-Shahrazuri read to him.",
+  "died": {
+   "y": 491,
+   "q": "توفي سنة إحدى وتسعين وأربعمائة في ذي الحجة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو سعد المخرمي الأكفاني بغدادي",
+    "en": "Abu Sa'd al-Mukharrimi al-Akfani, of Baghdad",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 461,
+  "ids": [
+   291
+  ],
+  "name": "al-'Ashshab",
+  "ar": "العشاب",
+  "full": "Ahmad ibn Muhammad ibn Ibrahim al-Muradi al-Qurtubi",
+  "about": "Quran teacher who transmitted the readings of al-Taysir from 'Abd Allah al-Shubarti.",
+  "died": {
+   "y": 736,
+   "q": "توفي سن ست وثلاثين وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "cordoba",
+    "q": "أبو العباس المرادي القرطبي المعروف بالعشاب إمام كامل مقرئ ثقة نزل بالثغر",
+    "en": "Abu al-'Abbas al-Muradi al-Qurtubi [of Cordoba], known as al-'Ashshab, a complete imam, a reliable Quran teacher, who settled in the Thaghr [Alexandria]",
+    "nisba": true
+   },
+   {
+    "city": "alexandria",
+    "q": "أبو العباس المرادي القرطبي المعروف بالعشاب إمام كامل مقرئ ثقة نزل بالثغر",
+    "en": "Abu al-'Abbas al-Muradi al-Qurtubi [of Cordoba], known as al-'Ashshab, a complete imam, a reliable Quran teacher, who settled in the Thaghr [Alexandria]"
+   }
+  ],
+  "flag": "The entry says only 'the Thaghr'; entry 13 has al-Taysir read to him in Alexandria."
+ },
+ {
+  "no": 471,
+  "ids": [
+   452
+  ],
+  "name": "Ibn al-Mahruq",
+  "ar": "ابن المحروق",
+  "full": "Ahmad ibn Muhammad ibn Ahmad al-Wasiti",
+  "about": "Expert teacher of recitation who read to al-Sharif al-Da'i; the author of al-Kanz read to him.",
+  "died": {
+   "y": 706,
+   "q": "توفي يوم الجمعة ثامن عشر من الحجة سنة ست وسبعمائة ببغداد"
+  },
+  "homes": [
+   {
+    "city": "wasit",
+    "q": "العماد أبو العباس الواسطي أستاذ نحرير مجود",
+    "en": "al-'Imad Abu al-'Abbas al-Wasiti [of Wasit], an expert master, exact in recitation",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "baghdad",
+   "q": "توفي يوم الجمعة ثامن عشر من الحجة سنة ست وسبعمائة ببغداد ودفن بمقبرة الشونيزي",
+   "en": "he passed away on Friday, the 18th of [Dhu] al-Hijjah in the year 706, in Baghdad, and was buried in the cemetery of al-Shunizi"
+  }
+ },
+ {
+  "no": 472,
+  "ids": [
+   460
+  ],
+  "map": 1082,
+  "about": "Heard al-Mustanir from Ibn Siwar; al-Kamal al-Darir transmitted the readings from him by general licence.",
+  "died": {
+   "y": 576,
+   "q": "توفي يوم الجمعة خامس عشر ربيع الآخر سنة ست وسبعين وخمسمائة"
+  }
+ },
+ {
+  "no": 478,
+  "ids": [
+   418
+  ],
+  "name": "Ibn Miqdam al-Ru'ayni",
+  "ar": "ابن مقدام الرعيني",
+  "full": "Ahmad ibn Muhammad ibn Miqdam al-Ru'ayni al-Ishbili",
+  "about": "Read to Shurayh and Ibn al-'Arabi; Ibn Wathiq read to him.",
+  "died": {
+   "y": 604,
+   "q": "توفي بين العيدين سنة أربع وستمائة"
+  },
+  "homes": [
+   {
+    "city": "seville",
+    "q": "أبو العباس الرعيني الإشبيلي الشيخ الصالح البارع",
+    "en": "Abu al-'Abbas al-Ru'ayni al-Ishbili [of Seville], the righteous and accomplished shaykh",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 485,
+  "ids": [
+   158,
+   229
+  ],
+  "name": "Abu al-'Abbas al-Qusi",
+  "ar": "أبو العباس القوصي",
+  "full": "Ahmad ibn Muhammad ibn Ahmad al-Qusi al-Iskandari",
+  "about": "Quran teacher to whom 'Abd al-Wahhab al-Qarawi read forty complete recitations, ending in 716.",
+  "tree": {
+   "text": "ت بعد 716",
+   "page": 138,
+   "y": 716,
+   "about": true
+  },
+  "homes": [
+   {
+    "city": "qus",
+    "q": "أبو العباس القوصي الإسكندري مقرئ، حاذق متصدر",
+    "en": "Abu al-'Abbas al-Qusi [of Qus] al-Iskandari [of Alexandria], a Quran teacher, skilled, who held a teaching seat",
+    "nisba": true
+   },
+   {
+    "city": "alexandria",
+    "q": "أبو العباس القوصي الإسكندري مقرئ، حاذق متصدر",
+    "en": "Abu al-'Abbas al-Qusi [of Qus] al-Iskandari [of Alexandria], a Quran teacher, skilled, who held a teaching seat",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "alexandria",
+   "q": "توفي بالثغر سنة بياض",
+   "en": "he passed away in the Thaghr [Alexandria] in the year [left blank]"
+  },
+  "flag": "The year of his passing is left blank; 'the Thaghr' is taken as Alexandria from his nisba."
+ },
+ {
+  "no": 493,
+  "ids": [
+   345
+  ],
+  "name": "Shihab al-Din al-Harrani",
+  "ar": "شهاب الدين الحراني",
+  "full": "Ahmad ibn Muhammad ibn Isma'il al-Harrani al-Hanbali",
+  "about": "Taught recitation in the mosque of Damascus; he read to al-Waziri and al-Faruthi.",
+  "died": {
+   "y": 725,
+   "q": "توفي سنة خمس وعشرين وسبعمائة في ذي الحجة"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "وكان يقرئ بجامع دمشق",
+    "en": "and he used to teach recitation in the mosque of Damascus"
+   }
+  ]
+ },
+ {
+  "no": 495,
+  "ids": [
+   856
+  ],
+  "name": "Ibn al-Sharib",
+  "ar": "ابن الشارب",
+  "full": "Ahmad ibn Muhammad ibn Bishr al-Khurasani al-Marwarrudhi",
+  "about": "Read to Ibn Mujahid and al-Zaynabi; al-Khuza'i, al-Karizini and al-Hammami read to him.",
+  "died": {
+   "y": 370,
+   "q": "توفي سنة سبعين وثلاثمائة في المحرم"
+  },
+  "homes": [
+   {
+    "city": "marw-rudh",
+    "q": "أبو بكر الخراساني المروروذي المؤدب نزيل بغداد شيخ جليل",
+    "en": "Abu Bakr al-Khurasani al-Marwarrudhi [of Marw al-Rudh], the tutor, who settled in Baghdad, an eminent shaykh",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "أبو بكر الخراساني المروروذي المؤدب نزيل بغداد شيخ جليل",
+    "en": "Abu Bakr al-Khurasani al-Marwarrudhi [of Marw al-Rudh], the tutor, who settled in Baghdad, an eminent shaykh"
+   }
+  ]
+ },
+ {
+  "no": 509,
+  "ids": [
+   1016
+  ],
+  "name": "al-Milanji",
+  "ar": "الملنجي",
+  "full": "Ahmad ibn Muhammad ibn al-Husayn al-Milanji al-Asbahani",
+  "about": "Read to 'Ali ibn Muhammad al-Ansari; al-Hudhali and Abu 'Ali al-Haddad read to him.",
+  "tree": {
+   "text": "ت 437",
+   "page": 369,
+   "y": 437
+  },
+  "homes": [
+   {
+    "city": "isfahan",
+    "q": "الخياط أبو عبد الله الملنجي الأصبهاني",
+    "en": "al-Khayyat, Abu 'Abd Allah al-Milanji al-Asbahani [of Isfahan]",
+    "nisba": true
+   }
+  ],
+  "flag": "Al-Milanji may point to a village, which the entry does not explain."
+ },
+ {
+  "no": 510,
+  "ids": [
+   238,
+   446
+  ],
+  "name": "Ibn Ghalsh",
+  "ar": "ابن غلش",
+  "full": "Ahmad ibn Muhammad ibn al-Husayn al-Salihi al-Hanbali",
+  "about": "Ibn al-Jazari read al-Kifayah and al-Mubhij, both by Sibt al-Khayyat, to him.",
+  "born": {
+   "y": 670,
+   "q": "ولد بعيد السبعين وستمائة",
+   "after": true
+  },
+  "died": {
+   "y": 771,
+   "q": "توفي يوم الأحد الثامن أو التاسع من المحرم سنة إحدى وسبعمائة",
+   "note": "The digital text has 701. The printed edition of 2017 has 771, as the map does."
+  },
+  "homes": [
+   {
+    "city": "firuzabad",
+    "q": "أبو العباس الفيروزآباذي الأصل ثم الصالحي الحنبلي المعروف بابن غلش",
+    "en": "Abu al-'Abbas, from Firuzabad by origin, then al-Salihi [of al-Salihiyyah, a quarter of Damascus] al-Hanbali, known as Ibn Ghalsh",
+    "nisba": true
+   },
+   {
+    "city": "damascus",
+    "q": "أبو العباس الفيروزآباذي الأصل ثم الصالحي الحنبلي المعروف بابن غلش",
+    "en": "Abu al-'Abbas, from Firuzabad by origin, then al-Salihi [of al-Salihiyyah, a quarter of Damascus] al-Hanbali, known as Ibn Ghalsh",
+    "nisba": true
+   }
+  ],
+  "flag": "Our text says 701, which cannot be, since Ibn al-Jazari read to him; the scan and the trees have 771."
+ },
+ {
+  "no": 514,
+  "ids": [
+   979,
+   1020
+  ],
+  "name": "al-Fil al-Fami",
+  "ar": "الفيل الفامي",
+  "full": "Ahmad ibn Muhammad ibn Humayd al-Fami al-Baghdadi",
+  "about": "Read to 'Amr ibn al-Sabbah; the transmission of Hafs became well known through his path.",
+  "died": {
+   "y": 289,
+   "q": "توفي سنة تسع وثمانين ومائتين"
+  },
+  "homes": [
+   {
+    "city": "famiyah",
+    "q": "ويعرف بالفامي إلى قرية فامية من عمل دمشق",
+    "en": "and he is known as al-Fami, after the village of Famiyah in the district of Damascus",
+    "nisba": true
+   },
+   {
+    "city": "baghdad",
+    "q": "أحمد بن محمد بن حميد أبو جعفر البغدادي",
+    "en": "Ahmad ibn Muhammad ibn Humayd Abu Ja'far al-Baghdadi [of Baghdad]",
+    "nisba": true
+   }
+  ],
+  "flag": "Famiyah needs a point on the map. The entry also gives 287 and 286 for his passing."
+ },
+ {
+  "no": 521,
+  "ids": [
+   468
+  ],
+  "name": "Shihab al-Din al-Salihi",
+  "ar": "شهاب الدين الصالحي",
+  "full": "Ahmad ibn Muhammad ibn al-Khadir al-Salihi al-Hanafi",
+  "about": "Teacher of Ibn al-Jazari, who read al-Mustanir to him in the year 771.",
+  "born": {
+   "y": 706,
+   "q": "ولد سنة ست وسبعمائة"
+  },
+  "tree": {
+   "text": "706-785",
+   "page": 194,
+   "y": 785,
+   "b": 706
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "شهاب الدين الصالحي الحنفي شيخ مغارة الدم",
+    "en": "Shihab al-Din al-Salihi [of al-Salihiyyah, a quarter of Damascus] al-Hanafi, shaykh of Magharat al-Dam",
+    "nisba": true
+   }
+  ],
+  "flag": "The entry leaves the units of his year blank, seven hundred and eighty-odd; the trees print 785."
+ },
+ {
+  "no": 528,
+  "ids": [
+   673
+  ],
+  "name": "Ibn Abi al-Raja'",
+  "ar": "ابن أبي الرجا",
+  "full": "Ahmad ibn Muhammad ibn Abi al-Raja' al-Misri",
+  "about": "Among the skilled transmitters of Warsh, who read to Isma'il al-Nahhas.",
+  "died": {
+   "y": 343,
+   "q": "توفي في سنة ثلاث وأربعين"
+  },
+  "homes": [
+   {
+    "city": "fustat",
+    "q": "أبو بكر المصري من حذاق رواة ورش",
+    "en": "Abu Bakr al-Misri [of Fustat], one of the skilled transmitters of Warsh",
+    "nisba": true
+   }
+  ],
+  "flag": "The entry prints the year of his passing without its hundreds; 343 follows from the year 340 just before it."
+ },
+ {
+  "no": 553,
+  "ids": [
+   746,
+   760
+  ],
+  "name": "al-Bazzi",
+  "ar": "البزي",
+  "full": "Ahmad ibn Muhammad ibn 'Abd Allah al-Bazzi",
+  "about": "Quran teacher of Makkah and muezzin of the Sacred Mosque, who read to 'Ikrimah ibn Sulayman.",
+  "born": {
+   "y": 170,
+   "q": "ولد سنة سبعين ومائة"
+  },
+  "died": {
+   "y": 250,
+   "q": "توفي البزي سنة خمسين ومائتين عن ثمانين سنة"
+  },
+  "homes": [
+   {
+    "city": "makkah",
+    "q": "الإمام أبو الحسن البزي المكي مقرئ مكة ومؤذن المسجد الحرام",
+    "en": "the imam Abu al-Hasan al-Bazzi al-Makki, the Quran teacher of Makkah and muezzin of the Sacred Mosque"
+   }
+  ]
+ },
+ {
+  "no": 554,
+  "ids": [
+   338,
+   602
+  ],
+  "map": 994,
+  "about": "Read to Ibn Ghalbun in the East and first brought the readings into al-Andalus.",
+  "born": {
+   "y": 340,
+   "q": "ولد سنة أربعين وثلاثمائة"
+  },
+  "died": {
+   "y": 429,
+   "q": "توفي بذي الحجة سنة تسع وعشرين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "talamanca",
+    "q": "الأستاذ أبو عمر الطلمنكي بفتح اللام المعافري الأندلسي الإمام الحافظ نزيل قرطبة",
+    "en": "the master Abu 'Umar al-Talamanki [of Talamanca], with a fathah on the lam, al-Ma'afiri al-Andalusi, the imam, the hafiz, who settled in Cordoba",
+    "nisba": true
+   },
+   {
+    "city": "cordoba",
+    "q": "الأستاذ أبو عمر الطلمنكي بفتح اللام المعافري الأندلسي الإمام الحافظ نزيل قرطبة",
+    "en": "the master Abu 'Umar al-Talamanki [of Talamanca], with a fathah on the lam, al-Ma'afiri al-Andalusi, the imam, the hafiz, who settled in Cordoba"
+   }
+  ]
+ },
+ {
+  "no": 565,
+  "ids": [
+   497
+  ],
+  "name": "Ibn Jubarah",
+  "ar": "ابن جبارة",
+  "full": "Ahmad ibn Muhammad ibn Jubarah al-Maqdisi al-Hanbali",
+  "about": "Commentator on al-Shatibiyyah and al-Ra'iyyah, who read in Cairo to Hasan al-Rashidi.",
+  "born": {
+   "y": 647,
+   "q": "ولد سنة سبع أو ثمان وأربعين وستمائة",
+   "about": true
+  },
+  "died": {
+   "y": 728,
+   "q": "توفي فجأة سنة ثمان وعشرين وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "damascus",
+    "q": "ثم قدم دمشق فأقام بها مدة بالصالحية ثم تحول إلى القدس الشريف",
+    "en": "then he came to Damascus and stayed there for a time, in al-Salihiyyah, then he moved to al-Quds al-Sharif [Jerusalem]"
+   },
+   {
+    "city": "jerusalem",
+    "q": "ثم تحول إلى القدس الشريف وشرح القصيدين اللامية والرائية",
+    "en": "then he moved to al-Quds al-Sharif [Jerusalem] and commented on the two poems, the Lamiyyah [al-Shatibiyyah] and the Ra'iyyah"
+   }
+  ],
+  "seen": [
+   {
+    "city": "cairo",
+    "q": "ورحل إلى القاهرة فقرأ بها على الشيخ حسن الراشدي",
+    "en": "and he travelled to Cairo and read there to the shaykh Hasan al-Rashidi"
+   }
+  ],
+  "diedCity": {
+   "city": "jerusalem",
+   "q": "توفي فجأة سنة ثمان وعشرين وسبعمائة في جرب بالقدس عن ثمانين سنة",
+   "en": "he passed away suddenly in the year 728, in Rajab, in al-Quds [Jerusalem], at the age of eighty"
+  },
+  "flag": "The text prints جرب for رجب (Rajab). His nisba al-Maqdisi comes before al-Salihi, so Jerusalem may also be his first home."
+ },
+ {
+  "no": 569,
+  "ids": [
+   925,
+   1140
+  ],
+  "name": "Ibn Shabib al-Razi",
+  "ar": "ابن شبيب الرازي",
+  "full": "Ahmad ibn Muhammad ibn 'Uthman al-Razi",
+  "about": "Quran teacher in Misr who read to al-Fadl ibn Shadhan; al-Dajuni transmitted from him.",
+  "died": {
+   "y": 312,
+   "q": "توفي بمصر سنة اثنتي عشرة وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "rayy",
+    "q": "أبو بكر الرازي نزيل مصر مقرئ مشهور ضابط",
+    "en": "Abu Bakr al-Razi [of Rayy], who settled in Misr [Fustat], a well-known and precise Quran teacher",
+    "nisba": true
+   },
+   {
+    "city": "fustat",
+    "q": "أبو بكر الرازي نزيل مصر مقرئ مشهور ضابط",
+    "en": "Abu Bakr al-Razi [of Rayy], who settled in Misr [Fustat], a well-known and precise Quran teacher"
+   }
+  ],
+  "diedCity": {
+   "city": "fustat",
+   "q": "توفي بمصر سنة اثنتي عشرة وثلاثمائة",
+   "en": "he passed away in Misr [Fustat] in the year 312"
+  }
+ },
+ {
+  "no": 570,
+  "ids": [
+   745
+  ],
+  "name": "al-Qawwas",
+  "ar": "القواس",
+  "full": "Ahmad ibn Muhammad ibn 'Alqamah al-Nabbal al-Makki",
+  "about": "Imam of Makkah in recitation, who read to Wahb ibn Wadih; Qunbul read to him.",
+  "died": {
+   "y": 240,
+   "q": "توفي سنة أربعين ومائتين"
+  },
+  "homes": [
+   {
+    "city": "makkah",
+    "q": "النبال المكي المعروف بالقواس إمام مكة في القراءة",
+    "en": "al-Nabbal al-Makki, known as al-Qawwas, the imam of Makkah in recitation"
+   }
+  ],
+  "flag": "The entry also gives 245 for his passing."
+ },
+ {
+  "no": 581,
+  "ids": [
+   189
+  ],
+  "map": 11925,
+  "about": "Read the eight readings to Abu Hayyan and taught in the Umayyad Mosque of Damascus.",
+  "died": {
+   "y": 776,
+   "q": "توفي سنة ست وسبعين وسبعمائة"
+  },
+  "homes": [
+   {
+    "city": "cairo",
+    "q": "قدم القاهرة من بلد العناب فلازم أبا حيان",
+    "en": "he came to Cairo from Balad al-'Unnab and kept to the company of Abu Hayyan"
+   },
+   {
+    "city": "damascus",
+    "q": "فقدم دمشق ونزل بالخانقاه الأندلسية وولي مشيخة النحو بالمدرسة الناصرية",
+    "en": "then he came to Damascus, stayed at al-Khanqah al-Andalusiyyah and was made shaykh of grammar at al-Madrasah al-Nasiriyyah"
+   }
+  ],
+  "flag": "Balad al-'Unnab needs a point; it may be Bunah (Annaba) on the coast of the Maghrib."
+ },
+ {
+  "no": 622,
+  "ids": [
+   545,
+   558
+  ],
+  "name": "Abu Hassan",
+  "ar": "أبو حسان",
+  "full": "Ahmad ibn Muhammad ibn al-Ash'ath al-'Anazi al-Baghdadi",
+  "about": "Judge and expert in the transmission of Qalun, which he read to Abu Nashit.",
+  "died": {
+   "y": 300,
+   "q": "توفي قبل الثلاثمائة فيما أحسب",
+   "before": true
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "القاضي أبو بكر العنزي البغدادي المعروف بأبي حسان",
+    "en": "the judge Abu Bakr al-'Anazi al-Baghdadi [of Baghdad], known as Abu Hassan",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 641,
+  "ids": [
+   562
+  ],
+  "name": "Abu al-Hasan al-Qantari",
+  "ar": "أبو الحسن القنطري",
+  "full": "Ahmad ibn Muhammad al-Qantari",
+  "about": "Quran teacher who settled in Makkah; Ibn Shurayh and al-Mahdawi read to him.",
+  "died": {
+   "y": 438,
+   "q": "توفي بمكة سنة ثمان وثلاثين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "makkah",
+    "q": "أبو الحسن القنطري نزيل مكة شيخ مقرئ",
+    "en": "Abu al-Hasan al-Qantari, who settled in Makkah, a shaykh and Quran teacher"
+   }
+  ],
+  "diedCity": {
+   "city": "makkah",
+   "q": "وقال الداني توفي بمكة سنة ثمان وثلاثين وأربعمائة",
+   "en": "and al-Dani said: he passed away in Makkah in the year 438"
+  }
+ },
+ {
+  "no": 651,
+  "ids": [
+   501,
+   715
+  ],
+  "name": "Abu Nasr al-Khabbaz",
+  "ar": "أبو نصر الخباز",
+  "full": "Ahmad ibn Masrur ibn 'Abd al-Wahhab al-Baghdadi",
+  "about": "Author of al-Mufid on the readings; Ibn Siwar and al-Hudhali read to him.",
+  "died": {
+   "y": 442,
+   "q": "توفي في جمادى الأولى سنة اثنتين وأربعين وأربعمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "أبو نصر الخباز البغدادي شيخ جليل مشهور",
+    "en": "Abu Nasr al-Khabbaz al-Baghdadi [of Baghdad], an eminent and well-known shaykh",
+    "nisba": true
+   }
+  ]
+ },
+ {
+  "no": 663,
+  "ids": [
+   628
+  ],
+  "map": 10145,
+  "about": "The first to set the readings as seven; he read to Qunbul and Ibn 'Abdus.",
+  "born": {
+   "y": 245,
+   "q": "ولد سنة خمس وأربعين ومائتين بسوق العطش ببغداد"
+  },
+  "died": {
+   "y": 324,
+   "q": "في العشرين من شعبان سنة أربع وعشرين وثلاثمائة"
+  },
+  "homes": [
+   {
+    "city": "baghdad",
+    "q": "ولد سنة خمس وأربعين ومائتين بسوق العطش ببغداد",
+    "en": "he was born in the year 245 in Suq al-'Atash in Baghdad"
+   }
+  ]
+ },
+ {
+  "no": 665,
+  "ids": [
+   490
+  ],
+  "name": "al-Batarni",
+  "ar": "البطرني",
+  "full": "Ahmad ibn Musa ibn 'Isa al-Batarni al-Ansari",
+  "about": "Shaykh of Tunis in the readings, who put the reading of Ya'qub into verse.",
+  "died": {
+   "y": 700,
+   "q": "توفي قبل السبعمائة بتونس",
+   "before": true
+  },
+  "homes": [
+   {
+    "city": "tunis",
+    "q": "الأستاذ أبو العباس البطرني الأنصاري شيخ تونس",
+    "en": "the master Abu al-'Abbas al-Batarni al-Ansari, the shaykh of Tunis"
+   }
+  ],
+  "diedCity": {
+   "city": "tunis",
+   "q": "قال الذهبي توفي قبل السبعمائة بتونس وكانت جنازته مشهورة",
+   "en": "al-Dhahabi said: he passed away before 700 in Tunis, and his funeral was well known"
+  }
+ },
+ {
+  "no": 673,
+  "ids": [
+   665
+  ],
+  "name": "al-Shadha'i",
+  "ar": "الشذائي",
+  "full": "Ahmad ibn Nasr ibn Mansur al-Shadha'i al-Basri",
+  "about": "Read to Ibn Mujahid, Ibn Shanabudh and al-Dajuni; al-Khuza'i and al-Karizini read to him.",
+  "died": {
+   "y": 373,
+   "q": "وقال الذهبي سنة ثلاث وسبعين وهو الصحيح"
+  },
+  "homes": [
+   {
+    "city": "basrah",
+    "q": "أبو بكر الشذائي البصري إمام مشهور",
+    "en": "Abu Bakr al-Shadha'i al-Basri [of Basrah], a well-known imam",
+    "nisba": true
+   }
+  ],
+  "diedCity": {
+   "city": "basrah",
+   "q": "قال الداني توفي بالبصرة سنة سبعين وثلاثمائة",
+   "en": "al-Dani said: he passed away in Basrah in the year 370"
+  },
+  "flag": "The entry holds 373 correct against al-Dani's 370, and also reports 376."
+ }
+]
