@@ -8,6 +8,11 @@ Updated 27 December 2026. The map has 2,881 scholars, 11 to 840 AH. Both reading
 - [ ] Have a scholar read the captions and the one-line descriptions.
 - [ ] Have someone who knows the period check the dates of the rulers from 740 to 851 AH. They were checked by AI only.
 - [ ] Decide on the paths of tasawwuf. GitHub marks pull request 2 as merged since 26 December, because pull request 7 was built on top of it. Of its work only the green land (how far Islam had reached) is on the page. The three paths are not, and wait for approval.
+- [ ] Read through `build/known.json`: whom the search puts first for a shared name.
+
+## Later
+
+- The Quran list, with Ibn al-Jazari (833). Then take his line out of the missing in `build/known.json` and give it his number.
 
 ## Known gaps
 
