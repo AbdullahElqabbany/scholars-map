@@ -161,7 +161,7 @@ def tell(D,kinds,arabic):
             y=next((y for y in H if len(H[y])>=m),None)
             if y: L=sorted(H[y],key=lambda c:C[c]['lon']); r.append([y,f"There are now {w}scholars in {m} cities on this map, from {en(L[0])} to {en(L[-1])}.",L[0],m==100])
         y=max(H,key=lambda y:sum(H[y].values())); r.append([y,f"The most {w}scholars at one time on this map: about {sum(H[y].values())}, in {len(H[y])} cities.",H[y].most_common(1)[0][0],True])
-        two=lambda y:sum(n for _,n in H[y].most_common(2))/max(1,sum(H[y].values())); low=min((y for y in H if sum(H[y].values())>=60),key=two)
+        two=lambda y:sum(n for _,n in H[y].most_common(2))/max(1,sum(H[y].values())); low=min((y for y in H if sum(H[y].values())>=60),key=two,default=z)
         y=next((y for y in range(low,z-20) if sum(H[y].values())>=60 and all(two(u)>.5 for u in range(y,y+16))),None)
         if y: L=[c for c,_ in H[y].most_common(2)]; r.append([y,up(f"{en(L[0])} and {en(L[1])} now have more than half of the {w}scholars on this map."),L[0],True])
     seen=set()
