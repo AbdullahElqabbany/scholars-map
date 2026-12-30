@@ -13,7 +13,7 @@ Updated 30 December 2026. The map has 3,368 people, 11 to 840 AH, and 580 of the
 
 ## Known gaps
 
-- Of the people in the chains of the Quran, 146 up to 840 AH are left out: no year, no city, or a doubtful match to the book. `build/quran/left.json` gives the reason for each. Another 116 passed away after 840 and wait in `build/quran/later.json`.
+- Of the people in the chains of the Quran, 146 are left out: no year, no city, or a doubtful match to the book. `build/quran/left.json` gives the reason for each. Another 116 passed away after 840 and wait in `build/quran/later.json`.
 - 462 people of the other two lists are left out because the books give no year or no city for them.
 - About ten stops rest on a name only ("al-Basri", of Basrah). The English line on the card shows it. The weakest is al-Masarjisi (900) in Nishapur after 350: no book here says he went back.
 - The 124 best-known scholars were compared with an outside biography, and 86 of them were corrected from the books. The others were not compared.
