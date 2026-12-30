@@ -40,7 +40,8 @@ for d in DET.values():
 EV.sort(key=lambda e:(e['t'],-e['w'])); P.sort(key=lambda p:p['i'])
 used={s[0] for p in P for s in p['s']}|{v for p in P for v in p.get('v',[])}; C={k:H['c'].get(k) or S['c'].get(k) or lives.town(k) for k in sorted(used)}
 end=max(p['d'] for p in P); left=H['left']+S['left']
-idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from']}
+idx={'k':KINDS,'p':P,'w':[],'c':C,'ev':EV,'open':450,'star':H['star'],'to':end,'left':left,'from':H['from'],'known':load('known.json')}
+lost=[k['names'][0] for k in idx['known'] if not set(k.get('show',[]))<={p['i'] for p in P}]; assert not lost,('known.json names someone who is not on the map',lost)
 # the captions; every Arabic line behind them is looked up in the books again
 HE={x['i']:x['text'] for x in load('source/entries.json')}; SE=load('source/shafii/out/entries3.json'); GR=load('source/shafii/out/people2.json')['people']; back={h:s for s,h in both.items()}; clean=lambda t:re.sub(r'PageV\d+P\d+|DIC_NIS\$|---|~:\w+:|[\[\]]|\s+',' ',t)
 def arabic(i):
