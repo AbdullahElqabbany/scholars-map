@@ -21,7 +21,7 @@ The people in the chains by which the Quran reached us, as they stand in the tre
 - `towns.py`: towns the map did not have. Their positions are of the modern places, put in by hand; one marked `~` stands beside the town it is named with.
 - `known.json`: the best known, so that search and captions lead with them.
 - `left.json`: those left out, each with the reason.
-- `later.json`: those who passed away after 840 AH, with their cities and sources. The map ends at 840, so they are not on it yet. The living are not in it.
+- `later.json`: those who passed away after 840 AH, with their cities and sources. The map ends at 840, so they are not on it yet. The living are not in it, except id 73: al-Salasil al-Dhahabiyyah gives only his year of birth, 1333, so his year of passing has to be found first.
 - `../source/quran/` (not in git): the text of the book by entry, and the dates printed in the trees.
 
 ## Rules
