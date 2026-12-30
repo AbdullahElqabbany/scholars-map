@@ -21,7 +21,7 @@ In the text, letters in quotes such as "س غا ج ك" mark the books that carry
  "stays": [{"city":"cairo","from":732,"to":800,"sure":true,"q":"ثم قدم القاهرة سنة اثنتين وثلاثين","en":"then he came to Cairo in the year [7]32","say":"Abu Ishaq al-Shami comes to Cairo.","note":""}],
  "seen": [{"city":"alexandria","q":"...","en":"..."}],
  "diedCity": {"city":"cairo","q":"...","en":"..."},
- "died": {"y":800,"q":"...","about":true,"after":true,"before":true},   only when the DRAFT has none, or is wrong; otherwise leave out
+ "died": {"y":800,"q":"...","about":true,"after":true,"before":true,"note":"..."},   only when the DRAFT has none, or is wrong; otherwise leave out
  "born": {...},                              the same
  "leave": {"basrah":"it is his teacher's city"},
  "flag": "one short line for a person to look at"}      only when needed. Leave out every empty field.
@@ -39,6 +39,10 @@ One sentence, at most 16 words, plain. What he is in the chains: whose reading o
 - The DRAFT was read once before you. Check every line of it against the text; put each city in one of these lists or in `leave` with the reason. Add a city it missed.
 - City keys: as in the DRAFT. For another town use the list at the end of these rules, or write "new:Town name|الاسم|where it is". مصر is fustat, and cairo from about 570. Only a wide land named: region:sham, region:iraq, region:khurasan, region:andalus, region:maghrib, region:faris, region:hijaz, region:yemen, region:jazirah, region:rum, region:transoxiana, region:sicily, region:upper-egypt (الصعيد). الصالحية and قاسيون are damascus.
 - "البغدادي نزيل دمشق" counts: the nisba is his first home ("nisba": true), then Damascus.
+- "X الأصل" or a nisba beside a stated birthplace: the birthplace is the home, X goes in `leave`. With no stated birthplace, X is his first home ("nisba": true).
+- Hajj alone is not `seen`; reading, hearing, teaching or staying near the Haram (جاور) in Makkah is. A title such as "shaykh of Iraq" or "imam of al-Sham" is not a home. الديار المصرية is region:egypt, and only when no city is named.
+- Burial places that belong to a city count for it, with the city in brackets: Bab Harb [Baghdad], al-Qarafah [Fustat, or Cairo from 570].
+- A year in the text that cannot be true: put "died" with the year of the chains, the quote as it stands, and "note": "The entry prints 340, which cannot be, since ... The year here is the one printed in al-Salasil al-Dhahabiyyah."
 - A town whose place nobody can tell goes in `leave`. "الثغر" is Alexandria only when something else in the entry points to it.
 
 ### Words
