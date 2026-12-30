@@ -1,8 +1,8 @@
 # Scholars map
 
-Which cities the scholars of hadith and the Shafi'i scholars lived in, year by year, from 11 to 840 AH: https://abdullahelqabbany.github.io/scholars-map/
+Which cities the scholars of hadith, the Shafi'i scholars and the people in the chains of the Quran lived in, year by year, from 11 to 840 AH: https://abdullahelqabbany.github.io/scholars-map/
 
-The people are the memorisers of hadith in Tadhkirat al-Huffaz by Imam al-Dhahabi, and the Shafi'i scholars in seven books of tabaqat (`build/shafii/PLAN.md` names them and gives the rules for dates that conflict). The entries were read and translated by Claude and have not been checked by a scholar.
+The people are the memorisers of hadith in Tadhkirat al-Huffaz by Imam al-Dhahabi, and the Shafi'i scholars in seven books of tabaqat (`build/shafii/PLAN.md` names them and gives the rules for dates that conflict), and the people in the chains of the Quran, from Ghayat al-Nihayah by Ibn al-Jazari (`build/quran/README.md`). The entries were read and translated by Claude and have not been checked by a scholar.
 
 ## What is stated and what is estimated
 
@@ -22,6 +22,7 @@ The coloured lands are approximate: a whole province takes the colour of the sta
 | `build/cites.py` | sentences from other books for a city the scholar's own entry does not name; it looks each one up and writes `cites.json` with the page |
 | `build/lives.py` | lives settled by hand from the books after a comparison with outside biographies; `lives.json` holds them, and they replace the estimates |
 | `build/shafii/` | the same for the Shafi'i scholars: the plan, the readings' rules, `journeys.json`, `hand.json` and the scripts; `NEXT.md` explains the steps |
+| `build/quran/` | the same for the chains of the Quran: `men.json`, `others.json`, the readers' rules and the scripts; its `README.md` explains the steps |
 | `build/story.py` | the captions that show while the map plays |
 | `build/years.json` | years of passing away found in Siyar A'lam al-Nubala' or Tarikh al-Islam, used in place of the first file |
 | `build/stays.py` | the stops of five Imams (Malik, al-Shafi'i, Ahmad, al-Bukhari, Muslim), turned into `five.json` by `five.py` |
