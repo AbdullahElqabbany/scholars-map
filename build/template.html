@@ -373,7 +373,7 @@ function card(){const box_=$('#card'),h=$('#chead'),b=$('#cbody');box_.hidden=!s
  if(sel.k==='city'){const c=C[sel.id],h2=el('h2','',c.en);h2.append(el('span','ar',c.ar));h.append(h2,el('p','',''),x)}
  else if(sel.k==='path'){const p=trip();h.append(el('h2','',p.n),el('p','ar full',p.a),el('p','',p.o+'.'),x);p.s.forEach((s,i)=>{const r=el('button','row'),n=el('b','',s[6]||C[s[0]].en);r.dataset.i=i;if(s[6])n.append(el('span','in',C[s[0]].en));r.append(el('small','',s[4]),n);r.onclick=()=>{stop();t=s[1];open=open===i?null:i;if(open===i)travel(p,i);show(p,b);draw()};b.append(r)});b.append(el('p','more','A dotted line passes over shaykhs who are not shown.'))}
  else{const p=byId.get(sel.id);if(sel.back){const k=el('button','back');k.innerHTML='<svg viewBox="0 0 12 12"><path d="M8 1.5 3.5 6 8 10.5"/></svg>';k.append(C[sel.back].en);k.onclick=()=>choose({k:'city',id:sel.back});h.append(k)}
-  h.append(el('h2','',p.n),el('p','ar full',p.a+(p.co?p.f?' رضي الله عنها':' رضي الله عنه':'')),el('p','',yrs(p)));if(p.o)h.append(el('p','',p.o));if(K.length){const g=el('div','tags');for(const o of K)if(p.t.includes(o.i)){const r=el('button','',o.n);r.onclick=()=>pickKind(o.i);g.append(r)}h.append(g)}h.append(x);stops(p,b)}
+  h.append(el('h2','',p.n),el('p','ar full',p.a+(p.co?p.f?' رضي الله عنها':' رضي الله عنه':'')),el('p','',yrs(p)));if(p.o)h.append(el('p','',p.o));if(K.length){const g=el('div','tags');for(const o of K)if(p.t.includes(o.i)){const r=el('button','',o.n);if(o.c)r.style.color=o.c;r.onclick=()=>pickKind(o.i);g.append(r)}h.append(g)}h.append(x);stops(p,b)}
  fill()}
 function fill(){if(sel?.k==='city'){const L=here(Y())[sel.id]||[],b=$('#cbody'),FL=flowRows(),key=sel.id+L.map(p=>p.i)+all+FL.map(e=>e.p.i+e.k);$('#chead p').textContent=L.length?`About ${L.length} ${L.length===1?'scholar':'scholars'} in ${Y()} AH`:`No one placed here in ${Y()} AH`;if(key===last)return;last=key;
   const few=small.matches?3:6,show=all||L.length<=few+1?L:L.slice(0,few);b.replaceChildren(...show.map(p=>{const r=el('button','row');r.append(el('b','',p.n));if(twins.has(p.n)){const s=el('small','','d. '+p.d);s.style.marginLeft='auto';s.style.width='auto';r.append(s)}r.onclick=()=>choose({k:'person',id:p.i,back:sel.id},t);return r}));
@@ -451,7 +451,7 @@ $('#find').onclick=()=>{$('#seek').hidden=false;hits();$('#q').focus()};$('#q').
 $('#q').onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();shutSeek();$('#find').focus()}if(e.key==='Enter')$('#hits button')?.click()};
 
 /* ---------- which scholars: all, or one kind ---------- */
-function setKind(k){kind=k;cache.clear();flows.clear();reach_=null;IX=null;label();draw()}
+function setKind(k){kind=k;$('#map').style.setProperty('--dot',K.find(o=>o.i===k)?.c||'');cache.clear();flows.clear();reach_=null;IX=null;label();draw()}
 // the tag on a card shows that kind on the whole map
 function pickKind(k){$('#kinds').hidden=true;$('#kind')?.setAttribute('aria-expanded',false);if(trip()||k&&sel?.k==='city'&&(kind=k,cache.clear(),reach_=null,!reach(sel.id)))choose(null);setKind(k);if(sel?.k==='city')t=within(t);else if(k&&!Object.keys(here(Y())).length){const q=P.filter(is),a=Math.min(...q.map(p=>p.on)),z=Math.max(...q.map(p=>p.d));t=Math.max(a+60,Math.min(z-60,t))}last='';draw()}
 const label=()=>{if(K.length)$('#kind').firstChild.textContent=kind?K.find(o=>o.i===kind).n+' scholars':'All scholars'};

@@ -3,7 +3,7 @@
 import json,os,re,sys
 os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path[:0]=['.']; sys.dont_write_bytecode=True; from story import tell; sys.stdout.reconfigure(encoding='utf8')
 load=lambda f:json.load(open(f,encoding='utf8')); read=lambda f:open(f,encoding='utf8').read()
-KINDS=[dict(i='h',n='Hadith',s='hadith'),dict(i='s',n="Shafi'i",s="Shafi'i"),dict(i='q',n='Quran',s='Quran')]   # s: inside a sentence
+KINDS=[dict(i='h',n='Hadith',s='hadith'),dict(i='s',n="Shafi'i",s="Shafi'i"),dict(i='q',n='Quran',s='Quran',c='#7a3e00')]   # s: inside a sentence, c: its own colour for the circles and the tag, else blue
 H=load('source/index.json'); HD=load('source/detail.json'); S=load('source/shafii/index.json'); SD=load('source/shafii/detail.json'); both={int(k):v for k,v in S['both'].items()}   # Shafi'i number -> hadith number
 FIVE={int(p['i']) for p in H['p'] if p['w']==99999}   # Malik, al-Shafi'i, Ahmad, al-Bukhari and Muslim, read by hand from five books
 SHORT={"Tadhkirat al-Huffaz":'al-Dhahabi',"Siyar A'lam al-Nubala'":'Siyar'}
