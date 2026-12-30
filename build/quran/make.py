@@ -46,7 +46,7 @@ def ended(m):
     x=m.get('tree')
     if not x: return None
     if x['text'] not in TREE[str(x['page'])]: bad.append((no,x))
-    return x['y'],bool(x.get('about')),[dict(q=[dict(ar=x['text'],at=f"{CHAINS} {x['page']}")],note=f"Ghayat al-Nihayah gives no year. This is the one printed beside {'her' if m.get('woman') else 'his'} name in {CHAINS}.")],f"{CHAINS} {x['page']}"
+    return x['y'],bool(x.get('about')),[dict(q=[dict(ar=x['text'],at=f"{CHAINS} {x['page']}")],note=f"Ghayat al-Nihayah gives no year. This is the one printed beside {'her' if m.get('woman') else 'his'} name in {CHAINS}."+(' '+x['note'] if x.get('note') else ''))],f"{CHAINS} {x['page']}"
 for m in [*load('quran/men.json'),*OTHER]:
     no=m['no']; i=20000+no; n=m.get('name'); him='her' if m.get('woman') else 'him'; H=[dict(h,city=key(h['city'])) for h in m.get('homes',[])]; Sy=[dict(s,city=key(s['city'])) for s in m.get('stays',[])]; seen=[dict(s,city=key(s['city'])) for s in m.get('seen',[])]; dcx=m.get('diedCity') and dict(m['diedCity'],city=key(m['diedCity']['city']))
     for x in [*H,*Sy,*seen,*([dcx] if dcx else [])]: assert x['city'] in WHERE,(no,x['city'])
