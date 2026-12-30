@@ -18,10 +18,6 @@ for x in load('source/quran/late.json'):
     if x['id']==462: x['sources'][1]['page']=171   # the page of his passing, corrected against the book
     E[5000+x['id']]=dict(text=' | '.join(q for q,_ in A),cites=[(q,at(k)) for q,k in A])
 BOOK='Ibn al-Jazari'; CHAINS='al-Salasil al-Dhahabiyyah'; bad=[]
-# what other books add to a man of Ghayat al-Nihayah: quotes.json, the page looked up in the texts of build/source/openiti
-import lives
-for x in load('quran/quotes.json'):
-    if 'no' in x: c=lives.quote(x['b'],x['q'])['at']; E[x['no']].setdefault('more',{})[x['q']]=re.sub(r"^(Siyar|Tarikh al-Islam|Tabaqat Ibn Sa'd|Tarikh Baghdad)[^,]*, vol\. (\d+), p\. (\d+)$",r'\1 \2:\3',c)
 def cite(no,q):
     """the page a quote stands on: an entry that runs over pages keeps its page marks in 'marks', else its first page"""
     e=E[no]; p=e['text'].find(q)
@@ -32,6 +28,10 @@ def cite(no,q):
     for at,n in e.get('marks',[]):
         if at<=p: pg=n
     return f"{BOOK} {e['vol']}:{pg}"
+# what other books, or other entries of this one, add to a man: quotes.json. The page is looked up in the texts of build/source
+import lives
+for x in load('quran/quotes.json'):
+    if 'no' in x: c=cite(x['entry'],x['q']) if 'entry' in x else lives.quote(x['b'],x['q'])['at']; E[x['no']].setdefault('more',{})[x['q']]=re.sub(r"^(Siyar|Tarikh al-Islam|Tabaqat Ibn Sa'd|Tarikh Baghdad)[^,]*, vol\. (\d+), p\. (\d+)$",r'\1 \2:\3',c)
 quote=lambda no,q:[dict(ar=q,at=cite(no,q))]
 FOUNDED=dict(basrah=14,kufah=17,fustat=21,qayrawan=50,wasit=83,ramlah=96,baghdad=145,samarra=221,mahdiyyah=303,zahra=325,almeria=344,cairo=358,marrakesh=454,hillah=495,sijilmasa=140,fez=172,murcia=210)
 young=lambda h:h.get('birth') or YOUNG.search(h['q']); YOUNG=re.compile('ولد|مولد|نشأ|منشأ|منشؤه|ولادت'); LATE=re.compile('[آا]خر عمره|أواخر عمره|بأخرة|بآخرة')
@@ -119,13 +119,13 @@ for m in [*load('quran/men.json'),*OTHER]:
     S=[];LN=[];DD={}; runs=share(runs,onmap,of)
     for k,(r,a,z,ev,p0,p1) in enumerate(runs):
         c=of(r); Hm=homes[r[1]] if r[0]=='h' else None; s0=onmap[r[1]] if r[0]=='s' else None
-        sure=bool(s0 and s0.get('sure') and not s0.get('about')) or r[0]=='d' and not da or bool(Hm and Hm.get('from')==a)
+        sure=bool(s0 and s0.get('sure') and not s0.get('about')) or r[0]=='d' and not da or bool(Hm and Hm.get('from')==a and not Hm.get('about'))
         lab=(str(a) if a==z else f'{a} to {z}') if r[0]!='h' and all(v[0]!='h' for v in ev) else f'from {a}' if sure else ''
         if lab and not sure: lab='about '+str(a)
         items=[];src=None
         for v in ev:
             x=homes[v[1]] if v[0]=='h' else onmap[v[1]] if v[0]=='s' else dcx; src=src or x
-            if v[0]=='h': items.append(show(x,note=f"The book names only the city where {'she' if m.get('woman') else 'he'} passed away." if only_end else 'Only the nisbah points to this city.' if x.get('nisba') else ''))
+            if v[0]=='h': items.append(show(x,note=f"The book names only the city where {'she' if m.get('woman') else 'he'} passed away." if only_end else x['note'] if x.get('note') else 'Only the nisbah points to this city.' if x.get('nisba') else ''))
             elif v[0]=='s': items.append(show(x,say=x['say'],note='' if x.get('sure') else x['note']))
         if any(v[0]=='h' for v in ev) and not sure and len(runs)>1: items.append(dict(note='The book gives no years here, so the map estimates them.'))
         if c in early and a==FOUNDED[c]: items.append(dict(note=f'{en(c)} was founded about {a} AH, so the map does not show anyone there earlier.'))
