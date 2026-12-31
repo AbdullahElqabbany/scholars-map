@@ -1,6 +1,10 @@
 # Scholars map
 
-Which cities the scholars of hadith, the Shafi'i scholars and the people in the chains of the Quran lived in, year by year, from 11 to 840 AH: https://abdullahelqabbany.github.io/scholars-map/
+This map is now part of asaneed.net: https://asaneed.net/map/. Its data is in the database there, and new work is done in that repository.
+
+This repository is kept as it was on 30 December 2026. The last full version of the page is at commit dbd630e. `index.html` now sends old links on, so `build/run.sh` must not be run here again: it would write the old page over it. `dates.html`, on how the dates are chosen, still opens here.
+
+Which cities the scholars of hadith, the Shafi'i scholars and the people in the chains of the Quran lived in, year by year, from 11 to 840 AH.
 
 The people are the memorisers of hadith in Tadhkirat al-Huffaz by Imam al-Dhahabi, and the Shafi'i scholars in seven books of tabaqat (`build/shafii/PLAN.md` names them and gives the rules for dates that conflict), and the people in the chains of the Quran, from Ghayat al-Nihayah by Ibn al-Jazari (`build/quran/README.md`). The entries were read and translated by Claude and have not been checked by a scholar.
 
